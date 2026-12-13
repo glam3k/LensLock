@@ -1376,7 +1376,7 @@
     <string name="applock_pin_removed">PIN successfully removed</string>
     <!-- Enhanced Tab Lock UX strings -->
     <string name="applock_set_pin_enable">Set Up &amp; Enable</string>
-    <string name="applock_helper_create">Create protection for the tabs you choose using a 4‑digit PIN, password, or fingerprint. They will auto‑lock when the app goes to background.</string>
+    <string name="applock_helper_create">Create protection for the tabs you choose using a 6-digit PIN, password, or fingerprint. They will auto‑lock when the app goes to background.</string>
     <string name="applock_helper_manage_disabled">Tab Lock PIN is set. Toggle it on to require the PIN for selected tabs.</string>
     <string name="applock_helper_enabled">Tab Lock is active. Selected tabs require the PIN after you leave the app. Records is protected by default.</string>
 
@@ -1649,8 +1649,8 @@
     <!-- Dossier onboarding (slides 01-02) -->
     <string name="onboarding_dossier_kicker">LENSLOCK // PRIVATE RECORDER</string>
     <string name="onboarding_dossier_page" translatable="false">01 / 04</string>
-    <string name="onboarding_dossier_title">The #1 background video recorder.</string>
-    <string name="onboarding_dossier_lede">Powered by LensLock\'s Hybrid MP4 pipeline. Your recordings survive crashes, dead batteries, and sudden shutdowns — playable right up to the last second.</string>
+    <string name="onboarding_dossier_title">Private, crash-safe recording.</string>
+    <string name="onboarding_dossier_lede">Hybrid MP4 recording keeps your videos playable through crashes, dead batteries and sudden shutdowns — right up to the last second.</string>
 
     <!-- Slide 02: multimedia suite -->
     <string name="onboarding_capabilities_kicker">LENSLOCK // MULTIMEDIA SUITE</string>
