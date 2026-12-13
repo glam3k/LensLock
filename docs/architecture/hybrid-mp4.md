@@ -2,7 +2,7 @@
 title: "Hybrid MP4: Combining Crash Safety with Universal Compatibility"
 description: "How we built a Hybrid MP4 recording pipeline for Android by extending AndroidX Media3, combining crash-safe fragmented recording with standard MP4 compatibility."
 date: 2026-07-18
-author: FadSec Lab
+author: LensLock
 category: Engineering
 tags:
   - Android
@@ -24,9 +24,9 @@ Or you could record as **fragmented MP4 (fMP4)**, where the recording remains va
 
 Neither option felt right.
 
-At FadSec Lab, we believed users shouldn't have to choose between **reliability** and **compatibility**.
+At LensLock, we believed users shouldn't have to choose between **reliability** and **compatibility**.
 
-This article tells the story of how we spent several months evolving FadCam's recording pipeline into what is now **Hybrid MP4**, combining the strengths of both approaches while keeping the entire implementation open source.
+This article tells the story of how we spent several months evolving LensLock's recording pipeline into what is now **Hybrid MP4**, combining the strengths of both approaches while keeping the entire implementation open source.
 
 ## TL;DR
 
@@ -84,7 +84,7 @@ That's exactly the problem we wanted to solve.
 
 ## Our First Step: Moving to Fragmented MP4
 
-The first major change we made was switching FadCam's recording pipeline from standard MP4 to **fragmented MP4 (fMP4)**.
+The first major change we made was switching LensLock's recording pipeline from standard MP4 to **fragmented MP4 (fMP4)**.
 
 Instead of waiting until the very end of a recording to organize everything into a complete MP4 file, fragmented MP4 writes the recording in a series of independent fragments as recording progresses.
 
@@ -107,7 +107,7 @@ This changes one very important thing.
 
 If recording is interrupted unexpectedly, everything that has already been written remains a valid fragmented MP4 file. There is no missing metadata waiting to be written at the end of the recording.
 
-For FadCam, this was a huge improvement.
+For LensLock, this was a huge improvement.
 
 Whether the phone suddenly lost power, Android force stopped the app, or recording ended unexpectedly for any other reason, users no longer lost their entire recording. Everything captured up to that moment was already safely stored.
 
@@ -149,7 +149,7 @@ Along the way, we came across the excellent work of **Albin Råstander (@albrast
 
 His work introduced several important improvements for streaming, including callback-based fragment delivery through a `Consumer<ProcessedSegment>` architecture and support for Media Source Extensions (MSE).
 
-Rather than starting from scratch, we forked his work and continued building on top of it for FadCam's recording pipeline.
+Rather than starting from scratch, we forked his work and continued building on top of it for LensLock's recording pipeline.
 
 That became the foundation for everything that followed.
 
@@ -175,13 +175,13 @@ At this point, we had a clear direction, but we quickly realized that Hybrid MP4
 
 The stock fragmented MP4 writer was designed for writing directly to a file. Our recording pipeline had different requirements.
 
-Besides saving recordings locally, FadCam also supports live HLS streaming. That meant every completed fragment needed to be available immediately so it could be sent over the network while recording continued in real time.
+Besides saving recordings locally, LensLock also supports live HLS streaming. That meant every completed fragment needed to be available immediately so it could be sent over the network while recording continued in real time.
 
 Fortunately, Albin Råstander's callback-based Media3 implementation already laid the groundwork for this by delivering completed fragments through a `Consumer<ProcessedSegment>` callback instead of writing everything directly to disk.
 
 That architecture became the starting point for our own Media3 fork.
 
-From there, we continued extending the library to fit FadCam's recording pipeline.
+From there, we continued extending the library to fit LensLock's recording pipeline.
 
 ### The First Surprise
 
@@ -471,7 +471,7 @@ That's exactly how we think recording software should behave.
 
 This project would not have been possible without the open source community.
 
-While researching AndroidX Media3, we came across **Albin Råstander's** experimental callback-based fragmented MP4 implementation. His work laid an important foundation for callback-driven fragment delivery and streaming support, which we built upon and extended for FadCam's recording pipeline.
+While researching AndroidX Media3, we came across **Albin Råstander's** experimental callback-based fragmented MP4 implementation. His work laid an important foundation for callback-driven fragment delivery and streaming support, which we built upon and extended for LensLock's recording pipeline.
 
 Later, we discovered the **Hybrid MP4** design published by the **OBS Studio** team. Although their implementation targets desktop recording software, the concept inspired our own implementation for AndroidX Media3.
 
@@ -479,8 +479,8 @@ We encourage anyone interested in the implementation details to explore the proj
 
 ## References
 
-- **FadCam**
-  https://github.com/anonfaded/FadCam
+- **LensLock**
+  https://github.com/glam3k/LensLock
 
 - **Patched AndroidX Media3**
   https://github.com/anonfaded/media3-patched

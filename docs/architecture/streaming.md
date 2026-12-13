@@ -2,7 +2,7 @@
 
 ## How It Works
 
-FadCam streams live video via HLS using a patched Media3 library that provides real-time fragment callbacks - no file polling needed.
+LensLock streams live video via HLS using a patched Media3 library that provides real-time fragment callbacks - no file polling needed.
 
 ```
 Camera → GLRecordingPipeline → FragmentedMp4Muxer → Callback

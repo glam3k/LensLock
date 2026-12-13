@@ -148,7 +148,7 @@ needs a banner, it is resolved reflectively so Lite still links.
 ## Licensing
 
 OpenCV and RF-DETR are Apache-2.0. ffmpeg-kit is **GPL-3.0** because it is built with
-`--enable-gpl --enable-x264`, which is compatible with FadCam's GPL-3.0. The
+`--enable-gpl --enable-x264`, which is compatible with LensLock's GPL-3.0. The
 source-availability obligation is met by the assets repo's `SOURCE-OFFER.md`; the build
 recipe is in `BUILDING.md` there.
 

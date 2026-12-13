@@ -16,7 +16,7 @@ a bounding box and a set of snapshot images.
 Snapshots are stored under the app's external files directory:
 
 ```
-FadCam/Forensics/Snapshots/<yyyyMMdd>/<mediaUid>/<eventUid>_<timelineMs>_<snapshotUid>.jpg
+LensLock/Forensics/Snapshots/<yyyyMMdd>/<mediaUid>/<eventUid>_<timelineMs>_<snapshotUid>.jpg
 ```
 
 Each snapshot carries a visible capture stamp and a SHA-256 hash is stored alongside

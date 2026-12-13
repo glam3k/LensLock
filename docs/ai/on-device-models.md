@@ -1,6 +1,6 @@
 # On-device AI and machine learning
 
-Everything FadCam runs on the phone itself to understand a camera frame: which
+Everything LensLock runs on the phone itself to understand a camera frame: which
 model, how it is executed, what it can recognise, how it is started and stopped,
 and where it is used.
 

@@ -1,18 +1,17 @@
-# FadCam Docs
+# LensLock Docs
 
-Central hub for FadCam documentation, guides and development resources.
+Central hub for LensLock documentation, guides and development resources.
 
 ## Table of Contents
 
 ### Setup & Development
 - [Setup Media3 Patched](development/setup/media3-patched.md) — **Essential**: setting up the patched Media3 library (required for compilation).
 - [Fastlane Limits](development/fastlane/limits.md) — Metadata character limits for app store submissions.
-- [Releasing](development/releasing.md) — Versions, tags, the beta flow and signing for FadCam and FadCam Lite.
-- [Logging](development/debugging/logging.md) — How FadCam logs and how to use FLog.
+- [Releasing](development/releasing.md) — Versions, tags, the beta flow and signing for LensLock and LensLock.
+- [Logging](development/debugging/logging.md) — How LensLock logs and how to use FLog.
 
 ### Features & Internals
 - [Feature Badge System](features/feature-badge-system.md) — How the in-app "NEW" badges work.
-- [Weekly Pro Reminder](features/weekly-pro-reminder.md) — The weekly Pro briefing and its lifecycle.
 - [Motion Detection](features/motion-detection.md) — Automatic recording that starts when the scene moves.
 - [Deferred Features](features/deferred-features.md) — Upstream features intentionally not shipped yet, and how to re-enable them.
 - [Downloadable Assets](features/downloadable-assets.md) — Engines and models downloaded on demand, and why they are not in the APK.

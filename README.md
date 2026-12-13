@@ -2,7 +2,7 @@
     
 <!-- <img src="https://github.com/user-attachments/assets/9c1c7f9e-8798-4baa-b803-fa82cf1a6bd7" style="width: 700px; height: auto;" >  this is the old banner -->
 
-<img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/tvBanner.jpg" style="width: 900px; height: auto;" >
+<img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/tvBanner.jpg" style="width: 900px; height: auto;" >
 
 <!-- https://github.com/user-attachments/assets/c9eeaf74-6649-4810-b420-e2c4ad4bd365 -->
 
@@ -11,25 +11,25 @@
 </div>
 
 > [!Tip]
-> This project is part of the [FadSec Lab suite](https://github.com/fadsec-lab). <br> Discover our focus on ad-free, privacy-first applications and stay updated on future releases!
+> This project is part of the [LensLock suite](https://github.com/fadsec-lab). <br> Discover our focus on ad-free, privacy-first applications and stay updated on future releases!
 
 > [!Note]
-> Unlock FadCam Pro with lifetime access: Visit the [Shop](https://www.patreon.com/cw/Fadedx/shop) <br> FadCam for Desktop is planned! 
+> Unlock LensLock Pro with lifetime access: Visit the [Shop](https://www.patreon.com/cw/Fadedx/shop) <br> LensLock for Desktop is planned! 
 
 
 ---
 
 <div align="center">
     
-<img src="https://github.com/anonfaded/FadCam/assets/124708903/d6f99201-65c7-4c93-bf13-d4a0d65172ac" style="width: 100px; height: auto;" >
+<img src="https://github.com/glam3k/LensLock/assets/124708903/d6f99201-65c7-4c93-bf13-d4a0d65172ac" style="width: 100px; height: auto;" >
 
-# `>_` FadCam
+# `>_` LensLock
 
 **Privacy-focused Android multimedia suite: background video recording, dashcam, screen recorder, live streaming & remote control - ad-free & open-source.**
 
-<a href="https://trendshift.io/repositories/12830" target="_blank"><img src="https://trendshift.io/api/badge/repositories/12830" alt="anonfaded%2FFadCam | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/12830" target="_blank"><img src="https://trendshift.io/api/badge/repositories/12830" alt="anonfaded%2FLensLock | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-[![GitHub all releases](https://img.shields.io/github/downloads/anonfaded/FadCam/total?label=Downloads&logo=github)](https://github.com/anonfaded/FadCam/releases/)
+[![GitHub all releases](https://img.shields.io/github/downloads/glam3k/LensLock/total?label=Downloads&logo=github)](https://github.com/glam3k/LensLock/releases/)
 ![Downloads (F-Droid)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fkitswas%2Ffdroid-metrics-dashboard%2Fraw%2Frefs%2Fheads%2Fmain%2Fprocessed%2Ftotal%2Fcom.fadcam.json&query=%24.total_downloads&logo=fdroid&label=Downloads%20(F-Droid))
 [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/fadcam.svg?label=SourceForge%20Downloads&color=red)](https://sourceforge.net/projects/fadcam/files/latest/download)
 
@@ -55,7 +55,7 @@
 
 <!--
 <a href="https://play.google.com/store/apps/details?id=com.fadcam">
-    <img src="https://github.com/anonfaded/FadCam/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/PreRegisterOnGooglePlay_Badge.png"
+    <img src="https://github.com/glam3k/LensLock/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/PreRegisterOnGooglePlay_Badge.png"
     alt="Pre-Register on Google Play"
     height="50"></a>
 -->
@@ -77,12 +77,12 @@
 <br>
 
 <!--
-[![Pre-Register on Google Play](https://github.com/anonfaded/FadCam/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/PreRegisterOnGooglePlay_Badge.png)](https://play.google.com/store/apps/details?id=com.fadcam)
+[![Pre-Register on Google Play](https://github.com/glam3k/LensLock/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/PreRegisterOnGooglePlay_Badge.png)](https://play.google.com/store/apps/details?id=com.fadcam)
 
-[![Get it on Google Play](https://github.com/anonfaded/FadCam/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/GetItOnGooglePlay_Badge.png)](https://play.google.com/store/apps/details?id=com.fadcam)
+[![Get it on Google Play](https://github.com/glam3k/LensLock/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/GetItOnGooglePlay_Badge.png)](https://play.google.com/store/apps/details?id=com.fadcam)
 -->
 
-| ⭐ |<img src="https://github.com/user-attachments/assets/c730eda3-5887-458d-8df1-971a74807b73" style="width: 100px; height: auto;" > | *New app from FadSec-Lab suite:🎉* <br> Also, check out our new Windows app! Visit here: [FadCrypt](https://github.com/anonfaded/FadCrypt)  |
+| ⭐ |<img src="https://github.com/user-attachments/assets/c730eda3-5887-458d-8df1-971a74807b73" style="width: 100px; height: auto;" > | *New app from LensLock-Lab suite:🎉* <br> Also, check out our new Windows app! Visit here: [FadCrypt](https://github.com/anonfaded/FadCrypt)  |
 |--|-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 
@@ -103,7 +103,7 @@
 - [Purpose](#purpose)
 - [Screenshots](#-screenshots)
 - [Featured on](#featured-on)
-- [Download](https://github.com/anonfaded/FadCam#-download)
+- [Download](https://github.com/glam3k/LensLock#-download)
 - [Features](#features)
 - [Upcoming Features](#upcoming-features)
 - [Join Community](#join-community)
@@ -117,7 +117,7 @@
 
 ## `>_` Purpose
 
-FadCam is developed with the goal of providing a powerful, privacy-focused multimedia suite for Android devices. This comprehensive app includes dashcam functionality, screen recording with annotations, live streaming over local networks, and remote camera control — all designed for **ethical use** only.
+LensLock is developed with the goal of providing a powerful, privacy-focused multimedia suite for Android devices. This comprehensive app includes dashcam functionality, screen recording with annotations, live streaming over local networks, and remote camera control — all designed for **ethical use** only.
 
 **Ethical Use Cases Include:**
 - **Personal Security:** Use as a dashcam while driving, CCTV at home with remote monitoring, or recording proof in situations where needed for yourself
@@ -127,25 +127,25 @@ FadCam is developed with the goal of providing a powerful, privacy-focused multi
 
 > [!Caution]
 > **Misuse Disclaimer:** <br>
-> The developers of FadCam do not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized surveillance or invasion of privacy, is strictly against our guidelines. The authors are not responsible for any misuse of the application.
+> The developers of LensLock do not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized surveillance or invasion of privacy, is strictly against our guidelines. The authors are not responsible for any misuse of the application.
 
 ## `>_` 📱 Screenshots
 
 <div align="center">
-<!--     <img src="https://github.com/anonfaded/FadCam/assets/124708903/4a93c111-fc67-4d75-94b1-fa4e01822998" style="width: 50px; height: auto;" >
+<!--     <img src="https://github.com/glam3k/LensLock/assets/124708903/4a93c111-fc67-4d75-94b1-fa4e01822998" style="width: 50px; height: auto;" >
     <br>
     <em>apk icon</em> -->
     <br><br>
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/8.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/9.jpg" style="width: 200px; height: auto;" >
-    <img src="https://github.com/anonfaded/FadCam/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/10.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/8.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/9.jpg" style="width: 200px; height: auto;" >
+    <img src="https://github.com/glam3k/LensLock/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/10.jpg" style="width: 200px; height: auto;" >
  <br>
 
 <!--     <br> -->
@@ -206,7 +206,7 @@ FadCam is developed with the goal of providing a powerful, privacy-focused multi
 <!-- - [Someone in comments mentioned about fadcam, on TikTok](https://www.tiktok.com/@unijpeg/video/7438464230807948600) -->
 <!-- - [Tech Knowing](https://youtu.be/5ZqjensX_XQ?si=iXIY4tMf1iBW9zoR) -->
 <!-- - [EI Tech - Emanuele Iafulla on YouTube](https://youtu.be/n8k9J4GnoCY?si=D6RVGSD832jOFhiQ) -->
-<!-- [Police recording with FadCam](https://www.facebook.com/joseph.anthony.emaikwu/videos/fadcam/3206531569486276/) -->
+<!-- [Police recording with LensLock](https://www.facebook.com/joseph.anthony.emaikwu/videos/fadcam/3206531569486276/) -->
 
 ### `>_` Articles and Listings
 - [fmhy.net](https://fmhy.net/android-iosguide#camera-tools)
@@ -281,15 +281,15 @@ FadCam is developed with the goal of providing a powerful, privacy-focused multi
 
 ## `>_` ⬇️ Download
 
-Download the latest `apk` file directly from the [releases page](https://github.com/anonfaded/FadCam/releases).
+Download the latest `apk` file directly from the [releases page](https://github.com/glam3k/LensLock/releases).
 
-[<img src="https://raw.githubusercontent.com/vadret/android/master/assets/get-github.png" alt="Get it on GitHub" height="70">](https://github.com/anonfaded/FadCam/releases)
+[<img src="https://raw.githubusercontent.com/vadret/android/master/assets/get-github.png" alt="Get it on GitHub" height="70">](https://github.com/glam3k/LensLock/releases)
 
 Or:
 
 <!--
 <a href="https://play.google.com/store/apps/details?id=com.fadcam">
-    <img src="https://github.com/anonfaded/FadCam/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/PreRegisterOnGooglePlay_Badge.png"
+    <img src="https://github.com/glam3k/LensLock/blob/a75be2fe8e6fca539c18af8e0a208508ff1ad4ed/app/src/main/assets/PreRegisterOnGooglePlay_Badge.png"
     alt="Pre-Register on Google Play"
     height="50"></a>
 -->
@@ -305,8 +305,8 @@ Or:
     alt="Get it on F-Droid"
     height="70"></a>
 
-<a href="http://www.amazon.com/gp/product/B0CZKWZ8PG/ref=mas_pm_FadCam">
-    <img src="https://github.com/anonfaded/FadCam/assets/124708903/43550ba6-dcf2-46cb-8aa5-2a882968c529"
+<a href="http://www.amazon.com/gp/product/B0CZKWZ8PG/ref=mas_pm_LensLock">
+    <img src="https://github.com/glam3k/LensLock/assets/124708903/43550ba6-dcf2-46cb-8aa5-2a882968c529"
     alt="Get it on Amazon appstore"
     height="47"></a>
 
@@ -329,7 +329,7 @@ Or:
 </details>
 
 <details>
-<summary><strong>🏠 FadCam Remote</strong></summary>
+<summary><strong>🏠 LensLock Remote</strong></summary>
 
 - Live stream camera feed over local network with beautiful web interface
 - Remote control features: start/stop recording, adjust settings, toggle torch
@@ -341,7 +341,7 @@ Or:
 <summary><strong>📸 Dashcam & Background Recording</strong></summary>
 
 - Background video recording with screen off capability
-- **Custom hybrid MP4 output** — FadCam's recording engine is built on a custom-patched version of the Media3 library that streams recordings as a fragmented MP4 while recording (zero corruption risk, instant recovery), then finalizes them into a universally playable MP4 on stop. This hybrid format is specific to FadCam and not part of the stock Media3 library
+- **Custom hybrid MP4 output** — LensLock's recording engine is built on a custom-patched version of the Media3 library that streams recordings as a fragmented MP4 while recording (zero corruption risk, instant recovery), then finalizes them into a universally playable MP4 on stop. This hybrid format is specific to LensLock and not part of the stock Media3 library
 - **Auto-repair of interrupted recordings** — if the process is killed mid-recording (aggressive OEM background management, crashes, battery optimization), the file is automatically detected and repaired on the next app launch
 - **Repair notifications** — a banner in the Records tab tells you when an interrupted recording was successfully recovered
 - Auto-splitting large files with customizable size limits
@@ -411,11 +411,11 @@ Or:
 <details>
 <summary><strong>🛡️ How Recording Reliability Works</strong></summary>
 
-FadCam writes recordings in a **hybrid MP4 format** that balances crash safety with universal compatibility. This format is implemented through a custom patch of the Media3 library — the hybrid finalization and self-healing repair described below are FadCam-specific features, not part of the stock library:
+LensLock writes recordings in a **hybrid MP4 format** that balances crash safety with universal compatibility. This format is implemented through a custom patch of the Media3 library — the hybrid finalization and self-healing repair described below are LensLock-specific features, not part of the stock library:
 
 1. **While recording**, the file is streamed as a *fragmented MP4* — data is appended in small fragments with the metadata kept at the front. If the app or process dies at any moment, nothing already written is ever lost or corrupted.
 2. **On a clean stop**, the file is finalized into a *standard MP4* (a single `moov` metadata block + one `mdat` container) that plays everywhere — gallery, WhatsApp, Instagram, VLC, PC players.
-3. **If the process is killed mid-recording** (background kill by the OS, crash, battery optimization), the file is left as a valid fragmented MP4. On the next app launch, FadCam's **self-healing scan**:
+3. **If the process is killed mid-recording** (background kill by the OS, crash, battery optimization), the file is left as a valid fragmented MP4. On the next app launch, LensLock's **self-healing scan**:
    - Detects the interrupted file automatically
    - Rebuilds the metadata directly from the file's fragments
    - Converts it into a playable standard MP4 — often byte-identical to a clean stop
@@ -436,7 +436,7 @@ Join our [Discord server](https://discord.gg/kvAZvdkuuN) to share ideas, seek he
 
 ## `>_` Support & Shop
 
-Buy FadCam Pro (lifetime access) from my Patreon shop. Your purchases help fund development and maintenance.
+Buy LensLock Pro (lifetime access) from my Patreon shop. Your purchases help fund development and maintenance.
 
 [![Support me on Patreon](https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DFadedx%26type%3Dpatrons%26suffix%3Dpatrons%2520%257C%2520Shop&style=for-the-badge)](https://www.patreon.com/cw/Fadedx/shop)
 
@@ -450,7 +450,7 @@ Buy FadCam Pro (lifetime access) from my Patreon shop. Your purchases help fund 
 We welcome any contributions to improve this project! Whether it's bug fixes or new features, your help is appreciated.
 
 ### `>_` How to Contribute
-1. **Open an Issue First**: Before starting any work, please open an [issue](https://github.com/anonfaded/FadCam/issues) to discuss your proposed changes and get approval.
+1. **Open an Issue First**: Before starting any work, please open an [issue](https://github.com/glam3k/LensLock/issues) to discuss your proposed changes and get approval.
 2. **Fork the Repo**: Fork the repository to make your changes.
 3. **Submit a PR**: Create a pull request with a clear description of your changes.
 

@@ -2,7 +2,7 @@
 
 ## Quick Start
 
-1. **Start recording** in FadCam
+1. **Start recording** in LensLock
 2. **Find device IP**: `adb shell ifconfig | grep inet`
 3. **Open browser**: `http://DEVICE_IP:8080/`
 4. **Watch stream** in embedded player

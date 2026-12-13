@@ -1,10 +1,10 @@
 # Setup: Patched Media3 for Live HLS Streaming
 
-FadCam uses a patched version of AndroidX Media3 for live HLS streaming support with real-time fragment callbacks.
+LensLock uses a patched version of AndroidX Media3 for live HLS streaming support with real-time fragment callbacks.
 
 ## Quick Setup (Required for Building)
 
-The patched Media3 library is required to build FadCam. Choose one option:
+The patched Media3 library is required to build LensLock. Choose one option:
 
 ### Option 1: Use /tmp (Recommended for Linux/Mac)
 
@@ -45,7 +45,7 @@ The patched Media3 library provides:
 
 ## Build Verification
 
-After cloning, build FadCam:
+After cloning, build LensLock:
 ```bash
 ./gradlew assembleDefaultDebug installDefaultDebug
 ```

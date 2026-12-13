@@ -1,4 +1,4 @@
-# Releasing FadCam and FadCam Lite
+# Releasing LensLock and LensLock
 
 Checklist for shipping either app. Facts were verified against the code with
 fdroidserver 2.4.6.
@@ -64,8 +64,8 @@ stable release lands.
 
 | Repo | Tag | Read by |
 |---|---|---|
-| `FadCam-Lite` (releases) | `v1.0.0-beta1` | the app's updater |
-| `FadCam` main (source) | `lite-v1.0.0` | F-Droid |
+| `LensLock-Lite` (releases) | `v1.0.0-beta1` | the app's updater |
+| `LensLock` main (source) | `lite-v1.0.0` | F-Droid |
 
 The `lite-v` prefix is needed **only** in the main repo, where Lite shares a tag
 namespace with Full's `^v[\d.]+$` pattern. A bare `v1.0.0` tag there would make
@@ -92,16 +92,16 @@ entirely; nothing depends on them.
 
 1. Set `liteVersionName = "1.0.0-betaN"`, bump `liteVersionCode`.
 2. `./gradlew :app:assembleLiteRelease`
-3. Create the GitHub release in **`FadCam-Lite`**:
+3. Create the GitHub release in **`LensLock-Lite`**:
    - tag `v1.0.0-betaN` (starts with `v`)
    - **not a draft**; prerelease checked
-   - attach `FadCam_lite_v1.0.0-betaN-universal.apk`
+   - attach `LensLock_lite_v1.0.0-betaN-universal.apk`
 4. No tag is needed in the main repo for a beta.
 
 ## Shipping Lite stable
 
 1. Drop the beta suffix from `liteVersionName` and bump `liteVersionCode`.
-2. Build and release `v1.0.0` in `FadCam-Lite`.
+2. Build and release `v1.0.0` in `LensLock-Lite`.
 3. Tag **`lite-v1.0.0`** in the main repo — the ref F-Droid builds from.
 4. Send F-Droid the Lite metadata, with the version fields matching that tag.
 
@@ -139,7 +139,7 @@ Two rules follow:
 
 ## F-Droid specifics
 
-- F-Droid builds from source. The `FadCam-Lite` repo only hosts release assets.
+- F-Droid builds from source. The `LensLock-Lite` repo only hosts release assets.
 - Full's recipe needs the signing `prebuild` sed removed and the `output` glob
   updated before 4.0.0, because signing is now unconditional and the APK was
   renamed.

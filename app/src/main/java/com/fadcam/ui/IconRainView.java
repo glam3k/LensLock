@@ -62,12 +62,8 @@ public class IconRainView extends View {
         
         // Load different app icons
         iconBitmaps = new Bitmap[6];
-        iconBitmaps[0] = BitmapFactory.decodeResource(context.getResources(), R.mipmap.ic_launcher);
-        iconBitmaps[1] = BitmapFactory.decodeResource(context.getResources(), R.mipmap.ic_launcher_2);
-        iconBitmaps[2] = BitmapFactory.decodeResource(context.getResources(), R.mipmap.ic_launcher_faded);
-        iconBitmaps[3] = BitmapFactory.decodeResource(context.getResources(), R.mipmap.ic_launcher_nooristic);
-        iconBitmaps[4] = BitmapFactory.decodeResource(context.getResources(), R.mipmap.ic_launcher_bat);
-        iconBitmaps[5] = BitmapFactory.decodeResource(context.getResources(), R.mipmap.ic_launcher_redbinary);
+        Bitmap appIcon = BitmapFactory.decodeResource(context.getResources(), R.mipmap.ic_launcher);
+        for (int i = 0; i < iconBitmaps.length; i++) iconBitmaps[i] = appIcon;
         
         paint.setAlpha((int) (0.45f * 255)); // More transparent than coffee
         startAnimation();

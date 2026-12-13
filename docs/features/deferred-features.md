@@ -1,6 +1,6 @@
 # Deferred features
 
-LensLock is a stripped-down fork of FadCam. Some upstream features are not shipped
+LensLock is a stripped-down fork of LensLock. Some upstream features are not shipped
 yet. They are intentionally **not surfaced in the UI** so the app stays focused on
 the core private-recording workflow; the dead "Soon" badges and placeholder rows
 have been removed from Settings.

@@ -1,6 +1,6 @@
 # Logging (FLog)
 
-FadCam uses a privacy-aware logging wrapper `FLog` for user-facing debug logs.
+LensLock uses a privacy-aware logging wrapper `FLog` for user-facing debug logs.
 
 ## Why
 - Full device logcat access is restricted on Android; in-app logs must be explicit.
