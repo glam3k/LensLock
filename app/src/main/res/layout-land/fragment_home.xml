@@ -286,7 +286,7 @@
                             android:alpha="0.72"
                             android:scaleType="fitCenter"
                             android:contentDescription="@null"
-                            android:src="@drawable/fadseclab_flag"
+                            android:src="@drawable/ic_launcher_foreground"
                             android:translationX="0dp"
                             android:translationY="@dimen/home_land_gap_l" />
 
@@ -791,7 +791,7 @@
                         android:layout_width="@dimen/home_land_touch_xl"
                         android:layout_height="@dimen/home_land_touch_xl"
                         android:background="@drawable/fullscreen_icon_bg_gradient"
-                        android:src="@drawable/ic_fadshot"
+                        android:src="@drawable/ic_camera"
                         android:scaleType="fitCenter"
                         android:padding="@dimen/home_quick_icon_padding"
                         android:contentDescription="@string/watch_fadshot_desc" />
@@ -799,7 +799,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="FadShot"
+                        android:text="Photo"
                         android:textColor="@android:color/white"
                         android:textSize="@dimen/home_land_text_label"
                         android:textStyle="bold"

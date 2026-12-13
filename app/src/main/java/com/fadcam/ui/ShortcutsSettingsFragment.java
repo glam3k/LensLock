@@ -716,7 +716,7 @@ public class ShortcutsSettingsFragment extends Fragment {
         items.add(new com.fadcam.ui.picker.OptionItem(
                 "branding",
                 getString(R.string.widget_branding_title),
-                R.drawable.fadseclab_flag,
+                R.drawable.ic_launcher_foreground,
                 prefs.showBranding()));
 
         com.fadcam.ui.picker.PickerBottomSheetFragment sheet = com.fadcam.ui.picker.PickerBottomSheetFragment

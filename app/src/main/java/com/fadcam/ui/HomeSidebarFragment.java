@@ -396,36 +396,6 @@ public class HomeSidebarFragment extends DialogFragment {
             );
         }
 
-        // X (Twitter) branding row
-        View xRow = view.findViewById(R.id.row_x_branding);
-        if (xRow != null) {
-            com.fadcam.Utils.attachPressScale(xRow);
-            xRow.setOnClickListener(v -> {
-                try {
-                    Intent intent = new Intent(Intent.ACTION_VIEW,
-                        Uri.parse("https://x.com/anon_faded"));
-                    startActivity(intent);
-                } catch (Exception e) {
-                    FLog.w("HomeSidebar", "Failed to open X link", e);
-                }
-            });
-        }
-
-        // Discord branding row
-        View discordRow = view.findViewById(R.id.row_discord_branding);
-        if (discordRow != null) {
-            com.fadcam.Utils.attachPressScale(discordRow);
-            discordRow.setOnClickListener(v -> {
-                try {
-                    Intent intent = new Intent(Intent.ACTION_VIEW,
-                        Uri.parse("https://discord.gg/kvAZvdkuuN"));
-                    startActivity(intent);
-                } catch (Exception e) {
-                    FLog.w("HomeSidebar", "Failed to open Discord link", e);
-                }
-            });
-        }
-
         android.view.View rowAppUsage = view.findViewById(R.id.row_app_usage);
         if (rowAppUsage != null) {
             updateAppUsageRow(view, false);
@@ -485,21 +455,6 @@ public class HomeSidebarFragment extends DialogFragment {
                 tvCopyLine1.setText(copyright);
                 tvCopyYear.setText("");
             }
-        }
-
-        // Website link (red, no underline, opens in browser)
-        android.widget.TextView tvWebsite = view.findViewById(R.id.tv_fadseclab_link);
-        if (tvWebsite != null) {
-            tvWebsite.setOnClickListener(v -> {
-                try {
-                    android.content.Intent intent = new android.content.Intent(
-                            android.content.Intent.ACTION_VIEW,
-                            android.net.Uri.parse("https://fadseclab.com"));
-                    startActivity(intent);
-                } catch (Exception e) {
-                    FLog.w("HomeSidebar", "Failed to open website", e);
-                }
-            });
         }
 
         // Mini Apps Section

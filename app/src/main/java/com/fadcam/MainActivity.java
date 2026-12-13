@@ -1537,7 +1537,7 @@ public class MainActivity extends AppCompatActivity {
                 icon.animate().alpha(0f).setDuration(180L).start();
             }
             android.widget.ImageView flag = new android.widget.ImageView(this);
-            flag.setImageResource(R.drawable.fadseclab_flag);
+            flag.setImageResource(R.drawable.ic_launcher_foreground);
             flag.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
             flag.setAlpha(0f);
             android.widget.FrameLayout.LayoutParams lp =
