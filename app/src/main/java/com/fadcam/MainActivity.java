@@ -2344,11 +2344,11 @@ public class MainActivity extends AppCompatActivity {
         android.view.Menu menu = nav.getMenu();
         menu.clear();
         menu.add(android.view.Menu.NONE, R.id.navigation_records, 0,
-                R.string.nav_records).setIcon(R.drawable.ic_tab_records);
+                R.string.nav_records).setIcon(R.drawable.ic_records);
         menu.add(android.view.Menu.NONE, R.id.navigation_home, 1,
-                R.string.nav_home).setIcon(R.drawable.ic_tab_home_pilot);
+                R.string.nav_home).setIcon(R.drawable.ic_house);
         menu.add(android.view.Menu.NONE, R.id.navigation_settings, 2,
-                R.string.nav_settings).setIcon(R.drawable.ic_tab_settings);
+                R.string.nav_settings).setIcon(R.drawable.ic_settings);
         // Rebuilding the menu recreates its item views, so restore the artwork's
         // own colours/optical size and the monochrome label palette once attached.
         nav.post(() -> {
@@ -3052,11 +3052,11 @@ public class MainActivity extends AppCompatActivity {
             String choice = sharedPreferencesManager.getHomeIcon();
             int res;
             if (Constants.HOME_ICON_JET.equals(choice)) {
-                res = R.drawable.ic_tab_home_jet;
+                res = R.drawable.ic_house;
             } else if (Constants.HOME_ICON_PILOT.equals(choice)) {
-                res = R.drawable.ic_tab_home_pilot;
+                res = R.drawable.ic_house;
             } else {
-                res = R.drawable.ic_tab_home_house;
+                res = R.drawable.ic_house;
             }
             if (res != appliedHomeNavIconRes) {
                 for (NavigationBarView nav : new NavigationBarView[]{bottomNavigationView, railNavigationView}) {
@@ -3138,13 +3138,13 @@ public class MainActivity extends AppCompatActivity {
         // Pilot is the default — list it first.
         items.add(new com.fadcam.ui.picker.OptionItem(Constants.HOME_ICON_PILOT,
                 getString(R.string.home_icon_pilot),
-                R.drawable.ic_tab_home_pilot));
+                R.drawable.ic_house));
         items.add(new com.fadcam.ui.picker.OptionItem(Constants.HOME_ICON_JET,
                 getString(R.string.home_icon_jet),
-                R.drawable.ic_tab_home_jet));
+                R.drawable.ic_house));
         items.add(new com.fadcam.ui.picker.OptionItem(Constants.HOME_ICON_DEFAULT,
                 getString(R.string.home_icon_home),
-                R.drawable.ic_tab_home_house));
+                R.drawable.ic_house));
         String current = Constants.HOME_ICON_DEFAULT;
         try {
             if (sharedPreferencesManager == null) {

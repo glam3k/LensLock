@@ -353,7 +353,7 @@ public class DebugLogBottomSheetFragment extends BottomSheetDialogFragment {
     private LinearLayout buildMaxLinesRow() {
         SharedPreferencesManager prefs = SharedPreferencesManager.getInstance(requireContext());
         int current = prefs.getDebugMaxLines();
-        LinearLayout row = buildActionRow(R.drawable.ic_fadcrypt,
+        LinearLayout row = buildActionRow(R.drawable.ic_lock,
                 getString(R.string.debug_log_max_lines_title),
                 getString(R.string.debug_log_max_lines_current, current));
         row.setOnClickListener(v -> {

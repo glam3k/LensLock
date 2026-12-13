@@ -28,7 +28,7 @@ app:layout_constraintTop_toTopOf="parent"
             android:layout_height="26dp"
             android:layout_marginEnd="10dp"
             android:scaleType="fitCenter"
-            android:src="@drawable/ic_tab_settings"
+            android:src="@drawable/ic_settings"
             android:contentDescription="@null"
             android:importantForAccessibility="no" />
 
