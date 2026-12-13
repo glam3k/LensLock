@@ -274,17 +274,17 @@
     <style name="Theme.LensLock.Red" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorTopBar">@color/red_theme_primary_variant</item>
         <item name="colorBottomNav">@color/red_theme_primary_variant</item>
-        <item name="colorHeading">@color/red_theme_primary</item>
+        <item name="colorHeading">@color/red_theme_heading</item>
         <item name="colorButton">@color/red_theme_primary</item>
         <item name="colorToggle">@color/red_theme_accent</item>
         <item name="colorSwitchTrack">@color/red_theme_primary_variant</item>
         <item name="colorDialog">@color/red_theme_dialog</item>
         <item name="colorStatusBar">@color/red_theme_primary_variant</item>
-        <item name="android:colorBackground">@color/black</item>
+        <item name="android:colorBackground">@color/red_theme_background_dark</item>
         <item name="colorSurface">@color/red_theme_surface_dark</item>
-        <item name="backgroundColor">@color/black</item>
-        <item name="android:windowBackground">@color/black</item>
-        <item name="android:navigationBarColor">@color/black</item>
+        <item name="backgroundColor">@color/red_theme_background_dark</item>
+        <item name="android:windowBackground">@color/red_theme_background_dark</item>
+        <item name="android:navigationBarColor">@color/red_theme_background_dark</item>
         <item name="colorPrimary">@color/red_theme_primary</item>
         <item name="colorPrimaryVariant">@color/red_theme_primary_variant</item>
         <item name="colorSecondary">@color/red_theme_secondary</item>
@@ -294,8 +294,8 @@
         <item name="colorOnSecondary">@color/white</item>
         <item name="colorOnBackground">@color/white</item>
         <item name="colorOnSurface">@color/white</item>
-        <item name="android:textColor">@color/white</item>
-        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColor">@color/red_theme_text_primary</item>
+        <item name="android:textColorPrimary">@color/red_theme_text_primary</item>
         <item name="android:textColorSecondary">@color/red_theme_text_secondary_dark</item>
         <!-- Remaining Material 3 colour roles. These are a full set on purpose: when a
              DayNight theme does not declare them the Light baseline supplies lavender
@@ -331,14 +331,14 @@
         <item name="switchStyle">@style/Widget.LensLock.Switch</item>
         <item name="materialSwitchStyle">@style/Widget.LensLock.Switch</item>
         <!-- Picker gradient colors - subtle red gradient for red theme -->
-        <item name="pickerGradientStart">@color/black</item>
-        <item name="pickerGradientMid">#FF2B0000</item>
-        <item name="pickerGradientEnd">#FF4A0000</item>
+        <item name="pickerGradientStart">@color/red_theme_background_dark</item>
+        <item name="pickerGradientMid">#FF16161E</item>
+        <item name="pickerGradientEnd">#FF251418</item>
         <!-- Picker text colors -->
         <item name="pickerTextPrimary">@android:color/white</item>
         <item name="pickerTextSecondary">#999999</item>
         <!-- Section header color - use red theme primary -->
-        <item name="sectionHeaderColor">@color/red_theme_primary</item>
+        <item name="sectionHeaderColor">@color/red_theme_heading</item>
         <item name="homeRailBgStart">#121417</item>
         <item name="homeRailBgEnd">#121417</item>
         <item name="homeRailCardSurface">#191D22</item>
@@ -347,11 +347,11 @@
         <item name="homeRailTileSurface">#23282F</item>
         <item name="homeRailSegmentedSurface">#191D22</item>
         <item name="homeRailSegmentedBorder">#2C3138</item>
-        <item name="homeRailSegmentActive">#F44336</item>
+        <item name="homeRailSegmentActive">@color/red_theme_primary</item>
         <item name="homeRailSegmentActiveText">#FFF7F8</item>
         <item name="homeRailTextPrimary">#F3F4F6</item>
         <item name="homeRailTextSecondary">#B4B8BE</item>
-        <item name="homeRailAccent">#F06B76</item>
+        <item name="homeRailAccent">#C97B7B</item>
         <!-- Red theme picker colors with proper contrast -->
         <item name="pickerButtonBackground">@color/red_theme_primary</item>
         <item name="pickerButtonText">@android:color/white</item>
