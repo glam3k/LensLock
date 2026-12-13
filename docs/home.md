@@ -2,6 +2,11 @@
 
 Central hub for LensLock documentation, guides and development resources.
 
+> **Flavor note:** these docs describe the **full** flavor. The stripped
+> **default** flavor ships camera recording only — no screen recording, motion,
+> forensics, Faditor, streaming or downloadable assets. See
+> [`../LENSLOCK_CHANGES.md`](../LENSLOCK_CHANGES.md).
+
 ## Table of Contents
 
 ### Setup & Development

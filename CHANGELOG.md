@@ -1,31 +1,39 @@
-<!-- 
-FORMAT GUIDELINES:
-- Use # for section headers (# New Features, # Fixes)
-- Use bullet points with - for individual changes
-- Comments like this won't be displayed in the app
--->
+# LensLock changelog
 
-# Patch Note
-- This version is a patch update to v3.0.0, addressing critical bug regarding MIC and F-Droid compatibility.
+## 4.5.0 — initial LensLock build
 
-# ⚠️ Breaking Change ⚠️
-- LensLock now uses fragmented MP4 format for video files. It is better to backup your existing videos before updating, just in case.
+LensLock is a stripped-down fork of FadCam focused on private camera and screen
+recording. This build rebrands the app and removes the upstream monetization,
+community and placeholder surfaces.
 
----
+### Branding
+- New LensLock name and lens/keyhole launcher icon (adaptive, monochrome, legacy
+  densities), header logo, watermark mark and notification icon.
+- The eyeball avatar mascot is gone; every toggle is a standard switch, and the
+  splash/Home/onboarding avatar slots use the LensLock mark.
+- FadCam/FadSec strings rebranded across English and all 12 translations.
+- Launcher alias icons and the shortcut icon grid removed — one app icon only.
 
-# ✨ New Features  
+### Removed
+- Pro upsell, Pro reminders, Patreon/donations, What's New, and update checking.
+- Review / report-bug / follow-on-X / Discord / community / tutorials / README
+  cards and the sidebar usage card.
+- Profiles, every unshipped mini app (Torch and QR Scanner remain), and the Mic
+  mode tab.
+- Thermal Guardian, Audio Vision and Scheduled Recording placeholders.
+- Design-assets, FadCamPro/QRCodes/changelog imagery, dead Pro artwork and the
+  unused upstream flavor source sets.
 
-- **LensLock Pro**: Free until December 23, 2025 only. Get customized builds with custom notification icons.
-- **FadRec**: New screen recorder with annotation tools (pen, eraser, text, shapes) and layer management.
-- **LensLock Remote**: Stream your camera live over local network with remote control and real-time monitoring.
-- **Custom Watermark**: Add personalized text to your videos (license plate, location, etc.).
-- **In-App What's New**: New feature highlights after updates, no external links needed.
+### Behaviour
+- **default** flavor: camera recording only.
+- **full** flavor: adds screen recording (FadRec), motion detection, digital
+  forensics, Faditor and downloadable engines/models.
+- Recordings still live under `Downloads/FadCam` so existing files keep
+  resolving; the Android package remains `com.fadcam`.
+- No ads, analytics, trackers or crash reporting. GPL-3.0; upstream copyright and
+  license notices are retained.
 
-# 🐞 Bug Fixes & Improvements
-- Fixed video corruption—videos now playable even if app crashes.
-- Standalone Beta Installation with isolated storage.
-- 45-50% CPU reduction, 28-33% better battery life during recording.
-- Smart debug logging—pauses during recording, active for troubleshooting.
-- Improved UI and reordered settings for faster access.  
-
-
+### Known gaps
+- Root trigger scaffolding (MagiskRootManager, VolumeDoubleTapService) is wired
+  but not surfaced in the main UI yet.
+- Deferred features are tracked in `docs/features/deferred-features.md`.
