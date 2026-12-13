@@ -8,7 +8,7 @@
 
     <string name="app_description">
         <![CDATA[
-    LensLock è un\'app di registrazione video open source e senza pubblicità che dà priorità alla privacy non tracciando né raccogliendo alcun dato. È disponibile esclusivamente su GitHub e tramite i link ufficiali menzionati nel README.
+    %1$s è un\'app di registrazione video open source e senza pubblicità che dà priorità alla privacy non tracciando né raccogliendo alcun dato. È disponibile esclusivamente su GitHub e tramite i link ufficiali menzionati nel README.
     <br/><br/>
     LensLock è stato presentato in canali YouTube popolari come <font color="#cfbafd">HowToMen</font> e <font color="#cfbafd">Xtream Droid</font>, nonché discusso in <font color="#cfbafd">GrapheneOS</font> e oltre 55 altre realtà importanti.
     ]]>
@@ -23,7 +23,8 @@
     <string name="website_title">Sito web</string>
     <string name="readme_website_subtitle">Sito ufficiale</string>
     <string name="privacy_information">Informazioni sulla privacy</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nSotto licenza GPL-3.0</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -232,10 +233,10 @@
     <string name="video_menu_save">Salva nella galleria</string>
     <string name="video_menu_save_copy_or_move_title">Salva nella galleria</string>
     <string name="video_menu_save_copy">Copia nella galleria</string>
-    <string name="video_menu_save_copy_desc">Crea una copia in Downloads/LensLock (file originale mantenuto)</string>
+    <string name="video_menu_save_copy_desc">Crea una copia in Downloads (file originale mantenuto)</string>
     <string name="video_menu_save_move">Sposta nella galleria</string>
-    <string name="video_menu_save_move_desc">Sposta il file in Downloads/LensLock (risparmia spazio di archiviazione)</string>
-    <string name="watch_video_saved_toast">Salvato in Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Sposta il file in Downloads (risparmia spazio di archiviazione)</string>
+    <string name="watch_video_saved_toast">Salvato in Downloads</string>
     <string name="watch_delete_confirm_title">Spostare nel cestino?</string>
     <string name="watch_delete_confirm_msg">\"%s\" verrà spostato nel cestino.</string>
     <string name="watch_delete_confirm_action">Sposta nel cestino</string>
@@ -716,7 +717,7 @@
     <string name="torch_recording_note">Impossibile cambiare torcia durante la registrazione</string>
     <string name="torch_both">Entrambe le torce</string>
     <string name="setting_debug_title">Logging debug</string>
-    <string name="note_debug_detailed">Quando abilitato, LensLock scrive un file log debug HTML (LensLock_debug.html) nella cartella pubblica Downloads/LensLock/. Condividi questo file per aiutare a diagnosticare i bug. La registrazione dettagliata aggiunge overhead quindi tienilo spento se non stai affrontando un problema.</string>
+    <string name="note_debug_detailed">Quando abilitato, LensLock scrive un file log debug HTML (LensLock_debug.html) nella cartella pubblica Downloads/. Condividi questo file per aiutare a diagnosticare i bug. La registrazione dettagliata aggiunge overhead quindi tienilo spento se non stai affrontando un problema.</string>
     <string name="watermark_preview_heading">Anteprima</string>
     <string name="watermark_options_heading">Opzioni</string>
     <string name="watermark_style_row_title">Stile filigrana</string>
@@ -1013,7 +1014,7 @@
     <string name="faditor_info_convert_title">Perché convertire?</string>
     <string name="faditor_info_convert_desc">I video frammentati (fMP4) non sono riproducibili su tutti i lettori. Faditor li converte in MP4 standard seekable.</string>
     <string name="faditor_info_export_title">Opzioni esportazione</string>
-    <string name="faditor_info_export_desc">Scegli tra salvataggio in archivio interno o cartella Download/LensLock/ condivisibile.</string>
+    <string name="faditor_info_export_desc">Scegli tra salvataggio in archivio interno o cartella Download/ condivisibile.</string>
     <string name="faditor_info_temp_title">File temporanei</string>
     <string name="faditor_info_temp_desc">I file temporanei vengono puliti automaticamente. I progetti salvati rimangono fino all\'eliminazione manuale.</string>
     <string name="faditor_info_projects_title">Progetti</string>
@@ -1425,7 +1426,7 @@
     <string name="scroll_to_bottom">Scorri giù</string>
     <string name="restore_destination_title">Scegli posizione ripristino</string>
     <string name="restore_destination_downloads">Cartella Download</string>
-    <string name="restore_destination_downloads_desc">Downloads/LensLock/</string>
+    <string name="restore_destination_downloads_desc">Downloads/</string>
     <string name="restore_destination_internal">Archiviazione interna</string>
     <string name="restore_destination_internal_desc">Archivio privato app</string>
     <string name="restore_destination_original">Posizione originale</string>

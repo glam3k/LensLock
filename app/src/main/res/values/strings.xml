@@ -6,7 +6,7 @@
     <string name="fadsec_info">LensLock is an open-source project. For more information, click on \'view source code\' below.</string>
     <string name="app_description">
         <![CDATA[
-    LensLock is an ad-free, open-source camera and screen recorder that prioritizes privacy by not tracking or collecting any data. 
+    %1$s is an ad-free, open-source camera and screen recorder that prioritizes privacy by not tracking or collecting any data. 
     ]]>
     </string>
 
@@ -20,7 +20,7 @@
     <string name="website_title">Website</string>
     <string name="readme_website_subtitle">Official site</string>
     <string name="privacy_information">Privacy Information</string>
-    <string name="copyright_info">© LensLock 2024-2026
+    <string name="copyright_info">© %1$s 2024-2026
 Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
@@ -237,10 +237,10 @@ Licensed under GPL-3.0</string>
     <string name="video_menu_save">Save to Gallery</string>
     <string name="video_menu_save_copy_or_move_title">Save to Gallery</string>
     <string name="video_menu_save_copy">Copy to Gallery</string>
-    <string name="video_menu_save_copy_desc">Create a copy in Downloads/LensLock (original file kept)</string>
+    <string name="video_menu_save_copy_desc">Create a copy in Downloads (original file kept)</string>
     <string name="video_menu_save_move">Move to Gallery</string>
-    <string name="video_menu_save_move_desc">Move file to Downloads/LensLock (saves storage space)</string>
-    <string name="watch_video_saved_toast">Saved to Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Move file to Downloads (saves storage space)</string>
+    <string name="watch_video_saved_toast">Saved to Downloads</string>
     <string name="watch_delete_confirm_title">Move to Trash?</string>
     <string name="watch_delete_confirm_msg">"%s" will be moved to trash.</string>
     <string name="watch_delete_confirm_action">Move to Trash</string>
@@ -781,7 +781,7 @@ Licensed under GPL-3.0</string>
     <string name="torch_recording_note">Cannot change torch while recording</string>
     <string name="torch_both">Both Torches</string>
     <string name="setting_debug_title">Debug Logging</string>
-    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (LensLock_debug.html) into the public Downloads/LensLock/ folder. Share this file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
+    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (LensLock_debug.html) into the public Downloads/ folder. Share this file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Preview</string>
     <string name="watermark_options_heading">Options</string>
@@ -1827,7 +1827,7 @@ Licensed under GPL-3.0</string>
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Choose Restore Location</string>
     <string name="restore_destination_downloads">Downloads Folder</string>
-    <string name="restore_destination_downloads_desc">Public Downloads/LensLock/ folder</string>
+    <string name="restore_destination_downloads_desc">Public Downloads/ folder</string>
     <string name="restore_destination_internal">Internal Storage</string>
     <string name="restore_destination_internal_desc">App\'s private storage</string>
     <string name="restore_destination_original">Original Location</string>
@@ -2121,7 +2121,7 @@ Licensed under GPL-3.0</string>
     <string name="follow_on_x">Follow on X</string>
     <string name="follow_on_x_sub">News and updates from LensLock</string>
     <string name="whats_new_discord">Join our Discord community</string>
-    <string name="home_sidebar_copyright" translatable="false">© LensLock 2024 – 2026</string>
+    <string name="home_sidebar_copyright" translatable="false">© %1$s 2024 – 2026</string>
 
     <!-- Privacy Black Mode Settings -->
     <string name="privacy_black_mode_title">Privacy Black Screen</string>

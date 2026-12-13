@@ -8,7 +8,7 @@
 
     <string name="app_description">
         <![CDATA[
-    LensLock es una app de grabación de video sin anuncios y de código abierto que prioriza la privacidad sin rastrear ni recopilar datos. Está disponible exclusivamente en GitHub y a través de los enlaces oficiales mencionados en el README.
+    %1$s es una app de grabación de video sin anuncios y de código abierto que prioriza la privacidad sin rastrear ni recopilar datos. Está disponible exclusivamente en GitHub y a través de los enlaces oficiales mencionados en el README.
     <br/><br/>
     LensLock ha sido destacado en canales populares de YouTube como <font color="#cfbafd">HowToMen</font> y <font color="#cfbafd">Xtream Droid</font>, así como discutido en <font color="#cfbafd">GrapheneOS</font> y más de 55 otros lugares notables.
     ]]>
@@ -23,7 +23,8 @@
     <string name="website_title">Sitio web</string>
     <string name="readme_website_subtitle">Sitio oficial</string>
     <string name="privacy_information">Información de privacidad</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nLicenciado bajo GPL-3.0</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>
         <item>3840x2160</item>
@@ -232,10 +233,10 @@
     <string name="video_menu_save">Guardar en Galería</string>
     <string name="video_menu_save_copy_or_move_title">Guardar en Galería</string>
     <string name="video_menu_save_copy">Copiar a Galería</string>
-    <string name="video_menu_save_copy_desc">Crear una copia en Downloads/LensLock (archivo original conservado)</string>
+    <string name="video_menu_save_copy_desc">Crear una copia en Downloads (archivo original conservado)</string>
     <string name="video_menu_save_move">Mover a Galería</string>
-    <string name="video_menu_save_move_desc">Mover archivo a Downloads/LensLock (ahorra espacio de almacenamiento)</string>
-    <string name="watch_video_saved_toast">Guardado en Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Mover archivo a Downloads (ahorra espacio de almacenamiento)</string>
+    <string name="watch_video_saved_toast">Guardado en Downloads</string>
     <string name="watch_delete_confirm_title">¿Mover a la papelera?</string>
     <string name="watch_delete_confirm_msg">"%s" se moverá a la papelera.</string>
     <string name="watch_delete_confirm_action">Mover a la papelera</string>
@@ -717,7 +718,7 @@
     <string name="torch_recording_note">No se puede cambiar la linterna durante la grabación</string>
     <string name="torch_both">Ambas linternas</string>
     <string name="setting_debug_title">Registro de depuración</string>
-    <string name="note_debug_detailed">Cuando está habilitado, LensLock escribe un archivo HTML de registro de depuración (LensLock_debug.html) en la carpeta pública Downloads/LensLock/. Comparte este archivo al reportar problemas. Desactívalo para detener escrituras futuras.\nNota: El registro de depuración puede agregar sobrecarga de rendimiento durante la grabación — mantenlo desactivado a menos que estés solucionando problemas.</string>
+    <string name="note_debug_detailed">Cuando está habilitado, LensLock escribe un archivo HTML de registro de depuración (LensLock_debug.html) en la carpeta pública Downloads/. Comparte este archivo al reportar problemas. Desactívalo para detener escrituras futuras.\nNota: El registro de depuración puede agregar sobrecarga de rendimiento durante la grabación — mantenlo desactivado a menos que estés solucionando problemas.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Vista previa</string>
     <string name="watermark_options_heading">Opciones</string>
@@ -1512,7 +1513,7 @@
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Elegir ubicación de restauración</string>
     <string name="restore_destination_downloads">Carpeta de Descargas</string>
-    <string name="restore_destination_downloads_desc">Carpeta pública Downloads/LensLock/</string>
+    <string name="restore_destination_downloads_desc">Carpeta pública Downloads/</string>
     <string name="restore_destination_internal">Almacenamiento interno</string>
     <string name="restore_destination_internal_desc">Almacenamiento privado de la app</string>
     <string name="restore_destination_original">Ubicación original</string>

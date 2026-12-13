@@ -155,7 +155,7 @@ public class AboutFragment extends BaseFragment {
         } catch (Exception e) {
             appVersion.setText("");
         }
-        String appDesc = getString(R.string.app_description);
+        String appDesc = getString(R.string.app_description, com.fadcam.BuildConfig.BRAND_NAME);
 
         // The text with format markers for highlights and links
         String formattedAppDesc = "";

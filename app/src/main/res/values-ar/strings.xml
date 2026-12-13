@@ -3,7 +3,7 @@
     <string name="check_for_updates">التحقق من التحديثات</string>
     <string name="fadsec_info">LensLock هو جزء من مجموعة أدوات LensLock. لمزيد من التفاصيل، يرجى النقر على زر "عرض الشيفرة المصدرية" أدناه</string>
     <string name="app_description">\n    <![CDATA[
-    LensLock هو برنامج تسجيل فيديو مفتوح المصدر يركز على الخصوصية ولا يحتوي على إعلانات. يمكن الحصول على البرنامج من خلال روابط GitHub وREADME الرسمية.
+    %1$s هو برنامج تسجيل فيديو مفتوح المصدر يركز على الخصوصية ولا يحتوي على إعلانات. يمكن الحصول على البرنامج من خلال روابط GitHub وREADME الرسمية.
     <br/><br/>
     تم عرض LensLock في قنوات يوتيوب الشهيرة <font color="#cfbafd">HowToMen</font> و <font color="#cfbafd">Xtream Droid</font>، وتم ذكره أيضًا في أنظمة <font color="#cfbafd">GrapheneOS</font> و+55 من الأنظمة الأخرى المعروفة.
     ]]>\n</string>
@@ -11,7 +11,8 @@
     <string name="send_email">إرسال بريد إلكتروني</string>
     <string name="join_community">انضم إلى المجتمع للحصول على المساعدة، ومشاركة الأفكار، والحصول على تحديثات البرنامج</string>
     <string name="privacy_information">معلومات الخصوصية</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nمرخص بموجب GPL-3.0</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="tips_widget">
         <item>1/11 | اضغط طويلاً على منطقة العرض لإيقاف تشغيلها</item>
         <item>2/11 | اضغط مطولاً على أداة التاريخ لتحديد عرض الساعة</item>
@@ -696,14 +697,14 @@
 
     <string name="video_menu_save_copy">نسخ إلى المعرض</string>
 
-    <string name="video_menu_save_copy_desc">إنشاء نسخة في Downloads/LensLock (يحتفظ بالملف الأصلي)</string>
+    <string name="video_menu_save_copy_desc">إنشاء نسخة في Downloads (يحتفظ بالملف الأصلي)</string>
 
     <string name="video_menu_save_move">نقل إلى المعرض</string>
 
-    <string name="video_menu_save_move_desc">نقل الملف إلى Downloads/LensLock (يوفر مساحة التخزين)</string>
+    <string name="video_menu_save_move_desc">نقل الملف إلى Downloads (يوفر مساحة التخزين)</string>
 
 
-    <string name="watch_video_saved_toast">تم الحفظ في Downloads/LensLock</string>
+    <string name="watch_video_saved_toast">تم الحفظ في Downloads</string>
 
     <string name="watch_delete_confirm_title">نقل إلى سلة المهملات؟</string>
 
@@ -2679,7 +2680,7 @@
 
     <string name="restore_destination_downloads">مجلد التنزيلات</string>
 
-    <string name="restore_destination_downloads_desc">مجلد Downloads/LensLock/ العام</string>
+    <string name="restore_destination_downloads_desc">مجلد Downloads/ العام</string>
 
     <string name="restore_destination_internal">التخزين الداخلي</string>
 

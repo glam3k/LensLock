@@ -7,7 +7,7 @@
 
 
     <string name="app_description"><![CDATA[
-    LensLock adalah aplikasi perekaman video sumber terbuka bebas iklan yang mengutamakan privasi dengan tidak melacak atau mengumpulkan data apa pun. Aplikasi ini tersedia secara eksklusif di GitHub dan melalui tautan resmi yang disebutkan di README.
+    %1$s adalah aplikasi perekaman video sumber terbuka bebas iklan yang mengutamakan privasi dengan tidak melacak atau mengumpulkan data apa pun. Aplikasi ini tersedia secara eksklusif di GitHub dan melalui tautan resmi yang disebutkan di README.
     <br/><br/>
     LensLock telah ditampilkan di saluran YouTube populer seperti <font color="#cfbafd">HowToMen</font> dan <font color="#cfbafd">Xtream Droid</font>, serta dibahas dalam <font color="#cfbafd">GrapheneOS</font> dan 55+ tempat penting lainnya.
     ]]></string>
@@ -21,7 +21,8 @@
     <string name="website_title">Situs web</string>
     <string name="readme_website_subtitle">Situs resmi</string>
     <string name="privacy_information">Informasi Privasi</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nDilisensikan di bawah GPL-3.0</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -230,10 +231,10 @@
     <string name="video_menu_save">Simpan ke Galeri</string>
     <string name="video_menu_save_copy_or_move_title">Simpan ke Galeri</string>
     <string name="video_menu_save_copy">Salin ke Galeri</string>
-    <string name="video_menu_save_copy_desc">Buat salinan di Downloads/LensLock (file asli tetap ada)</string>
+    <string name="video_menu_save_copy_desc">Buat salinan di Downloads (file asli tetap ada)</string>
     <string name="video_menu_save_move">Pindahkan ke Galeri</string>
-    <string name="video_menu_save_move_desc">Pindahkan file ke Downloads/LensLock (menghemat ruang penyimpanan)</string>
-    <string name="watch_video_saved_toast">Disimpan ke Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Pindahkan file ke Downloads (menghemat ruang penyimpanan)</string>
+    <string name="watch_video_saved_toast">Disimpan ke Downloads</string>
     <string name="watch_delete_confirm_title">Pindahkan ke Sampah?</string>
     <string name="watch_delete_confirm_msg">"%s" akan dipindahkan ke sampah.</string>
     <string name="watch_delete_confirm_action">Pindahkan ke Sampah</string>
@@ -719,7 +720,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="torch_recording_note">Tidak dapat mengubah senter saat merekam</string>
     <string name="torch_both">Kedua Senter</string>
     <string name="setting_debug_title">Pencatatan Debug</string>
-    <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (LensLock_debug.html) ke folder Downloads/LensLock/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
+    <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (LensLock_debug.html) ke folder Downloads/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Pratinjau</string>
     <string name="watermark_options_heading">Opsi</string>
@@ -1552,7 +1553,7 @@ Untuk item yang tertaut video, gunakan detail bukti di dalam penampil foto untuk
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Pilih Lokasi Pemulihan</string>
     <string name="restore_destination_downloads">Folder Unduhan</string>
-    <string name="restore_destination_downloads_desc">Folder Downloads/LensLock/ publik</string>
+    <string name="restore_destination_downloads_desc">Folder Downloads/ publik</string>
     <string name="restore_destination_internal">Penyimpanan Internal</string>
     <string name="restore_destination_internal_desc">Penyimpanan privat aplikasi</string>
     <string name="restore_destination_original">Lokasi Asli</string>

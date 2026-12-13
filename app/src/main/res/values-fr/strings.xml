@@ -5,7 +5,7 @@
     <string name="check_for_updates">Vérifier les mises à jour</string>
     <string name="fadsec_info">LensLock fait partie de la suite LensLock. Pour plus d\'informations, cliquez sur \'Voir code source\' ci-dessous.</string>
     <string name="app_description"><![CDATA[
-LensLock est une application d\'enregistrement vidéo open-source sans publicité qui priorise la confidentialité en ne suivant ni ne collectant aucune donnée. Il est disponible exclusivement sur GitHub et via les liens officiels mentionnés dans le README.
+%1$s est une application d\'enregistrement vidéo open-source sans publicité qui priorise la confidentialité en ne suivant ni ne collectant aucune donnée. Il est disponible exclusivement sur GitHub et via les liens officiels mentionnés dans le README.
 <br/><br/>
 LensLock a été présenté dans les chaînes YouTube populaires comme <font color="#cfbafd">HowToMen</font> et <font color="#cfbafd">Xtream Droid</font>, ainsi que discuté dans <font color="#cfbafd">GrapheneOS</font> et 55+ autres endroits notables.
     ]]>
@@ -14,7 +14,8 @@ LensLock a été présenté dans les chaînes YouTube populaires comme <font col
     <string name="send_email">Envoyer email</string>
     <string name="join_community">Rejoignez la communauté pour obtenir de l\'aide, partager des idées et les mises à jour futur de l\'application</string>
     <string name="privacy_information">Information Confidentialité</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nSous licence GPL-3.0</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="tips_widget">
         <item>1/11 | Pressez la zone de prévisualisation pour la désactiver.</item>
         <item>2/11 | Pressez le widget date pour sélectionner l\'affichage de l\'horloge.</item>
@@ -684,14 +685,14 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="video_menu_save_copy">Copier dans la galerie</string>
 
-    <string name="video_menu_save_copy_desc">Créer une copie dans Downloads/LensLock (le fichier d\'origine est conservé)</string>
+    <string name="video_menu_save_copy_desc">Créer une copie dans Downloads (le fichier d\'origine est conservé)</string>
 
     <string name="video_menu_save_move">Déplacer vers la galerie</string>
 
-    <string name="video_menu_save_move_desc">Déplacer le fichier vers Downloads/LensLock (économise de l\'espace)</string>
+    <string name="video_menu_save_move_desc">Déplacer le fichier vers Downloads (économise de l\'espace)</string>
 
 
-    <string name="watch_video_saved_toast">Enregistré dans Downloads/LensLock</string>
+    <string name="watch_video_saved_toast">Enregistré dans Downloads</string>
 
     <string name="watch_delete_confirm_title">Déplacer vers la corbeille ?</string>
 
@@ -2618,7 +2619,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="restore_destination_downloads">Dossier Downloads</string>
 
-    <string name="restore_destination_downloads_desc">Dossier public Downloads/LensLock/</string>
+    <string name="restore_destination_downloads_desc">Dossier public Downloads/</string>
 
     <string name="restore_destination_internal">Stockage interne</string>
 

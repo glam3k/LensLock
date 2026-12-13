@@ -7,7 +7,7 @@
     <string name="fadsec_info">LensLock ist Teil der LensLock Suite. Für weitere Informationen klicke unten auf \'Quellcode anzeigen\'.</string>
     <string name="app_description">
     <![CDATA[
-    LensLock ist eine werbefreie Open-Source-Videoaufzeichnungs-App, die den Datenschutz priorisiert, indem sie keine Daten verfolgt oder erfasst. Es ist exklusiv auf GitHub und über die im README genannten offiziellen Links erhältlich.
+    %1$s ist eine werbefreie Open-Source-Videoaufzeichnungs-App, die den Datenschutz priorisiert, indem sie keine Daten verfolgt oder erfasst. Es ist exklusiv auf GitHub und über die im README genannten offiziellen Links erhältlich.
     <br/><br/>
     LensLock wurde auf bekannten YouTube-Kanälen wie <font color="#cfbafd">HowToMen</font> und <font color="#cfbafd">Xtream Droid</font> vorgestellt, als auch bei <font color="#cfbafd">GrapheneOS</font> und 55+ weiteren nennenswerten Stellen erwähnt.
     ]]>
@@ -16,7 +16,8 @@
     <string name="send_email">E-Mail senden</string>
     <string name="join_community">Tritt der Community bei für Hilfe, Ideenaustausch und zukünftige App-Updates</string>
     <string name="privacy_information">Datenschutzinformationen</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nLizenziert unter GPL-3.0</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>
         <item>3840x2160</item>
@@ -565,10 +566,10 @@
     <string name="display_settings_title">Anzeige</string>
     <string name="video_menu_save_copy_or_move_title">In Galerie speichern</string>
     <string name="video_menu_save_copy">In Galerie kopieren</string>
-    <string name="video_menu_save_copy_desc">Eine Kopie in Downloads/LensLock erstellen (Originaldatei bleibt erhalten)</string>
+    <string name="video_menu_save_copy_desc">Eine Kopie in Downloads erstellen (Originaldatei bleibt erhalten)</string>
     <string name="video_menu_save_move">In Galerie verschieben</string>
-    <string name="video_menu_save_move_desc">Datei nach Downloads/LensLock verschieben (spart Speicherplatz)</string>
-    <string name="watch_video_saved_toast">Gespeichert unter Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Datei nach Downloads verschieben (spart Speicherplatz)</string>
+    <string name="watch_video_saved_toast">Gespeichert unter Downloads</string>
     <string name="watch_delete_confirm_title">In Papierkorb verschieben?</string>
     <string name="watch_delete_confirm_msg">„%s" wird in den Papierkorb verschoben.</string>
     <string name="watch_delete_confirm_action">In Papierkorb verschieben</string>
@@ -917,7 +918,7 @@
     <string name="raw_audio_banner">Vollständig unverarbeitetes Audio ist auf diesem Gerät nicht verfügbar</string>
     <string name="settings_location_watermark_title">Standort-Wasserzeichen</string>
     <string name="delete_single_video_subtitle">Diese Aufnahme entfernen</string>
-    <string name="note_debug_detailed">Wenn aktiviert, schreibt LensLock eine Debug-Protokoll-HTML-Datei (LensLock_debug.html) im öffentlichen Ordner Downloads/LensLock/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
+    <string name="note_debug_detailed">Wenn aktiviert, schreibt LensLock eine Debug-Protokoll-HTML-Datei (LensLock_debug.html) im öffentlichen Ordner Downloads/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
     <string name="watermark_preview_heading">Vorschau</string>
     <string name="watermark_options_heading">Optionen</string>
     <string name="watermark_style_row_title">Wasserzeichen-Stil</string>
@@ -1562,7 +1563,7 @@
     <string name="restore_confirm_message">%1$d Element(e) nach %2$s wiederherstellen?</string>
     <string name="restore_confirm_title">Wiederherstellung bestätigen</string>
     <string name="restore_destination_downloads">Downloads-Ordner</string>
-    <string name="restore_destination_downloads_desc">Öffentlicher Ordner Downloads/LensLock/</string>
+    <string name="restore_destination_downloads_desc">Öffentlicher Ordner Downloads/</string>
     <string name="restore_destination_internal">Interner Speicher</string>
     <string name="restore_destination_internal_desc">Privater Speicher der App</string>
     <string name="restore_destination_original">Ursprünglicher Ort</string>

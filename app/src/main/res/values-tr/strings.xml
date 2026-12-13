@@ -6,7 +6,7 @@
     <string name="fadsec_info">LensLock, LensLock paketinin bir parçasıdır. Daha fazla bilgi için aşağıda \'kaynak kodu görüntüle\' seçeneğine tıklayın.</string>
     <string name="app_description">
     <![CDATA[
-    LensLock, herhangi bir veri izleme veya toplama yapmadan gizliliğe öncelik veren, reklamsız ve açık kaynaklı bir video kayıt uygulamasıdır. Yalnızca GitHub ve README\'de belirtilen resmi bağlantılar üzerinden erişilebilir.
+    %1$s, herhangi bir veri izleme veya toplama yapmadan gizliliğe öncelik veren, reklamsız ve açık kaynaklı bir video kayıt uygulamasıdır. Yalnızca GitHub ve README\'de belirtilen resmi bağlantılar üzerinden erişilebilir.
     <br/><br/>
     LensLock, <font color="#cfbafd">HowToMen</font> ve <font color="#cfbafd">Xtream Droid</font> gibi popüler YouTube kanallarında yer almış, ayrıca <font color="#cfbafd">GrapheneOS</font> ve 55+ diğer önemli platformda tartışılmıştır.
     ]]>
@@ -15,7 +15,8 @@
     <string name="send_email">E-posta gönder</string>
     <string name="join_community">Yardım, fikir paylaşımı ve gelecek uygulama güncellemeleri için topluluğa katıl</string>
     <string name="privacy_information">Gizlilik Bilgileri</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nGPL-3.0 lisansı altında</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>
         <item>3840x2160</item>
@@ -366,7 +367,7 @@
     <string name="whats_new_title">Yenilikler</string>
     <string name="whats_new_no_browser">Bu bağlantıyı açacak bir uygulama bulunamadı</string>
     <string name="whats_new_subtitle">En son özellikleri ve güncellemeleri görün</string>
-    <string name="watch_video_saved_toast">Downloads/LensLock klasörüne kaydedildi</string>
+    <string name="watch_video_saved_toast">Downloads klasörüne kaydedildi</string>
     <string name="video_info_file_name">Dosya Adı</string>
     <string name="video_info_file_size">Dosya Boyutu</string>
     <string name="video_info_file_path">Dosya Yolu</string>
@@ -1010,9 +1011,9 @@
     <string name="display_settings_title">Görüntü</string>
     <string name="video_menu_save_copy_or_move_title">Galeriye Kaydet</string>
     <string name="video_menu_save_copy">Galeriye Kopyala</string>
-    <string name="video_menu_save_copy_desc">Downloads/LensLock içinde bir kopya oluştur (orijinal dosya korunur)</string>
+    <string name="video_menu_save_copy_desc">Downloads içinde bir kopya oluştur (orijinal dosya korunur)</string>
     <string name="video_menu_save_move">Galeriye Taşı</string>
-    <string name="video_menu_save_move_desc">Dosyayı Downloads/LensLock konumuna taşı (depolama alanından tasarruf sağlar)</string>
+    <string name="video_menu_save_move_desc">Dosyayı Downloads konumuna taşı (depolama alanından tasarruf sağlar)</string>
     <string name="watch_delete_confirm_title">Çöp Kutusuna Taşınsın mı?</string>
     <string name="watch_delete_confirm_msg">\"%s\" çöp kutusuna taşınacak.</string>
     <string name="watch_delete_confirm_action">Çöp Kutusuna Taşı</string>
@@ -1689,7 +1690,7 @@
     <string name="debug_log_max_lines_current">Şu anda %d satır (varsayılan: 5000)</string>
     <string name="restore_destination_title">Geri Yükleme Konumu Seç</string>
     <string name="restore_destination_downloads">İndirilenler Klasörü</string>
-    <string name="restore_destination_downloads_desc">Genel Downloads/LensLock/ klasörü</string>
+    <string name="restore_destination_downloads_desc">Genel Downloads/ klasörü</string>
     <string name="restore_destination_internal">Dahili Depolama</string>
     <string name="restore_destination_internal_desc">Uygulamanın özel depolaması</string>
     <string name="restore_destination_original">Orijinal Konum</string>

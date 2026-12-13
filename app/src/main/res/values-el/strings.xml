@@ -4,7 +4,7 @@
     <string name="check_for_updates">Έλεγχος για Ενημερώσεις</string>
     <string name="accessibility_thumbnail_progress">%1$d%% παρακολουθήθηκε</string>
     <string name="fadsec_info">Το LensLock είναι μέρος της σουίτας LensLock. Για περισσότερες πληροφορίες, κάντε κλικ στην επιλογή «προβολή πηγαίου κώδικα» παρακάτω.</string>
-    <string name="app_description">        <![CDATA[    Το LensLock είναι μια εφαρμογή εγγραφής βίντεο ανοιχτού κώδικα, χωρίς διαφημίσεις, που δίνει προτεραιότητα στην ιδιωτικότητα, καθώς δεν παρακολουθεί ούτε συλλέγει δεδομένα. Είναι διαθέσιμο αποκλειστικά στο GitHub και μέσω των επίσημων συνδέσμων που αναφέρονται στο README.    <br/><br/>    Το LensLock έχει παρουσιαστεί σε δημοφιλή κανάλια YouTube όπως τα <font color="#cfbafd">HowToMen</font> και <font color="#cfbafd">Xtream Droid</font>, καθώς και συζητήθηκε στα <font color="#cfbafd">GrapheneOS</font> και σε 55+ άλλα αξιόλογα σημεία.    ]]>    </string>
+    <string name="app_description">        <![CDATA[    Το %1$s είναι μια εφαρμογή εγγραφής βίντεο ανοιχτού κώδικα, χωρίς διαφημίσεις, που δίνει προτεραιότητα στην ιδιωτικότητα, καθώς δεν παρακολουθεί ούτε συλλέγει δεδομένα. Είναι διαθέσιμο αποκλειστικά στο GitHub και μέσω των επίσημων συνδέσμων που αναφέρονται στο README.    <br/><br/>    Το LensLock έχει παρουσιαστεί σε δημοφιλή κανάλια YouTube όπως τα <font color="#cfbafd">HowToMen</font> και <font color="#cfbafd">Xtream Droid</font>, καθώς και συζητήθηκε στα <font color="#cfbafd">GrapheneOS</font> και σε 55+ άλλα αξιόλογα σημεία.    ]]>    </string>
     <string name="view_source_code">Προβολή Πηγαίου Κώδικα</string>
     <string name="send_email">Αποστολή email</string>
     <string name="join_community">Εγγραφείτε στην κοινότητα για βοήθεια, κοινή χρήση ιδεών και μελλοντικές ενημερώσεις εφαρμογών</string>
@@ -13,7 +13,8 @@
     <string name="website_title">Ιστοσελίδα</string>
     <string name="readme_website_subtitle">Επίσημη ιστοσελίδα</string>
     <string name="privacy_information">Πληροφορίες Ιδιωτικότητας</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nΜε άδεια χρήσης GPL-3.0</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->        <item>3840x2160</item>        <!-- 4K -->        <item>2560x1440</item>        <!-- 2K -->        <item>1920x1080</item>        <!-- FHD -->        <item>1280x720</item>        <!-- HD -->        <item>640x480</item>        <!-- SD -->        <item>720x480</item>        <!-- SD -->        <item>480x360</item>        <!-- SD -->    </string-array>
     <string-array name="video_resolutions_values">
@@ -201,10 +202,10 @@
     <string name="video_menu_save">Αποθήκευση στη Συλλογή</string>
     <string name="video_menu_save_copy_or_move_title">Αποθήκευση στη Συλλογή</string>
     <string name="video_menu_save_copy">Αντιγραφή στη Συλλογή</string>
-    <string name="video_menu_save_copy_desc">Δημιουργία αντιγράφου στο Downloads/LensLock (το αρχικό αρχείο διατηρείται)</string>
+    <string name="video_menu_save_copy_desc">Δημιουργία αντιγράφου στο Downloads (το αρχικό αρχείο διατηρείται)</string>
     <string name="video_menu_save_move">Μετακίνηση στη Συλλογή</string>
-    <string name="video_menu_save_move_desc">Μετακίνηση αρχείου στο Downloads/LensLock (εξοικονομεί χώρο αποθήκευσης)</string>
-    <string name="watch_video_saved_toast">Αποθηκεύτηκε στο Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Μετακίνηση αρχείου στο Downloads (εξοικονομεί χώρο αποθήκευσης)</string>
+    <string name="watch_video_saved_toast">Αποθηκεύτηκε στο Downloads</string>
     <string name="watch_delete_confirm_title">Μετακίνηση στον Κάδο;</string>
     <string name="watch_delete_confirm_msg">«%s» θα μετακινηθεί στον κάδο.</string>
     <string name="watch_delete_confirm_action">Μετακίνηση στον Κάδο</string>
@@ -681,7 +682,7 @@
     <string name="torch_recording_note">Δεν είναι δυνατή η αλλαγή φακού κατά την εγγραφή</string>
     <string name="torch_both">Και οι δύο Φακοί</string>
     <string name="setting_debug_title">Αποσφαλμάτωση</string>
-    <string name="note_debug_detailed">Όταν είναι ενεργοποιημένο, το LensLock γράφει ένα αρχείο καταγραφής αποσφαλμάτωσης HTML (LensLock_debug.html) στον φάκελο Downloads/LensLock/. Μοιραστείτε αυτό το αρχείο όταν αναφέρετε προβλήματα. Απενεργοποιήστε το για να σταματήσετε μελλοντικές εγγραφές.
+    <string name="note_debug_detailed">Όταν είναι ενεργοποιημένο, το LensLock γράφει ένα αρχείο καταγραφής αποσφαλμάτωσης HTML (LensLock_debug.html) στον φάκελο Downloads/. Μοιραστείτε αυτό το αρχείο όταν αναφέρετε προβλήματα. Απενεργοποιήστε το για να σταματήσετε μελλοντικές εγγραφές.
 Σημείωση: Η καταγραφή αποσφαλμάτωσης μπορεί να επιβαρύνει την απόδοση κατά την εγγραφή — κρατήστε την απενεργοποιημένη εκτός αν αντιμετωπίζετε πρόβλημα.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Προεπισκόπηση</string>
@@ -1456,7 +1457,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Επιλογή Τοποθεσίας Επαναφοράς</string>
     <string name="restore_destination_downloads">Φάκελος Λήψεων</string>
-    <string name="restore_destination_downloads_desc">Δημόσιος φάκελος Downloads/LensLock/</string>
+    <string name="restore_destination_downloads_desc">Δημόσιος φάκελος Downloads/</string>
     <string name="restore_destination_internal">Εσωτερική Αποθήκευση</string>
     <string name="restore_destination_internal_desc">Ιδιωτική αποθήκευση εφαρμογής</string>
     <string name="restore_destination_original">Αρχική Τοποθεσία</string>

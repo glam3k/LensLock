@@ -281,7 +281,7 @@ public class HomeSidebarFragment extends DialogFragment {
         android.widget.TextView tvCopyLine1 = view.findViewById(R.id.tv_copyright_line1);
         android.widget.TextView tvCopyYear = view.findViewById(R.id.tv_copyright_year);
         if (tvCopyLine1 != null && tvCopyYear != null) {
-            String copyright = getString(R.string.home_sidebar_copyright);
+            String copyright = getString(R.string.home_sidebar_copyright, com.fadcam.BuildConfig.BRAND_NAME);
             java.util.regex.Matcher m = java.util.regex.Pattern.compile("([^0-9]*)(20\\d{2}\\s*–\\s*20\\d{2}|20\\d{4}).*")
                     .matcher(copyright);
             if (m.matches()) {

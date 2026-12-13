@@ -8,7 +8,7 @@
 
     <string name="app_description">
         <![CDATA[
-    LensLock on reklaamivaba, avatud lähtekoodiga videorakendus, mis seab esikohale privaatsuse, jälgimata ega kogumata mingeid andmeid. See on saadaval ainult GitHubis ja README-s mainitud ametlike linkide kaudu.
+    %1$s on reklaamivaba, avatud lähtekoodiga videorakendus, mis seab esikohale privaatsuse, jälgimata ega kogumata mingeid andmeid. See on saadaval ainult GitHubis ja README-s mainitud ametlike linkide kaudu.
     <br/><br/>
     LensLock on olnud esindatud populaarsetes YouTube\'i kanalites nagu <font color="#cfbafd">HowToMen</font> ja <font color="#cfbafd">Xtream Droid</font>, samuti arutatud <font color="#cfbafd">GrapheneOS</font> ja 55+ muus märkimisväärses kohas.
     ]]>
@@ -23,7 +23,8 @@
     <string name="website_title">Veebisait</string>
     <string name="readme_website_subtitle">Ametlik sait</string>
     <string name="privacy_information">Privaatsusteave</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nLitsentsitud GPL-3.0 alusel</string>
+    <string name="copyright_info">© %1$s 2024-2026
+Licensed under GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -232,10 +233,10 @@
     <string name="video_menu_save">Salvesta galeriisse</string>
     <string name="video_menu_save_copy_or_move_title">Salvesta galeriisse</string>
     <string name="video_menu_save_copy">Kopeeri galeriisse</string>
-    <string name="video_menu_save_copy_desc">Loo koopia aadressile Downloads/LensLock (algne fail säilitatakse)</string>
+    <string name="video_menu_save_copy_desc">Loo koopia aadressile Downloads (algne fail säilitatakse)</string>
     <string name="video_menu_save_move">Teisalda galeriisse</string>
-    <string name="video_menu_save_move_desc">Teisalda fail aadressile Downloads/LensLock (säästab salvestusruumi)</string>
-    <string name="watch_video_saved_toast">Salvestatud aadressile Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Teisalda fail aadressile Downloads (säästab salvestusruumi)</string>
+    <string name="watch_video_saved_toast">Salvestatud aadressile Downloads</string>
     <string name="watch_delete_confirm_title">Teisalda prügikasti?</string>
     <string name="watch_delete_confirm_msg">\"%s\" teisaldatakse prügikasti.</string>
     <string name="watch_delete_confirm_action">Teisalda prügikasti</string>
