@@ -565,10 +565,10 @@
     <string name="display_settings_title">Anzeige</string>
     <string name="video_menu_save_copy_or_move_title">In Galerie speichern</string>
     <string name="video_menu_save_copy">In Galerie kopieren</string>
-    <string name="video_menu_save_copy_desc">Eine Kopie in Downloads/FadCam erstellen (Originaldatei bleibt erhalten)</string>
+    <string name="video_menu_save_copy_desc">Eine Kopie in Downloads/LensLock erstellen (Originaldatei bleibt erhalten)</string>
     <string name="video_menu_save_move">In Galerie verschieben</string>
-    <string name="video_menu_save_move_desc">Datei nach Downloads/FadCam verschieben (spart Speicherplatz)</string>
-    <string name="watch_video_saved_toast">Gespeichert unter Downloads/FadCam</string>
+    <string name="video_menu_save_move_desc">Datei nach Downloads/LensLock verschieben (spart Speicherplatz)</string>
+    <string name="watch_video_saved_toast">Gespeichert unter Downloads/LensLock</string>
     <string name="watch_delete_confirm_title">In Papierkorb verschieben?</string>
     <string name="watch_delete_confirm_msg">„%s" wird in den Papierkorb verschoben.</string>
     <string name="watch_delete_confirm_action">In Papierkorb verschieben</string>
@@ -917,7 +917,7 @@
     <string name="raw_audio_banner">Vollständig unverarbeitetes Audio ist auf diesem Gerät nicht verfügbar</string>
     <string name="settings_location_watermark_title">Standort-Wasserzeichen</string>
     <string name="delete_single_video_subtitle">Diese Aufnahme entfernen</string>
-    <string name="note_debug_detailed">Wenn aktiviert, schreibt LensLock eine Debug-Protokoll-HTML-Datei (LensLock_debug.html) im öffentlichen Ordner Downloads/FadCam/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
+    <string name="note_debug_detailed">Wenn aktiviert, schreibt LensLock eine Debug-Protokoll-HTML-Datei (LensLock_debug.html) im öffentlichen Ordner Downloads/LensLock/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
     <string name="watermark_preview_heading">Vorschau</string>
     <string name="watermark_options_heading">Optionen</string>
     <string name="watermark_style_row_title">Wasserzeichen-Stil</string>
@@ -1562,7 +1562,7 @@
     <string name="restore_confirm_message">%1$d Element(e) nach %2$s wiederherstellen?</string>
     <string name="restore_confirm_title">Wiederherstellung bestätigen</string>
     <string name="restore_destination_downloads">Downloads-Ordner</string>
-    <string name="restore_destination_downloads_desc">Öffentlicher Ordner Downloads/FadCam/</string>
+    <string name="restore_destination_downloads_desc">Öffentlicher Ordner Downloads/LensLock/</string>
     <string name="restore_destination_internal">Interner Speicher</string>
     <string name="restore_destination_internal_desc">Privater Speicher der App</string>
     <string name="restore_destination_original">Ursprünglicher Ort</string>

@@ -16,8 +16,9 @@ the name, logo and product surface are LensLock's.
 | `default` | Camera recording only. No screen recording, motion, forensics, editor, or downloadable engines. Downloadable-assets UI is hidden. | `./gradlew assembleDefaultDebug` |
 | `full` | Camera + screen recording (FadRec), motion detection, digital forensics, Faditor, dual camera, downloadable engines/models. | `./gradlew assembleFullDebug` |
 
-Debug builds install as `com.fadcam.beta`. Release installs as `com.fadcam`.
-(The Java package stays `com.fadcam`; only the display brand changed.)
+Debug builds install as `com.lenslock.beta`. Release installs as `com.lenslock`.
+(The Java namespace stays `com.fadcam`; the applicationId is LensLock-owned, so it no
+longer collides with upstream FadCam.)
 
 ---
 
@@ -54,8 +55,8 @@ Root features are scaffolded; they are not wired into the main UI yet.
 
 ## Storage
 
-Recordings still use the upstream `Downloads/FadCam` directory so existing
-recordings keep resolving. This is deliberate; changing it would strand files.
+Recordings use `Downloads/LensLock` (and `LensLock/` under the app-private tree),
+so they no longer mix with upstream FadCam files.
 
 ---
 

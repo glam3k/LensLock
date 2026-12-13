@@ -232,10 +232,10 @@
     <string name="video_menu_save">Salvesta galeriisse</string>
     <string name="video_menu_save_copy_or_move_title">Salvesta galeriisse</string>
     <string name="video_menu_save_copy">Kopeeri galeriisse</string>
-    <string name="video_menu_save_copy_desc">Loo koopia aadressile Downloads/FadCam (algne fail säilitatakse)</string>
+    <string name="video_menu_save_copy_desc">Loo koopia aadressile Downloads/LensLock (algne fail säilitatakse)</string>
     <string name="video_menu_save_move">Teisalda galeriisse</string>
-    <string name="video_menu_save_move_desc">Teisalda fail aadressile Downloads/FadCam (säästab salvestusruumi)</string>
-    <string name="watch_video_saved_toast">Salvestatud aadressile Downloads/FadCam</string>
+    <string name="video_menu_save_move_desc">Teisalda fail aadressile Downloads/LensLock (säästab salvestusruumi)</string>
+    <string name="watch_video_saved_toast">Salvestatud aadressile Downloads/LensLock</string>
     <string name="watch_delete_confirm_title">Teisalda prügikasti?</string>
     <string name="watch_delete_confirm_msg">\"%s\" teisaldatakse prügikasti.</string>
     <string name="watch_delete_confirm_action">Teisalda prügikasti</string>

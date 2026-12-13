@@ -956,7 +956,7 @@ Intent-based automation support (Tasker, MacroDroid, etc.) da Mini Apps programm
     <string name="new_project">Nawai Project</string>
     <string name="next">Bela</string>
     <string name="note_cam_dual_unsupported">Sta device dual camera recording support nadi kai.</string>
-    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (LensLock_debug.html) into the public Downloads/FadCam/ folder. Share Ka da file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
+    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (LensLock_debug.html) into the public Downloads/LensLock/ folder. Share Ka da file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
     <string name="note_from_developer_subtitle">README, links aw updates</string>
     <string name="note_from_developer_title">Da Developer Note</string>
     <string name="notification_custom_editor_helper">Da lapa title aw description liap kri. Badal automatically save ki.</string>
@@ -1521,7 +1521,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="video_info_unknown">Nakhat</string>
     <string name="video_menu_open_with">Sara khuly kri...</string>
     <string name="video_menu_save_copy">Gallery ta Copy ka</string>
-    <string name="video_menu_save_copy_desc">Downloads/FadCam ki yo copy jor ka (original file pati de)</string>
+    <string name="video_menu_save_copy_desc">Downloads/LensLock ki yo copy jor ka (original file pati de)</string>
     <string name="video_menu_save_copy_or_move_title">Gallery ta Save ka</string>
     <string name="video_menu_save_move">Gallery ta Move ka</string>
     <string name="video_menu_upload_faddrive">FadDrive ta porta krra</string>
@@ -1592,7 +1592,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="watch_trash_empty">Hich delete na shwa</string>
     <string name="watch_trash_title">Nezdai Waht</string>
     <string name="watch_video_menu_desc">Video intikhabuna</string>
-    <string name="watch_video_saved_toast">Downloads/FadCam ta save sho</string>
+    <string name="watch_video_saved_toast">Downloads/LensLock ta save sho</string>
     <string name="watermark_accuracy_off">Band</string>
     <string name="watermark_accuracy_title">GPS Durusti (m)</string>
     <string name="watermark_altitude_off">Band</string>
@@ -2521,7 +2521,7 @@ Da tase da hamisha paara.</string>
     <string name="fadcam_pro_feature_calc_desc">LensLock da yaw kari calculator pa shaa.</string>
     <string name="fadcam_pro_feature_weather_desc">LensLock da yaw mausam app pa shaa.</string>
 
-    <string name="video_menu_save_move_desc">File Downloads/FadCam ta move ka (storage zay save kawi)</string>
+    <string name="video_menu_save_move_desc">File Downloads/LensLock ta move ka (storage zay save kawi)</string>
     <string name="records_delete_notification_channel_desc">Da Records ke pasmanzar delete kawalo pishraft aw nateejay.</string>
     <string name="records_delete_notification_complete_partial">Delete da stwanun sara mukammal shu</string>
     <string name="records_delete_error_invalid_item">Da intikhab shwiyo items na yaw delete na shu.</string>
@@ -2703,7 +2703,7 @@ Da tase da hamisha paara.</string>
     <string name="trash_auto_delete_info_immediate">Itam pa sim delete kigi.</string>
     <string name="trash_item_thumbnail_desc">Trash shwe item thumbnail</string>
     <string name="recording_notification_title">Da recording notification</string>
-    <string name="restore_destination_downloads_desc">Aam Downloads/FadCam/ folder</string>
+    <string name="restore_destination_downloads_desc">Aam Downloads/LensLock/ folder</string>
     <string name="restore_destination_internal_desc">Da app khpal zakhira</string>
     <string name="restore_success_message">%1$d items %2$s ta successfully restore shwe</string>
     <string name="project_name_hint">lapa, Tutorial video, Game recording</string>

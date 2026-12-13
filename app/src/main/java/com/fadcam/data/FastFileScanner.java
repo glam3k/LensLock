@@ -465,12 +465,12 @@ public class FastFileScanner {
             }
 
             // Use the tree root directly as the recording root.
-            // Fallback: check if there's a "FadCam" subdirectory (some setups may
+            // Fallback: check if there's a LensLock subdirectory (some setups may
             // point to a parent directory containing a FadCam folder).
             DocumentFile recordingRoot = treeDoc;
             DocumentFile fadCamChild = treeDoc.findFile(Constants.RECORDING_DIRECTORY);
             if (fadCamChild != null && fadCamChild.isDirectory()) {
-                FLog.d(TAG, "Found FadCam subdirectory under tree, using it as root");
+                FLog.d(TAG, "Found LensLock subdirectory under tree, using it as root");
                 recordingRoot = fadCamChild;
             } else {
             }

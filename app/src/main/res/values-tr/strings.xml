@@ -366,7 +366,7 @@
     <string name="whats_new_title">Yenilikler</string>
     <string name="whats_new_no_browser">Bu bağlantıyı açacak bir uygulama bulunamadı</string>
     <string name="whats_new_subtitle">En son özellikleri ve güncellemeleri görün</string>
-    <string name="watch_video_saved_toast">Downloads/FadCam klasörüne kaydedildi</string>
+    <string name="watch_video_saved_toast">Downloads/LensLock klasörüne kaydedildi</string>
     <string name="video_info_file_name">Dosya Adı</string>
     <string name="video_info_file_size">Dosya Boyutu</string>
     <string name="video_info_file_path">Dosya Yolu</string>
@@ -1010,9 +1010,9 @@
     <string name="display_settings_title">Görüntü</string>
     <string name="video_menu_save_copy_or_move_title">Galeriye Kaydet</string>
     <string name="video_menu_save_copy">Galeriye Kopyala</string>
-    <string name="video_menu_save_copy_desc">Downloads/FadCam içinde bir kopya oluştur (orijinal dosya korunur)</string>
+    <string name="video_menu_save_copy_desc">Downloads/LensLock içinde bir kopya oluştur (orijinal dosya korunur)</string>
     <string name="video_menu_save_move">Galeriye Taşı</string>
-    <string name="video_menu_save_move_desc">Dosyayı Downloads/FadCam konumuna taşı (depolama alanından tasarruf sağlar)</string>
+    <string name="video_menu_save_move_desc">Dosyayı Downloads/LensLock konumuna taşı (depolama alanından tasarruf sağlar)</string>
     <string name="watch_delete_confirm_title">Çöp Kutusuna Taşınsın mı?</string>
     <string name="watch_delete_confirm_msg">\"%s\" çöp kutusuna taşınacak.</string>
     <string name="watch_delete_confirm_action">Çöp Kutusuna Taşı</string>
@@ -1689,7 +1689,7 @@
     <string name="debug_log_max_lines_current">Şu anda %d satır (varsayılan: 5000)</string>
     <string name="restore_destination_title">Geri Yükleme Konumu Seç</string>
     <string name="restore_destination_downloads">İndirilenler Klasörü</string>
-    <string name="restore_destination_downloads_desc">Genel Downloads/FadCam/ klasörü</string>
+    <string name="restore_destination_downloads_desc">Genel Downloads/LensLock/ klasörü</string>
     <string name="restore_destination_internal">Dahili Depolama</string>
     <string name="restore_destination_internal_desc">Uygulamanın özel depolaması</string>
     <string name="restore_destination_original">Orijinal Konum</string>

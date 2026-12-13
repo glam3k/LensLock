@@ -117,7 +117,7 @@ public class RealtimeMediaInvalidationCoordinator {
     private void startFileObservers() {
         File externalRoot = appContext.getExternalFilesDir(null);
         if (externalRoot == null) return;
-        File fadCamRoot = new File(externalRoot, "FadCam");
+        File fadCamRoot = new File(externalRoot, com.fadcam.Constants.RECORDING_DIRECTORY);
         if (!fadCamRoot.exists()) return;
 
         List<File> watchRoots = new ArrayList<>();

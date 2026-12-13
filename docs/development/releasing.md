@@ -121,7 +121,7 @@ missing, the build fails at configuration time instead of quietly producing an
 unsigned or debug-signed APK that cannot replace the previous install.
 
 Because the debug variants keep the `.beta` application-id suffix
-(`com.fadcam.beta`, `com.fadcam.lite.beta`), a beta install and a stable install
+(`com.lenslock.beta`, `com.lenslock.beta`), a beta install and a stable install
 are separate apps on the device and can coexist.
 
 ## F-Droid builds from the tag, not from master

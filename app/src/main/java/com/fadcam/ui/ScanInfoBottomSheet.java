@@ -182,8 +182,8 @@ public class ScanInfoBottomSheet extends BottomSheetDialogFragment {
 
     private String getReadablePath() {
         String p = fileUri.getPath();
-        if (p != null && p.contains("FadCam")) {
-            int idx = p.indexOf("FadCam");
+        if (p != null && p.contains(com.fadcam.Constants.RECORDING_DIRECTORY)) {
+            int idx = p.indexOf(com.fadcam.Constants.RECORDING_DIRECTORY);
             return "..." + p.substring(idx);
         }
         return p != null ? p : "";

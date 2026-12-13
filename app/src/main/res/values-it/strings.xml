@@ -232,10 +232,10 @@
     <string name="video_menu_save">Salva nella galleria</string>
     <string name="video_menu_save_copy_or_move_title">Salva nella galleria</string>
     <string name="video_menu_save_copy">Copia nella galleria</string>
-    <string name="video_menu_save_copy_desc">Crea una copia in Downloads/FadCam (file originale mantenuto)</string>
+    <string name="video_menu_save_copy_desc">Crea una copia in Downloads/LensLock (file originale mantenuto)</string>
     <string name="video_menu_save_move">Sposta nella galleria</string>
-    <string name="video_menu_save_move_desc">Sposta il file in Downloads/FadCam (risparmia spazio di archiviazione)</string>
-    <string name="watch_video_saved_toast">Salvato in Downloads/FadCam</string>
+    <string name="video_menu_save_move_desc">Sposta il file in Downloads/LensLock (risparmia spazio di archiviazione)</string>
+    <string name="watch_video_saved_toast">Salvato in Downloads/LensLock</string>
     <string name="watch_delete_confirm_title">Spostare nel cestino?</string>
     <string name="watch_delete_confirm_msg">\"%s\" verrà spostato nel cestino.</string>
     <string name="watch_delete_confirm_action">Sposta nel cestino</string>
@@ -716,7 +716,7 @@
     <string name="torch_recording_note">Impossibile cambiare torcia durante la registrazione</string>
     <string name="torch_both">Entrambe le torce</string>
     <string name="setting_debug_title">Logging debug</string>
-    <string name="note_debug_detailed">Quando abilitato, LensLock scrive un file log debug HTML (LensLock_debug.html) nella cartella pubblica Downloads/FadCam/. Condividi questo file per aiutare a diagnosticare i bug. La registrazione dettagliata aggiunge overhead quindi tienilo spento se non stai affrontando un problema.</string>
+    <string name="note_debug_detailed">Quando abilitato, LensLock scrive un file log debug HTML (LensLock_debug.html) nella cartella pubblica Downloads/LensLock/. Condividi questo file per aiutare a diagnosticare i bug. La registrazione dettagliata aggiunge overhead quindi tienilo spento se non stai affrontando un problema.</string>
     <string name="watermark_preview_heading">Anteprima</string>
     <string name="watermark_options_heading">Opzioni</string>
     <string name="watermark_style_row_title">Stile filigrana</string>
@@ -1013,7 +1013,7 @@
     <string name="faditor_info_convert_title">Perché convertire?</string>
     <string name="faditor_info_convert_desc">I video frammentati (fMP4) non sono riproducibili su tutti i lettori. Faditor li converte in MP4 standard seekable.</string>
     <string name="faditor_info_export_title">Opzioni esportazione</string>
-    <string name="faditor_info_export_desc">Scegli tra salvataggio in archivio interno o cartella Download/FadCam/ condivisibile.</string>
+    <string name="faditor_info_export_desc">Scegli tra salvataggio in archivio interno o cartella Download/LensLock/ condivisibile.</string>
     <string name="faditor_info_temp_title">File temporanei</string>
     <string name="faditor_info_temp_desc">I file temporanei vengono puliti automaticamente. I progetti salvati rimangono fino all\'eliminazione manuale.</string>
     <string name="faditor_info_projects_title">Progetti</string>
@@ -1425,7 +1425,7 @@
     <string name="scroll_to_bottom">Scorri giù</string>
     <string name="restore_destination_title">Scegli posizione ripristino</string>
     <string name="restore_destination_downloads">Cartella Download</string>
-    <string name="restore_destination_downloads_desc">Downloads/FadCam/</string>
+    <string name="restore_destination_downloads_desc">Downloads/LensLock/</string>
     <string name="restore_destination_internal">Archiviazione interna</string>
     <string name="restore_destination_internal_desc">Archivio privato app</string>
     <string name="restore_destination_original">Posizione originale</string>

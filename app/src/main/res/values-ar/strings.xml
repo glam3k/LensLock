@@ -696,14 +696,14 @@
 
     <string name="video_menu_save_copy">نسخ إلى المعرض</string>
 
-    <string name="video_menu_save_copy_desc">إنشاء نسخة في Downloads/FadCam (يحتفظ بالملف الأصلي)</string>
+    <string name="video_menu_save_copy_desc">إنشاء نسخة في Downloads/LensLock (يحتفظ بالملف الأصلي)</string>
 
     <string name="video_menu_save_move">نقل إلى المعرض</string>
 
-    <string name="video_menu_save_move_desc">نقل الملف إلى Downloads/FadCam (يوفر مساحة التخزين)</string>
+    <string name="video_menu_save_move_desc">نقل الملف إلى Downloads/LensLock (يوفر مساحة التخزين)</string>
 
 
-    <string name="watch_video_saved_toast">تم الحفظ في Downloads/FadCam</string>
+    <string name="watch_video_saved_toast">تم الحفظ في Downloads/LensLock</string>
 
     <string name="watch_delete_confirm_title">نقل إلى سلة المهملات؟</string>
 
@@ -2679,7 +2679,7 @@
 
     <string name="restore_destination_downloads">مجلد التنزيلات</string>
 
-    <string name="restore_destination_downloads_desc">مجلد Downloads/FadCam/ العام</string>
+    <string name="restore_destination_downloads_desc">مجلد Downloads/LensLock/ العام</string>
 
     <string name="restore_destination_internal">التخزين الداخلي</string>
 

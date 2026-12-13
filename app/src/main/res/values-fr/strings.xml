@@ -684,14 +684,14 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="video_menu_save_copy">Copier dans la galerie</string>
 
-    <string name="video_menu_save_copy_desc">Créer une copie dans Downloads/FadCam (le fichier d\'origine est conservé)</string>
+    <string name="video_menu_save_copy_desc">Créer une copie dans Downloads/LensLock (le fichier d\'origine est conservé)</string>
 
     <string name="video_menu_save_move">Déplacer vers la galerie</string>
 
-    <string name="video_menu_save_move_desc">Déplacer le fichier vers Downloads/FadCam (économise de l\'espace)</string>
+    <string name="video_menu_save_move_desc">Déplacer le fichier vers Downloads/LensLock (économise de l\'espace)</string>
 
 
-    <string name="watch_video_saved_toast">Enregistré dans Downloads/FadCam</string>
+    <string name="watch_video_saved_toast">Enregistré dans Downloads/LensLock</string>
 
     <string name="watch_delete_confirm_title">Déplacer vers la corbeille ?</string>
 
@@ -2618,7 +2618,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="restore_destination_downloads">Dossier Downloads</string>
 
-    <string name="restore_destination_downloads_desc">Dossier public Downloads/FadCam/</string>
+    <string name="restore_destination_downloads_desc">Dossier public Downloads/LensLock/</string>
 
     <string name="restore_destination_internal">Stockage interne</string>
 

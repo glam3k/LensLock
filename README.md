@@ -42,8 +42,8 @@ No ads, no trackers, no analytics, no crash reporting. Licensed under
 
 | Flavor | Debug package | Release package |
 |--------|---------------|-----------------|
-| `default` | `com.fadcam.beta` | `com.fadcam` |
-| `full` | `com.fadcam.beta` | `com.fadcam` |
+| `default` | `com.lenslock.beta` | `com.lenslock` |
+| `full` | `com.lenslock.beta` | `com.lenslock` |
 
 Both flavors share the `com.fadcam` namespace. Debug builds are signed with the
 release key so they can update in place.

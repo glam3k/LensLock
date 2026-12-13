@@ -328,7 +328,7 @@
     <string name="video_menu_save_copy_or_move_title">保存至图库</string>
     <string name="video_menu_save_copy">复制至图库</string>
     <string name="video_menu_save_move">移动到图库</string>
-    <string name="video_menu_save_move_desc">将文件移动到 Downloads/FadCam（节省存储空间）</string>
+    <string name="video_menu_save_move_desc">将文件移动到 Downloads/LensLock（节省存储空间）</string>
     <string name="video_info_codec">编解码器</string>
     <string name="video_info_file_name">文件名</string>
     <string name="video_info_file_size">文件大小</string>
@@ -457,7 +457,7 @@
     <string name="torch_front">前置手电筒</string>
     <string name="torch_recording_note">录制过程中无法切换手电筒</string>
     <string name="torch_both">前后手电筒同时开启</string>
-    <string name="note_debug_detailed">启用后，我们会在您的“Downloads/FadCam/”目录中生成调试日志文件 (LensLock_debug.html)。当您需要报告问题时，请分享此文件以协助我们排查。关闭本选项将不再记录。\n请注意：开启调试日志可能会在录制时拖慢应用。如非必要，请保持关闭。</string>
+    <string name="note_debug_detailed">启用后，我们会在您的“Downloads/LensLock/”目录中生成调试日志文件 (LensLock_debug.html)。当您需要报告问题时，请分享此文件以协助我们排查。关闭本选项将不再记录。\n请注意：开启调试日志可能会在录制时拖慢应用。如非必要，请保持关闭。</string>
     <string name="watermark_preview_heading">预览</string>
     <string name="watermark_options_heading">选项</string>
     <string name="watermark_style_row_title">水印样式</string>
@@ -700,7 +700,7 @@
     <string name="restore_destination_original_desc">恢复至原始的 SAF 位置</string>
     <string name="restore_confirm_title">确认恢复</string>
     <string name="restore_confirm_message">是否将%1$d个项目还原为%2$s？</string>
-    <string name="restore_destination_downloads_desc">公共 Downloads/FadCam/ folder</string>
+    <string name="restore_destination_downloads_desc">公共 Downloads/LensLock/ folder</string>
     <string name="restore_success_message">已成功将%1$d个项目还原到%2$s</string>
     <string name="restore_error_message">部分项目恢复失败</string>
     <string name="restore_cancelled">恢复已取消</string>
@@ -721,7 +721,7 @@
     <string name="display_settings_title">显示设置</string>
     <string name="back">后置</string>
     <string name="front">前置</string>
-    <string name="video_menu_save_copy_desc">在 Downloads/FadCam 文件夹中创建副本（保留原始文件）</string>
+    <string name="video_menu_save_copy_desc">在 Downloads/LensLock 文件夹中创建副本（保留原始文件）</string>
     <string name="file_operation_copied_to_gallery">%1$s已复制到图库</string>
     <string name="file_operation_moved_to_gallery">%1$s已移至图库</string>
     <string name="file_operation_deleted">%1$s已删除</string>

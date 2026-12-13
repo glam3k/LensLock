@@ -109,13 +109,13 @@ class VolumeDoubleTapService : AccessibilityService() {
             val rootManager = MagiskRootManager.getInstance(this@VolumeDoubleTapService)
             when (triggerType) {
                 "volume_down" -> {
-                    rootManager.executeCommand("am start -n com.fadcam/com.fadcam.RecordingStartActivity")
+                    rootManager.executeCommand("am start -n $packageName/com.fadcam.RecordingStartActivity")
                 }
                 "volume_up" -> {
-                    rootManager.executeCommand("am start -n com.fadcam/com.fadcam.RecordingStopActivity")
+                    rootManager.executeCommand("am start -n $packageName/com.fadcam.RecordingStopActivity")
                 }
                 "both_volumes" -> {
-                    rootManager.executeCommand("am start -n com.fadcam/com.fadcam.CameraSwitchActivity")
+                    rootManager.executeCommand("am start -n $packageName/com.fadcam.CameraSwitchActivity")
                 }
             }
         }
