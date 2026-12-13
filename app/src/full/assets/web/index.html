@@ -41,7 +41,7 @@
             <span class="hamburger-line short-left"></span>
         </button>
         <h1>
-            <a id="headerLogoLink" href="https://id.fadseclab.com/lab" target="_blank" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;" title="FadCam Lab">
+            <a id="headerLogoLink" href="" target="_blank" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;" title="FadCam Lab">
                 <img src="assets/images/favicon.webp" alt="FadCam" style="width: 28px; height: 28px; border-radius: 6px;">
                 FadCam Remote
             </a>
@@ -491,7 +491,7 @@
             <div class="sidebar-footer">
                 <!-- Footer Info Text -->
                 <div style="font-size: 11px; color: #8b949e; display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 0 12px;">
-                    <span>© 2024-2026 <a href="https://fadseclab.com" target="_blank" style="color: #ff6b6b; text-decoration: none; transition: color 200ms;" onmouseover="this.style.color='#ff5252'" onmouseout="this.style.color='#ff6b6b'">fadseclab.com</a></span>
+                    <span>© 2024-2026 LensLock</span>
                     <div class="footer-links">
                     <a href="https://discord.gg/kvAZvdkuuN" target="_blank" title="Discord Community" class="footer-link">
                         <i class="fab fa-discord"></i>
@@ -1054,8 +1054,7 @@
 
     <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
-    <!-- Supabase JS for Realtime (Cloud mode instant commands) -->
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- Local dashboard scripts -->
     <!-- Flatpickr Date-Time Picker -->
     <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
@@ -1150,7 +1149,6 @@
     <script src="js/services/AuthService.js?v=2.5.0"></script>
     <!-- RealtimeCommandService REMOVED: Commands now use HTTP polling only -->
     <!-- E2E Stream Encryption: must load before HlsService so FadCamFragLoader is ready -->
-    <script src="js/services/E2EKeyManager.js?v=1.0.0"></script>
     <script src="js/services/FadCamFragLoader.js?v=1.0.0"></script>
     <script src="js/services/ApiService.js?v=2.8.0"></script>
     <script src="js/services/HlsService.js?v=2.7.0"></script>
@@ -2054,7 +2052,7 @@
                 const streamToken = typeof FadCamRemote !== 'undefined' ? FadCamRemote.getStreamToken() : null;
                 const userId = typeof FadCamRemote !== 'undefined' && FadCamRemote.streamContext ? FadCamRemote.streamContext().userId : null;
                 if (streamToken && userId) {
-                    const relayBase = 'https://live.fadseclab.com:8443';
+                    const relayBase = '';
                     const histRes = await fetch(`${relayBase}/api/usage-history?user_id=${userId}`, {
                         headers: { Authorization: `Bearer ${streamToken}` }
                     });

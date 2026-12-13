@@ -3,7 +3,7 @@
  * 
  * Supports two modes (handled by ApiService internally):
  * - Local mode: Phone's HTTP server (192.168.x.x)
- * - Cloud mode: Relay server (live.fadseclab.com:8443)
+ * - Cloud mode: Relay server (LensLock:8443)
  * 
  * ApiService automatically detects the mode based on FadCamRemote.isCloudMode()
  * 

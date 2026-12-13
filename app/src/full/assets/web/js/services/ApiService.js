@@ -17,13 +17,13 @@
  * │                    ↙            ↘                              │
  * │   [Local Mode]                  [Cloud Mode]                   │
  * │   Phone HTTP                    Relay Server                   │
- * │   192.168.x.x                   live.fadseclab.com:8443        │
+ * │   192.168.x.x                   LensLock:8443        │
  * └─────────────────────────────────────────────────────────────────┘
  */
 class ApiService {
     constructor(baseUrl) {
         this.localBaseUrl = baseUrl || CONFIG.BASE_URL;
-        this.relayBaseUrl = 'https://live.fadseclab.com:8443';
+        this.relayBaseUrl = '''';
         this.statusCache = null;
         this.lastFetchTime = 0;
         this.streamContext = null; // Set from FadCamRemote
@@ -35,7 +35,7 @@ class ApiService {
     
     /**
      * Check if we're in cloud mode
-     * Cloud mode = accessed via web (fadseclab.com) with valid stream context
+     * Cloud mode = accessed via web (LensLock) with valid stream context
      */
     isCloudMode() {
         return typeof FadCamRemote !== 'undefined' && 
@@ -474,7 +474,7 @@ class ApiService {
     /**
      * Cloud mode: Send command through HTTP relay.
      * 
-     * NOTE: Supabase Realtime is DISABLED to reduce connection usage.
+     * NOTE: Realtime push is not used; the dashboard polls locally.
      * Commands are sent via HTTP relay only (1-2 second latency).
      * Phone polls for commands every 1.5 seconds.
      */

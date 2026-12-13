@@ -29,6 +29,7 @@ Central hub for LensLock documentation, guides and development resources.
 - [Hybrid MP4](architecture/hybrid-mp4.md) — The crash-safe Hybrid MP4 recording pipeline.
 
 ### Streaming
+- [Standard Streaming Publisher (planned)](architecture/rtmp-publisher.md) — RTMP push to a self-hosted MediaMTX server, replacing the removed cloud relay.
 - [Streaming](architecture/streaming.md) — Overview of the streaming system.
 - [Streaming Testing](streaming/testing.md) — How to test streaming features.
 - [Cloud Streaming Usage and Limits](streaming/cloud-usage-and-limits.md) — Cloud upload, playback and limit requirements.

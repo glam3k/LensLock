@@ -2584,7 +2584,6 @@ public class SharedPreferencesManager {
             if (Constants.APP_ICON_FADED.equals(key)) return context.getString(R.string.app_icon_faded);
             if (Constants.APP_ICON_PALESTINE.equals(key)) return context.getString(R.string.app_icon_palestine);
             if (Constants.APP_ICON_PAKISTAN.equals(key)) return context.getString(R.string.app_icon_pakistan);
-            if (Constants.APP_ICON_FADSECLAB.equals(key)) return context.getString(R.string.app_icon_fadseclab);
             if (Constants.APP_ICON_NOORISTIC.equals(key)) return context.getString(R.string.app_icon_nooristic);
             if (Constants.APP_ICON_BAT.equals(key)) return context.getString(R.string.app_icon_bat);
             if (Constants.APP_ICON_REDBINARY.equals(key)) return context.getString(R.string.app_icon_redbinary);
