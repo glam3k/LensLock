@@ -2083,7 +2083,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Text löschen</string>
     <string name="desc_done">Fertig</string>
     <string name="desc_exposure_compensation">Belichtungskorrektur</string>
-    <string name="desc_fadrec_logo">Screen-Logo</string>
+    <string name="desc_lenslock_logo">Screen-Logo</string>
     <string name="desc_fast_forward">5 Sekunden vorspulen</string>
     <string name="desc_increase">Erhöhen</string>
     <string name="desc_italic">Kursiv</string>

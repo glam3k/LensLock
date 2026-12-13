@@ -2247,7 +2247,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Eliminar texto</string>
     <string name="desc_done">Listo</string>
     <string name="desc_exposure_compensation">Compensación de exposición</string>
-    <string name="desc_fadrec_logo">Logo de Screen</string>
+    <string name="desc_lenslock_logo">Logo de Screen</string>
     <string name="desc_fast_forward">Avanzar 5 segundos</string>
     <string name="desc_increase">Aumentar</string>
     <string name="desc_italic">Cursiva</string>

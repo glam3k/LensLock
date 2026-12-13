@@ -69,18 +69,10 @@ class ServerStatus {
         // Network (handle both object and string)
         if (data.networkHealth && typeof data.networkHealth === 'object') {
             this.networkHealth = data.networkHealth.status || 'unknown';
-            this.networkDownloadMbps = data.networkHealth.downloadMbps ?? null;
-            this.networkUploadMbps = data.networkHealth.uploadMbps ?? null;
-            this.networkLatencyMs = data.networkHealth.latencyMs ?? null;
             this.networkSignalLevel = data.networkHealth.signalLevel ?? -1;
-            this.networkLastMeasurementMs = data.networkHealth.lastMeasurementMs ?? 0;
         } else {
             this.networkHealth = data.networkHealth || 'unknown';
-            this.networkDownloadMbps = null;
-            this.networkUploadMbps = null;
-            this.networkLatencyMs = null;
             this.networkSignalLevel = -1;
-            this.networkLastMeasurementMs = 0;
         }
 
         // Battery (nested object)

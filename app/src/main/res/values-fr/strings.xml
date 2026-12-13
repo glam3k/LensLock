@@ -3816,7 +3816,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="desc_delete_text">Supprimer le texte</string>
     <string name="desc_done">Terminé</string>
     <string name="desc_exposure_compensation">Compensation d\'exposition</string>
-    <string name="desc_fadrec_logo">Logo Screen</string>
+    <string name="desc_lenslock_logo">Logo Screen</string>
     <string name="desc_fast_forward">Avance rapide de 5 secondes</string>
     <string name="desc_increase">Augmenter</string>
     <string name="desc_italic">Italique</string>

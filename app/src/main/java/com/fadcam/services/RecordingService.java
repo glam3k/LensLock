@@ -154,11 +154,9 @@ public class RecordingService extends Service {
     private android.graphics.Rect lastCropRegion = null;
 
     private LocationHelper locationHelper;
-    private LocationGeocoder locationGeocoder;
     private GeotagHelper geotagHelper;
     private com.fadcam.sensors.SensorDataProvider sensorDataProvider;
     private com.fadcam.audio.NoiseMonitor noiseMonitor;
-    private com.fadcam.network.WeatherService weatherService;
 
     // Location watermark update tracking - separate from main watermark update
     private long lastLocationWatermarkUpdateMs = 0;
@@ -347,9 +345,6 @@ public class RecordingService extends Service {
         // stuck at 0 (the exact bug users reported).
         if (sharedPreferencesManager != null && needsLocationData()) {
             locationHelper = new LocationHelper(this); // For watermark text
-            // Also initialize geocoder for reverse geocoding (non-blocking, cached)
-            // Uses Nominatim (free, open-source) - no API keys needed
-            locationGeocoder = new LocationGeocoder();
         } else {
             // no location-dependent feature enabled
         }
@@ -366,7 +361,7 @@ public class RecordingService extends Service {
             // location embedding disabled
         }
 
-        // Sensor providers (NoiseMonitor, SensorDataProvider, WeatherService)
+        // Sensor providers (NoiseMonitor, SensorDataProvider)
         // are now initialized lazily in the START_RECORDING intent handler
         // — NOT here in onCreate — to prevent mic/sensor memory leaks
         // during preview-only mode and while the service is idle.
@@ -1822,13 +1817,6 @@ public class RecordingService extends Service {
                 // setup log removed
             }
 
-            if (sharedPreferencesManager != null && sharedPreferencesManager.isWeatherEnabled()) {
-                if (weatherService == null) {
-                    weatherService = com.fadcam.network.WeatherService.getInstance(getApplicationContext());
-                }
-                FLog.d(TAG, "WeatherService initialized for recording");
-            }
-            
             // STREAM ENFORCEMENT GATE: Validate and gate streaming mode
             boolean streamingEnabled = com.fadcam.FeatureRegistry.streaming().isStreamingEnabled();
             android.content.SharedPreferences fadcamPrefs = getSharedPreferences("FadCamPrefs", Context.MODE_PRIVATE);
@@ -2428,15 +2416,6 @@ public class RecordingService extends Service {
             }
         }
 
-        if (locationGeocoder != null) {
-            try {
-                locationGeocoder.shutdown();
-                FLog.d(TAG, "LocationGeocoder: Shutdown geocoding service");
-            } catch (Exception e) {
-                FLog.e(TAG, "Error shutting down LocationGeocoder", e);
-            }
-        }
-
         // Force recording to stop if somehow it's still active
         if (recordingState != RecordingState.NONE) {
             FLog.w(TAG, "Service being destroyed while recording is active. Forcing stop.");
@@ -2793,7 +2772,6 @@ public class RecordingService extends Service {
                 // Reset sensor data provider singleton so next recording starts fresh
                 com.fadcam.sensors.SensorDataProvider.resetInstance();
                 sensorDataProvider = null;
-                weatherService = null;
                 FLog.d(TAG, "All extended sensor providers cleaned up");
 
                 // Also destroy shared WatermarkManager
@@ -5974,46 +5952,7 @@ public class RecordingService extends Service {
                 // Location data invalid or missing GPS coordinates");
                 cachedLocationWatermarkText = "";
             } else {
-                // Apply format preference
-                String format = sharedPreferencesManager.getWatermarkLocationFormat();
-                FLog.d(TAG, "📍 Location format preference: " + format);
-                
-                if ("address".equals(format)) {
-                    if (locationGeocoder != null) {
-                        // Get coordinates from LocationHelper's current location
-                        org.osmdroid.util.GeoPoint geoPoint = locationHelper.getCurrentLocation();
-                        if (geoPoint != null) {
-                            // Log redacted coords (~1km precision) for privacy
-                            FLog.d(TAG, "📍 Coordinates: ~" + String.format(java.util.Locale.US, "%.2f", geoPoint.getLatitude()) + ", ~" + String.format(java.util.Locale.US, "%.2f", geoPoint.getLongitude()));
-                            
-                            // Trigger async geocoding if not already cached
-                            locationGeocoder.geocodeAsync(geoPoint.getLatitude(), geoPoint.getLongitude(), result -> {
-                                FLog.d(TAG, "🌐 Geocode callback: result ready=" + !result.isEmpty());
-                            });
-                            
-                            // Try to get cached result if available
-                            LocationGeocoder.GeocodeResult result = locationGeocoder.getCurrentResult();
-                            if (!result.isEmpty()) {
-                                cachedLocationWatermarkText = "\nLat: " + geoPoint.getLatitude() + ", Long: " + geoPoint.getLongitude()
-                                     + "\n" + result.formatted;
-                                FLog.d(TAG, "📍 address format applied");
-                            } else {
-                                cachedLocationWatermarkText = locData;
-                                FLog.d(TAG, "📍 Geocoding result not ready, using coordinates only");
-                            }
-                        } else {
-                            cachedLocationWatermarkText = locData;
-                            FLog.w(TAG, "❌ GeoPoint is null, using coordinates only");
-                        }
-                    } else {
-                        cachedLocationWatermarkText = locData;
-                        FLog.w(TAG, "❌ LocationGeocoder not initialized, using coordinates only");
-                    }
-                } else {
-                    // Default: coordinates only
-                    cachedLocationWatermarkText = locData;
-                    FLog.d(TAG, "📍 Using coordinates-only format");
-                }
+                cachedLocationWatermarkText = locData;
             }
             
             // Append UTM coordinates if enabled and location is available
@@ -6154,24 +6093,6 @@ public class RecordingService extends Service {
             double db = noiseMonitor.getCurrentDb();
             // sensor log removed
             sb.append("\nNoise: ").append(noiseMonitor.getReadableDb());
-        }
-
-        if (sharedPreferencesManager.isWeatherEnabled() && weatherService != null && locationHelper != null) {
-            org.osmdroid.util.GeoPoint geoPoint = locationHelper.getCurrentLocation();
-            if (geoPoint != null) {
-                weatherService.fetchWeather(geoPoint, (weather, wind) -> {
-                    FLog.d(TAG, "Weather callback: " + weather + ", " + wind);
-                });
-                String weather = weatherService.getCurrentWeather();
-                String wind = weatherService.getCurrentWind();
-                if (weather != null && !weather.isEmpty()) {
-                    sb.append("\n").append(weather);
-                }
-                if (wind != null && !wind.isEmpty()) {
-                    sb.append("\nWind: ").append(wind);
-                }
-                FLog.d(TAG, "Extended: weather=" + weather + ", wind=" + wind);
-            }
         }
 
         String result = sb.toString();
@@ -7064,15 +6985,9 @@ public class RecordingService extends Service {
                     }
 
                     locationHelper = new LocationHelper(this);
-                    // Also initialize geocoder for reverse geocoding
-                    // Uses Nominatim (free, open-source) - no API keys needed
-                    if (locationGeocoder != null) {
-                        locationGeocoder.shutdown();
-                    }
-                    locationGeocoder = new LocationGeocoder();
-                    FLog.d(TAG, "Created new LocationHelper and LocationGeocoder for watermark");
+                    FLog.d(TAG, "Created new LocationHelper for watermark");
                 } catch (Exception e) {
-                    FLog.e(TAG, "Error initializing LocationHelper/Geocoder", e);
+                    FLog.e(TAG, "Error initializing LocationHelper", e);
                 }
             } else {
                 FLog.d(TAG, "LocationHelper already exists, no need to recreate");
@@ -7085,15 +7000,6 @@ public class RecordingService extends Service {
                     locationHelper = null;
                 } catch (Exception e) {
                     FLog.e(TAG, "Error stopping LocationHelper", e);
-                }
-            }
-            if (locationGeocoder != null) {
-                try {
-                    locationGeocoder.shutdown();
-                    locationGeocoder = null;
-                    FLog.d(TAG, "Shutdown LocationGeocoder");
-                } catch (Exception e) {
-                    FLog.e(TAG, "Error shutting down LocationGeocoder", e);
                 }
             }
         }

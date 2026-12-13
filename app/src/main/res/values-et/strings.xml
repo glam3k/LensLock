@@ -2159,7 +2159,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Kustuta tekst</string>
     <string name="desc_done">Valmis</string>
     <string name="desc_exposure_compensation">Särikompensatsioon</string>
-    <string name="desc_fadrec_logo">Screen logo</string>
+    <string name="desc_lenslock_logo">Screen logo</string>
     <string name="desc_fast_forward">Kiire edasi 5 sekundit</string>
     <string name="desc_increase">Suurenda</string>
     <string name="desc_italic">Kaldkiri</string>

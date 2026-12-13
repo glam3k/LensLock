@@ -1399,26 +1399,22 @@ public class SharedPreferencesManager {
     }
 
     /**
-     * Get watermark location format preference.
-     * @return Format type: "coordinates" (default) or "address"
+     * Watermarks show raw coordinates only; legacy address/city values are migrated away.
      */
     public String getWatermarkLocationFormat() {
         String format = sharedPreferences.getString(Constants.PREF_WATERMARK_LOCATION_FORMAT, "coordinates");
-        // Migrate legacy "city_country" to "address" (format removed)
-        if ("city_country".equals(format)) {
-            format = "address";
-            sharedPreferences.edit().putString(Constants.PREF_WATERMARK_LOCATION_FORMAT, "address").apply();
+        if (!"coordinates".equals(format)) {
+            sharedPreferences.edit().putString(Constants.PREF_WATERMARK_LOCATION_FORMAT, "coordinates").apply();
         }
-        return format;
+        return "coordinates";
     }
 
     /**
-     * Set watermark location format preference.
-     * @param format Format type: "coordinates" or "address"
+     * Set watermark location format preference (coordinates only).
      */
     public void setWatermarkLocationFormat(String format) {
         sharedPreferences.edit()
-            .putString(Constants.PREF_WATERMARK_LOCATION_FORMAT, format != null ? format : "coordinates")
+            .putString(Constants.PREF_WATERMARK_LOCATION_FORMAT, "coordinates")
             .apply();
     }
 
@@ -1460,22 +1456,6 @@ public class SharedPreferencesManager {
 
     public void setNoiseEnabled(boolean enabled) {
         sharedPreferences.edit().putBoolean(Constants.PREF_WATERMARK_NOISE, enabled).apply();
-    }
-
-    public boolean isWeatherEnabled() {
-        return safeGetBoolean(Constants.PREF_WATERMARK_WEATHER, false);
-    }
-
-    public void setWeatherEnabled(boolean enabled) {
-        sharedPreferences.edit().putBoolean(Constants.PREF_WATERMARK_WEATHER, enabled).apply();
-    }
-
-    public boolean isNetworkWarningShown() {
-        return safeGetBoolean(Constants.PREF_WATERMARK_NETWORK_WARNING_SHOWN, false);
-    }
-
-    public void setNetworkWarningShown(boolean shown) {
-        sharedPreferences.edit().putBoolean(Constants.PREF_WATERMARK_NETWORK_WARNING_SHOWN, shown).apply();
     }
 
     public boolean isTimezoneEnabled() {

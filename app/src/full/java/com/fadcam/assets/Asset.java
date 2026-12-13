@@ -22,7 +22,7 @@ public enum Asset {
             "movie_edit", com.fadcam.R.drawable.movie_edit_24px,
             "Reads and rewrites video files: cutting, re-encoding, merging and fixing "
                     + "container metadata.",
-            "Faditor editor", "Records batch merge", "Video info", "Video player"),
+            "Video editor", "Records batch merge", "Video info", "Video player"),
 
     /** RF-DETR Nano detection graphs, needed by Motion Lab object detection. */
     MODELS("models", "RF-DETR Nano", "1.0", "Apache-2.0", true,

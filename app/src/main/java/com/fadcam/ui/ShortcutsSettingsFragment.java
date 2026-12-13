@@ -125,7 +125,7 @@ public class ShortcutsSettingsFragment extends Fragment {
                         .putExtra(com.fadcam.PhotoCaptureActivity.EXTRA_SHORTCUT_PHOTO_CAMERA_MODE,
                                 com.fadcam.PhotoCaptureActivity.PHOTO_CAMERA_MODE_FRONT),
                 ShortcutsManager.ID_SHOT_FRONT);
-        wireShortcutRow(view, R.id.cell_screenshot, R.id.icon_screenshot, R.drawable.fadrec_screenshot_shortcut,
+        wireShortcutRow(view, R.id.cell_screenshot, R.id.icon_screenshot, R.drawable.lenslock_screenshot_shortcut,
                 getString(R.string.shortcut_take_screenshot),
                 new Intent(Intent.ACTION_VIEW).setClassName(requireContext(), "com.fadcam.ScreenShotCaptureActivity"),
                 ShortcutsManager.ID_SCREENSHOT);
@@ -535,7 +535,7 @@ public class ShortcutsSettingsFragment extends Fragment {
                         .putExtra(com.fadcam.PhotoCaptureActivity.EXTRA_SHORTCUT_PHOTO_CAMERA_MODE,
                                 com.fadcam.PhotoCaptureActivity.PHOTO_CAMERA_MODE_FRONT),
                 ShortcutsManager.ID_SHOT_FRONT);
-        wireShortcutRow(view, R.id.cell_screenshot, R.id.icon_screenshot, R.drawable.fadrec_screenshot_shortcut,
+        wireShortcutRow(view, R.id.cell_screenshot, R.id.icon_screenshot, R.drawable.lenslock_screenshot_shortcut,
                 getString(R.string.shortcut_take_screenshot),
                 new Intent(Intent.ACTION_VIEW).setClassName(requireContext(), "com.fadcam.ScreenShotCaptureActivity"),
                 ShortcutsManager.ID_SCREENSHOT);

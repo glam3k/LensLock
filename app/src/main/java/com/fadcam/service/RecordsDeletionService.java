@@ -722,7 +722,7 @@ public class RecordsDeletionService extends Service {
     @Nullable
     private File resolveUniqueGalleryDestination(@Nullable String displayName) {
         String safeName = (displayName == null || displayName.trim().isEmpty())
-                ? ("FadCam_" + System.currentTimeMillis() + ".mp4")
+                ? (com.fadcam.BuildConfig.BRAND_SLUG + "_" + System.currentTimeMillis() + ".mp4")
                 : displayName;
         File downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
         File fadCamDir = new File(downloadsDir, Constants.RECORDING_DIRECTORY);

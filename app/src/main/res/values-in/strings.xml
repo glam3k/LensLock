@@ -2396,7 +2396,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="desc_delete_text">Hapus teks</string>
     <string name="desc_done">Selesai</string>
     <string name="desc_exposure_compensation">Kompensasi eksposur</string>
-    <string name="desc_fadrec_logo">Logo Screen</string>
+    <string name="desc_lenslock_logo">Logo Screen</string>
     <string name="desc_fast_forward">Maju cepat 5 detik</string>
     <string name="desc_increase">Tambah</string>
     <string name="desc_italic">Miring</string>

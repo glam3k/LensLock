@@ -28,7 +28,6 @@ public final class LocationFeedGate {
                 || prefs.isSpeedEnabled()
                 || prefs.isAltitudeEnabled()
                 || prefs.isAccuracyEnabled()
-                || prefs.isCompassEnabled()
-                || prefs.isWeatherEnabled();
+                || prefs.isCompassEnabled();
     }
 }

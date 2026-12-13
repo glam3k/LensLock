@@ -37,9 +37,9 @@ public class WatermarkLayout {
 
     private static final String TAG = "WatermarkLayout";
 
-    /** Placeholder for the FadRec camera mark inside watermark text. */
+    /** Placeholder for the LensLock mark inside watermark text. */
     public static final String TOKEN_ICON = "<ICON>";
-    /** Placeholder for the FadCam wordmark inside watermark text. */
+    /** Placeholder for the LensLock brand mark inside watermark text. */
     public static final String TOKEN_BRAND = "<FADCAM_ICON>";
 
     private static final int MAX_BITMAP_WIDTH = 2048;
@@ -196,8 +196,8 @@ public class WatermarkLayout {
                 int resId = context.getResources().getIdentifier(
                         drawableName, "drawable", context.getPackageName());
                 if (resId == 0 && TOKEN_BRAND.equals(drawableName)) {
-                    // The brand wordmark is resolved by id so Lite ships its own art.
-                    resId = com.fadcam.utils.BrandAssets.logo();
+                    // Brand marks must be raster decodable for the watermark canvas.
+                    resId = com.fadcam.R.drawable.lenslock_mark;
                 }
                 Bitmap bmp = (resId != 0)
                         ? android.graphics.BitmapFactory.decodeResource(context.getResources(), resId)
@@ -226,7 +226,7 @@ public class WatermarkLayout {
         }
         float width = paint.measureText(line.replace(TOKEN_ICON, "").replace(TOKEN_BRAND, ""));
         if (line.contains(TOKEN_ICON)) {
-            width += measureIconWidth("fadrec", iconLineH) + (padding * 0.25f);
+            width += measureIconWidth("lenslock_mark", iconLineH) + (padding * 0.25f);
         }
         if (line.contains(TOKEN_BRAND)) {
             width += measureIconWidth(TOKEN_BRAND, iconLineH) + (padding * 0.25f);
@@ -333,7 +333,7 @@ public class WatermarkLayout {
                     currentX += paint.measureText(tok);
                 }
             } else {
-                String drawableName = isFadrec ? "fadrec" : TOKEN_BRAND;
+                String drawableName = isFadrec ? "lenslock_mark" : TOKEN_BRAND;
                 Bitmap iconBmp = iconBitmap(drawableName);
                 if (iconBmp != null) {
                     float iconW = iconH * ((float) iconBmp.getWidth() / (float) iconBmp.getHeight());

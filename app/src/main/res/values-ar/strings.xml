@@ -3867,7 +3867,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">حذف النص</string>
     <string name="desc_done">تم</string>
     <string name="desc_exposure_compensation">تعويض التعريض</string>
-    <string name="desc_fadrec_logo">شعار Screen</string>
+    <string name="desc_lenslock_logo">شعار Screen</string>
     <string name="desc_fast_forward">تقديم 5 ثوانٍ</string>
     <string name="desc_increase">زيادة</string>
     <string name="desc_italic">مائل</string>

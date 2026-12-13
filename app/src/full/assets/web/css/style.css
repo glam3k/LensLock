@@ -35,6 +35,25 @@
     box-sizing: border-box;
 }
 
+/* Inline Material Symbols SVG icons */
+.ll-icon {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    display: inline-block;
+    vertical-align: -0.125em;
+    flex-shrink: 0;
+}
+
+.ll-spin {
+    animation: ll-spin 1s linear infinite;
+}
+
+@keyframes ll-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
 /* Stale Data Warning Banner (Step 6.11) */
 .stale-data-banner {
     position: fixed;
@@ -819,7 +838,7 @@ body {
     font-size: 10px;
 }
 
-.e2e-footer-badge .fas.fa-lock {
+.e2e-footer-badge .ll-icon {
     font-size: 9px;
 }
 
@@ -925,7 +944,7 @@ body {
     letter-spacing: 0.2px;
 }
 
-.e2e-tooltip-brand .fa-shield-halved {
+.e2e-tooltip-brand .ll-icon {
     color: #dc2626;
     margin-right: 4px;
 }

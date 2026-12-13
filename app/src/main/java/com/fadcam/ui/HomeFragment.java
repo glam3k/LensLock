@@ -5291,7 +5291,6 @@ public class HomeFragment extends BaseFragment {
         boolean needsLocation = sharedPreferencesManager.isSpeedEnabled()
                 || sharedPreferencesManager.isAltitudeEnabled()
                 || sharedPreferencesManager.isAccuracyEnabled()
-                || sharedPreferencesManager.isWeatherEnabled()
                 || sharedPreferencesManager.isLocalisationEnabled()
                 || sharedPreferencesManager.isLocationEmbeddingEnabled()
                 || sharedPreferencesManager.isUtmEnabled();

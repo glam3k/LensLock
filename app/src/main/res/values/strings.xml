@@ -2677,7 +2677,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Delete text</string>
     <string name="desc_done">Done</string>
     <string name="desc_exposure_compensation">Exposure compensation</string>
-    <string name="desc_fadrec_logo">Screen Recording Logo</string>
+    <string name="desc_lenslock_logo">LensLock logo</string>
     <string name="desc_fast_forward">Fast forward 5 seconds</string>
     <string name="desc_increase">Increase</string>
     <string name="desc_italic">Italic</string>

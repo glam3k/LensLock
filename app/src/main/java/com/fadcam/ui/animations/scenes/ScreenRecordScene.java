@@ -160,12 +160,12 @@ public final class ScreenRecordScene implements Scene {
         }
     }
 
-    /** "I <heart> FadCam", soft green with a quiet text box behind it. */
+    /** "I <heart> LensLock", soft green with a quiet text box behind it. */
     private void drawTextAnnotation(CanvasKit kit, Canvas c, SceneFrame frame, int alpha) {
         SceneStyle style = frame.style;
         int color = AnimationMath.withAlpha(style.success, alpha);
         String first = "I ";
-        String last = " FadCam";
+        String last = " " + com.fadcam.BuildConfig.BRAND_NAME;
         float size = 7.2f;
         float wFirst = kit.measure(first, size, true);
         float wLast = kit.measure(last, size, true);

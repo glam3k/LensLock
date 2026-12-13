@@ -3984,7 +3984,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">删除文本</string>
     <string name="desc_done">完成</string>
     <string name="desc_exposure_compensation">曝光补偿</string>
-    <string name="desc_fadrec_logo">Screen 标志</string>
+    <string name="desc_lenslock_logo">Screen 标志</string>
     <string name="desc_fast_forward">快进 5 秒</string>
     <string name="desc_increase">增加</string>
     <string name="desc_italic">斜体</string>

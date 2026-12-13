@@ -69,7 +69,6 @@ public final class WatermarkPrefs {
                 Constants.PREF_WATERMARK_ACCURACY,
                 Constants.PREF_WATERMARK_COMPASS,
                 Constants.PREF_WATERMARK_NOISE,
-                Constants.PREF_WATERMARK_WEATHER,
                 Constants.PREF_WATERMARK_DAY,
                 Constants.PREF_WATERMARK_TIMEZONE,
                 Constants.PREF_WATERMARK_TIMEZONE_FORMAT,
@@ -166,14 +165,11 @@ public final class WatermarkPrefs {
     }
 
     public String getLocationFormat() {
-        String format = getString(Constants.PREF_WATERMARK_LOCATION_FORMAT, "coordinates");
-        // Legacy value from before the address lookup replaced city/country.
-        return "city_country".equals(format) ? "address" : format;
+        return "coordinates";
     }
 
     public void setLocationFormat(String format) {
-        putString(Constants.PREF_WATERMARK_LOCATION_FORMAT,
-                format != null ? format : "coordinates");
+        putString(Constants.PREF_WATERMARK_LOCATION_FORMAT, "coordinates");
     }
 
     public boolean isUtmEnabled() {
@@ -226,14 +222,6 @@ public final class WatermarkPrefs {
         putBoolean(Constants.PREF_WATERMARK_NOISE, enabled);
     }
 
-    public boolean isWeatherEnabled() {
-        return getBoolean(Constants.PREF_WATERMARK_WEATHER, false);
-    }
-
-    public void setWeatherEnabled(boolean enabled) {
-        putBoolean(Constants.PREF_WATERMARK_WEATHER, enabled);
-    }
-
     // ── Timestamp formatting ──────────────────────────────────────────
 
     public boolean isDayEnabled() {
@@ -273,7 +261,6 @@ public final class WatermarkPrefs {
                 || isSpeedEnabled()
                 || isAltitudeEnabled()
                 || isAccuracyEnabled()
-                || isCompassEnabled()
-                || isWeatherEnabled();
+                || isCompassEnabled();
     }
 }

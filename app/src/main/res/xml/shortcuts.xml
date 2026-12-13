@@ -144,7 +144,7 @@
     <shortcut
         android:id="@+id/capture_screenshot"
         android:enabled="true"
-        android:icon="@drawable/fadrec_screenshot_shortcut"
+        android:icon="@drawable/lenslock_screenshot_shortcut"
         android:shortcutShortLabel="@string/shortcut_take_screenshot"
         android:shortcutLongLabel="@string/shortcut_take_screenshot">
         <intent

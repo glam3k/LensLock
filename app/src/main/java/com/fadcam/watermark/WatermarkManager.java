@@ -8,9 +8,7 @@ import com.fadcam.SharedPreferencesManager;
 import com.fadcam.opengl.WatermarkInfoProvider;
 import com.fadcam.sensors.SensorDataProvider;
 import com.fadcam.audio.NoiseMonitor;
-import com.fadcam.network.WeatherService;
 import com.fadcam.services.LocationFeedGate;
-import com.fadcam.services.LocationGeocoder;
 import com.fadcam.ui.LocationHelper;
 
 import org.osmdroid.util.GeoPoint;
@@ -56,10 +54,8 @@ public class WatermarkManager implements WatermarkInfoProvider {
 
     // ── Sensor / data providers ──────────────────────────────────────
     private LocationHelper locationHelper;
-    private LocationGeocoder locationGeocoder;
     private SensorDataProvider sensorDataProvider;
     private NoiseMonitor noiseMonitor;
-    private WeatherService weatherService;
     private boolean initialized;
 
     // ── Cached location state (throttled GPS check + location text) ──
@@ -97,9 +93,6 @@ public class WatermarkManager implements WatermarkInfoProvider {
         if (!initialized) {
             initialized = true;
             locationHelper = existingLocationHelper;
-            if (locationGeocoder == null) {
-                locationGeocoder = new LocationGeocoder();
-            }
         } else if (existingLocationHelper != null && existingLocationHelper != locationHelper) {
             updateLocationHelper(existingLocationHelper);
         }
@@ -139,11 +132,6 @@ public class WatermarkManager implements WatermarkInfoProvider {
             noiseMonitor.stop();
             noiseMonitor = null;
         }
-        if (locationGeocoder != null) {
-            locationGeocoder.shutdown();
-            locationGeocoder = null;
-        }
-        weatherService = null;
         initialized = false;
         cachedGpsProviderEnabled = false;
         cachedLocationWatermarkText = "";
@@ -216,9 +204,6 @@ public class WatermarkManager implements WatermarkInfoProvider {
     private void ensureProviders() {
         if (prefs == null) return;
 
-        if (locationGeocoder == null) {
-            locationGeocoder = new LocationGeocoder();
-        }
         if (settings.needsLocationData()) {
             ensureLocationHelper();
         }
@@ -228,9 +213,6 @@ public class WatermarkManager implements WatermarkInfoProvider {
         }
         if (settings.isNoiseEnabled()) {
             ensureNoiseMonitor();
-        }
-        if (settings.isWeatherEnabled()) {
-            ensureWeatherService();
         }
     }
 
@@ -251,11 +233,6 @@ public class WatermarkManager implements WatermarkInfoProvider {
         if (noiseMonitor != null) return;
         noiseMonitor = NoiseMonitor.getInstance();
         noiseMonitor.start(context);
-    }
-
-    private void ensureWeatherService() {
-        if (weatherService != null) return;
-        weatherService = WeatherService.getInstance(context);
     }
 
     private boolean hasLocationPermission() {
@@ -323,27 +300,7 @@ public class WatermarkManager implements WatermarkInfoProvider {
             if (locData == null || !locData.contains("Lat:")) {
                 cachedLocationWatermarkText = "";
             } else {
-                String format = settings.getLocationFormat();
-                if ("address".equals(format) && locationGeocoder != null) {
-                    GeoPoint geoPoint = locationHelper.getCurrentLocation();
-                    if (geoPoint != null) {
-                        locationGeocoder.geocodeAsync(geoPoint.getLatitude(), geoPoint.getLongitude(),
-                                result -> { /* async — result used next cycle */ });
-                        LocationGeocoder.GeocodeResult result = locationGeocoder.getCurrentResult();
-                        if (!result.isEmpty()) {
-                            cachedLocationWatermarkText = "\nLat: " + geoPoint.getLatitude()
-                                    + ", Long: " + geoPoint.getLongitude() + "\n" + result.formatted;
-                        } else {
-                            // Coordinates are usable immediately; the address replaces them
-                            // as soon as the reverse-geocode result is cached.
-                            cachedLocationWatermarkText = locData;
-                        }
-                    } else {
-                        cachedLocationWatermarkText = locData;
-                    }
-                } else {
-                    cachedLocationWatermarkText = locData;
-                }
+                cachedLocationWatermarkText = locData;
             }
             lastLocationWatermarkUpdateMs = now;
         }
@@ -442,27 +399,6 @@ public class WatermarkManager implements WatermarkInfoProvider {
                 sb.append("\nNoise: ").append(noiseMonitor.getReadableDb());
             } else {
                 sb.append("\nNoise: --");
-            }
-        }
-
-        if (settings.isWeatherEnabled()) {
-            ensureWeatherService();
-            if (!gpsOn) {
-                sb.append("\nWeather: ").append(GPS_OFF);
-                sb.append("\nWind: ").append(GPS_OFF);
-            } else {
-                GeoPoint geoPoint = locationHelper != null
-                        ? locationHelper.getCurrentLocation() : null;
-                String weather = null;
-                String wind = null;
-                if (geoPoint != null && weatherService != null) {
-                    weatherService.fetchWeather(geoPoint, (w, windResult) -> {});
-                    weather = weatherService.getCurrentWeather();
-                    wind = weatherService.getCurrentWind();
-                }
-                sb.append("\n").append(weather != null && !weather.isEmpty()
-                        ? weather : "Weather: --");
-                sb.append("\nWind: ").append(wind != null && !wind.isEmpty() ? wind : "--");
             }
         }
 

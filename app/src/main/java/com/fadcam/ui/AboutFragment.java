@@ -126,10 +126,8 @@ public class AboutFragment extends BaseFragment {
         }
 
         appIcon.setImageResource(R.mipmap.ic_launcher);
-        String displayName = com.fadcam.BuildConfig.LITE_EDITION
-                ? (com.fadcam.BuildConfig.APPLICATION_ID.endsWith(".beta")
-                    ? "FadCam Lite Beta" : "FadCam Lite")
-                : getString(R.string.app_name);
+        String displayName = com.fadcam.BuildConfig.BRAND_NAME
+                + (com.fadcam.BuildConfig.APPLICATION_ID.endsWith(".beta") ? " Beta" : "");
         appName.setText(displayName);
         // Set app name to theme color instead of default colorHeading
         appName.setTextColor(themeTextColor);

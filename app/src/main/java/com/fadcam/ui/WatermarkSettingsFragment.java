@@ -239,23 +239,6 @@ public class WatermarkSettingsFragment extends Fragment {
                 }
             });
         }
-        com.fadcam.ui.LensSwitch switchWeather = view.findViewById(R.id.switch_weather);
-        if (switchWeather != null) {
-            switchWeather.setChecked(activeSettings.isWeatherEnabled());
-            switchWeather.setOnCheckedChangeListener((buttonView, isChecked) -> {
-                if (isChecked && !prefs.isNetworkWarningShown()) {
-                    showNetworkWarningDialog(() -> {
-                        activeSettings.setWeatherEnabled(true);
-                        prefs.setNetworkWarningShown(true);
-                        refreshExtendedRowValues();
-                    });
-                } else {
-                    activeSettings.setWeatherEnabled(isChecked);
-                    refreshExtendedRowValues();
-                }
-            });
-        }
-
         // Make whole row clickable for toggle rows
         View rowSpeed = view.findViewById(R.id.row_speed);
         if (rowSpeed != null) rowSpeed.setOnClickListener(v -> {
@@ -273,11 +256,6 @@ public class WatermarkSettingsFragment extends Fragment {
         if (rowNoise != null) rowNoise.setOnClickListener(v -> {
             if (switchNoise != null) switchNoise.performClick();
         });
-        View rowWeather = view.findViewById(R.id.row_weather);
-        if (rowWeather != null) rowWeather.setOnClickListener(v -> {
-            if (switchWeather != null) switchWeather.performClick();
-        });
-
         refreshExtendedRowValues();
 
         // Register GPS provider change listener for real-time subtitle updates
@@ -546,8 +524,6 @@ public class WatermarkSettingsFragment extends Fragment {
         if (switchCompass != null) switchCompass.setChecked(activeSettings.isCompassEnabled());
         com.fadcam.ui.LensSwitch switchNoise = view.findViewById(R.id.switch_noise);
         if (switchNoise != null) switchNoise.setChecked(activeSettings.isNoiseEnabled());
-        com.fadcam.ui.LensSwitch switchWeather = view.findViewById(R.id.switch_weather);
-        if (switchWeather != null) switchWeather.setChecked(activeSettings.isWeatherEnabled());
 
         refreshLocationValue();
         refreshWatermarkStyleValue();
@@ -615,7 +591,7 @@ public class WatermarkSettingsFragment extends Fragment {
                     fadcamBase != null ? fadcamBase : getString(R.string.watermark_preview_funny),
                     fadrecBase != null ? fadrecBase : getString(R.string.watermark_preview_funny),
                     buildIconDrawable(com.fadcam.utils.BrandAssets.logo()),
-                    buildIconDrawable(R.drawable.fadrec));
+                    buildIconDrawable(R.drawable.lenslock_mark));
         }
     }
 
@@ -649,9 +625,7 @@ public class WatermarkSettingsFragment extends Fragment {
 
         // Append location lines if enabled
         if (settings.isLocationEnabled()) {
-            text += "address".equals(settings.getLocationFormat())
-                    ? "\nLat: 48.XXX, Long: 2.XXX\nMain Street, Sample City, Region, Country"
-                    : "\nLat: 48.XXX, Long: 2.XXX";
+            text += "\nLat: 48.XXX, Long: 2.XXX";
         }
 
         // Append custom text
@@ -671,7 +645,6 @@ public class WatermarkSettingsFragment extends Fragment {
         if (settings.isAccuracyEnabled()) text += "\nAccuracy: 12m";
         if (settings.isCompassEnabled()) text += "\nCompass: 220° SW";
         if (settings.isNoiseEnabled()) text += "\nNoise: 45dB";
-        if (settings.isWeatherEnabled()) text += "\n25°C Clear\nWind: 15 km/h";
 
         return text;
     }
@@ -751,12 +724,7 @@ public class WatermarkSettingsFragment extends Fragment {
 
     private void refreshLocationFormatValue(){
         if(valueLocationFormat==null) return;
-        String format = activeSettings.getLocationFormat();
-        if("address".equals(format)){
-            valueLocationFormat.setText(getString(R.string.location_format_address));
-        } else {
-            valueLocationFormat.setText(getString(R.string.location_format_coordinates));
-        }
+        valueLocationFormat.setText(getString(R.string.location_format_coordinates));
     }
 
     private void refreshLocationIntervalValue(){
@@ -975,45 +943,7 @@ public class WatermarkSettingsFragment extends Fragment {
             switchNoise.setChecked(activeSettings.isNoiseEnabled());
         }
 
-        TextView valueWeather = view.findViewById(R.id.value_weather);
-        if (valueWeather != null) {
-            if (activeSettings.isWeatherEnabled()) {
-                if (!gpsEnabled) {
-                    valueWeather.setText(getString(R.string.watermark_gps_disabled_warning));
-                    valueWeather.setTextColor(redColor);
-                } else {
-                    valueWeather.setText(getString(R.string.watermark_weather_on));
-                    valueWeather.setTextColor(greenColor);
-                }
-            } else {
-                valueWeather.setText(getString(R.string.watermark_weather_off));
-                valueWeather.setTextColor(grayColor);
-            }
-        }
-        LensSwitch switchWeather = view.findViewById(R.id.switch_weather);
-        if (switchWeather != null && switchWeather.isChecked() != activeSettings.isWeatherEnabled()) {
-            switchWeather.setChecked(activeSettings.isWeatherEnabled());
-        }
-
         updatePreview();
-    }
-
-    private void showNetworkWarningDialog(Runnable onConfirm) {
-        new com.google.android.material.dialog.MaterialAlertDialogBuilder(requireContext())
-                .setTitle(R.string.watermark_network_warning_title)
-                .setMessage(R.string.watermark_network_warning_message)
-                .setPositiveButton(R.string.watermark_network_warning_enable, (d, w) -> {
-                    onConfirm.run();
-                })
-                .setNegativeButton("Cancel", (d, w) -> {
-                    // Reset the switch
-                    View switchWeather = getView().findViewById(R.id.switch_weather);
-                    if (switchWeather instanceof com.fadcam.ui.LensSwitch) {
-                        ((com.fadcam.ui.LensSwitch) switchWeather).setChecked(false);
-                    }
-                    activeSettings.setWeatherEnabled(false);
-                })
-                .show();
     }
 
     private void showLocationFormatBottomSheet(){
@@ -1031,7 +961,6 @@ public class WatermarkSettingsFragment extends Fragment {
         });
         java.util.ArrayList<com.fadcam.ui.picker.OptionItem> items = new java.util.ArrayList<>();
         items.add(new com.fadcam.ui.picker.OptionItem("coordinates", getString(R.string.location_format_coordinates), (String) null));
-        items.add(new com.fadcam.ui.picker.OptionItem("address", getString(R.string.location_format_address), (String) null));
         String current = activeSettings.getLocationFormat();
         com.fadcam.ui.picker.PickerBottomSheetFragment sheet = com.fadcam.ui.picker.PickerBottomSheetFragment.newInstance(
             getString(R.string.location_format_title), items, current, resultKey, getString(R.string.helper_location_format));

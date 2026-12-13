@@ -8,8 +8,6 @@ import android.content.Context;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
 import android.graphics.Typeface;
-import android.location.Address;
-import android.location.Geocoder;
 import android.media.MediaMetadataRetriever;
 import android.net.Uri;
 import android.os.Bundle;
@@ -33,7 +31,6 @@ import com.google.android.material.bottomsheet.BottomSheetDialogFragment;
 import java.io.IOException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
-import java.util.List;
 import java.util.Locale;
 
 /**
@@ -191,27 +188,9 @@ public class VideoInfoBottomSheet extends BottomSheetDialogFragment {
         addInfoRowWithIcon(container, "video_settings", getString(R.string.video_info_codec), metadata.codec);
         addInfoRowWithIcon(container, "data_usage", getString(R.string.video_info_bitrate), metadata.bitrate);
         
-        // Location: add raw coordinates first, then async geocode
+        // Location: raw coordinates only (no third-party reverse geocoding)
         String locationText = metadata.location;
         addInfoRowWithIcon(container, "location_on", getString(R.string.video_info_geotag), locationText);
-        
-        // Launch async reverse geocoding if we have raw coordinates
-        if (locationText != null && locationText.contains(",")) {
-            try {
-                String[] parts = locationText.split(",");
-                double lat = Double.parseDouble(parts[0].trim());
-                double lon = Double.parseDouble(parts[1].trim());
-                View lastRow = container.getChildAt(container.getChildCount() - 1);
-                // Skip the divider (if any) and get the actual row
-                View rowView = lastRow instanceof LinearLayout ? lastRow : container.getChildAt(container.getChildCount() - 2);
-                if (rowView != null) {
-                    TextView valueView = rowView.findViewById(R.id.info_value);
-                    if (valueView != null) {
-                        asyncGeocode(lat, lon, valueView, locationText);
-                    }
-                }
-            } catch (Exception e) { FLog.d(TAG, "Geocode parse error", e); }
-        }
     }
 
     /**
@@ -421,36 +400,6 @@ public class VideoInfoBottomSheet extends BottomSheetDialogFragment {
      */
     private String formatLocationCoordinates(double latitude, double longitude) {
         return String.format(Locale.US, "%.6f, %.6f", latitude, longitude);
-    }
-
-    /**
-     * Runs reverse geocoding on a background thread and updates the value view.
-     */
-    @SuppressWarnings("deprecation") // Geocoder.getFromLocation(...,int) — the listener API needs a different threading model
-    private void asyncGeocode(double lat, double lon, @NonNull TextView valueView, @NonNull String rawCoords) {
-        new Thread(() -> {
-            String result = rawCoords;
-            try {
-                if (getContext() != null) {
-                    Geocoder geocoder = new Geocoder(getContext(), Locale.getDefault());
-                    List<Address> addresses = geocoder.getFromLocation(lat, lon, 1);
-                    if (addresses != null && !addresses.isEmpty()) {
-                        Address address = addresses.get(0);
-                        String locality = address.getLocality();
-                        String country = address.getCountryName();
-                        if (locality != null && country != null) {
-                            result = rawCoords + "\n" + locality + ", " + country;
-                        } else if (country != null) {
-                            result = rawCoords + "\n" + country;
-                        }
-                    }
-                }
-            } catch (Exception e) { FLog.d(TAG, "Geocode failed", e); }
-            final String finalResult = result;
-            if (valueView.getHandler() != null) {
-                valueView.post(() -> valueView.setText(finalResult));
-            }
-        }, "GeocoderThread").start();
     }
 
     /**

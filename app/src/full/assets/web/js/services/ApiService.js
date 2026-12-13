@@ -23,7 +23,7 @@
 class ApiService {
     constructor(baseUrl) {
         this.localBaseUrl = baseUrl || CONFIG.BASE_URL;
-        this.relayBaseUrl = '''';
+        this.relayBaseUrl = '';
         this.statusCache = null;
         this.lastFetchTime = 0;
         this.streamContext = null; // Set from LensLockRemote

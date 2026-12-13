@@ -464,7 +464,7 @@ public class DigitalForensicsEventRecorder implements com.fadcam.service.Forensi
                 FLog.e(TAG, "Snapshot persistence failed: external files dir unavailable");
                 return null;
             }
-            File root = new File(externalRoot, "FadCam/Forensics/Snapshots");
+            File root = new File(externalRoot, com.fadcam.Constants.RECORDING_DIRECTORY + "/Forensics/Snapshots");
             String day = new SimpleDateFormat("yyyyMMdd", Locale.US).format(new Date());
             File dir = new File(root, day + "/" + mediaUid);
             if (!dir.exists() && !dir.mkdirs()) {

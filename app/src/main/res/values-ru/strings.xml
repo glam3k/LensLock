@@ -2813,7 +2813,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Удалить текст</string>
     <string name="desc_done">Готово</string>
     <string name="desc_exposure_compensation">Компенсация экспозиции</string>
-    <string name="desc_fadrec_logo">Логотип Screen</string>
+    <string name="desc_lenslock_logo">Логотип Screen</string>
     <string name="desc_fast_forward">Перемотка вперёд на 5 секунд</string>
     <string name="desc_increase">Увеличить</string>
     <string name="desc_italic">Курсив</string>
