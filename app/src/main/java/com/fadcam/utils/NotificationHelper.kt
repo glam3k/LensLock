@@ -12,7 +12,7 @@ import com.fadcam.MainActivity
 import com.fadcam.R
 
 object NotificationHelper {
-    private const val CHANNEL_ID = "fadcam_demo"
+    private val CHANNEL_ID = com.fadcam.BuildConfig.BRAND_SLUG.lowercase() + "_demo"
     private const val NOTIFICATION_ID = 999
 
     fun showTestNotification(context: Context) {
@@ -27,7 +27,7 @@ object NotificationHelper {
         )
 
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setContentTitle("LensLock")
+            .setContentTitle(com.fadcam.BuildConfig.BRAND_NAME)
             .setContentText("Test notification from NotificationHelper")
             .setSmallIcon(R.drawable.ic_launcher_foreground)
             .setContentIntent(pendingIntent)
@@ -58,7 +58,7 @@ object NotificationHelper {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 CHANNEL_ID,
-                "LensLock Demo",
+                com.fadcam.BuildConfig.BRAND_NAME + " Demo",
                 NotificationManager.IMPORTANCE_DEFAULT
             ).apply {
                 description = "Demo notifications for component testing"

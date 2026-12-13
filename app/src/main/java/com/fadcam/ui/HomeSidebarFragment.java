@@ -267,7 +267,7 @@ public class HomeSidebarFragment extends DialogFragment {
                             (android.content.ClipboardManager) requireContext()
                                     .getSystemService(android.content.Context.CLIPBOARD_SERVICE);
                     if (cm != null) {
-                        cm.setPrimaryClip(android.content.ClipData.newPlainText("LensLock app info", infoText));
+                        cm.setPrimaryClip(android.content.ClipData.newPlainText(com.fadcam.BuildConfig.BRAND_NAME + " app info", infoText));
                     }
                     android.widget.Toast.makeText(requireContext(), getString(R.string.copied_to_clipboard), android.widget.Toast.LENGTH_SHORT).show();
                 } catch (Exception e) {

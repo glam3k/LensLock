@@ -506,7 +506,7 @@ public abstract class Constants {
     public static final String INTENT_EXTRA_CAMERA_TYPE_SWITCH =
         "com.fadcam.EXTRA_CAMERA_TYPE_SWITCH";
 
-    public static final String RECORDING_DIRECTORY = "LensLock";
+    public static final String RECORDING_DIRECTORY = BuildConfig.BRAND_SLUG;
     public static final String RECORDING_SUBDIR_CAMERA = "Camera";
     public static final String RECORDING_SUBDIR_CAMERA_BACK = "Back";
     public static final String RECORDING_SUBDIR_CAMERA_FRONT = "Front";

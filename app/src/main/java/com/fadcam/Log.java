@@ -23,7 +23,7 @@ public class Log {
     private static File logFile;
 
     private static final String TAG = "Log";
-    private static final String DEBUG_FILE_NAME = "LensLock_debug.html";
+    private static final String DEBUG_FILE_NAME = BuildConfig.BRAND_SLUG + "_debug.html";
     /** Stable URI of the rolling raw log, so each process does not insert a new MediaStore row. */
     private static final String PREFS_LOG_STATE = "fadcam_debug_log_state";
     private static final String KEY_LOG_URI = "log_uri";
@@ -591,7 +591,7 @@ public class Log {
             String selection = MediaStore.MediaColumns.DISPLAY_NAME + " LIKE ? AND "
                     + MediaStore.MediaColumns.RELATIVE_PATH + "=?";
             String[] selectionArgs = new String[]{
-                    "LensLock_debug%",
+                    BuildConfig.BRAND_SLUG + "_debug%",
                     Environment.DIRECTORY_DOWNLOADS + "/FadCam"
             };
             String sortOrder = MediaStore.MediaColumns.DATE_MODIFIED + " DESC";

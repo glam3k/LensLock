@@ -1103,7 +1103,7 @@ public class WatermarkSettingsFragment extends Fragment {
         void setContent(String fadcamText, String fadrecRaw,
                         @Nullable Drawable fadcamIconDrawable,
                         @Nullable Drawable fadrecIconDrawable) {
-            fadcamContent = buildSpannable(fadcamText, "[FADCAM_ICON]", fadcamIconDrawable, "LensLock");
+            fadcamContent = buildSpannable(fadcamText, "[FADCAM_ICON]", fadcamIconDrawable, com.fadcam.BuildConfig.BRAND_NAME);
             fadrecContent = buildSpannable(fadrecRaw, "[ICON]", fadrecIconDrawable, "FadRec");
             applyToBoundViews();
             notifyItemChanged(0);

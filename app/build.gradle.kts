@@ -27,8 +27,13 @@ android {
         }
     }
 
+    // ── Brand (single source of truth) ──────────────────────────────
+    val brandName = "LensLock"
+    val brandSlug = "LensLock"
+    val brandPackageId = "com.lenslock"
+
     defaultConfig {
-        applicationId = "com.lenslock"
+        applicationId = brandPackageId
         minSdk = 24
         targetSdk = 36
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -37,6 +42,9 @@ android {
         buildConfigField("boolean", "LITE_EDITION", "false")
         buildConfigField("boolean", "ENABLE_PRO_REMINDER", "false")
         buildConfigField("String", "TIER", "\"FREE\"")
+        buildConfigField("String", "BRAND_NAME", "\"$brandName\"")
+        buildConfigField("String", "BRAND_SLUG", "\"$brandSlug\"")
+        resValue("string", "app_name", brandName)
         vectorDrawables.useSupportLibrary = true
         
         ndk {
@@ -68,7 +76,7 @@ android {
             applicationIdSuffix = ".beta"
             isDebuggable = true
             versionNameSuffix = "-beta1"
-            resValue("string", "app_name", "LensLock Beta")
+            resValue("string", "app_name", "$brandName Beta")
             signingConfig = signingConfigs.getByName("release")
         }
         
