@@ -41,6 +41,12 @@ reorder/info/"See all" surface was removed along with the placeholder rows.
 - **FadMic** (microphone-only recording) is a placeholder mode. The Mic segment is
   hidden in the mode switcher; only Camera and Screen are exposed.
 
+## Removed fork-specific features
+
+- **Update checking** (GitHub Releases feed, the Settings toggle and the About
+  "Check for updates" button) is removed. There is no public release feed for
+  LensLock; re-add `UpdateCheckService` and the sheets if a feed is published.
+
 ## Re-enabling a feature
 
 Add the UI entry back only after the feature is implemented end to end. Keep the

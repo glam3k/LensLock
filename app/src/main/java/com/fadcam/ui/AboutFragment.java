@@ -91,7 +91,6 @@ public class AboutFragment extends BaseFragment {
         TextView appVersion = view.findViewById(R.id.app_version);
         TextView appDescription = view.findViewById(R.id.app_description);
         MaterialButton sourceCodeButton = view.findViewById(R.id.source_code_button);
-        MaterialButton checkUpdatesButton = view.findViewById(R.id.check_updates_button);
         MaterialCardView privacyInfoCard = view.findViewById(R.id.privacy_info_card);
         ScrollView scrollView = view.findViewById(R.id.scroll_view);
 
@@ -220,9 +219,6 @@ public class AboutFragment extends BaseFragment {
         
         appDescription.setText(Html.fromHtml(appDesc, Html.FROM_HTML_MODE_LEGACY));
         appDescription.setTextColor(Color.WHITE);
-        checkUpdatesButton.setTextColor(Color.WHITE);
-        checkUpdatesButton.setIconTint(ColorStateList.valueOf(Color.WHITE));
-        checkUpdatesButton.setStrokeColor(ColorStateList.valueOf(colorButton));
         sourceCodeButton.setBackgroundTintList(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray_button_filled)));
         sourceCodeButton.setStrokeColor(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray)));
         sourceCodeButton.setTextColor(Color.WHITE);
@@ -273,9 +269,7 @@ public class AboutFragment extends BaseFragment {
         // The source code lives in the main FadCam repository for every flavor (Lite is a
         // build flavor of it), so this must point at the repo, not the org landing page.
         sourceCodeButton.setOnClickListener(v -> openUrl("https://github.com/glam3k/LensLock"));
-        checkUpdatesButton.setOnClickListener(v -> checkForUpdates());
         setupPrivacyInfo(privacyInfoCard, scrollView);
-        view.findViewById(R.id.check_updates_button).setOnClickListener(v -> checkForUpdates());
 
         View licensesRow = view.findViewById(R.id.open_source_licenses_card);
         if (licensesRow != null) {
@@ -436,60 +430,6 @@ public class AboutFragment extends BaseFragment {
         startActivity(intent);
     }
 
-
-    // Code for checking updates
-
-
-    private void checkForUpdates() {
-        showLoadingDialog(getString(R.string.up_to_date_loading));
-        ExecutorService updateExecutor = Executors.newSingleThreadExecutor();
-        updateExecutor.execute(() -> {
-            try {
-                String currentVersion = getAppVersionForUpdates();
-                com.fadcam.services.UpdateCheckService.UpdateCheckResult result =
-                    com.fadcam.services.UpdateCheckService.checkForUpdate(currentVersion);
-                FLog.d("UpdateCheck", "About check: package="
-                        + com.fadcam.BuildConfig.APPLICATION_ID
-                        + " isBetaApp=" + com.fadcam.BuildConfig.APPLICATION_ID.endsWith(".beta")
-                        + " current=" + currentVersion
-                        + " stable=" + result.stableVersion + "(" + result.hasStable + ")"
-                        + " beta=" + result.betaVersion + "(" + result.hasBeta + ")"
-                        + " pro=" + result.proVersion + "(" + result.hasPro + ")"
-                        + " error=" + result.errorOccurred);
-
-                requireActivity().runOnUiThread(() -> {
-                    dismissLoadingDialog();
-                    if (result.errorOccurred) {
-                        showErrorDialog(getString(R.string.about_update_failed));
-                    } else if (com.fadcam.BuildConfig.APPLICATION_ID.endsWith(".beta")
-                            && result.hasBeta) {
-                        // Beta app: surface the BETA update directly (testers need
-                        // the urgent info without hunting in the sidebar).
-                        BetaUpdateBottomSheet.newInstance(
-                            result.betaVersion, result.betaUrl, currentVersion)
-                            .show(getParentFragmentManager(), "BetaUpdateSheet");
-                    } else if (result.hasStable) {
-                        UpdateAvailableBottomSheet.newInstance(
-                            result.stableVersion, "", result.stableUrl)
-                            .show(getParentFragmentManager(), "UpdateAvailableBottomSheet");
-                    } else {
-                        if (result.hasBeta) {
-                            showUpToDateDialog(getString(R.string.about_beta_available, result.betaVersion),
-                                    result.betaUrl);
-                        } else {
-                            showUpToDateDialog("", null);
-                        }
-                    }
-                });
-            } catch (Exception e) {
-                e.printStackTrace();
-                requireActivity().runOnUiThread(() -> {
-                    dismissLoadingDialog();
-                    showErrorDialog(getString(R.string.about_update_failed));
-                });
-            }
-        });
-    }
 
     private void showLoadingDialog(String message) {
         requireActivity().runOnUiThread(() -> {
@@ -668,7 +608,6 @@ public class AboutFragment extends BaseFragment {
             
             // Apply to other UI elements
             MaterialButton sourceCodeButton = rootView.findViewById(R.id.source_code_button);
-            MaterialButton checkUpdatesButton = rootView.findViewById(R.id.check_updates_button);
             
             if (sourceCodeButton != null) {
                 sourceCodeButton.setTextColor(Color.WHITE);
@@ -677,11 +616,6 @@ public class AboutFragment extends BaseFragment {
                 sourceCodeButton.setBackgroundTintList(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray_button_filled)));
             }
             
-            if (checkUpdatesButton != null) {
-                checkUpdatesButton.setTextColor(Color.BLACK);
-                checkUpdatesButton.setIconTint(ColorStateList.valueOf(Color.BLACK));
-                checkUpdatesButton.setStrokeColor(ColorStateList.valueOf(Color.BLACK));
-            }
             
         } catch (Exception e) {
             FLog.e("AboutFragment", "Error applying Snow Veil theme to cards: " + e.getMessage());

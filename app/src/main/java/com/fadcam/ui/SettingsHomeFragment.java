@@ -464,8 +464,13 @@ public class SettingsHomeFragment extends BaseFragment {
         // row is hidden rather than opening an empty screen.
         android.view.View assetRow = root.findViewById(R.id.row_asset_manager);
         if (assetRow != null) {
-            if (com.fadcam.BuildConfig.LITE_EDITION) {
-                assetRow.setVisibility(android.view.View.GONE);
+            // The asset consumers (Motion Lab, Faditor, forensics) only compile into the
+            // "full" flavor, so the stripped "default" build hides the whole section.
+            if (!"full".equals(com.fadcam.BuildConfig.FLAVOR)) {
+                android.view.View header = root.findViewById(R.id.header_downloads);
+                if (header != null) header.setVisibility(android.view.View.GONE);
+                android.view.View card = root.findViewById(R.id.group_card_downloads);
+                if (card != null) card.setVisibility(android.view.View.GONE);
             } else {
                 bindRow(root, R.id.row_asset_manager,
                         () -> openSubFragment(createAssetManager()));
@@ -711,20 +716,15 @@ public class SettingsHomeFragment extends BaseFragment {
     /** Refresh inline value TextViews in settings rows (e.g. resolution subtitle). */
     private void refreshAppInlineValues(View root) {
         android.widget.TextView vOn = root.findViewById(R.id.value_onboarding);
-        android.widget.TextView vAuto = root.findViewById(R.id.value_auto_update);
         android.widget.TextView vDebug = root.findViewById(R.id.value_debug_logging);
         com.fadcam.SharedPreferencesManager prefs = com.fadcam.SharedPreferencesManager.getInstance(requireContext());
         if (vOn != null) { vOn.setText(prefs.isShowOnboarding() ? getString(R.string.universal_enable) : getString(R.string.universal_disable)); }
-        boolean auto = prefs.sharedPreferences.getBoolean("auto_update_check_enabled", true);
-        if (vAuto != null) { vAuto.setText(auto ? getString(R.string.universal_enable) : getString(R.string.universal_disable)); }
         if (vDebug != null) { vDebug.setText(prefs.isDebugLoggingEnabled() ? getString(R.string.universal_enable) : getString(R.string.universal_disable)); }
     }
 
     private void wireAppInlineRows(View root) {
         View rowOnboarding = root.findViewById(R.id.group_onboarding);
         if (rowOnboarding != null) { rowOnboarding.setOnClickListener(v -> showOnboardingSwitchSheet()); }
-        View rowAutoUpdate = root.findViewById(R.id.group_auto_update);
-        if (rowAutoUpdate != null) { rowAutoUpdate.setOnClickListener(v -> showAutoUpdateSwitchSheet()); }
         View rowDebug = root.findViewById(R.id.group_debug_logging);
         if (rowDebug != null) {
             rowDebug.setOnClickListener(v -> {
@@ -751,27 +751,6 @@ public class SettingsHomeFragment extends BaseFragment {
                 getString(R.string.setting_onboarding_title), new java.util.ArrayList<>(), null, resultKey, helper,
                 getString(R.string.setting_onboarding_title), enabled);
         sheet.show(getParentFragmentManager(), "onboarding_switch_sheet");
-    }
-
-    private void showAutoUpdateSwitchSheet() {
-        final String resultKey = "picker_result_auto_update";
-        com.fadcam.SharedPreferencesManager prefs = com.fadcam.SharedPreferencesManager.getInstance(requireContext());
-        boolean enabled = prefs.sharedPreferences.getBoolean("auto_update_check_enabled", true);
-        getParentFragmentManager().setFragmentResultListener(resultKey, this, (k, b) -> {
-            if (b.containsKey(com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SWITCH_STATE)) {
-                boolean state = b.getBoolean(com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SWITCH_STATE);
-                prefs.sharedPreferences.edit().putBoolean("auto_update_check_enabled", state).apply();
-                refreshAppInlineValues(requireView());
-            }
-        });
-        // Name the exact repo this build reads, so the link in the note is the real feed
-        // rather than a hardcoded guess that could drift from BuildConfig.
-        String helper = getString(R.string.note_auto_update_check,
-                com.fadcam.BuildConfig.UPDATE_REPO);
-        com.fadcam.ui.picker.PickerBottomSheetFragment sheet = com.fadcam.ui.picker.PickerBottomSheetFragment.newInstanceWithSwitch(
-                getString(R.string.setting_auto_update_check_title), new java.util.ArrayList<>(), null, resultKey, helper,
-                getString(R.string.setting_auto_update_check_title), enabled);
-        sheet.show(getParentFragmentManager(), "auto_update_switch_sheet");
     }
 
     private void showDebugLoggingSwitchSheet() {

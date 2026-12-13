@@ -34,7 +34,6 @@ import com.google.android.material.sidesheet.SideSheetDialog;
 public class HomeSidebarFragment extends DialogFragment {
 
     /** Tap state of the app-age row: false = age, true = exact install moment. */
-    private boolean usageShowsInstallDate;
 
     private String resultKey = "home_sidebar_result";
 
@@ -85,122 +84,6 @@ public class HomeSidebarFragment extends DialogFragment {
     }
     
     /** Toggles the age row between "using it for …" and the exact install moment. */
-    private void updateAppUsageRow(android.view.View view, boolean animate) {
-        android.widget.TextView title = view.findViewById(R.id.tv_app_usage_title);
-        android.widget.TextView value = view.findViewById(R.id.tv_app_usage);
-        if (title == null || value == null) return;
-        boolean crossfade = animate
-                && title instanceof com.fadcam.ui.utils.AnimatedTextView
-                && value instanceof com.fadcam.ui.utils.AnimatedTextView;
-        CharSequence titleText;
-        CharSequence valueText;
-        android.widget.TextView updated = view.findViewById(R.id.tv_app_updated);
-        android.view.ViewGroup card = view.findViewById(R.id.card_app_usage);
-        if (usageShowsInstallDate) {
-            titleText = getString(R.string.app_usage_installed_on);
-            valueText = com.fadcam.utils.AppUsageAge.installedAt(requireContext());
-            if (updated != null) {
-                updated.setText(getString(R.string.app_usage_updated_on) + "\n"
-                        + com.fadcam.utils.AppUsageAge.updatedAt(requireContext()));
-            }
-            setUpdatedLineVisible(card, updated, true, crossfade);
-        } else {
-            titleText = com.fadcam.utils.AppUsageAge.title(requireContext());
-            valueText = com.fadcam.utils.AppUsageAge.value(requireContext());
-            setUpdatedLineVisible(card, updated, false, crossfade);
-        }
-        android.widget.TextView icon = view.findViewById(R.id.tv_app_usage_icon);
-        CharSequence iconGlyph = usageShowsInstallDate ? "download" : "history";
-        if (crossfade) {
-            // Cross-fade, not the slot roll: the label swap changes the header's width (so a
-            // slot roll re-centred the icon/title pair only at the end), and the value is
-            // multi-line, which the slot animation clips to its first line. A cross-fade sets
-            // the new text while the view is invisible, so both the re-centre and the re-wrap
-            // happen out of sight.
-            ((com.fadcam.ui.utils.AnimatedTextView) title).animateCrossfade(titleText, CROSSFADE_MS);
-            ((com.fadcam.ui.utils.AnimatedTextView) value).animateCrossfade(valueText, CROSSFADE_MS);
-            // The icon fades too: it sits beside the label, so a slot roll next to a fading
-            // label read as two unrelated animations.
-            if (icon instanceof com.fadcam.ui.utils.AnimatedTextView) {
-                ((com.fadcam.ui.utils.AnimatedTextView) icon).animateCrossfade(iconGlyph, CROSSFADE_MS);
-            }
-        } else {
-            title.setText(titleText);
-            value.setText(valueText);
-            if (icon != null) icon.setText(iconGlyph);
-        }
-    }
-
-    /** Full cross-fade length; each half (out, in) is therefore half of this. */
-    private static final long CROSSFADE_MS = 260;
-    /** The fade-in half of {@link #CROSSFADE_MS}, when the value's new text appears. */
-    private static final long CROSSFADE_IN_HALF_MS = CROSSFADE_MS / 2;
-
-    /**
-     * Fades the last-update line in step with the value above it and animates the card's height
-     * at the same moment the line is added or removed.
-     *
-     * <p>The transition must be opened right before the visibility change — opening it at tap
-     * time made the grow work (visibility flipped in the same pass) but the collapse snap, since
-     * the {@code GONE} landed 130 ms later in an animation callback, outside the captured frame.
-     */
-    private void setUpdatedLineVisible(android.view.ViewGroup card, android.widget.TextView updated,
-                                       boolean visible, boolean animate) {
-        if (updated == null) return;
-        updated.animate().cancel();
-        if (visible) {
-            if (updated.getVisibility() == android.view.View.VISIBLE) {
-                updated.setAlpha(1f);
-                return;
-            }
-            beginCardResize(card, animate, true);
-            updated.setVisibility(android.view.View.VISIBLE);
-            updated.setAlpha(0f);
-            if (animate) {
-                updated.animate().alpha(1f)
-                        .setStartDelay(CROSSFADE_IN_HALF_MS)
-                        .setDuration(CROSSFADE_IN_HALF_MS)
-                        .start();
-            } else {
-                updated.setAlpha(1f);
-            }
-            return;
-        }
-        if (updated.getVisibility() != android.view.View.VISIBLE) return;
-        if (animate) {
-            updated.animate().alpha(0f)
-                    .setDuration(CROSSFADE_IN_HALF_MS)
-                    .withEndAction(() -> {
-                        beginCardResize(card, true, false);
-                        updated.setVisibility(android.view.View.GONE);
-                    })
-                    .start();
-        } else {
-            beginCardResize(card, false, false);
-            updated.setAlpha(1f);
-            updated.setVisibility(android.view.View.GONE);
-        }
-    }
-
-    /**
-     * Opens a delayed transition on the card so its height change animates rather than jumps.
-     * Runs for the fade-in half; when growing it is also delayed by the other half, so the extra
-     * line never appears in a card that has not made room for it yet. The text targets are
-     * excluded: the crossfade owns them and the two animations would otherwise fight.
-     */
-    private void beginCardResize(android.view.ViewGroup card, boolean animate, boolean growing) {
-        if (card == null || !animate) return;
-        android.transition.AutoTransition resize = new android.transition.AutoTransition();
-        resize.setDuration(CROSSFADE_IN_HALF_MS);
-        resize.setInterpolator(new android.view.animation.DecelerateInterpolator());
-        if (growing) resize.setStartDelay(CROSSFADE_IN_HALF_MS);
-        resize.excludeTarget(R.id.tv_app_usage_title, true);
-        resize.excludeTarget(R.id.tv_app_usage, true);
-        resize.excludeTarget(R.id.tv_app_updated, true);
-        resize.excludeTarget(R.id.tv_app_usage_icon, true);
-        android.transition.TransitionManager.beginDelayedTransition(card, resize);
-    }
-
     private void clearMaterialBackgrounds(android.view.ViewGroup group) {
         for (int i = 0; i < group.getChildCount(); i++) {
             android.view.View child = group.getChildAt(i);
@@ -357,14 +240,6 @@ public class HomeSidebarFragment extends DialogFragment {
             );
         }
 
-        android.view.View rowAppUsage = view.findViewById(R.id.row_app_usage);
-        if (rowAppUsage != null) {
-            updateAppUsageRow(view, false);
-            rowAppUsage.setOnClickListener(v -> {
-                usageShowsInstallDate = !usageShowsInstallDate;
-                updateAppUsageRow(view, true);
-            });
-        }
 
         // App info footer: package + version name + version code (long-press to copy)
         android.widget.TextView tvAppInfo = view.findViewById(R.id.tv_app_info);
@@ -420,7 +295,6 @@ public class HomeSidebarFragment extends DialogFragment {
 
         // Mini Apps Section
         setupMiniAppRows(view);
-        setupUpdateCards(view);
 
     }
 
@@ -472,52 +346,6 @@ public class HomeSidebarFragment extends DialogFragment {
     @Override
     public int getTheme() {
         return R.style.CustomSideSheetDialogTheme;
-    }
-
-    private void setupUpdateCards(@NonNull View view) {
-        android.widget.LinearLayout section = view.findViewById(R.id.update_available_section);
-        if (section == null) return;
-        com.fadcam.services.UpdateCheckService.UpdateCheckResult r =
-                com.fadcam.services.UpdateCheckService.getLastResult();
-        FLog.d("UpdateSidebar", "setupUpdateCards r=" + (r == null ? "null"
-                : ("stable=" + r.hasStable + " beta=" + r.hasBeta + " pro=" + r.hasPro)));
-        if (r == null) {
-            // Fresh process / check not run yet: run it now (off UI thread) and rebuild.
-            section.setVisibility(View.GONE);
-            new Thread(() -> {
-                try {
-                    com.fadcam.services.UpdateCheckService.checkForUpdate(getAppVersion());
-                } catch (Exception e) {
-                    FLog.w("UpdateSidebar", "fallback check failed", e);
-                }
-                if (getView() != null) {
-                    getView().post(() -> {
-                        if (getView() != null) setupUpdateCards(getView());
-                    });
-                }
-            }).start();
-            return;
-        }
-        if (!r.hasAnyUpdate()) { section.setVisibility(View.GONE); return; }
-        section.setVisibility(View.VISIBLE);
-
-        String cur = getAppVersion();
-
-        if (r.hasStable) setupCard(view, R.id.card_update_stable, R.id.tv_stable_version,
-                cur, r.stableVersion, () -> {
-                    UpdateAvailableBottomSheet.newInstance(r.stableVersion, "", r.stableUrl)
-                            .show(getParentFragmentManager(), "UpdateSheet");
-                    dismiss();
-                });
-        else hideCard(view, R.id.card_update_stable);
-
-        if (r.hasBeta) setupCard(view, R.id.card_update_beta, R.id.tv_beta_version,
-                cur, r.betaVersion, () -> {
-                    BetaUpdateBottomSheet.newInstance(r.betaVersion, r.betaUrl, cur)
-                            .show(getParentFragmentManager(), "BetaSheet");
-                    dismiss();
-                });
-        else hideCard(view, R.id.card_update_beta);
     }
 
     private void setupCard(View v, int cardId, int verId, String cur, String latest, Runnable onClick) {

@@ -1594,7 +1594,7 @@
     <string name="settings_watermark_subtitle">Overlay branding mode</string>
     <string name="prefs_import_export_title">Import / Export</string>
     <string name="prefs_import_export_subtitle">Backup, restore, reset</string>
-    <string name="about_version_update_licenses">Version, update, licenses</string>
+    <string name="about_version_update_licenses">Version &amp; licenses</string>
 
     <!-- Open source licenses screen -->
     <string name="open_source_licenses_title">Open source licenses</string>
