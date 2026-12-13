@@ -723,7 +723,7 @@ app:layout_constraintTop_toTopOf="parent"
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/automation_row_subtitle"
+                        android:text="@string/setting_volume_shutter_summary"
                         android:textColor="@android:color/darker_gray"
                         android:textSize="12sp"/>
                 </LinearLayout>

@@ -14,9 +14,7 @@ import com.fadcam.SharedPreferencesManager;
 /**
  * AutomationSettingsFragment
  * Hosts automation preferences. Currently provides the Volume Shutter toggle
- * (volume keys act as a camera shutter on the home screen). Future automation
- * options (e.g. button mapping usable even when the app is closed) will be
- * added here.
+ * (volume keys act as a camera shutter while the Home tab is visible).
  */
 public class AutomationSettingsFragment extends BaseFragment {
 

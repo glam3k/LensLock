@@ -688,12 +688,8 @@ public class MainActivity extends AppCompatActivity {
                 targetPosition = 1;
             } else if (itemId == R.id.navigation_remote) {
                 targetPosition = 2;
-            } else if (itemId == R.id.navigation_faditor_mini) {
-                targetPosition = 3;
             } else if (itemId == R.id.navigation_settings) {
                 targetPosition = 4;
-            } else if (itemId == R.id.navigation_lab) {
-                targetPosition = 5;
             }
             
             if (targetPosition != -1) {
@@ -1017,9 +1013,7 @@ public class MainActivity extends AppCompatActivity {
         if (itemId == R.id.navigation_home) return 0;
         if (itemId == R.id.navigation_records) return 1;
         if (itemId == R.id.navigation_remote) return 2;
-        if (itemId == R.id.navigation_faditor_mini) return 3;
         if (itemId == R.id.navigation_settings) return 4;
-        if (itemId == R.id.navigation_lab) return 5;
         return -1;
     }
 
@@ -3572,9 +3566,7 @@ public class MainActivity extends AppCompatActivity {
             case 0: return R.id.navigation_home;
             case 1: return R.id.navigation_records;
             case 2: return R.id.navigation_remote;
-            case 3: return R.id.navigation_faditor_mini;
             case 4: return R.id.navigation_settings;
-            case 5: return R.id.navigation_lab;
             default: return -1;
         }
     }

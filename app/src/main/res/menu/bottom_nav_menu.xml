@@ -12,16 +12,8 @@
         android:id="@+id/navigation_remote"
         android:icon="@drawable/ic_broadcast_on_personal_24"
         android:title="@string/nav_remote" />
-    <item
-        android:id="@+id/navigation_faditor_mini"
-        android:icon="@drawable/ic_edit_cut"
-        android:title="@string/nav_faditor_mini" />
-    <item
+<item
         android:id="@+id/navigation_settings"
         android:icon="@drawable/ic_settings"
         android:title="@string/nav_settings" />
-    <item
-        android:id="@+id/navigation_lab"
-        android:icon="@drawable/ic_motion_monitor"
-        android:title="@string/nav_lab" />
 </menu>
