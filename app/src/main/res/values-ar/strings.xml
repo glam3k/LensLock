@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="check_for_updates">التحقق من التحديثات</string>
-    <string name="fadsec_info">FadCam هو جزء من مجموعة أدوات FadSec. لمزيد من التفاصيل، يرجى النقر على زر "عرض الشيفرة المصدرية" أدناه</string>
+    <string name="fadsec_info">LensLock هو جزء من مجموعة أدوات LensLock. لمزيد من التفاصيل، يرجى النقر على زر "عرض الشيفرة المصدرية" أدناه</string>
     <string name="app_description">\n    <![CDATA[
-    FadCam هو برنامج تسجيل فيديو مفتوح المصدر يركز على الخصوصية ولا يحتوي على إعلانات. يمكن الحصول على البرنامج من خلال روابط GitHub وREADME الرسمية.
+    LensLock هو برنامج تسجيل فيديو مفتوح المصدر يركز على الخصوصية ولا يحتوي على إعلانات. يمكن الحصول على البرنامج من خلال روابط GitHub وREADME الرسمية.
     <br/><br/>
-    تم عرض FadCam في قنوات يوتيوب الشهيرة <font color="#cfbafd">HowToMen</font> و <font color="#cfbafd">Xtream Droid</font>، وتم ذكره أيضًا في أنظمة <font color="#cfbafd">GrapheneOS</font> و+55 من الأنظمة الأخرى المعروفة.
+    تم عرض LensLock في قنوات يوتيوب الشهيرة <font color="#cfbafd">HowToMen</font> و <font color="#cfbafd">Xtream Droid</font>، وتم ذكره أيضًا في أنظمة <font color="#cfbafd">GrapheneOS</font> و+55 من الأنظمة الأخرى المعروفة.
     ]]>\n</string>
     <string name="view_source_code">عرض الشيفرة المصدرية</string>
     <string name="send_email">إرسال بريد إلكتروني</string>
     <string name="join_community">انضم إلى المجتمع للحصول على المساعدة، ومشاركة الأفكار، والحصول على تحديثات البرنامج</string>
     <string name="privacy_information">معلومات الخصوصية</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\nمرخص بموجب GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nمرخص بموجب GPL-3.0</string>
     <string-array name="tips_widget">
         <item>1/11 | اضغط طويلاً على منطقة العرض لإيقاف تشغيلها</item>
         <item>2/11 | اضغط مطولاً على أداة التاريخ لتحديد عرض الساعة</item>
@@ -53,13 +53,13 @@
     <string name="ui_preview_area">منطقة المعاينة</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>إخلاء المسؤولية</item>
-        <item>هل يجمع FadCam بيانات المستخدمين؟</item>
-        <item>هل يحتوي FadCam على إعلانات؟</item>
-        <item>لماذا يطلب FadCam الوصول إلى بيانات الموقع؟</item>
-        <item>هل يتصل FadCam بالإنترنت؟</item>
+        <item>هل يجمع LensLock بيانات المستخدمين؟</item>
+        <item>هل يحتوي LensLock على إعلانات؟</item>
+        <item>لماذا يطلب LensLock الوصول إلى بيانات الموقع؟</item>
+        <item>هل يتصل LensLock بالإنترنت؟</item>
         <item>هل سيتم تخزين البيانات على خوادم خارجية؟</item>
         <item>ماذا يحدث بعد تسجيل الفيديو؟</item>
-        <item>هل يشارك FadCam بياناتي مع أطراف ثالثة؟</item>
+        <item>هل يشارك LensLock بياناتي مع أطراف ثالثة؟</item>
         <item> </item>
         <item> </item>
         <item>أسئلة الاستخدام</item>
@@ -74,14 +74,14 @@
         <item> </item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>لا يدعم FadCam أي استخدام غير أخلاقي أو غير قانوني للبرنامج. تتعارض التصرفات مثل المراقبة غير المصرح بها أو انتهاك الخصوصية مع مبادئنا بشدة. لا يتحمل مؤلفو FadCam أي مسؤولية عن أي إساءة استخدام للبرنامج والنتائج التي تترتب عليها.</item>
-        <item>لا، FadCam لا يجمع أي بيانات للمستخدمين.</item>
-        <item>لا، FadCam خالٍ من الإعلانات.</item>
+        <item>لا يدعم LensLock أي استخدام غير أخلاقي أو غير قانوني للبرنامج. تتعارض التصرفات مثل المراقبة غير المصرح بها أو انتهاك الخصوصية مع مبادئنا بشدة. لا يتحمل مؤلفو LensLock أي مسؤولية عن أي إساءة استخدام للبرنامج والنتائج التي تترتب عليها.</item>
+        <item>لا، LensLock لا يجمع أي بيانات للمستخدمين.</item>
+        <item>لا، LensLock خالٍ من الإعلانات.</item>
         <item>لاستخدام وظيفة إضافة علامة مائية لبيانات الموقع.</item>
-        <item>لا، FadCam لا يتصل بالإنترنت.</item>
+        <item>لا، LensLock لا يتصل بالإنترنت.</item>
         <item>لا، جميع البيانات تُخزن على جهازك.</item>
         <item>الفيديوهات التي تسجلها سيتم تخزينها فقط على هاتفك.</item>
-        <item>لا، FadCam لا يخزن أو يشارك أي معلومات.</item>
+        <item>لا، LensLock لا يخزن أو يشارك أي معلومات.</item>
         <item> </item>
         <item> </item>
         <item> </item>
@@ -98,9 +98,9 @@
     <string name="note_under_dev">تنبيه هام: هذا البرنامج لا يزال في مرحلة التطوير. سيتم إضافة ميزات جديدة تدريجياً</string>
     <string name="button_readme_github">مستودع GitHub</string>
     <string name="discord_title">خادم Discord</string>
-    <string name="thankyou_msg">شكرًا لك على استخدام FadCam!</string>
+    <string name="thankyou_msg">شكرًا لك على استخدام LensLock!</string>
     <string name="settings_title">الإعدادات</string>
-    <string name="array_watermark_time_fadcam">الوقت و"Fadcam"</string>
+    <string name="array_watermark_time_fadcam">الوقت و"LensLock"</string>
     <string name="array_watermark_timeonly">الوقت فقط</string>
     <string name="array_watermark_nomark">بدون علامة مائية</string>
     <string name="toast_video_not_found">خطأ: لم يتم العثور على الفيديو</string>
@@ -190,10 +190,10 @@
     <string name="setting_debug_title">تسجيل التصحيح</string>
     <!-- Onboarding Settings -->
     <string name="setting_onboarding_title">عرض التوجيه عند التشغيل التالي</string>
-    <string name="note_onboarding">قم بالتفعيل لرؤية مقدمة التطبيق ودليل الأذونات في المرة القادمة التي تفتح فيها FadCam.</string>
+    <string name="note_onboarding">قم بالتفعيل لرؤية مقدمة التطبيق ودليل الأذونات في المرة القادمة التي تفتح فيها LensLock.</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">فحص التحديثات التلقائي عند بدء التشغيل</string>
-    <string name="note_auto_update_check">عند التفعيل، يتحقق FadCam من GitHub بحثًا عن إصدار أحدث. يعمل فقط عند فتح التطبيق، بحد أقصى مرة واحدة في الساعة — ولا يعمل أبدًا في الخلفية.\n\nالفحص هو طلب GET عادي إلى تغذية الإصدارات العامة لهذا التطبيق. لا يتم إرسال أي شيء عنك: لا حساب، ولا معرّف، ولا تحليلات. اضغط لرؤية التغذية نفسها التي يقرأها التطبيق:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nيذهب هذا الطلب إلى GitHub، لذا تنطبق عليه سياسة خصوصية GitHub — لا سياسة FadCam.\n(الافتراضي: مفعل)</string>
+    <string name="note_auto_update_check">عند التفعيل، يتحقق LensLock من GitHub بحثًا عن إصدار أحدث. يعمل فقط عند فتح التطبيق، بحد أقصى مرة واحدة في الساعة — ولا يعمل أبدًا في الخلفية.\n\nالفحص هو طلب GET عادي إلى تغذية الإصدارات العامة لهذا التطبيق. لا يتم إرسال أي شيء عنك: لا حساب، ولا معرّف، ولا تحليلات. اضغط لرؤية التغذية نفسها التي يقرأها التطبيق:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nيذهب هذا الطلب إلى GitHub، لذا تنطبق عليه سياسة خصوصية GitHub — لا سياسة LensLock.\n(الافتراضي: مفعل)</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">موقع التخزين</string>
     <string name="storage_location_description">اختر مكان حفظ التسجيلات.</string>
@@ -557,15 +557,15 @@
 
     <string name="home_elapsed_flag_option">علامة اللون</string>
 
-    <string name="home_elapsed_flag_option_desc">إظهار أو إخفاء علامة FadSec Lab خلف المؤقت</string>
+    <string name="home_elapsed_flag_option_desc">إظهار أو إخفاء علامة LensLock خلف المؤقت</string>
 
-    <string name="home_elapsed_flag_helper">اختر ما إذا كانت علامة FadSec Lab تظهر خلف مؤقت الوقت المنقضي.</string>
+    <string name="home_elapsed_flag_helper">اختر ما إذا كانت علامة LensLock تظهر خلف مؤقت الوقت المنقضي.</string>
 
-    <string name="home_elapsed_flag_show">إظهار علامة FadSec Lab (افتراضي)</string>
+    <string name="home_elapsed_flag_show">إظهار علامة LensLock (افتراضي)</string>
 
     <string name="home_elapsed_flag_show_desc">عرض العلامة المميزة خلف المؤقت</string>
 
-    <string name="home_elapsed_flag_hide">إخفاء علامة FadSec Lab</string>
+    <string name="home_elapsed_flag_hide">إخفاء علامة LensLock</string>
 
     <string name="home_elapsed_flag_hide_desc">إبقاء منطقة مؤقت الوقت المنقضي نظيفة بدون العلامة</string>
 
@@ -1415,7 +1415,7 @@
 
     <string name="torch_both">كلا الفلاشين</string>
 
-    <string name="note_debug_detailed">عند التمكين، يكتب FadCam ملف سجل تصحيح HTML (FADCAM_debug.html) في مجلد التنزيلات العام/FadCam/. شارك هذا الملف عند الإبلاغ عن مشاكل. أوقف لإيقاف الكتابات المستقبلية.\nملاحظة: قد يضيف تسجيل التصحيح عبئًا على الأداء أثناء التسجيل — أبقه معطلًا إلا إذا كنت تستكشف مشكلة.</string>
+    <string name="note_debug_detailed">عند التمكين، يكتب LensLock ملف سجل تصحيح HTML (FADCAM_debug.html) في مجلد التنزيلات العام/LensLock/. شارك هذا الملف عند الإبلاغ عن مشاكل. أوقف لإيقاف الكتابات المستقبلية.\nملاحظة: قد يضيف تسجيل التصحيح عبئًا على الأداء أثناء التسجيل — أبقه معطلًا إلا إذا كنت تستكشف مشكلة.</string>
 
     <string name="watermark_preview_heading">معاينة</string>
 
@@ -1425,7 +1425,7 @@
 
 
 
-    <string name="watermark_style_time_fadcam_label">الوقت مع FadCam</string>
+    <string name="watermark_style_time_fadcam_label">الوقت مع LensLock</string>
 
     <string name="watermark_style_timeonly_label">الطابع الزمني</string>
 
@@ -1433,7 +1433,7 @@
 
     <string name="watermark_style_none_label">بدون علامة مائية</string>
 
-    <string name="helper_watermark_preview">هكذا ستظهر العلامة المائية في أعلى يسار الفيديو المسجل.\nحقيقة ممتعة: 10/يوليو/2024 04:47 م هو تاريخ إطلاق FadCam v1.0 لأول مرة.</string>
+    <string name="helper_watermark_preview">هكذا ستظهر العلامة المائية في أعلى يسار الفيديو المسجل.\nحقيقة ممتعة: 10/يوليو/2024 04:47 م هو تاريخ إطلاق LensLock v1.0 لأول مرة.</string>
 
 
     <string name="location_format_title">تنسيق الموقع</string>
@@ -1497,7 +1497,7 @@
 
     <string name="widget_arabic_date_format_title">تنسيق التاريخ العربي</string>
 
-    <string name="widget_branding_title">علامة FadSecLab التجارية</string>
+    <string name="widget_branding_title">علامة LensLock التجارية</string>
 
     <string name="widget_time_format_12h">12 ساعة (3:30 م)</string>
 
@@ -1724,11 +1724,11 @@
 
     <string name="shortcut_purpose_torch">يبدّل هذا الاختصار الفلاش.</string>
 
-    <string name="shortcut_purpose_photo">يلتقط هذا الاختصار صورة بالكاميرا الخلفية ويحفظها في موقع FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo">يلتقط هذا الاختصار صورة بالكاميرا الخلفية ويحفظها في موقع LensLock/FadShot.</string>
 
-    <string name="shortcut_purpose_photo_front">يلتقط هذا الاختصار صورة بالكاميرا الأمامية ويحفظها في موقع FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">يلتقط هذا الاختصار صورة بالكاميرا الأمامية ويحفظها في موقع LensLock/FadShot.</string>
 
-    <string name="shortcut_purpose_screenshot">يلتقط هذا الاختصار لقطة شاشة ويحفظها في موقع FadCam/FadShot (فعّل إذن إمكانية الوصول من الإعدادات &gt; الخصوصية &gt; إمكانية الوصول).</string>
+    <string name="shortcut_purpose_screenshot">يلتقط هذا الاختصار لقطة شاشة ويحفظها في موقع LensLock/FadShot (فعّل إذن إمكانية الوصول من الإعدادات &gt; الخصوصية &gt; إمكانية الوصول).</string>
 
     <string name="widget_customize_action_label">تخصيص</string>
 
@@ -1761,7 +1761,7 @@
 
     <string name="screenshot_accessibility_enable_needed">فعّل \"لقطة شاشة FadRec\" في إمكانية الوصول لاستخدام هذا الاختصار بدون مطالبة التسجيل.</string>
 
-    <string name="screenshot_accessibility_service_desc">يلتقط لقطة شاشة لاختصار FadRec ويحفظها في FadCam/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">يلتقط لقطة شاشة لاختصار FadRec ويحفظها في LensLock/FadShot.</string>
 
     <string name="shortcuts_video_category">تسجيل الفيديو</string>
 
@@ -2040,11 +2040,11 @@
 
     <string name="faditor_info_how_title">كيف يعمل</string>
 
-    <string name="faditor_info_how_desc">اختر أي فيديو من جهازك أو تسجيلات FadCam. قصه إطارًا بإطار باستخدام الجدول الزمني، ثم صدر. تحدث كل المعالجة محليًا على جهازك — لا يتم رفع أي شيء.\n\nيتم حفظ تقدم التحرير تلقائيًا كل بضع ثوانٍ وعند مغادرة المحرر، لذا لا يضيع أي عمل إذا أغلق التطبيق بشكل غير متوقع.</string>
+    <string name="faditor_info_how_desc">اختر أي فيديو من جهازك أو تسجيلات LensLock. قصه إطارًا بإطار باستخدام الجدول الزمني، ثم صدر. تحدث كل المعالجة محليًا على جهازك — لا يتم رفع أي شيء.\n\nيتم حفظ تقدم التحرير تلقائيًا كل بضع ثوانٍ وعند مغادرة المحرر، لذا لا يضيع أي عمل إذا أغلق التطبيق بشكل غير متوقع.</string>
 
     <string name="faditor_info_convert_title">التحويل الذكي</string>
 
-    <string name="faditor_info_convert_desc">يسجل FadCam بتنسيق آمن من الأعطال يسمى MP4 المجزأ (fMP4). على عكس MP4 القياسي الذي يحتوي على حاوية واحدة نهائية، يكتب fMP4 الفيديو في قطع صغيرة مستقلة. هذا يعني أن لقطاتك تبقى سليمة حتى لو تعطل التطبيق أو توقف التسجيل فجأة.\n\nومع ذلك، لن تتمكن مشغلات الفيديو الخارجية وتطبيقات المعرض ومديري الملفات من البحث أو التقديم أو عرض المدة الصحيحة لهذه الملفات. هذا ليس خطأ — إنه مقايضة تصميم متعمدة للموثوقية.\n\nإذا كنت تخطط لتخزين فيديوهاتك خارج FadCam — على Google Drive أو جهاز كمبيوتر أو أي موقع آخر — يجب تحويلها أولاً. وإلا ستكون الملفات غير قابلة للاستخدام للتشغيل العادي.\n\nللتحويل: افتح الفيديو هنا في Faditor Mini واضغط تصدير ببساطة. سيظهر MP4 القياسي المحول في تبويب التسجيلات، جاهزًا للحفظ في المعرض أو المشاركة في أي مكان. العملية فورية وبدون فقدان — بدون إعادة ترميز أو فقدان جودة.</string>
+    <string name="faditor_info_convert_desc">يسجل LensLock بتنسيق آمن من الأعطال يسمى MP4 المجزأ (fMP4). على عكس MP4 القياسي الذي يحتوي على حاوية واحدة نهائية، يكتب fMP4 الفيديو في قطع صغيرة مستقلة. هذا يعني أن لقطاتك تبقى سليمة حتى لو تعطل التطبيق أو توقف التسجيل فجأة.\n\nومع ذلك، لن تتمكن مشغلات الفيديو الخارجية وتطبيقات المعرض ومديري الملفات من البحث أو التقديم أو عرض المدة الصحيحة لهذه الملفات. هذا ليس خطأ — إنه مقايضة تصميم متعمدة للموثوقية.\n\nإذا كنت تخطط لتخزين فيديوهاتك خارج LensLock — على Google Drive أو جهاز كمبيوتر أو أي موقع آخر — يجب تحويلها أولاً. وإلا ستكون الملفات غير قابلة للاستخدام للتشغيل العادي.\n\nللتحويل: افتح الفيديو هنا في Faditor Mini واضغط تصدير ببساطة. سيظهر MP4 القياسي المحول في تبويب التسجيلات، جاهزًا للحفظ في المعرض أو المشاركة في أي مكان. العملية فورية وبدون فقدان — بدون إعادة ترميز أو فقدان جودة.</string>
 
     <string name="faditor_info_export_title">الملفات المصدرة</string>
 
@@ -2062,7 +2062,7 @@
 
     <string name="faditor_browse_device">تصفح الجهاز</string>
 
-    <string name="faditor_no_recordings">لم يتم العثور على تسجيلات بعد. ابدأ التسجيل مع FadCam لرؤية فيديوهاتك هنا.</string>
+    <string name="faditor_no_recordings">لم يتم العثور على تسجيلات بعد. ابدأ التسجيل مع LensLock لرؤية فيديوهاتك هنا.</string>
 
 
 
@@ -2071,9 +2071,9 @@
 
     <string name="faditor_scanning">جارٍ مسح التسجيلات…</string>
 
-    <string name="faditor_source_chooser_desc">اختر فيديو من معرضك أو اختر واحدًا من تسجيلات FadCam</string>
+    <string name="faditor_source_chooser_desc">اختر فيديو من معرضك أو اختر واحدًا من تسجيلات LensLock</string>
 
-    <string name="faditor_recordings_helper">فيديوهات مسجلة بـ FadCam من موقع التخزين النشط</string>
+    <string name="faditor_recordings_helper">فيديوهات مسجلة بـ LensLock من موقع التخزين النشط</string>
 
     <string name="helper_record_audio">تبديل التقاط صوت الميكروفون في الفيديوهات.</string>
 
@@ -2258,7 +2258,7 @@
 
     <string name="digital_forensics_helper">التحليل الجنائي الرقمي له جزأين: تراكب المعاينة المباشرة والأدلة المحفوظة. إذا كنت تريد فقط تسميات AI بصرية مباشرة، أبقِ جمع الأدلة معطلاً. إذا كنت تحتاج تاريخ جنائي، فعّل جمع الأدلة واختر ما يجب تخزينه.</string>
 
-    <string name="digital_forensics_enable_helper">فكر فيه كمستشعر أدلة ذكي. عند التمكين، يحتفظ FadCam بجدول زمني للنشاط المكتشف حتى تتمكن من القفز إلى اللحظات المهمة لاحقًا.</string>
+    <string name="digital_forensics_enable_helper">فكر فيه كمستشعر أدلة ذكي. عند التمكين، يحتفظ LensLock بجدول زمني للنشاط المكتشف حتى تتمكن من القفز إلى اللحظات المهمة لاحقًا.</string>
 
     <string name="digital_forensics_evidence_enable">تمكين جمع الأدلة</string>
 
@@ -2613,7 +2613,7 @@
     <string name="notification_custom_text_placeholder">الوصف (مثال: التحديث قيد التقدم)</string>
 
     <string-array name="notification_appearance_options">
-        <item>FadCam (افتراضي)</item>
+        <item>LensLock (افتراضي)</item>
         <item>تحديث النظام</item>
         <item>تنزيل</item>
         <item>مزامنة</item>
@@ -2742,7 +2742,7 @@
 
     <string name="fadcam_pro_subtitle">ميزات مميزة للتقدير الكامل</string>
 
-    <string name="fadcam_pro_get_button">احصل على FadCam Pro</string>
+    <string name="fadcam_pro_get_button">احصل على LensLock Pro</string>
 
 
 
@@ -2755,9 +2755,9 @@
 
 
 
-    <string name="fadcam_pro_support_message">سيظل FadCam مجانيًا دائمًا، بدون إعلانات وبدون تتبع. أدير المشروع بنفسي بالكامل، ويستغرق وقتًا وجهدًا مستمرًا. الترقية إلى Pro (مجاني حاليًا) تساعد في دعم التطوير، وفي المقابل أقدم قيمة إضافية من خلال ميزات Pro بالإضافة إلى النسخة المجانية الكاملة. شكرًا لدعمك للمشروع :)</string>
+    <string name="fadcam_pro_support_message">سيظل LensLock مجانيًا دائمًا، بدون إعلانات وبدون تتبع. أدير المشروع بنفسي بالكامل، ويستغرق وقتًا وجهدًا مستمرًا. الترقية إلى Pro (مجاني حاليًا) تساعد في دعم التطوير، وفي المقابل أقدم قيمة إضافية من خلال ميزات Pro بالإضافة إلى النسخة المجانية الكاملة. شكرًا لدعمك للمشروع :)</string>
 
-    <string name="fadcam_pro_separate_apk">تطبيق مستقل • يعمل جنبًا إلى جنب مع FadCam</string>
+    <string name="fadcam_pro_separate_apk">تطبيق مستقل • يعمل جنبًا إلى جنب مع LensLock</string>
 
     <string name="fadcam_pro_feature_everything_icon">كل شيء</string>
 
@@ -2890,7 +2890,7 @@
 
     <string name="stream_notes_resolution">• اتجاه البث ودقته مأخوذان من إعدادات التسجيل العادية (إعدادات الفيديو &gt; الدقة &amp; الاتجاه). عدّلها إذا أردت تغيير أبعاد البث</string>
 
-    <string name="stream_notes_cellular">⚠️ قيد WiFi فقط: الشبكات الخلوية تحجب الاتصالات الواردة، لذا يعمل البث فقط عندما يكون هاتفك والمشاهد على شبكة WiFi نفسها.\n\nFadCam Pro+ فئة منفصلة، وغير متاح حاليًا. سيتيح البث من أي مكان — WiFi أو شبكة خلوية — عبر خادم الترحيل المشفّر طرفيًا الخاص بـ FadCam، دون الحاجة إلى إعادة توجيه المنافذ أو تغيير الراوتر.</string>
+    <string name="stream_notes_cellular">⚠️ قيد WiFi فقط: الشبكات الخلوية تحجب الاتصالات الواردة، لذا يعمل البث فقط عندما يكون هاتفك والمشاهد على شبكة WiFi نفسها.\n\nLensLock Pro+ فئة منفصلة، وغير متاح حاليًا. سيتيح البث من أي مكان — WiFi أو شبكة خلوية — عبر خادم الترحيل المشفّر طرفيًا الخاص بـ LensLock، دون الحاجة إلى إعادة توجيه المنافذ أو تغيير الراوتر.</string>
 
     <string name="stream_notes_android14_screen">⚠️ Android 14+: قيد النظام يمنع التسجيل عند إطفاء الشاشة. الحلول: (1) فعّل \"وضع الشاشة السوداء\" في الإعدادات &gt; الأمان، أو (2) عطّل قفل الشاشة (بدون PIN/كلمة مرور/بصمة). كلاهما يسمح بالتسجيل عن بعد بسلاسة</string>
 
@@ -2912,7 +2912,7 @@
 
     <string name="cloud_account_device_name_title">سمِّ جهازك</string>
 
-    <string name="cloud_account_device_name_desc">سيظهر هذا الاسم في لوحة تحكم سحابة FadSec</string>
+    <string name="cloud_account_device_name_desc">سيظهر هذا الاسم في لوحة تحكم سحابة LensLock</string>
 
     <string name="cloud_account_device_id">معرف الجهاز</string>
 
@@ -2932,7 +2932,7 @@
 
     <string name="cloud_streaming_status_off">البث محليًا فقط</string>
 
-    <string name="cloud_streaming_status_on">جارٍ الرفع إلى سحابة FadSec</string>
+    <string name="cloud_streaming_status_on">جارٍ الرفع إلى سحابة LensLock</string>
 
 
     <string name="e2e_encryption_title">تشفير البث E2E</string>
@@ -2943,9 +2943,9 @@
 
     <string name="e2e_encryption_setup_title">تعيين كلمة مرور تشفير E2E</string>
 
-    <string name="e2e_encryption_setup_hint">أدخل كلمة مرور FadSec ID</string>
+    <string name="e2e_encryption_setup_hint">أدخل كلمة مرور LensLock ID</string>
 
-    <string name="e2e_encryption_setup_desc">تُستخدم كلمة مرور FadSec ID لاشتقاق مفتاح تشفير البث. يجب أن تطابق كلمة المرور التي تستخدمها في لوحة تحكم FadCam لعرض البث.</string>
+    <string name="e2e_encryption_setup_desc">تُستخدم كلمة مرور LensLock ID لاشتقاق مفتاح تشفير البث. يجب أن تطابق كلمة المرور التي تستخدمها في لوحة تحكم LensLock لعرض البث.</string>
 
     <string name="e2e_encryption_change_title">تغيير كلمة مرور تشفير E2E</string>
 
@@ -2965,7 +2965,7 @@
 
     <string name="streaming_mode_helper">اختر كيفية بث الكاميرا</string>
 
-    <string name="fullscreen_preview_enter">معاينة FadCam</string>
+    <string name="fullscreen_preview_enter">معاينة LensLock</string>
 
     <string name="fullscreen_preview_close">إغلاق الشاشة الكاملة</string>
 
@@ -3015,7 +3015,7 @@
     <string name="automation_row_subtitle">ربط الأزرار، أجهزة التحكم عن بعد بلوتوث، أزرار الصوت</string>
     <string name="setting_volume_shutter_title">مصراع أزرار الصوت</string>
     <string name="setting_volume_shutter_summary">تعمل أزرار الصوت كشتر للكاميرا في علامة التبويب الرئيسية</string>
-    <string name="setting_volume_shutter_footer">أزرار الصوت تصبح شتر الكاميرا في علامة التبويب الرئيسية:\n• نقرة — التقاط صورة\n• نقرة مزدوجة — تبديل الكاميرا\n• ضغطة مطولة — بدء أو إيقاف التسجيل\n\nأجهزة البلوتوث عن بُعد تعمل أيضًا وتُفعّل نفس الإجراءات. الأزرار تعمل أثناء فتح علامة التبويب الرئيسية لتطبيق FadCam — الإصدارات المستقبلية ستسمح لأي زر بتفعيل إجراءات FadCam حتى في الخلفية.\n\nحاليًا، استخدم MacroDroid لربط اختصارات FadCam — ستجدها في الإعدادات ← الاختصارات والأدوات.</string>
+    <string name="setting_volume_shutter_footer">أزرار الصوت تصبح شتر الكاميرا في علامة التبويب الرئيسية:\n• نقرة — التقاط صورة\n• نقرة مزدوجة — تبديل الكاميرا\n• ضغطة مطولة — بدء أو إيقاف التسجيل\n\nأجهزة البلوتوث عن بُعد تعمل أيضًا وتُفعّل نفس الإجراءات. الأزرار تعمل أثناء فتح علامة التبويب الرئيسية لتطبيق LensLock — الإصدارات المستقبلية ستسمح لأي زر بتفعيل إجراءات LensLock حتى في الخلفية.\n\nحاليًا، استخدم MacroDroid لربط اختصارات LensLock — ستجدها في الإعدادات ← الاختصارات والأدوات.</string>
     <string name="shortcuts_macrodroid_template">قالب MacroDroid الرسمي: https://templates.macrodroid.com/view/28194</string>
 
     <string name="thermal_guardian_title">الوصي الحراري</string>
@@ -3114,7 +3114,7 @@
 
     <string name="motion_lab_info_title">تسجيل تلقائي عند الحركة</string>
 
-    <string name="motion_lab_info_body">هذه ميزة التسجيل التلقائي عند الحركة في FadCam.\n\nكيف تعمل بكلمات بسيطة:\n- تبقى كاميرتك نشطة وتحلل الإطارات على الجهاز في الوقت الفعلي.\n- نموذج التعلم الآلي على الجهاز ومنطق الحركة يبحثان عن الحركة.\n- عند اكتشاف حركة صالحة، يبدأ/يستأنف التسجيل.\n- يستمر التسجيل بينما تستمر الحركة.\n- بعد توقف الحركة، يستمر Post-roll في التسجيل للثواني الإضافية المحددة.\n- ثم يتوقف التسجيل مؤقتًا وينتظر حدث الحركة التالي.\n\nعندما يكون التسجيل متوقفًا مؤقتًا، لا يزال التطبيق يحلل الإطارات في الذاكرة، لكنه لا يكتب بيانات فيديو جديدة حتى يتم اكتشاف الحركة مرة أخرى.\n\nكيفية الاستخدام (معظم المستخدمين):\n- أبقِ جميع الخيارات على القيم الافتراضية.\n- فعّل مستشعر الحركة في هذه الشاشة.\n- انتقل إلى تبويب الصفحة الرئيسية وابدأ التسجيل عادةً.\n- سيعمل التسجيل التلقائي بالحركة تلقائيًا.\n\nاختبار سهل من مسافة بعيدة:\n- فعّل الفلاش التلقائي في هذه الشاشة.\n- ابدأ التسجيل من تبويب الصفحة الرئيسية.\n- ضع الهاتف مائلًا على طاولة أو رف مواجهًا للغرفة.\n- غادر الغرفة، ثم ادخل وامشِ.\n- تشغيل الفلاش يساعدك في ملاحظة ذلك فورًا من بعيد أن التسجيل بدأ.\n- سيستمر التسجيل لمدة Post-roll المحددة بعد توقف الحركة.\n\nنصيحة: هذه الميزة تعمل باستمرار، لذا القيم المتقدمة العالية جدًا قد تزيد الحرارة وتقلل من صحة الجهاز بمرور الوقت. للجلسات الطويلة، أبقِ الافتراضيات إلا إذا كان لديك سبب محدد.</string>
+    <string name="motion_lab_info_body">هذه ميزة التسجيل التلقائي عند الحركة في LensLock.\n\nكيف تعمل بكلمات بسيطة:\n- تبقى كاميرتك نشطة وتحلل الإطارات على الجهاز في الوقت الفعلي.\n- نموذج التعلم الآلي على الجهاز ومنطق الحركة يبحثان عن الحركة.\n- عند اكتشاف حركة صالحة، يبدأ/يستأنف التسجيل.\n- يستمر التسجيل بينما تستمر الحركة.\n- بعد توقف الحركة، يستمر Post-roll في التسجيل للثواني الإضافية المحددة.\n- ثم يتوقف التسجيل مؤقتًا وينتظر حدث الحركة التالي.\n\nعندما يكون التسجيل متوقفًا مؤقتًا، لا يزال التطبيق يحلل الإطارات في الذاكرة، لكنه لا يكتب بيانات فيديو جديدة حتى يتم اكتشاف الحركة مرة أخرى.\n\nكيفية الاستخدام (معظم المستخدمين):\n- أبقِ جميع الخيارات على القيم الافتراضية.\n- فعّل مستشعر الحركة في هذه الشاشة.\n- انتقل إلى تبويب الصفحة الرئيسية وابدأ التسجيل عادةً.\n- سيعمل التسجيل التلقائي بالحركة تلقائيًا.\n\nاختبار سهل من مسافة بعيدة:\n- فعّل الفلاش التلقائي في هذه الشاشة.\n- ابدأ التسجيل من تبويب الصفحة الرئيسية.\n- ضع الهاتف مائلًا على طاولة أو رف مواجهًا للغرفة.\n- غادر الغرفة، ثم ادخل وامشِ.\n- تشغيل الفلاش يساعدك في ملاحظة ذلك فورًا من بعيد أن التسجيل بدأ.\n- سيستمر التسجيل لمدة Post-roll المحددة بعد توقف الحركة.\n\nنصيحة: هذه الميزة تعمل باستمرار، لذا القيم المتقدمة العالية جدًا قد تزيد الحرارة وتقلل من صحة الجهاز بمرور الوقت. للجلسات الطويلة، أبقِ الافتراضيات إلا إذا كان لديك سبب محدد.</string>
 
 
 
@@ -3133,7 +3133,7 @@
 
     <string name="privacy_black_mode_title">شاشة الخصوصية السوداء</string>
 
-    <string name="privacy_black_mode_helper">إذا كان جهازك يقتل التطبيق في الخلفية، يمكنك استخدام هذه الميزة لإبقاء التطبيق يعمل في المقدمة.\n\nيظهر تراكب شاشة سوداء، مما يجعله يبدو وكأن الشاشة مطفأة بينما يستمر التسجيل.\n\nاضغط على أيقونة FadCam في أعلى رأس تبويب الصفحة الرئيسية لتنشيطه.</string>
+    <string name="privacy_black_mode_helper">إذا كان جهازك يقتل التطبيق في الخلفية، يمكنك استخدام هذه الميزة لإبقاء التطبيق يعمل في المقدمة.\n\nيظهر تراكب شاشة سوداء، مما يجعله يبدو وكأن الشاشة مطفأة بينما يستمر التسجيل.\n\nاضغط على أيقونة LensLock في أعلى رأس تبويب الصفحة الرئيسية لتنشيطه.</string>
 
     <string name="privacy_black_mode_enable_title">تمكين وضع الخصوصية الأسود</string>
 
@@ -3230,7 +3230,7 @@
     <string name="screen_rec_resolution">الدقة</string>
 
     <string name="screen_rec_framerate">معدل الإطارات</string>
-    <string name="note_screen_codec">اختر ترميز تسجيل الشاشة\n(الافتراضي: %1$s)\nملاحظة: يوفر H.265 (HEVC) ملفات أصغر بنفس الجودة. إذا لم يكن لدى هذا الجهاز مُرمِّز HEVC صالح، فسيسجل FadCam بصيغة H.264 تلقائيًا.</string>
+    <string name="note_screen_codec">اختر ترميز تسجيل الشاشة\n(الافتراضي: %1$s)\nملاحظة: يوفر H.265 (HEVC) ملفات أصغر بنفس الجودة. إذا لم يكن لدى هذا الجهاز مُرمِّز HEVC صالح، فسيسجل LensLock بصيغة H.264 تلقائيًا.</string>
 
     <string name="screen_rec_bitrate">معدل البت</string>
 
@@ -3516,7 +3516,7 @@
 
     <string name="mini_apps_planned_shortcuts_title">مخطط: الاختصارات &amp; الأتمتة</string>
 
-    <string name="mini_apps_planned_shortcuts_desc">اختصارات الشاشة الرئيسية للوصول الفوري إلى أي تطبيق مصغر بدون فتح FadCam أولاً.\n\nدعم الأتمتة القائمة على Intent (Tasker، MacroDroid، إلخ) لتشغيل التطبيقات المصغرة برمجيًا — استخدم مسح QR والفلاش والمزيد من سير العمل الآلي الخاص بك.</string>
+    <string name="mini_apps_planned_shortcuts_desc">اختصارات الشاشة الرئيسية للوصول الفوري إلى أي تطبيق مصغر بدون فتح LensLock أولاً.\n\nدعم الأتمتة القائمة على Intent (Tasker، MacroDroid، إلخ) لتشغيل التطبيقات المصغرة برمجيًا — استخدم مسح QR والفلاش والمزيد من سير العمل الآلي الخاص بك.</string>
     <string name="export_center">مركز التصدير</string>
 
     <string name="remote_server_status">حالة الخادم</string>
@@ -3640,7 +3640,7 @@
 
     <string name="remote_access_endpoints_desc">الوصول إلى خادم البث عبر نقاط HTTP هذه</string>
 
-    <string name="remote_control_via_api_desc">التحكم في FadCam عن بُعد عبر استدعاءات API</string>
+    <string name="remote_control_via_api_desc">التحكم في LensLock عن بُعد عبر استدعاءات API</string>
 
     <string name="remote_buffered_segments_desc">مقاطع مخزنة مؤقتًا جاهزة للبث</string>
 
@@ -3669,7 +3669,7 @@
 
     <string name="update_beta_title">تحديث تجريبي متاح</string>
 
-    <string name="update_beta_desc">الإصدار التجريبي من FadCam هو تطبيق مستقل يمكن تثبيته بجانب الإصدار المستقر. لن يتعارض مع تطبيقك المستقر أو بياناته.\n\nقم بتثبيت الإصدار التجريبي لاختبار الميزات الجديدة قبل وصولها إلى الإصدار المستقر.</string>
+    <string name="update_beta_desc">الإصدار التجريبي من LensLock هو تطبيق مستقل يمكن تثبيته بجانب الإصدار المستقر. لن يتعارض مع تطبيقك المستقر أو بياناته.\n\nقم بتثبيت الإصدار التجريبي لاختبار الميزات الجديدة قبل وصولها إلى الإصدار المستقر.</string>
 
     <string name="update_get_beta">احصل على الإصدار التجريبي</string>
 
@@ -3749,9 +3749,9 @@
     <string name="setting_app_icon">أيقونة التطبيق</string>
     <string name="setting_splash_screen">شاشة البدء</string>
     <string name="splash_screen_dialog_title">اختر شاشة البدء</string>
-    <string name="splash_screen_helper">اختر ما يعرضه FadCam عند بدء التشغيل.</string>
+    <string name="splash_screen_helper">اختر ما يعرضه LensLock عند بدء التشغيل.</string>
     <string name="splash_style_avatar_desc">يستيقظ الأفاتار ثم ينام ويستقر في الشاشة الرئيسية</string>
-    <string name="splash_style_flag">علم FadSec Lab</string>
+    <string name="splash_style_flag">علم LensLock</string>
     <string name="splash_style_flag_desc">شاشة البدء الكلاسيكية بالعلم</string>
 
     <!-- Audio Settings -->
@@ -3775,7 +3775,7 @@
     <string name="about_beta_available">\n\nالإصدار التجريبي v%s متاح</string>
     <string name="about_dialog_error">خطأ</string>
     <string name="about_get_beta">الحصول على الإصدار التجريبي</string>
-    <string name="about_fadcam_feedback">ملاحظات FadCam</string>
+    <string name="about_fadcam_feedback">ملاحظات LensLock</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">مفعل (%s)</string>
@@ -3792,7 +3792,7 @@
     <string name="settings_location_update_interval_5s">5.0 ثوانٍ</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">بواسطة FadSec Lab</string>
+    <string name="annotation_by_fadsec_lab">بواسطة LensLock</string>
     <string name="annotation_quick_access">الوصول السريع</string>
     <string name="annotation_annotate">تعليق توضيحي</string>
     <string name="annotation_enable_tools">تمكين الأدوات</string>
@@ -3978,27 +3978,27 @@
     <string name="tutorial_dashcam_setup">إعداد داش كام</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">FadCam لنظام iOS</string>
-    <string name="ios_promo_title">FadCam متوفر الآن على iOS!</string>
+    <string name="fadcam_for_ios_title">LensLock لنظام iOS</string>
+    <string name="ios_promo_title">LensLock متوفر الآن على iOS!</string>
     <string name="ios_promo_subtitle">نفس تطبيق الكاميرا الذي يحترم خصوصيتك والذي تحبه، متوفر الآن لـ iPhone</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">المهملات</string>
     <string name="trash_settings_subtitle">استعادة التسجيلات والملفات المحذوفة</string>
-    <string name="trash_settings_info">هذه الميزة كانت متوفرة بالفعل — لكنها مخفية خلف ضغطة مطولة على شعار FadCam في الشريط العلوي للشاشة الرئيسية. أظهرناها هنا لتكون أسهل في الاكتشاف.</string>
+    <string name="trash_settings_info">هذه الميزة كانت متوفرة بالفعل — لكنها مخفية خلف ضغطة مطولة على شعار LensLock في الشريط العلوي للشاشة الرئيسية. أظهرناها هنا لتكون أسهل في الاكتشاف.</string>
     <string name="trash_settings_hide_button">إخفاء هذا القسم</string>
     <string name="trash_settings_hide_dialog_title">إخفاء قسم المهملات؟</string>
-    <string name="trash_settings_hide_dialog_message">سيختفي قسم المهملات من الإعدادات. لإعادته، افتح المهملات بالضغط المطول على شعار FadCam في الشريط العلوي للشاشة الرئيسية، ثم فعّل "إظهار المهملات في الإعدادات" بالداخل.</string>
+    <string name="trash_settings_hide_dialog_message">سيختفي قسم المهملات من الإعدادات. لإعادته، افتح المهملات بالضغط المطول على شعار LensLock في الشريط العلوي للشاشة الرئيسية، ثم فعّل "إظهار المهملات في الإعدادات" بالداخل.</string>
     <string name="trash_settings_hide_dialog_confirm">إخفاء</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">إظهار في الإعدادات</string>
     <string name="trash_show_in_settings_desc">يضيف صف المهملات إلى صفحة الإعدادات للوصول السريع</string>
 
-    <string name="fadcam_full_title">FadCam للمستخدمين المحترفين</string>
+    <string name="fadcam_full_title">LensLock للمستخدمين المحترفين</string>
     <string name="fadcam_full_subtitle">التحكم عن بُعد، التسجيل عند الحركة، والتحليل الجنائي والمزيد. جرّب النسخة الكاملة.</string>
-    <string name="app_usage_since_install">أنت تستخدم FadCam منذ %1$s</string>
-    <string name="app_usage_since_install_title">لقد استخدمت FadCam لمدة</string>
+    <string name="app_usage_since_install">أنت تستخدم LensLock منذ %1$s</string>
+    <string name="app_usage_since_install_title">لقد استخدمت LensLock لمدة</string>
 
 
     <string name="app_age_a_while">بعض الوقت</string>
@@ -4007,17 +4007,17 @@
     <string name="pro_dossier_header">FADSEC LAB // ملف داخلي</string>
     <string name="pro_dossier_got_it">فهمت</string>
     <string name="pro_reminder_intro_title">قبل أن يبدأ Pro بالدراما</string>
-    <string name="pro_reminder_intro_subtitle">لقد استخدمت FadCam لمدة %1$s. إليك ما يقدمه Pro.</string>
+    <string name="pro_reminder_intro_subtitle">لقد استخدمت LensLock لمدة %1$s. إليك ما يقدمه Pro.</string>
     <string name="pro_reminder_title_1">بيننا تاريخ</string>
     <string name="pro_reminder_title_2">Pro أصبح يغار</string>
     <string name="pro_reminder_title_3">خمّن من عاد</string>
     <string name="pro_reminder_title_4">هذا أصبح شيئنا الآن</string>
     <string name="pro_reminder_title_5">تظاهر بالدهشة رجاءً</string>
     <string name="pro_reminder_title_6">نفس الوقت الأسبوع القادم؟</string>
-    <string name="pro_reminder_subtitle_1">%1$s مع FadCam، وما زلت لم تقابل Pro بعد.</string>
-    <string name="pro_reminder_subtitle_2">لقد استخدمت FadCam لمدة %1$s. Pro بدأ يشعر بأنه مُهمل.</string>
-    <string name="pro_reminder_subtitle_3">%1$s مع FadCam. عدت لتذكيرك بـ Pro.</string>
-    <string name="pro_reminder_subtitle_4">%1$s مع FadCam. Pro يريد بعض الاهتمام أيضًا.</string>
+    <string name="pro_reminder_subtitle_1">%1$s مع LensLock، وما زلت لم تقابل Pro بعد.</string>
+    <string name="pro_reminder_subtitle_2">لقد استخدمت LensLock لمدة %1$s. Pro بدأ يشعر بأنه مُهمل.</string>
+    <string name="pro_reminder_subtitle_3">%1$s مع LensLock. عدت لتذكيرك بـ Pro.</string>
+    <string name="pro_reminder_subtitle_4">%1$s مع LensLock. Pro يريد بعض الاهتمام أيضًا.</string>
     <string name="pro_reminder_subtitle_5">%1$s، وها أنا مجددًا. أحضرت Pro.</string>
     <string name="pro_reminder_subtitle_6">مرّ %1$s. Pro يسلّم عليك. مجددًا.</string>
     <string name="pro_reminder_notification_title_1">Pro يشعر بأنه مُهمل</string>
@@ -4035,7 +4035,7 @@
     <string name="pro_reminder_back_toast_3">كدت تهرب. فقط اضغط متابعة.</string>
     <string name="pro_reminder_after_title">ترقَّ إلى Pro، وسأتوقف عن إزعاجك أخيرًا. إلى الأبد.</string>
     <string name="pro_reminder_notification_channel_name">تذكيرات Pro</string>
-    <string name="pro_reminder_notification_channel_description">تذكيرات أسبوعية حول FadCam Pro. لا تظهر في إصدار Pro.</string>
+    <string name="pro_reminder_notification_channel_description">تذكيرات أسبوعية حول LensLock Pro. لا تظهر في إصدار Pro.</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="zero">سأعود بعد %1$d يوم. استمتع بالهدوء ما دام مستمرًا.</item>
         <item quantity="one">سأعود بعد %1$d يوم. استمتع بالهدوء ما دام مستمرًا.</item>
@@ -4049,7 +4049,7 @@
     <string name="pro_screen_calc_desc">تطبيق منفصل يبدو كآلة حاسبة.</string>
     <string name="pro_screen_calc_feature">تطبيق الآلة الحاسبة</string>
     <string name="pro_screen_calculator">الآلة الحاسبة</string>
-    <string name="pro_screen_claim_body">مدعوم بمحرك Hybrid MP4 الحصري من FadCam — مصمم خصيصًا لنظام أندرويد ليبقى تسجيلك قابلًا للتشغيل عبر الأعطال ونفاد البطارية والإغلاق المفاجئ، حتى الثانية الأخيرة.</string>
+    <string name="pro_screen_claim_body">مدعوم بمحرك Hybrid MP4 الحصري من LensLock — مصمم خصيصًا لنظام أندرويد ليبقى تسجيلك قابلًا للتشغيل عبر الأعطال ونفاد البطارية والإغلاق المفاجئ، حتى الثانية الأخيرة.</string>
     <string name="pro_screen_claim_title">أفضل مسجّل فيديو في الخلفية</string>
     <string name="pro_screen_cloud">مزامنة FadDrive</string>
     <string name="pro_screen_cloud_desc">اعمل نسخًا احتياطيًا لتسجيلاتك بأمان إلى سحابتنا المشفرة.</string>
@@ -4064,14 +4064,14 @@
     <string name="pro_screen_direct_support">دعم المطور</string>
     <string name="pro_screen_direct_support_desc">احصل على المساعدة من المطور على ديسكورد.</string>
         <string name="pro_screen_support_title">طرق أخرى للدعم</string>
-    <string name="pro_screen_support_body">لست مهتمًا بـ Pro؟ يمكنك دعم FadCam عبر Patreon أو التبرعات بالعملات الرقمية. كل مساهمة تساعدنا في بناء المزيد من البرامج الحرة مفتوحة المصدر.</string>
+    <string name="pro_screen_support_body">لست مهتمًا بـ Pro؟ يمكنك دعم LensLock عبر Patreon أو التبرعات بالعملات الرقمية. كل مساهمة تساعدنا في بناء المزيد من البرامج الحرة مفتوحة المصدر.</string>
     <string name="pro_screen_patreon_desc">تبرعات لمرة واحدة أو عضويات شهرية.</string>
     <string name="pro_screen_crypto_title">التبرعات بالعملات الرقمية</string>
     <string name="pro_screen_crypto_desc">تواصل معنا عبر Discord أو البريد الإلكتروني.</string>
     <string name="pro_screen_stay_connected_title">ابقَ على تواصل</string>
     <string name="pro_screen_stay_connected_body">أسئلة أو ملاحظات أو تريد فقط إلقاء التحية؟ يسعدنا أن نسمع منك.</string>
     <string name="pro_screen_link_email">البريد</string>
-    <string name="pro_screen_support_email_subject">استفسار دعم FadCam</string>
+    <string name="pro_screen_support_email_subject">استفسار دعم LensLock</string>
     <string name="pro_screen_everything">كل الميزات المجانية</string>
     <string name="pro_screen_everything_desc">كل ما في النسخة المجانية مشمول.</string>
     <string name="pro_screen_fan_desc">أنت تؤمن بمستقبل من التطبيقات والحلول مفتوحة المصدر التي تضع الخصوصية أولًا.</string>
@@ -4097,10 +4097,10 @@
     <string name="pro_screen_owned_title">%1$s مفعّل</string>
     <string name="pro_screen_price_detail">3 تطبيقات Pro خاصة · تحديثات مدى الحياة</string>
     <string name="pro_screen_price_terms">شراء لمرة واحدة</string>
-    <string name="pro_screen_privacy_body">نؤمن بأن الخصوصية يجب أن تكون للجميع. لهذا لا يحتوي FadCam على إعلانات أو متتبعات أو جمع بيانات. نحن لا نجمع تقارير الأعطال تلقائيًا.\n\nنحن مفتوحو المصدر بنسبة 100%%، لذا يمكنك رؤية كيف يعمل التطبيق. لن تُحجب ميزات الخصوصية الأساسية خلف أي دفع.</string>
+    <string name="pro_screen_privacy_body">نؤمن بأن الخصوصية يجب أن تكون للجميع. لهذا لا يحتوي LensLock على إعلانات أو متتبعات أو جمع بيانات. نحن لا نجمع تقارير الأعطال تلقائيًا.\n\nنحن مفتوحو المصدر بنسبة 100%%، لذا يمكنك رؤية كيف يعمل التطبيق. لن تُحجب ميزات الخصوصية الأساسية خلف أي دفع.</string>
     <string name="pro_screen_privacy_title">الخصوصية اليوم. غدًا. إلى الأبد.</string>
     <string name="pro_screen_purchase">افتح حزمة Pro</string>
-    <string name="pro_screen_purchase_caption">يفتح متجر FadSec Lab</string>
+    <string name="pro_screen_purchase_caption">يفتح متجر LensLock</string>
     <string name="pro_screen_scroll_hint">مرّر للمزيد</string>
     <string name="pro_screen_scroll_top">العودة إلى الأعلى</string>
     <string name="pro_screen_soon_legend">إصدارا Pro+ وLab قادمان قريبًا.</string>
@@ -4109,7 +4109,7 @@
     <string name="pro_screen_weather">الطقس</string>
     <string name="pro_screen_weather_desc">تطبيق منفصل يبدو كتطبيق طقس.</string>
     <string name="pro_screen_weather_feature">تطبيق الطقس</string>
-    <string name="pro_screen_why_pro_body">تتضمن نسخة FadCam المجانية بالفعل ميزات تدفع مقابلها تطبيقات أخرى كثيرة. نؤمن بأن البرامج المفيدة لا يجب أن تأتي على حساب خصوصيتك.\n\nإذا كان FadCam مفيدًا لك وتريد دعم عملنا، فإن Pro وسيلة لرد الجميل مع الحصول على المزيد: ثلاثة تطبيقات خاصة مستقلة، وتحديثات مبكرة، ومزايا أخرى، إضافة إلى كل ما تقدمه النسخة المجانية.\n\nدعمك يساعدنا أيضًا على مواصلة بناء تطبيقات وحلول مفتوحة المصدر تضع الخصوصية أولًا في FadSec Lab.</string>
+    <string name="pro_screen_why_pro_body">تتضمن نسخة LensLock المجانية بالفعل ميزات تدفع مقابلها تطبيقات أخرى كثيرة. نؤمن بأن البرامج المفيدة لا يجب أن تأتي على حساب خصوصيتك.\n\nإذا كان LensLock مفيدًا لك وتريد دعم عملنا، فإن Pro وسيلة لرد الجميل مع الحصول على المزيد: ثلاثة تطبيقات خاصة مستقلة، وتحديثات مبكرة، ومزايا أخرى، إضافة إلى كل ما تقدمه النسخة المجانية.\n\nدعمك يساعدنا أيضًا على مواصلة بناء تطبيقات وحلول مفتوحة المصدر تضع الخصوصية أولًا في LensLock.</string>
     <string name="pro_screen_why_pro_title">إذن لماذا Pro؟</string>
     <string name="pro_screen_bundle">ثلاثة تطبيقات خاصة.
 ملكك إلى الأبد.</string>
@@ -4123,14 +4123,14 @@
     <string name="pro_showcase_hint">افتح القفل واستكشف التطبيقات.</string>
     <string name="pro_showcase_expand_desc">فتح الهاتف بملء الشاشة</string>
     <string name="pro_showcase_collapse_desc">الخروج من ملء الشاشة</string>
-    <string name="pro_showcase_phone_desc">مجسّم هاتف FadSec Lab. تعرض الشاشة تطبيقات Pro الثلاثة. اسحب جانبيًا لتدوير الهاتف.</string>
+    <string name="pro_showcase_phone_desc">مجسّم هاتف LensLock. تعرض الشاشة تطبيقات Pro الثلاثة. اسحب جانبيًا لتدوير الهاتف.</string>
     <string name="pro_showcase_privacy_mark">الخصوصية بالتصميم</string>
     <string name="pro_showcase_notes_hint">اكتب لإضافة ملاحظة</string>
     <string name="pro_showcase_weather_row1">الرطوبة</string>
     <string name="pro_showcase_weather_row2">الرياح</string>
     <string name="pro_showcase_restart">إعادة تشغيل</string>
     <string name="pro_showcase_access_title">الكاميرا والميكروفون</string>
-    <string name="pro_showcase_access_body">تطبيق الطقس يستخدم الكاميرا والميكروفون في هذه المعاينة. إنه عرض تجريبي لإشعارات FadCam الخفية — لا يتم تسجيل أي شيء فعليًا.</string>
+    <string name="pro_showcase_access_body">تطبيق الطقس يستخدم الكاميرا والميكروفون في هذه المعاينة. إنه عرض تجريبي لإشعارات LensLock الخفية — لا يتم تسجيل أي شيء فعليًا.</string>
     <string name="pro_showcase_access_ok">فهمت</string>
     <string name="pro_showcase_shutting_down">جارٍ إيقاف التشغيل…</string>
     <string name="pro_showcase_starting">جارٍ البدء</string>
@@ -4144,20 +4144,20 @@
     <string name="pro_showcase_swipe_unlock">اسحب لأعلى لفتح القفل</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">بعض الأذونات</string>
-    <string name="permissions_description">يحتاج FadCam إلى بعض الأذونات لتسجيل مقاطع الفيديو وحفظها.</string>
+    <string name="permissions_description">يحتاج LensLock إلى بعض الأذونات لتسجيل مقاطع الفيديو وحفظها.</string>
     <string name="grant_permissions">منح الأذونات</string>
     <string name="permissions_note">يجب منح جميع الأذونات للمتابعة.</string>
     <string name="permissions_granted">تم منح جميع الأذونات. أنت جاهز للانطلاق!</string>
     <string name="disable_battery_optimization">تعطيل تحسين البطارية</string>
     <string name="battery_optimization_disabled">تم تعطيل تحسين البطارية</string>
     <string name="onboarding_human_title">قواعد البيت</string>
-    <string name="onboarding_human_desc">أمران سريعان ثم تدخل. إذا لم توافق، أزل FadCam الآن.</string>
+    <string name="onboarding_human_desc">أمران سريعان ثم تدخل. إذا لم توافق، أزل LensLock الآن.</string>
     <string name="onboarding_human_button">دعني أدخل!</string>
     <string name="onboarding_permissions_section">الأذونات</string>
     <string name="onboarding_battery_section">البطارية</string>
     <string name="onboarding_permission_granted">ممنوح</string>
     <string name="onboarding_permission_required">مطلوب</string>
-    <string name="onboarding_human_agreement_responsible">سأستخدم FadCam بمسؤولية وسأحترم خصوصية الآخرين.</string>
+    <string name="onboarding_human_agreement_responsible">سأستخدم LensLock بمسؤولية وسأحترم خصوصية الآخرين.</string>
     <string name="onboarding_human_agreement_legal">أوافق على %1$s وأقرّ بأنني اطلعت على %2$s.</string>
     <string name="onboarding_terms_of_use">شروط الاستخدام</string>
     <string name="onboarding_privacy_policy">سياسة الخصوصية</string>
@@ -4170,12 +4170,12 @@
     <string name="onboarding_mini_qr_desc">امسح رموز QR واحفظ عمليات المسح في التسجيلات.</string>
     <string name="onboarding_permissions_kicker">الوصول // مطلوب</string>
     <string name="onboarding_human_kicker">قسم // قواعد الاستخدام</string>
-    <string name="onboarding_dossier_kicker">FADCAM // مسجّل خاص</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // مسجّل خاص</string>
     <string name="onboarding_dossier_title">مسجّل الفيديو رقم ١ في الخلفية.</string>
-    <string name="onboarding_dossier_lede">مدعوم بخط أنابيب Hybrid MP4 من FadCam. تسجيلاتك تصمد أمام الأعطال والبطاريات الفارغة والإغلاق المفاجئ — قابلة للتشغيل حتى آخر ثانية.</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // حزمة الوسائط المتعددة</string>
+    <string name="onboarding_dossier_lede">مدعوم بخط أنابيب Hybrid MP4 من LensLock. تسجيلاتك تصمد أمام الأعطال والبطاريات الفارغة والإغلاق المفاجئ — قابلة للتشغيل حتى آخر ثانية.</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // حزمة الوسائط المتعددة</string>
     <string name="onboarding_capabilities_title">حان وقت إزالة\nبعض التطبيقات.</string>
-    <string name="onboarding_capabilities_lede">FadCam يقوم بمهامها أيضًا. نعم، كلها. بلا أي متتبعات أو أنماط خادعة.</string>
+    <string name="onboarding_capabilities_lede">LensLock يقوم بمهامها أيضًا. نعم، كلها. بلا أي متتبعات أو أنماط خادعة.</string>
     <string name="onboarding_feature_background_title">التسجيل في الخلفية</string>
     <string name="onboarding_feature_background_desc">سجّل حتى مع إطفاء الشاشة، بفضل تقنية Hybrid MP4 المقاومة للأعطال.</string>
     <string name="onboarding_feature_screen_title">تسجيل الشاشة</string>
@@ -4196,11 +4196,11 @@
     <string name="onboarding_next">التالي</string>
     <string name="onboarding_done">تم</string>
     <string name="onboarding_mini_heading">ولم ننتهِ بعد.</string>
-    <string name="onboarding_mini_support">تطبيقات مصغّرة. أدوات يومية مدمجة مباشرة في FadCam.</string>
+    <string name="onboarding_mini_support">تطبيقات مصغّرة. أدوات يومية مدمجة مباشرة في LensLock.</string>
     <string name="onboarding_mini_more">المزيد من التطبيقات المصغّرة قريبًا.</string>
-    <string name="onboarding_payoff_title">%1$d مهام. FadCam واحد.</string>
+    <string name="onboarding_payoff_title">%1$d مهام. LensLock واحد.</string>
     <string name="onboarding_payoff_support">حان وقت توديع تلك التطبيقات الإضافية.</string>
-    <string name="onboarding_lite_full_note">FadCam Full يستبدل 10 تطبيقات.</string>
+    <string name="onboarding_lite_full_note">LensLock Full يستبدل 10 تطبيقات.</string>
     <string name="onboarding_demo_person">شخص</string>
     <string name="onboarding_demo_evidence_gallery">معرض الأدلة</string>
     <string name="onboarding_demo_saved">محفوظ</string>
@@ -4234,7 +4234,7 @@
     <string name="support_on_patreon">ادعمنا على Patreon</string>
     <string name="patreon_content_desc">ادعمنا على Patreon</string>
     <string name="patreon_description">سيتم تعيين الوصف في الكود.</string>
-    <string name="patreon_footer_text">صُنع بـ    في FadSec Lab في   </string>
+    <string name="patreon_footer_text">صُنع بـ    في LensLock في   </string>
     <string name="watermark_info_cd">معلومات العلامة المائية</string>
     <string name="watermark_info_title">العلامة المائية</string>
     <string name="watermark_info_intro_title">إعدادان منفصلان للعلامة المائية</string>
@@ -4292,8 +4292,8 @@
         <item quantity="few">منذ %d سنوات</item>
         <item quantity="many">منذ %d سنة</item>
     </plurals>
-    <string name="lite_promo_header">الأخ الصغير لـ FadCam</string>
-    <string name="lite_promo_subtitle">نسخة أصغر من FadCam للتسجيل اليومي. مجانية، بلا إعلانات.</string>
+    <string name="lite_promo_header">الأخ الصغير لـ LensLock</string>
+    <string name="lite_promo_subtitle">نسخة أصغر من LensLock للتسجيل اليومي. مجانية، بلا إعلانات.</string>
     <string name="setting_tab_transition_speed">سرعة انتقال التبويبات</string>
     <string name="helper_tab_transition_speed">مدة التلاشي عند تبديل التبويبات. اختر إيقاف للتبديل الفوري.</string>
     <string name="tab_transition_off">إيقاف (فوري)</string>
@@ -4330,7 +4330,7 @@
     <string name="assets_import_incomplete">هذا جزء من %2$s فقط. يحتاج أيضًا إلى %1$s. حدّد جميع ملفاته معًا.</string>
     <string name="assets_import_too_many">تم تحديد ملفات كثيرة جدًا. اختر ملفات هذا المكوّن فقط.</string>
     <string name="assets_remove_title">إزالة %1$s؟</string>
-    <string name="assets_remove_body">ستتوقف ميزات FadCam هذه عن العمل حتى تضيفه مجددًا: %1$s.\n\nالتسجيلات التي أنشأتها بالفعل غير متأثرة.</string>
+    <string name="assets_remove_body">ستتوقف ميزات LensLock هذه عن العمل حتى تضيفه مجددًا: %1$s.\n\nالتسجيلات التي أنشأتها بالفعل غير متأثرة.</string>
     <string name="assets_banner_meta">تنزيل %1$s MB · %2$s · يتطلب اتصالًا بالإنترنت</string>
     <string name="assets_banner_manage">إدارة التنزيلات</string>
     <string name="assets_banner_dismiss">إخفاء الآن</string>
@@ -4364,10 +4364,10 @@
     <string name="asset_download_resume">استئناف</string>
     <string name="asset_download_paused">متوقف مؤقتًا · انقر على استئناف للمتابعة</string>
     <string name="asset_download_summary_many">جارٍ تنزيل %1$d مكوّنات</string>
-    <string name="asset_download_summary_body">افتح FadCam لإدارة هذه التنزيلات</string>
+    <string name="asset_download_summary_body">افتح LensLock لإدارة هذه التنزيلات</string>
     <string name="settings_section_downloads">مدير التنزيلات</string>
     <string name="assets_subtitle">محرّكات ونماذج يمكنك إضافتها أو إزالتها</string>
-    <string name="assets_intro">تبقى بعض ميزات FadCam متوقفة حتى تضيف مكوّنًا هنا. لا يُنزَّل أي شيء حتى تنقر على تنزيل. كل ذلك مفتوح المصدر، منشور على [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) مع وصفة بنائه.</string>
+    <string name="assets_intro">تبقى بعض ميزات LensLock متوقفة حتى تضيف مكوّنًا هنا. لا يُنزَّل أي شيء حتى تنقر على تنزيل. كل ذلك مفتوح المصدر، منشور على [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) مع وصفة بنائه.</string>
     <string name="assets_source_row_title">المصدر والتراخيص</string>
     <string name="assets_source_row_subtitle">يُفتح على GitHub</string>
     <string name="assets_resume_hint">يكمل من حيث توقف. لا يُنزَّل أي شيء مرتين.</string>
@@ -4425,7 +4425,7 @@
     <string name="open_source_licenses_unavailable">معلومات الترخيص مفقودة من هذه النسخة.</string>
     <string name="open_source_licenses_external_terms">لا يمكن تضمين هذه الشروط وهي متاحة على الإنترنت:</string>
     <string name="open_source_licenses_no_text">هذه الشروط غير قابلة لإعادة التوزيع ولا توجد نسخة على الإنترنت.</string>
-    <string name="open_source_licenses_footer">FadCam نفسه مرخّص بموجب GPL-3.0. تغطي الإشعارات أعلاه الشيفرة الخارجية التي بُني عليها.</string>
+    <string name="open_source_licenses_footer">LensLock نفسه مرخّص بموجب GPL-3.0. تغطي الإشعارات أعلاه الشيفرة الخارجية التي بُني عليها.</string>
     <string name="duration_picker_reset_hours">إعادة تعيين الساعات</string>
     <string name="duration_picker_reset_minutes">إعادة تعيين الدقائق</string>
     <string name="duration_picker_reset_seconds">إعادة تعيين الثواني</string>
@@ -4442,11 +4442,11 @@
     <string name="fadcam_pro_owned_subtitle">هذا التطبيق مفتوح بالفعل. إليك ما هو نشط — وما تضيفه المستويات الأخرى.</string>
     <string name="fadcam_pro_owned_note">شكرًا لدعمك المشروع. أسئلة أو مشكلة؟ تواصل معنا على Discord في أي وقت.</string>
     <string name="fadcam_pro_price_note">التطبيقات الثلاثة · تحديثات مدى الحياة</string>
-    <string name="fadcam_pro_feature_notes_desc">FadCam خلف تطبيق ملاحظات بسيط.</string>
-    <string name="fadcam_pro_feature_calc_desc">FadCam خلف آلة حاسبة تعمل.</string>
-    <string name="fadcam_pro_feature_weather_desc">FadCam خلف تطبيق طقس.</string>
+    <string name="fadcam_pro_feature_notes_desc">LensLock خلف تطبيق ملاحظات بسيط.</string>
+    <string name="fadcam_pro_feature_calc_desc">LensLock خلف آلة حاسبة تعمل.</string>
+    <string name="fadcam_pro_feature_weather_desc">LensLock خلف تطبيق طقس.</string>
     <string name="digital_forensics_slow_device_notice">يستغرق معالج GPU لهذا الهاتف حوالي %1$d ثانية لكل كشف، وهو أبطأ من تحليل كل إطار. تُجمع الأدلة بوتيرة أقل.</string>
-    <string name="follow_on_x_sub">أخبار وتحديثات من FadSec Lab</string>
+    <string name="follow_on_x_sub">أخبار وتحديثات من LensLock</string>
     <string name="whats_new_discord">انضم إلى مجتمع Discord الخاص بنا</string>
     <string name="prefs_preview_ready">%1$d إعداد جاهز للاستيراد</string>
     <string name="motion_lab_ai_interval">فاصل الكشف</string>

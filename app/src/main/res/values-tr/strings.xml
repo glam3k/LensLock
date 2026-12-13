@@ -3,19 +3,19 @@
     <string name="auto_delete_immediate">Anında</string>
     <string name="trash_auto_delete_info_immediate">Öğeler anında silinir.</string>
     <string name="check_for_updates">Güncellemeleri Kontrol Et</string>
-    <string name="fadsec_info">FadCam, FadSec Lab paketinin bir parçasıdır. Daha fazla bilgi için aşağıda \'kaynak kodu görüntüle\' seçeneğine tıklayın.</string>
+    <string name="fadsec_info">LensLock, LensLock paketinin bir parçasıdır. Daha fazla bilgi için aşağıda \'kaynak kodu görüntüle\' seçeneğine tıklayın.</string>
     <string name="app_description">
     <![CDATA[
-    FadCam, herhangi bir veri izleme veya toplama yapmadan gizliliğe öncelik veren, reklamsız ve açık kaynaklı bir video kayıt uygulamasıdır. Yalnızca GitHub ve README\'de belirtilen resmi bağlantılar üzerinden erişilebilir.
+    LensLock, herhangi bir veri izleme veya toplama yapmadan gizliliğe öncelik veren, reklamsız ve açık kaynaklı bir video kayıt uygulamasıdır. Yalnızca GitHub ve README\'de belirtilen resmi bağlantılar üzerinden erişilebilir.
     <br/><br/>
-    FadCam, <font color="#cfbafd">HowToMen</font> ve <font color="#cfbafd">Xtream Droid</font> gibi popüler YouTube kanallarında yer almış, ayrıca <font color="#cfbafd">GrapheneOS</font> ve 55+ diğer önemli platformda tartışılmıştır.
+    LensLock, <font color="#cfbafd">HowToMen</font> ve <font color="#cfbafd">Xtream Droid</font> gibi popüler YouTube kanallarında yer almış, ayrıca <font color="#cfbafd">GrapheneOS</font> ve 55+ diğer önemli platformda tartışılmıştır.
     ]]>
 </string>
     <string name="view_source_code">Kaynak Kodu Görüntüle</string>
     <string name="send_email">E-posta gönder</string>
     <string name="join_community">Yardım, fikir paylaşımı ve gelecek uygulama güncellemeleri için topluluğa katıl</string>
     <string name="privacy_information">Gizlilik Bilgileri</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\nGPL-3.0 lisansı altında</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nGPL-3.0 lisansı altında</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>
         <item>3840x2160</item>
@@ -96,13 +96,13 @@
     <string name="ui_preview_area">Önizleme Alanı</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>FERAGATNAME</item>
-        <item>FadCam kullanıcı verisi topluyor mu?</item>
-        <item>FadCam\'de reklam var mı?</item>
-        <item>FadCam neden konum erişimi istiyor?</item>
+        <item>LensLock kullanıcı verisi topluyor mu?</item>
+        <item>LensLock\'de reklam var mı?</item>
+        <item>LensLock neden konum erişimi istiyor?</item>
         <item>İnternet izni neden gerekiyor?</item>
         <item>Herhangi bir veri harici sunucularda saklanıyor mu?</item>
         <item>Kayıttan sonra videolarıma ne oluyor?</item>
-        <item>FadCam verilerimi üçüncü taraflarla paylaşıyor mu?</item>
+        <item>LensLock verilerimi üçüncü taraflarla paylaşıyor mu?</item>
         <item> </item>
         <item> </item>
         <item>Genel</item>
@@ -116,15 +116,15 @@
         <item> </item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>FadCam, bu yazılımın etik dışı veya yasa dışı kullanımını onaylamaz veya desteklemez. Yetkisiz gözetim veya gizliliğin ihlali gibi kötüye kullanımlar kesinlikle kurallarımıza aykırıdır. Yazarlar, uygulamanın kötüye kullanımından sorumlu değildir.
+        <item>LensLock, bu yazılımın etik dışı veya yasa dışı kullanımını onaylamaz veya desteklemez. Yetkisiz gözetim veya gizliliğin ihlali gibi kötüye kullanımlar kesinlikle kurallarımıza aykırıdır. Yazarlar, uygulamanın kötüye kullanımından sorumlu değildir.
         </item>
-        <item>Hayır, FadCam herhangi bir kullanıcı verisi toplamaz.</item>
-        <item>Hayır, FadCam tamamen reklamsızdır.</item>
+        <item>Hayır, LensLock herhangi bir kullanıcı verisi toplamaz.</item>
+        <item>Hayır, LensLock tamamen reklamsızdır.</item>
         <item>Filigranlarınıza konum bilgisi eklemek için.</item>
         <item>Otomatik güncelleme kontrolü için.</item>
         <item>Hayır, tüm veriler cihazınızda saklanır.</item>
         <item>Videolarınız cihazınızda yerel olarak saklanır.</item>
-        <item>Hayır, FadCam hiç veri paylaşmaz veya toplamaz, çökme günlükleri bile dahil.</item>
+        <item>Hayır, LensLock hiç veri paylaşmaz veya toplamaz, çökme günlükleri bile dahil.</item>
         <item> </item>
         <item> </item>
         <item> </item>
@@ -140,9 +140,9 @@
     <string name="note_under_dev">Önemli: Bu uygulama şu anda geliştirme aşamasında. Yeni özellikler düzenli olarak ekleniyor.</string>
     <string name="button_readme_github">GitHub Deposu</string>
     <string name="discord_title">Discord Sunucusu</string>
-    <string name="thankyou_msg">FadCam\'i kullandığınız için teşekkür ederiz!</string>
+    <string name="thankyou_msg">LensLock\'i kullandığınız için teşekkür ederiz!</string>
     <string name="settings_title">Ayarlar</string>
-    <string name="array_watermark_time_fadcam">FadCam ile Zaman</string>
+    <string name="array_watermark_time_fadcam">LensLock ile Zaman</string>
     <string name="array_watermark_timeonly">Zaman Damgası</string>
     <string name="array_watermark_nomark">Filigran Yok</string>
     <string name="toast_video_not_found">Hata: Video bulunamadı</string>
@@ -251,10 +251,10 @@
     <string name="setting_debug_title">Hata Ayıklama Günlüğü</string>
     <!-- Onboarding Settings -->
     <string name="setting_onboarding_title">Sonraki Başlatmada Karşılama Ekranını Göster</string>
-    <string name="note_onboarding">FadCam\'i bir sonraki açışınızda uygulama tanıtımını ve izin kılavuzunu görmek için etkinleştirin.</string>
+    <string name="note_onboarding">LensLock\'i bir sonraki açışınızda uygulama tanıtımını ve izin kılavuzunu görmek için etkinleştirin.</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">Başlangıçta Otomatik Güncelleme Kontrolü</string>
-    <string name="note_auto_update_check">Açıkken FadCam, GitHub\'da daha yeni bir sürüm olup olmadığını kontrol eder. Yalnızca uygulamayı açtığınızda çalışır, en fazla saatte bir — asla arka planda çalışmaz.\n\nKontrol, bu uygulamanın genel sürüm akışına yapılan basit bir GET isteğidir. Hakkınızda hiçbir şey gönderilmez: hesap yok, tanımlayıcı yok, analitik yok. Uygulamanın okuduğu akışın aynısını görmek için dokunun:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nBu istek GitHub\'a gider, dolayısıyla FadCam\'in değil GitHub\'ın gizlilik politikası geçerlidir.\n(Varsayılan: Açık)</string>
+    <string name="note_auto_update_check">Açıkken LensLock, GitHub\'da daha yeni bir sürüm olup olmadığını kontrol eder. Yalnızca uygulamayı açtığınızda çalışır, en fazla saatte bir — asla arka planda çalışmaz.\n\nKontrol, bu uygulamanın genel sürüm akışına yapılan basit bir GET isteğidir. Hakkınızda hiçbir şey gönderilmez: hesap yok, tanımlayıcı yok, analitik yok. Uygulamanın okuduğu akışın aynısını görmek için dokunun:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nBu istek GitHub\'a gider, dolayısıyla LensLock\'in değil GitHub\'ın gizlilik politikası geçerlidir.\n(Varsayılan: Açık)</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">Depolama Konumu</string>
     <string name="storage_location_description">Kayıtların nereye kaydedileceğini seçin.</string>
@@ -432,11 +432,11 @@
     <string name="watermark_preview_heading">Önizleme</string>
     <string name="watermark_options_heading">Seçenekler</string>
     <string name="watermark_style_row_title">Filigran Stili</string>
-    <string name="watermark_style_time_fadcam_label">FadCam ile Zaman</string>
+    <string name="watermark_style_time_fadcam_label">LensLock ile Zaman</string>
     <string name="watermark_style_timeonly_label">Zaman Damgası</string>
     <string name="watermark_style_badge_label">Sadece Marka Etiketi</string>
     <string name="watermark_style_none_label">Filigran Yok</string>
-    <string name="helper_watermark_preview">Filigran, kaydedilen videonuzun sol üst köşesinde bu şekilde görünecek.\nKomik bilgi: 10/Tem/2024 16:47, FadCam v1.0\'ın ilk yayınlandığı zamandır.</string>
+    <string name="helper_watermark_preview">Filigran, kaydedilen videonuzun sol üst köşesinde bu şekilde görünecek.\nKomik bilgi: 10/Tem/2024 16:47, LensLock v1.0\'ın ilk yayınlandığı zamandır.</string>
     <string name="helper_location_format">Konumun filigranda nasıl görüneceğini seçin: tam koordinatlar veya ters coğrafi kodlama ile tam adres (zoom=18, bina seviyesinde hassasiyet).</string>
     <string name="helper_location_overlay_short">Filigranın altına yaklaşık koordinatlar ekler.</string>
     <string name="helper_theme_option">Bir tema seçin. Anında uygulanır.</string>
@@ -454,7 +454,7 @@
     <string name="widget_show_date_title">Tarihi Göster</string>
     <string name="widget_date_format_title">Tarih Formatı</string>
     <string name="widget_arabic_date_title">Arapça Tarih</string>
-    <string name="widget_branding_title">FadSecLab Markalaması</string>
+    <string name="widget_branding_title">LensLock Markalaması</string>
     <string name="widget_time_format_12h">12 saat (3:30 ÖS)</string>
     <string name="widget_time_format_24h">24 saat (15:30)</string>
     <string name="widget_date_format_sample">13 Ağu 2025</string>
@@ -508,8 +508,8 @@
     <string name="shortcut_purpose_stop">Bu kısayol, mevcut kaydı durdurur.</string>
     <string name="shortcut_purpose_toggle">Kaydı varsayılan kamerayla başlatan veya durduran tek bir dinamik kısayol — manuel kontrol için ayrı Başlat ve Durdur kısayollarını kullanın.</string>
     <string name="shortcut_purpose_torch">Bu kısayol, feneri açar/kapatır.</string>
-    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve FadCam/FadShot konumuna kaydeder.</string>
-    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve FadCam/FadShot konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
+    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve LensLock/FadShot konumuna kaydeder.</string>
+    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve LensLock/FadShot konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
     <string name="widget_customize_action_label">Özelleştir</string>
     <string name="widget_customize_action_subtitle">Saat, tarih, tema seçenekleri</string>
     <string name="shortcut_start_current">Mevcut ile Başlat</string>
@@ -520,7 +520,7 @@
     <string name="screenshot_capture_failed">Ekran görüntüsü alınamadı</string>
     <string name="screenshot_capture_system_saved">Ekran görüntüsü sistem tarafından alındı. Sistem ekran görüntülerine kaydedildi.</string>
     <string name="screenshot_accessibility_enable_needed">Kayıt istemi olmadan bu kısayolu kullanmak için Erişilebilirlik\'te &quot;FadRec Ekran Görüntüsü&quot;nü etkinleştirin.</string>
-    <string name="screenshot_accessibility_service_desc">FadRec kısayolu için ekran görüntüsü alır ve FadCam/FadShot\'a kaydeder.</string>
+    <string name="screenshot_accessibility_service_desc">FadRec kısayolu için ekran görüntüsü alır ve LensLock/FadShot\'a kaydeder.</string>
     <string name="shortcuts_video_category">Video Kaydı</string>
     <string name="shortcuts_picture_category">Resim</string>
     <string name="stream_view_all_endpoints_desc">Tüm API uç noktalarını görüntüle (GET/POST)</string>
@@ -625,7 +625,7 @@
     <string name="stream_notes_wifi">• İstemciler yayına erişmek için aynı WiFi ağında olmalıdır</string>
     <string name="stream_notes_quality">• Yayın kalitesi (DÜŞÜK/ORTA/YÜKSEK/ULTRA), ağ sorunlarını önlemek için FPS sınırını ve bit hızını kontrol eder</string>
     <string name="stream_notes_resolution">• Yayın yönü ve çözünürlüğü normal kayıt ayarlarınızdan alınır (Video Ayarları → Çözünürlük ve Yön). Yayın boyutlarını değiştirmek için bunları ayarlayın</string>
-    <string name="stream_notes_cellular">⚠️ Yalnızca WiFi sınırlaması: hücresel ağlar gelen bağlantıları engeller, bu yüzden yayın yalnızca telefonunuz ve izleyici aynı WiFi ağındayken çalışır.\n\nFadCam Pro+ ayrı bir kademedir ve henüz mevcut değil. Her yerden — WiFi veya hücresel — FadCam\'in uçtan uca şifreli relay sunucusu üzerinden yayın yapmayı sağlayacak; port yönlendirme veya yönlendirici değişikliği gerekmez.</string>
+    <string name="stream_notes_cellular">⚠️ Yalnızca WiFi sınırlaması: hücresel ağlar gelen bağlantıları engeller, bu yüzden yayın yalnızca telefonunuz ve izleyici aynı WiFi ağındayken çalışır.\n\nLensLock Pro+ ayrı bir kademedir ve henüz mevcut değil. Her yerden — WiFi veya hücresel — LensLock\'in uçtan uca şifreli relay sunucusu üzerinden yayın yapmayı sağlayacak; port yönlendirme veya yönlendirici değişikliği gerekmez.</string>
     <string name="cloud_account_link">Cihazı Bağla</string>
     <string name="cloud_account_unlink">Cihazın Bağlantısını Kes</string>
     <string name="cloud_account_connecting">Bağlanıyor…</string>
@@ -633,7 +633,7 @@
     <string name="cloud_account_not_linked">Bağlı Değil</string>
     <string name="cloud_account_device_name_hint">Cihaz adını girin (örn. Telefonum)</string>
     <string name="cloud_account_device_name_title">Cihazınızı Adlandırın</string>
-    <string name="cloud_account_device_name_desc">Bu ad, FadSec Cloud panonuzda görünecek</string>
+    <string name="cloud_account_device_name_desc">Bu ad, LensLock Cloud panonuzda görünecek</string>
     <string name="cloud_account_device_id">Cihaz Kimliği</string>
     <string name="cloud_account_link_success">Cihaz başarıyla bağlandı!</string>
     <string name="cloud_account_link_failed">Cihaz bağlanamadı. Lütfen tekrar deneyin.</string>
@@ -642,13 +642,13 @@
     <string name="cloud_account_helper_text">Hesabınızla bağlantıyı kesmek için bağlantıyı kaldırın. Farklı bir adla tekrar bağlayabilirsiniz.</string>
     <string name="cloud_streaming_title">Bulut Akışı</string>
     <string name="cloud_streaming_status_off">Yalnızca yerel akış</string>
-    <string name="cloud_streaming_status_on">FadSec Cloud\'a yükleniyor</string>
+    <string name="cloud_streaming_status_on">LensLock Cloud\'a yükleniyor</string>
     <string name="e2e_encryption_title">E2E Akış Şifrelemesi</string>
     <string name="e2e_encryption_not_configured">Yapılandırılmamış — bulut akışını etkinleştirmek için yapılandırın</string>
     <string name="e2e_encryption_configured">Yapılandırıldı — segmentler uçtan uca şifrelenir</string>
     <string name="e2e_encryption_setup_title">E2E Şifreleme Şifresi Belirleyin</string>
-    <string name="e2e_encryption_setup_hint">FadSec ID şifrenizi girin</string>
-    <string name="e2e_encryption_setup_desc">FadSec ID şifreniz, akış şifreleme anahtarını oluşturmak için kullanılır. Bu, akışları görüntülemek için FadCam panosunda kullandığınız şifreyle eşleşmelidir.</string>
+    <string name="e2e_encryption_setup_hint">LensLock ID şifrenizi girin</string>
+    <string name="e2e_encryption_setup_desc">LensLock ID şifreniz, akış şifreleme anahtarını oluşturmak için kullanılır. Bu, akışları görüntülemek için LensLock panosunda kullandığınız şifreyle eşleşmelidir.</string>
     <string name="e2e_encryption_change_title">E2E Şifreleme Şifresini Değiştir</string>
     <string name="streaming_mode_title">Akış Hedefi</string>
     <string name="streaming_mode_local">Yerel Ağ</string>
@@ -679,7 +679,7 @@
     <string name="lab_section_about">Hakkında</string>
     <string name="home_sidebar_discord_sub">Topluluğa Katıl</string>
     <string name="privacy_black_mode_title">Gizlilik Siyah Ekranı</string>
-    <string name="privacy_black_mode_helper">Cihazınız uygulamayı arka planda kapatıyorsa, uygulamayı ön planda çalışır durumda tutmak için bu özelliği kullanabilirsiniz.\n\nKayıt devam ederken ekranın kapalı görünmesini sağlayan siyah bir ekran katmanı görünür.\n\nEtkinleştirmek için Ana Sayfa sekmesinin üst başlığındaki FadCam simgesine dokunun.</string>
+    <string name="privacy_black_mode_helper">Cihazınız uygulamayı arka planda kapatıyorsa, uygulamayı ön planda çalışır durumda tutmak için bu özelliği kullanabilirsiniz.\n\nKayıt devam ederken ekranın kapalı görünmesini sağlayan siyah bir ekran katmanı görünür.\n\nEtkinleştirmek için Ana Sayfa sekmesinin üst başlığındaki LensLock simgesine dokunun.</string>
     <string name="privacy_black_mode_enable_title">Gizlilik Siyah Modu\'nu Etkinleştir</string>
     <string name="privacy_black_gestures_title">Çıkış Yöntemleri</string>
     <string name="privacy_black_gestures_helper">Gizlilik Siyah Modu\'ndan çıkmak için hangi hareketlerin kullanılabileceğini seçin.\n\nNot: Takılıp kalmamak için en az bir çıkış yöntemi etkin kalmalıdır!</string>
@@ -716,7 +716,7 @@
     <string name="screen_rec_settings_subtitle">Kalite, ses ve çıktı ayarları</string>
     <string name="screen_rec_resolution">Çözünürlük</string>
     <string name="screen_rec_framerate">Kare Hızı</string>
-    <string name="note_screen_codec">Ekran kaydı kodekini seçin\n(Varsayılan: %1$s)\nİpucu: H.265 (HEVC) aynı kalitede daha küçük dosyalar üretir. Bu cihazda kullanılabilir bir HEVC kodlayıcı yoksa FadCam otomatik olarak H.264 ile kaydeder.</string>
+    <string name="note_screen_codec">Ekran kaydı kodekini seçin\n(Varsayılan: %1$s)\nİpucu: H.265 (HEVC) aynı kalitede daha küçük dosyalar üretir. Bu cihazda kullanılabilir bir HEVC kodlayıcı yoksa LensLock otomatik olarak H.264 ile kaydeder.</string>
     <string name="screen_rec_bitrate">Bit Hızı</string>
     <string name="screen_rec_orientation">Yön</string>
     <string name="screen_rec_bitrate_mode_manual">Manuel (CBR)</string>
@@ -862,7 +862,7 @@
     <string name="mini_app_qr_generator_title">QR Oluşturucu</string>
     <string name="mini_app_qr_generator_desc">Metin, URL ve kişilerden QR kodları oluşturun</string>
     <string name="mini_apps_planned_shortcuts_title">Planlanan: Kısayollar ve Otomasyon</string>
-    <string name="mini_apps_planned_shortcuts_desc">Herhangi bir Mini Uygulama\'ya FadCam\'i açmadan anında erişim için ana ekran kısayolları.\n\nMini Uygulamaları programlı olarak tetiklemek için intent tabanlı otomasyon desteği (Tasker, MacroDroid, vb.) — otomatik iş akışlarınızdan QR tarama, fener ve daha fazlasını kullanın.</string>
+    <string name="mini_apps_planned_shortcuts_desc">Herhangi bir Mini Uygulama\'ya LensLock\'i açmadan anında erişim için ana ekran kısayolları.\n\nMini Uygulamaları programlı olarak tetiklemek için intent tabanlı otomasyon desteği (Tasker, MacroDroid, vb.) — otomatik iş akışlarınızdan QR tarama, fener ve daha fazlasını kullanın.</string>
     <string name="accessibility_thumbnail_progress">%1$d%% izlendi</string>
     <string name="readme_github_subtitle">Kaynak kodu &amp; sürümler</string>
     <string name="readme_discord_subtitle">Topluluğa katıl</string>
@@ -950,11 +950,11 @@
     <string name="home_elapsed_font_monospace_desc">Daha net sabit genişlikli rakamlar için Android\'in yerleşik monospace yazı tipini kullanır</string>
     <string name="home_elapsed_font_doto_desc">Daha belirgin bir dijital süre görünümü için Doto yazı tipini kullanır</string>
     <string name="home_elapsed_flag_option">Bayrak vurgusu</string>
-    <string name="home_elapsed_flag_option_desc">Sürenin arkasındaki FadSec Lab bayrak vurgusunu göster veya gizle</string>
-    <string name="home_elapsed_flag_helper">FadSec Lab bayrak vurgusunun geçen sürenin arkasında gösterilip gösterilmeyeceğini seçin.</string>
-    <string name="home_elapsed_flag_show">FadSec Lab bayrağını göster (Varsayılan)</string>
+    <string name="home_elapsed_flag_option_desc">Sürenin arkasındaki LensLock bayrak vurgusunu göster veya gizle</string>
+    <string name="home_elapsed_flag_helper">LensLock bayrak vurgusunun geçen sürenin arkasında gösterilip gösterilmeyeceğini seçin.</string>
+    <string name="home_elapsed_flag_show">LensLock bayrağını göster (Varsayılan)</string>
     <string name="home_elapsed_flag_show_desc">Sürenin arkasında markalı bayrak vurgusunu görüntüle</string>
-    <string name="home_elapsed_flag_hide">FadSec Lab bayrağını gizle</string>
+    <string name="home_elapsed_flag_hide">LensLock bayrağını gizle</string>
     <string name="home_elapsed_flag_hide_desc">Geçen süre alanını bayrak vurgusu olmadan temiz tut</string>
     <string name="home_elapsed_background_option">Arka Plan</string>
     <string name="home_elapsed_background_option_desc">Geçen sürenin siyah, beyaz veya şeffaf bir kart üzerinde durmasını seçin</string>
@@ -1304,7 +1304,7 @@
 <string name="row_raw_audio_title">Ham ses</string>
 <string name="raw_audio_banner">Tamamen ham ses bu cihazda mevcut değil</string>
 <string name="delete_single_video_subtitle">Bu kaydı kaldır</string>
-<string name="note_debug_detailed">Etkinleştirildiğinde, FadCam hata ayıklama günlüğü HTML dosyasını (FADCAM_debug.html) herkese açık İndirilenler/FadCam/ klasörüne yazar. Sorun bildirirken bu dosyayı paylaşın. Gelecekteki yazmaları durdurmak için kapatın.\nNot: Hata ayıklama günlüğü kayıt sırasında performans yükü ekleyebilir — sorun gidermiyorsanız kapalı tutun.</string>
+<string name="note_debug_detailed">Etkinleştirildiğinde, LensLock hata ayıklama günlüğü HTML dosyasını (FADCAM_debug.html) herkese açık İndirilenler/LensLock/ klasörüne yazar. Sorun bildirirken bu dosyayı paylaşın. Gelecekteki yazmaları durdurmak için kapatın.\nNot: Hata ayıklama günlüğü kayıt sırasında performans yükü ekleyebilir — sorun gidermiyorsanız kapalı tutun.</string>
 <string name="location_format_title">Konum Biçimi</string>
 <string name="location_format_coordinates">Yalnızca Koordinatlar</string>
 <string name="location_format_address">Tam Adres</string>
@@ -1363,7 +1363,7 @@
 <string name="shortcuts_choose_from_app_icons">Uygulama simgelerinden seç</string>
 <string name="shortcuts_choose_from_gallery">Galeriden seç</string>
 <string name="shortcut_purpose_start_front">Bu kısayol, ön kamera ile kaydı başlatır.</string>
-<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve FadCam/FadShot konumuna kaydeder.</string>
+<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve LensLock/FadShot konumuna kaydeder.</string>
 <string name="shortcut_start_back">Arkadan Başlat</string>
 <string name="shortcut_start_front">Önden Başlat</string>
 <string name="preview_quick_actions_title">Önizleme hızlı işlemleri</string>
@@ -1469,9 +1469,9 @@
 <string name="faditor_info_title">Faditor Mini Hakkında</string>
 <string name="faditor_info_subtitle">Yerleşik düzenleyici hakkında bilmeniz gereken her şey</string>
 <string name="faditor_info_how_title">Nasıl çalışır</string>
-<string name="faditor_info_how_desc">Cihazınızdan veya FadCam kayıtlarınızdan herhangi bir video seçin. Zaman çizelgesini kullanarak kare kare kırpın, ardından dışa aktarın. Tüm işlemler cihazınızda yerel olarak gerçekleşir — hiçbir şey yüklenmez.\n\nDüzenleme ilerlemeniz her birkaç saniyede bir ve düzenleyiciden her ayrıldığınızda otomatik olarak kaydedilir, böylece uygulama beklenmedik şekilde kapanırsa hiçbir çalışma kaybolmaz.</string>
+<string name="faditor_info_how_desc">Cihazınızdan veya LensLock kayıtlarınızdan herhangi bir video seçin. Zaman çizelgesini kullanarak kare kare kırpın, ardından dışa aktarın. Tüm işlemler cihazınızda yerel olarak gerçekleşir — hiçbir şey yüklenmez.\n\nDüzenleme ilerlemeniz her birkaç saniyede bir ve düzenleyiciden her ayrıldığınızda otomatik olarak kaydedilir, böylece uygulama beklenmedik şekilde kapanırsa hiçbir çalışma kaybolmaz.</string>
 <string name="faditor_info_convert_title">Akıllı dönüştürme</string>
-<string name="faditor_info_convert_desc">FadCam, çökmeye dayanıklı bir biçim olan parçalanmış MP4 (fMP4) formatında kayıt yapar. Standart bir MP4\'ün tek bir sonlandırılmış kapsayıcısı varken, fMP4 videoyu küçük bağımsız parçalar halinde yazar. Bu, uygulama çökse veya kayıt aniden dursa bile görüntülerinizin bozulmadan kalması anlamına gelir.\n\nAncak, harici video oynatıcılar, galeri uygulamaları ve dosya yöneticileri bu dosyalarda arama, ilerletme veya doğru süreyi görüntüleme yapamaz. Bu bir hata değil — güvenilirlik için kasıtlı bir tasarım ödünleşimidir.\n\nVideolarınızı FadCam dışında — Google Drive, bir bilgisayar veya başka bir konumda — saklamayı planlıyorsanız, önce dönüştürmelisiniz. Aksi takdirde dosyalar normal oynatma için kullanılamaz.\n\nDönüştürmek için: videoyu burada Faditor Mini\'de açın ve Dışa Aktar\'a dokunun. Dönüştürülen standart MP4, Kayıtlar sekmenizde görünecek, galerinize kaydetmeye veya herhangi bir yerde paylaşmaya hazır olacaktır. İşlem anlık ve kayıpsızdır — yeniden kodlama veya kalite kaybı yoktur.</string>
+<string name="faditor_info_convert_desc">LensLock, çökmeye dayanıklı bir biçim olan parçalanmış MP4 (fMP4) formatında kayıt yapar. Standart bir MP4\'ün tek bir sonlandırılmış kapsayıcısı varken, fMP4 videoyu küçük bağımsız parçalar halinde yazar. Bu, uygulama çökse veya kayıt aniden dursa bile görüntülerinizin bozulmadan kalması anlamına gelir.\n\nAncak, harici video oynatıcılar, galeri uygulamaları ve dosya yöneticileri bu dosyalarda arama, ilerletme veya doğru süreyi görüntüleme yapamaz. Bu bir hata değil — güvenilirlik için kasıtlı bir tasarım ödünleşimidir.\n\nVideolarınızı LensLock dışında — Google Drive, bir bilgisayar veya başka bir konumda — saklamayı planlıyorsanız, önce dönüştürmelisiniz. Aksi takdirde dosyalar normal oynatma için kullanılamaz.\n\nDönüştürmek için: videoyu burada Faditor Mini\'de açın ve Dışa Aktar\'a dokunun. Dönüştürülen standart MP4, Kayıtlar sekmenizde görünecek, galerinize kaydetmeye veya herhangi bir yerde paylaşmaya hazır olacaktır. İşlem anlık ve kayıpsızdır — yeniden kodlama veya kalite kaybı yoktur.</string>
 <string name="faditor_info_export_title">Dışa aktarılan dosyalar</string>
 <string name="faditor_info_export_desc">Dışa aktarılan videolar, "Faditor_" öneki ve ardından bir zaman damgası ile aktif depolama konumunuza (Ayarlar\'da yapılandırılanla aynı) kaydedilir. Orijinal kayıtlarınızla birlikte Kayıtlar sekmesinde görünürler.</string>
 <string name="faditor_info_temp_title">Geçici dosyalar ve önbellek</string>
@@ -1480,11 +1480,11 @@
 <string name="faditor_info_projects_desc">Tüm düzenleme oturumlarınız hızlı erişim için gösterilir. Her proje, video URI\'si, kırpma noktaları ve zaman damgalarını içeren küçük bir JSON dosyası olarak cihazınızda saklanır — videolarınızın hiçbir kopyası oluşturulmaz. Projeler her birkaç saniyede bir otomatik kaydedilir, böylece ilerlemeniz asla kaybolmaz.\n\nArtık ihtiyacınız olmayan projeleri çoklu seçim kontrol listesi simgesini kullanarak silebilirsiniz. Bir projeyi silmek yalnızca düzenleme oturumu verilerini kaldırır; orijinal video dosyalarınız dokunulmadan kalır.</string>
 <string name="faditor_your_recordings">Kayıtlarınız</string>
 <string name="faditor_browse_device">Cihazda Gözat</string>
-<string name="faditor_no_recordings">Henüz kayıt bulunamadı. Videolarınızı burada görmek için FadCam ile kayda başlayın.</string>
+<string name="faditor_no_recordings">Henüz kayıt bulunamadı. Videolarınızı burada görmek için LensLock ile kayda başlayın.</string>
 <string name="faditor_browse_device_desc">Cihazınızdan herhangi bir video seçin</string>
 <string name="faditor_scanning">Kayıtlar taranıyor…</string>
-<string name="faditor_source_chooser_desc">Galerinizden bir video seçin veya FadCam kayıtlarınızdan birini seçin</string>
-<string name="faditor_recordings_helper">Aktif depolama konumunuzdan FadCam ile kaydedilmiş videolar</string>
+<string name="faditor_source_chooser_desc">Galerinizden bir video seçin veya LensLock kayıtlarınızdan birini seçin</string>
+<string name="faditor_recordings_helper">Aktif depolama konumunuzdan LensLock ile kaydedilmiş videolar</string>
 <string name="label_recommended">(Önerilen)</string>
 <string name="universal_back">Geri</string>
 <string name="audio_bitrate_recommended_line">Önerilen: 192000 bps</string>
@@ -1525,7 +1525,7 @@
     <string name="digital_forensics_status_disabled">Devre Dışı</string>
     <string name="digital_forensics_overlay">Canlı Önizlemede AI Katmanını Göster</string>
     <string name="digital_forensics_helper">Dijital Adli Bilişim iki bölümden oluşur: canlı önizleme katmanı ve kaydedilmiş kanıtlar. Yalnızca canlı görsel AI etiketleri istiyorsanız, Kanıt Toplamayı kapalı tutun. Adli geçmişe ihtiyacınız varsa, Kanıt Toplamayı açın ve ne saklanacağını seçin.</string>
-    <string name="digital_forensics_enable_helper">Bunu akıllı kanıt sensörünüz olarak düşünün. Etkinleştirildiğinde, FadCam algılanan aktivitenin bir zaman çizelgesini tutar, böylece daha sonra önemli anlara atlayabilirsiniz.</string>
+    <string name="digital_forensics_enable_helper">Bunu akıllı kanıt sensörünüz olarak düşünün. Etkinleştirildiğinde, LensLock algılanan aktivitenin bir zaman çizelgesini tutar, böylece daha sonra önemli anlara atlayabilirsiniz.</string>
     <string name="digital_forensics_evidence_enable">Kanıt Toplamayı Etkinleştir</string>
     <string name="digital_forensics_evidence_helper">Etkinleştirildiğinde, tespitler gerçek zamanlı olarak kaydedilmiş kanıt kareleriyle adli veritabanına yazılır. Yalnızca depolama büyümesi olmadan canlı önizleme etiketleri istiyorsanız bunu kapalı tutun.</string>
     <string name="digital_forensics_capture_scope">Kanıt Yakalama Kapsamı</string>
@@ -1718,9 +1718,9 @@
     <string name="new_project">Yeni Proje</string>
     <string name="delete">Sil</string>
     <string name="fadcam_pro_subtitle">Tam gizlilik için premium özellikler</string>
-    <string name="fadcam_pro_get_button">FadCam Pro\'yu Al</string>
-    <string name="fadcam_pro_support_message">FadCam her zaman reklamsız ve izlemesiz olarak ücretsiz kalacak. Tüm projeyi kendi başıma yürütüyorum ve bu sürekli zaman ve çalışma gerektiriyor. Pro\'ya yükseltmek (şu anda ücretsiz) geliştirmeyi desteklemeye yardımcı oluyor ve karşılığında tam ücretsiz sürümün üzerine Pro özellikleri aracılığıyla ek değer sunabiliyorum. Projeyi desteklediğiniz için teşekkürler :)</string>
-    <string name="fadcam_pro_separate_apk">Bağımsız uygulama • FadCam ile birlikte çalışır</string>
+    <string name="fadcam_pro_get_button">LensLock Pro\'yu Al</string>
+    <string name="fadcam_pro_support_message">LensLock her zaman reklamsız ve izlemesiz olarak ücretsiz kalacak. Tüm projeyi kendi başıma yürütüyorum ve bu sürekli zaman ve çalışma gerektiriyor. Pro\'ya yükseltmek (şu anda ücretsiz) geliştirmeyi desteklemeye yardımcı oluyor ve karşılığında tam ücretsiz sürümün üzerine Pro özellikleri aracılığıyla ek değer sunabiliyorum. Projeyi desteklediğiniz için teşekkürler :)</string>
+    <string name="fadcam_pro_separate_apk">Bağımsız uygulama • LensLock ile birlikte çalışır</string>
     <string name="fadcam_pro_feature_everything_icon">Her Şey</string>
     <string name="fadcam_pro_feature_everything">Her Şey</string>
     <string name="fadcam_pro_header_button">Pro\'yu Al</string>
@@ -1729,7 +1729,7 @@
     <string name="codec_switch_and_record">H.264\'e Geç ve Kaydet</string>
     <string name="codec_switched_to_h264">✓ Kodek H.264\'e değiştirildi. Kayıt başlatılıyor...</string>
     <string name="stream_notes_android14_screen">⚠️ Android 14+: Sistem kısıtlaması, ekran kapalıyken kaydı engeller. Geçici çözümler: (1) Ayarlar → Güvenlik\'te \"Siyah Ekran Modu\"nu etkinleştirin veya (2) Ekran kilidini devre dışı bırakın (PIN/parmak izi olmadan). Her ikisi de kesintisiz uzaktan kayda izin verir</string>
-    <string name="fullscreen_preview_enter">FadCam Önizlemesi</string>
+    <string name="fullscreen_preview_enter">LensLock Önizlemesi</string>
     <string name="fullscreen_preview_close">Tam ekranı kapat</string>
     <string name="fullscreen_preview_not_recording">Tam ekran önizlemeyi kullanmak için önce kayda başlayın</string>
     <string name="fullscreen_focus_on">Odak: AÇIK</string>
@@ -1749,7 +1749,7 @@
     <string name="automation_row_subtitle">Tuş atama, Bluetooth kumandalar, ses tuşları</string>
     <string name="setting_volume_shutter_title">Ses Tuşu Deklanşörü</string>
     <string name="setting_volume_shutter_summary">Ses tuşları ana sekmede kamera deklanşörü görevi görür</string>
-    <string name="setting_volume_shutter_footer">Ses tuşları ana sekmede deklanşörünüz olur:\n• Dokun — fotoğraf çek\n• Çift dokun — kamerayı değiştir\n• Basılı tut — kaydı başlat veya durdur\n\nBluetooth uzaktan deklanşörler de çalışır ve aynı eylemleri tetikler. Tuşlar FadCam ana sekmesi açıkken çalışır — gelecek sürümler herhangi bir tuşun FadCam eylemlerini arka planda bile tetiklemesini sağlayacak.\n\nŞimdilik FadCam kısayollarını eşlemek için MacroDroid kullanın — bunları Ayarlar → Kısayollar ve Widget\'lar bölümünde bulabilirsiniz.</string>
+    <string name="setting_volume_shutter_footer">Ses tuşları ana sekmede deklanşörünüz olur:\n• Dokun — fotoğraf çek\n• Çift dokun — kamerayı değiştir\n• Basılı tut — kaydı başlat veya durdur\n\nBluetooth uzaktan deklanşörler de çalışır ve aynı eylemleri tetikler. Tuşlar LensLock ana sekmesi açıkken çalışır — gelecek sürümler herhangi bir tuşun LensLock eylemlerini arka planda bile tetiklemesini sağlayacak.\n\nŞimdilik LensLock kısayollarını eşlemek için MacroDroid kullanın — bunları Ayarlar → Kısayollar ve Widget\'lar bölümünde bulabilirsiniz.</string>
     <string name="shortcuts_macrodroid_template">Resmi MacroDroid şablonu: https://templates.macrodroid.com/view/28194</string>
     <string name="thermal_guardian_title">Isı Koruyucu</string>
     <string name="thermal_guardian_row_subtitle">Aşırı ısınmayı önlemek için kaydı otomatik ayarla</string>
@@ -1785,7 +1785,7 @@
     <string name="motion_lab_debug_copy_done">Hareket anlık görüntüsü kopyalandı</string>
     <string name="motion_lab_info_cd">Motion Lab bilgisi</string>
     <string name="motion_lab_info_title">Hareketle Otomatik Kayıt</string>
-    <string name="motion_lab_info_body">Bu, FadCam\'in Hareketle Otomatik Kayıt özelliğidir.\n\nBasit kelimelerle nasıl çalışır:\n- Kameranız aktif kalır ve kareleri cihaz üzerinde gerçek zamanlı olarak analiz eder.\n- Cihaz içi makine öğrenimi modeli ve hareket mantığı hareket arar.\n- Geçerli bir hareket tespit edildiğinde, kayıt başlar/devam eder.\n- Hareket devam ettiği sürece kayıt devam eder.\n- Hareket durduktan sonra, Kayıt Sonrası süresi boyunca seçtiğiniz ek saniyeler kadar kayıt devam eder.\n- Ardından kayıt duraklar ve bir sonraki hareket olayını bekler.\n\nKayıt duraklatıldığında, uygulama hâlâ kareleri bellekte analiz ediyordur, ancak hareket tekrar algılanana kadar yeni video verisi yazmaz.\n\nNasıl kullanılır (çoğu kullanıcı için):\n- Tüm seçenekleri varsayılan değerlerde bırakın.\n- Bu ekranda Hareket Sensörü\'nü AÇIN.\n- Ana Sayfa sekmesine gidin ve normal şekilde kayda başlayın.\n- Hareket tabanlı otomatik kayıt otomatik olarak çalışacaktır.\n\nUzak mesafeden kolay test:\n- Bu ekranda Hareketle Otomatik Flaş\'ı AÇIN.\n- Ana Sayfa sekmesinden kayda başlayın.\n- Telefonu odaya bakan bir masaya veya rafa eğimli olarak yerleştirin.\n- Odadan çıkın, ardından girin ve yürüyün.\n- Flaşın yanması, kaydın başladığını uzaktan fark etmenize yardımcı olur.\n- Kayıt, hareket durduktan sonra seçtiğiniz Kayıt Sonrası süresi boyunca devam edecektir.\n\nİpucu: Bu özellik sürekli çalışır, bu nedenle çok yüksek gelişmiş değerler ısıyı artırabilir ve zamanla cihaz sağlığını azaltabilir. Uzun oturumlar için, belirli bir nedeniniz yoksa varsayılanları koruyun.</string>
+    <string name="motion_lab_info_body">Bu, LensLock\'in Hareketle Otomatik Kayıt özelliğidir.\n\nBasit kelimelerle nasıl çalışır:\n- Kameranız aktif kalır ve kareleri cihaz üzerinde gerçek zamanlı olarak analiz eder.\n- Cihaz içi makine öğrenimi modeli ve hareket mantığı hareket arar.\n- Geçerli bir hareket tespit edildiğinde, kayıt başlar/devam eder.\n- Hareket devam ettiği sürece kayıt devam eder.\n- Hareket durduktan sonra, Kayıt Sonrası süresi boyunca seçtiğiniz ek saniyeler kadar kayıt devam eder.\n- Ardından kayıt duraklar ve bir sonraki hareket olayını bekler.\n\nKayıt duraklatıldığında, uygulama hâlâ kareleri bellekte analiz ediyordur, ancak hareket tekrar algılanana kadar yeni video verisi yazmaz.\n\nNasıl kullanılır (çoğu kullanıcı için):\n- Tüm seçenekleri varsayılan değerlerde bırakın.\n- Bu ekranda Hareket Sensörü\'nü AÇIN.\n- Ana Sayfa sekmesine gidin ve normal şekilde kayda başlayın.\n- Hareket tabanlı otomatik kayıt otomatik olarak çalışacaktır.\n\nUzak mesafeden kolay test:\n- Bu ekranda Hareketle Otomatik Flaş\'ı AÇIN.\n- Ana Sayfa sekmesinden kayda başlayın.\n- Telefonu odaya bakan bir masaya veya rafa eğimli olarak yerleştirin.\n- Odadan çıkın, ardından girin ve yürüyün.\n- Flaşın yanması, kaydın başladığını uzaktan fark etmenize yardımcı olur.\n- Kayıt, hareket durduktan sonra seçtiğiniz Kayıt Sonrası süresi boyunca devam edecektir.\n\nİpucu: Bu özellik sürekli çalışır, bu nedenle çok yüksek gelişmiş değerler ısıyı artırabilir ve zamanla cihaz sağlığını azaltabilir. Uzun oturumlar için, belirli bir nedeniniz yoksa varsayılanları koruyun.</string>
     <string name="motion_lab_footer">Yukarıdaki kontrolleri yalnızca özel bir davranışa ihtiyacınız varsa özelleştirin. Çoğu kurulum için varsayılanlar en güvenli ve en güvenilir seçimdir.</string>
     <string name="privacy_black_mode_enabled_toast">Gizlilik Modu Etkin</string>
     <string name="privacy_black_mode_disabled_toast">Gizlilik Modu Devre Dışı</string>
@@ -1857,7 +1857,7 @@
     <string name="remote_client_events">İstemci olayları</string>
     <string name="remote_layers">Katmanlar</string>
     <string name="remote_access_endpoints_desc">Bu HTTP uç noktaları üzerinden yayın sunucunuza erişin</string>
-    <string name="remote_control_via_api_desc">API çağrılarıyla FadCam\'i uzaktan kontrol edin</string>
+    <string name="remote_control_via_api_desc">API çağrılarıyla LensLock\'i uzaktan kontrol edin</string>
     <string name="remote_buffered_segments_desc">Yayına hazır arabelleğe alınmış segmentler</string>
     <string name="remote_battery_low_warning">⚠️ Düşük Pil - Hemen şarj cihazını takın</string>
     <string name="remote_enter_percentage_hint">Yüzde girin</string>
@@ -1869,7 +1869,7 @@
     <string name="sidebar_beta_release">Beta Sürümü</string>
     <string name="update_maybe_later">Belki Sonra</string>
     <string name="update_beta_title">Beta Güncellemesi Mevcut</string>
-    <string name="update_beta_desc">FadCam beta, kararlı sürümün yanına kurulabilen bağımsız bir uygulamadır. Kararlı uygulamanızı veya verilerini etkilemez.\n\nYeni özellikleri kararlı sürüme çıkmadan önce test etmek için beta sürümünü yükleyin.</string>
+    <string name="update_beta_desc">LensLock beta, kararlı sürümün yanına kurulabilen bağımsız bir uygulamadır. Kararlı uygulamanızı veya verilerini etkilemez.\n\nYeni özellikleri kararlı sürüme çıkmadan önce test etmek için beta sürümünü yükleyin.</string>
     <string name="update_get_beta">Beta\'yı Al</string>
     <string name="mini_apps_about_title">Mini Uygulamalar Hakkında</string>
     <string name="mini_apps_current_tools">Mevcut Araçlar</string>
@@ -1929,9 +1929,9 @@
     <string name="setting_app_icon">Uygulama Simgesi</string>
     <string name="setting_splash_screen">Açılış Ekranı</string>
     <string name="splash_screen_dialog_title">Açılış Ekranını Seç</string>
-    <string name="splash_screen_helper">FadCam açılırken ne göstersin seç.</string>
+    <string name="splash_screen_helper">LensLock açılırken ne göstersin seç.</string>
     <string name="splash_style_avatar_desc">Avatar uyanır, uykuya dalar ve Ana ekrana yerleşir</string>
-    <string name="splash_style_flag">FadSec Lab Bayrağı</string>
+    <string name="splash_style_flag">LensLock Bayrağı</string>
     <string name="splash_style_flag_desc">Klasik bayraklı açılış ekranı</string>
 
     <!-- Audio Settings -->
@@ -1955,7 +1955,7 @@
     <string name="about_beta_available">\n\nBeta v%s kullanılabilir</string>
     <string name="about_dialog_error">Hata</string>
     <string name="about_get_beta">Beta Al</string>
-    <string name="about_fadcam_feedback">FadCam Geri Bildirimi</string>
+    <string name="about_fadcam_feedback">LensLock Geri Bildirimi</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">Etkin (%s)</string>
@@ -1972,7 +1972,7 @@
     <string name="settings_location_update_interval_5s">5.0 saniye</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">FadSec Lab tarafından</string>
+    <string name="annotation_by_fadsec_lab">LensLock tarafından</string>
     <string name="annotation_quick_access">Hızlı Erişim</string>
     <string name="annotation_annotate">Not Ekle</string>
     <string name="annotation_enable_tools">Araçları etkinleştir</string>
@@ -2158,26 +2158,26 @@
     <string name="tutorial_dashcam_setup">Dashcam Kurulumu</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">iOS için FadCam</string>
-    <string name="ios_promo_title">FadCam artık iOS\'ta!</string>
+    <string name="fadcam_for_ios_title">iOS için LensLock</string>
+    <string name="ios_promo_title">LensLock artık iOS\'ta!</string>
     <string name="ios_promo_subtitle">Sevdiğiniz gizlilik odaklı kamera uygulaması, artık iPhone için de kullanılabilir</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">Çöp</string>
     <string name="trash_settings_subtitle">Silinen kayıtları ve dosyaları kurtar</string>
-    <string name="trash_settings_info">Bu özellik zaten mevcuttu — sadece ana ekranın üst çubuğundaki FadCam logosuna uzun basmanın arkasında gizliydi. Buraya keşfedilmesi daha kolay olsun diye koyduk.</string>
+    <string name="trash_settings_info">Bu özellik zaten mevcuttu — sadece ana ekranın üst çubuğundaki LensLock logosuna uzun basmanın arkasında gizliydi. Buraya keşfedilmesi daha kolay olsun diye koyduk.</string>
     <string name="trash_settings_hide_button">Bu bölümü gizle</string>
     <string name="trash_settings_hide_dialog_title">Çöp bölümü gizlensin mi?</string>
-    <string name="trash_settings_hide_dialog_message">Çöp bölümü Ayarlar\'dan kaybolacak. Geri getirmek için ana ekranın üst çubuğundaki FadCam logosuna uzun basarak Çöp\'ü açın ve içerideki \"Ayarlar\'da Çöp\'ü Göster\" seçeneğini etkinleştirin.</string>
+    <string name="trash_settings_hide_dialog_message">Çöp bölümü Ayarlar\'dan kaybolacak. Geri getirmek için ana ekranın üst çubuğundaki LensLock logosuna uzun basarak Çöp\'ü açın ve içerideki \"Ayarlar\'da Çöp\'ü Göster\" seçeneğini etkinleştirin.</string>
     <string name="trash_settings_hide_dialog_confirm">Gizle</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">Ayarlarda Göster</string>
     <string name="trash_show_in_settings_desc">Hızlı erişim için Ayarlar sayfasına bir Çöp satırı ekler</string>
-    <string name="fadcam_full_title">FadCam Güç Kullanıcısı</string>
+    <string name="fadcam_full_title">LensLock Güç Kullanıcısı</string>
     <string name="fadcam_full_subtitle">Uzaktan kumanda, hareket kaydı, adli bilişim ve daha fazlası. Tam sürümü deneyin.</string>
-    <string name="app_usage_since_install">FadCam\'i %1$s kullanıyorsun</string>
-    <string name="app_usage_since_install_title">FadCam\'i kullanalı</string>
+    <string name="app_usage_since_install">LensLock\'i %1$s kullanıyorsun</string>
+    <string name="app_usage_since_install_title">LensLock\'i kullanalı</string>
 
 
     <string name="app_age_a_while">bir süredir</string>
@@ -2186,17 +2186,17 @@
     <string name="pro_dossier_header">FADSEC LAB // DAHİLİ DOSYA</string>
     <string name="pro_dossier_got_it">Anladım</string>
     <string name="pro_reminder_intro_title">Pro dramatikleşmeden önce</string>
-    <string name="pro_reminder_intro_subtitle">FadCam\'i %1$s kullanıyorsun. Pro\'nun sunduklarına bir bak.</string>
+    <string name="pro_reminder_intro_subtitle">LensLock\'i %1$s kullanıyorsun. Pro\'nun sunduklarına bir bak.</string>
     <string name="pro_reminder_title_1">Bizim bir geçmişimiz var</string>
     <string name="pro_reminder_title_2">Pro kıskanmaya başladı</string>
     <string name="pro_reminder_title_3">Bil bakalım kim geri döndü</string>
     <string name="pro_reminder_title_4">Artık bu bizim işimiz</string>
     <string name="pro_reminder_title_5">Lütfen şaşırmış gibi yap</string>
     <string name="pro_reminder_title_6">Gelecek hafta aynı saatte?</string>
-    <string name="pro_reminder_subtitle_1">FadCam ile %1$s geçirdin ve hâlâ Pro ile tanışmadın.</string>
-    <string name="pro_reminder_subtitle_2">FadCam\'i %1$s kullanıyorsun. Pro kendini dışlanmış hissetmeye başladı.</string>
-    <string name="pro_reminder_subtitle_3">FadCam ile %1$s. Sana Pro\'yu hatırlatmak için geri döndüm.</string>
-    <string name="pro_reminder_subtitle_4">FadCam ile %1$s. Pro da biraz ilgi istiyor.</string>
+    <string name="pro_reminder_subtitle_1">LensLock ile %1$s geçirdin ve hâlâ Pro ile tanışmadın.</string>
+    <string name="pro_reminder_subtitle_2">LensLock\'i %1$s kullanıyorsun. Pro kendini dışlanmış hissetmeye başladı.</string>
+    <string name="pro_reminder_subtitle_3">LensLock ile %1$s. Sana Pro\'yu hatırlatmak için geri döndüm.</string>
+    <string name="pro_reminder_subtitle_4">LensLock ile %1$s. Pro da biraz ilgi istiyor.</string>
     <string name="pro_reminder_subtitle_5">%1$s oldu ve yine buradayım. Pro\'yu getirdim.</string>
     <string name="pro_reminder_subtitle_6">%1$s geçti. Pro selam söylüyor. Yine.</string>
     <string name="pro_reminder_notification_title_1">Pro kendini dışlanmış hissediyor</string>
@@ -2214,7 +2214,7 @@
     <string name="pro_reminder_back_toast_3">Neredeyse kaçıyordun. Sadece Devam\'a dokun.</string>
     <string name="pro_reminder_after_title">Pro\'ya geç, ben de sonunda seni rahatsız etmeyi bırakayım. Sonsuza dek.</string>
     <string name="pro_reminder_notification_channel_name">Pro hatırlatmaları</string>
-    <string name="pro_reminder_notification_channel_description">FadCam Pro hakkında haftalık hatırlatmalar. Pro sürümünde gösterilmez.</string>
+    <string name="pro_reminder_notification_channel_description">LensLock Pro hakkında haftalık hatırlatmalar. Pro sürümünde gösterilmez.</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="one">%1$d gün sonra döneceğim. Huzurun tadını çıkar.</item>
         <item quantity="other">%1$d gün sonra döneceğim. Huzurun tadını çıkar.</item>
@@ -2224,7 +2224,7 @@
     <string name="pro_screen_calc_desc">Hesap makinesi gibi görünen ayrı bir uygulama.</string>
     <string name="pro_screen_calc_feature">Hesap makinesi uygulaması</string>
     <string name="pro_screen_calculator">Hesap makinesi</string>
-    <string name="pro_screen_claim_body">FadCam\'in özel Hybrid MP4 hattıyla güçlendirildi — Android için özel olarak tasarlandı; kayıtlar çökmeler, biten pil ve ani kapanmalardan sonra bile son saniyeye kadar oynatılabilir kalır.</string>
+    <string name="pro_screen_claim_body">LensLock\'in özel Hybrid MP4 hattıyla güçlendirildi — Android için özel olarak tasarlandı; kayıtlar çökmeler, biten pil ve ani kapanmalardan sonra bile son saniyeye kadar oynatılabilir kalır.</string>
     <string name="pro_screen_claim_title">1 numaralı arka plan video kayıt uygulaması</string>
     <string name="pro_screen_cloud">FadDrive senkronizasyonu</string>
     <string name="pro_screen_cloud_desc">Kayıtlarını şifreli bulutumuzda güvenle yedekle.</string>
@@ -2239,14 +2239,14 @@
     <string name="pro_screen_direct_support">Geliştirici desteği</string>
     <string name="pro_screen_direct_support_desc">Discord\'da geliştiriciden yardım al.</string>
         <string name="pro_screen_support_title">Diğer destek yolları</string>
-    <string name="pro_screen_support_body">Pro ilgini çekmiyor mu? FadCam\'i yine de Patreon veya kripto bağışlarıyla destekleyebilirsin. Her katkı daha fazla özgür, açık kaynak yazılım geliştirmemize yardımcı olur.</string>
+    <string name="pro_screen_support_body">Pro ilgini çekmiyor mu? LensLock\'i yine de Patreon veya kripto bağışlarıyla destekleyebilirsin. Her katkı daha fazla özgür, açık kaynak yazılım geliştirmemize yardımcı olur.</string>
     <string name="pro_screen_patreon_desc">Tek seferlik bağış veya aylık üyelik.</string>
     <string name="pro_screen_crypto_title">Kripto bağışları</string>
     <string name="pro_screen_crypto_desc">Discord veya e-posta ile bize ulaş.</string>
     <string name="pro_screen_stay_connected_title">Bağlantıda kal</string>
     <string name="pro_screen_stay_connected_body">Soru, geri bildirim ya da sadece merhaba mı demek istiyorsun? Senden haber almak isteriz.</string>
     <string name="pro_screen_link_email">E-posta</string>
-    <string name="pro_screen_support_email_subject">FadCam destek talebi</string>
+    <string name="pro_screen_support_email_subject">LensLock destek talebi</string>
     <string name="pro_screen_everything">Tüm ücretsiz özellikler</string>
     <string name="pro_screen_everything_desc">Ücretsiz sürümdeki her şey dahil.</string>
     <string name="pro_screen_fan_desc">Gizliliği ön planda tutan açık kaynaklı uygulama ve çözümlerin geleceğine inanıyorsun.</string>
@@ -2272,10 +2272,10 @@
     <string name="pro_screen_owned_title">%1$s etkin</string>
     <string name="pro_screen_price_detail">3 özel Pro uygulaması · Ömür boyu güncellemeler</string>
     <string name="pro_screen_price_terms">Tek seferlik satın alma</string>
-    <string name="pro_screen_privacy_body">Gizliliğin herkes için olması gerektiğine inanıyoruz. Bu yüzden FadCam\'de reklam, izleyici veya veri toplama yok. Çökme raporlarını bile otomatik olarak toplamıyoruz.\n\n%%100 açık kaynağız, böylece uygulamanın nasıl çalıştığını görebilirsin. Temel gizlilik özellikleri asla bir ödeme duvarının arkasına kilitlenmeyecek.</string>
+    <string name="pro_screen_privacy_body">Gizliliğin herkes için olması gerektiğine inanıyoruz. Bu yüzden LensLock\'de reklam, izleyici veya veri toplama yok. Çökme raporlarını bile otomatik olarak toplamıyoruz.\n\n%%100 açık kaynağız, böylece uygulamanın nasıl çalıştığını görebilirsin. Temel gizlilik özellikleri asla bir ödeme duvarının arkasına kilitlenmeyecek.</string>
     <string name="pro_screen_privacy_title">Gizlilik bugün. Yarın. Sonsuza dek.</string>
     <string name="pro_screen_purchase">Pro Bundle\'ın kilidini aç</string>
-    <string name="pro_screen_purchase_caption">FadSec Lab mağazasını açar</string>
+    <string name="pro_screen_purchase_caption">LensLock mağazasını açar</string>
     <string name="pro_screen_scroll_hint">Daha fazlası için kaydır</string>
     <string name="pro_screen_scroll_top">Başa dön</string>
     <string name="pro_screen_soon_legend">Pro+ ve Lab kademeleri yakında geliyor.</string>
@@ -2284,7 +2284,7 @@
     <string name="pro_screen_weather">Hava durumu</string>
     <string name="pro_screen_weather_desc">Hava durumu uygulaması gibi görünen ayrı bir uygulama.</string>
     <string name="pro_screen_weather_feature">Hava durumu uygulaması</string>
-    <string name="pro_screen_why_pro_body">FadCam Free, birçok uygulamanın ücret aldığı özellikleri zaten içeriyor. Kullanışlı yazılımın gizliliğinden ödün vermemesi gerektiğine inanıyoruz.\n\nFadCam\'i değerli buluyor ve çalışmalarımızı desteklemek istiyorsan Pro, karşılık vermenin ve daha fazlasını almanın bir yolu: üç bağımsız özel uygulama, erken güncellemeler ve diğer ekstralar, FadCam Free\'nin sunduğu her şeyin üzerine.\n\nDesteğin ayrıca FadSec Lab\'de açık kaynaklı, gizlilik öncelikli uygulamalar ve çözümler geliştirmeye devam etmemize yardımcı olur.</string>
+    <string name="pro_screen_why_pro_body">LensLock Free, birçok uygulamanın ücret aldığı özellikleri zaten içeriyor. Kullanışlı yazılımın gizliliğinden ödün vermemesi gerektiğine inanıyoruz.\n\nLensLock\'i değerli buluyor ve çalışmalarımızı desteklemek istiyorsan Pro, karşılık vermenin ve daha fazlasını almanın bir yolu: üç bağımsız özel uygulama, erken güncellemeler ve diğer ekstralar, LensLock Free\'nin sunduğu her şeyin üzerine.\n\nDesteğin ayrıca LensLock\'de açık kaynaklı, gizlilik öncelikli uygulamalar ve çözümler geliştirmeye devam etmemize yardımcı olur.</string>
     <string name="pro_screen_why_pro_title">O zaman neden Pro?</string>
     <string name="pro_screen_bundle">Üç özel uygulama.
 Sonsuza dek senin.</string>
@@ -2298,14 +2298,14 @@ Sonsuza dek senin.</string>
     <string name="pro_showcase_hint">Kilidi aç ve uygulamaları keşfet.</string>
     <string name="pro_showcase_expand_desc">Telefonu tam ekran aç</string>
     <string name="pro_showcase_collapse_desc">Tam ekrandan çık</string>
-    <string name="pro_showcase_phone_desc">FadSec Lab cihaz maketi. Ekranda üç Pro uygulaması var. Telefonu döndürmek için yana sürükle.</string>
+    <string name="pro_showcase_phone_desc">LensLock cihaz maketi. Ekranda üç Pro uygulaması var. Telefonu döndürmek için yana sürükle.</string>
     <string name="pro_showcase_privacy_mark">Tasarımda gizlilik</string>
     <string name="pro_showcase_notes_hint">Not eklemek için yazın</string>
     <string name="pro_showcase_weather_row1">Nem</string>
     <string name="pro_showcase_weather_row2">Rüzgar</string>
     <string name="pro_showcase_restart">Yeniden başlat</string>
     <string name="pro_showcase_access_title">Kamera ve Mikrofon</string>
-    <string name="pro_showcase_access_body">Hava Durumu uygulaması bu önizlemede kameranızı ve mikrofonunuzu kullanıyor. Bu, FadCam\'in sessiz bildirimlerinin bir demosudur — gerçekte hiçbir şey kaydedilmez.</string>
+    <string name="pro_showcase_access_body">Hava Durumu uygulaması bu önizlemede kameranızı ve mikrofonunuzu kullanıyor. Bu, LensLock\'in sessiz bildirimlerinin bir demosudur — gerçekte hiçbir şey kaydedilmez.</string>
     <string name="pro_showcase_access_ok">Anladım</string>
     <string name="pro_showcase_shutting_down">Kapatılıyor…</string>
     <string name="pro_showcase_starting">Başlatılıyor</string>
@@ -2319,20 +2319,20 @@ Sonsuza dek senin.</string>
     <string name="pro_showcase_swipe_unlock">Kilidi açmak için yukarı kaydırın</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">Birkaç izin</string>
-    <string name="permissions_description">FadCam\'in videolarınızı kaydetmesi ve saklaması için birkaç izne ihtiyacı var.</string>
+    <string name="permissions_description">LensLock\'in videolarınızı kaydetmesi ve saklaması için birkaç izne ihtiyacı var.</string>
     <string name="grant_permissions">İzin Ver</string>
     <string name="permissions_note">Devam etmek için tüm izinleri vermelisiniz.</string>
     <string name="permissions_granted">Tüm izinler verildi. Hazırsınız!</string>
     <string name="disable_battery_optimization">Pil optimizasyonunu devre dışı bırak</string>
     <string name="battery_optimization_disabled">Pil optimizasyonu devre dışı</string>
     <string name="onboarding_human_title">Ev kuralları</string>
-    <string name="onboarding_human_desc">İki hızlı şey, sonra içeridesiniz. Kabul etmiyorsanız FadCam\'i hemen kaldırın.</string>
+    <string name="onboarding_human_desc">İki hızlı şey, sonra içeridesiniz. Kabul etmiyorsanız LensLock\'i hemen kaldırın.</string>
     <string name="onboarding_human_button">Beni içeri al!</string>
     <string name="onboarding_permissions_section">İzinler</string>
     <string name="onboarding_battery_section">Pil</string>
     <string name="onboarding_permission_granted">Verildi</string>
     <string name="onboarding_permission_required">Gerekli</string>
-    <string name="onboarding_human_agreement_responsible">FadCam\'i sorumlu şekilde kullanacak ve başkalarının gizliliğine saygı duyacağım.</string>
+    <string name="onboarding_human_agreement_responsible">LensLock\'i sorumlu şekilde kullanacak ve başkalarının gizliliğine saygı duyacağım.</string>
     <string name="onboarding_human_agreement_legal">%1$s belgesini kabul ediyor ve %2$s belgesini tanıyorum.</string>
     <string name="onboarding_terms_of_use">Kullanım Koşulları</string>
     <string name="onboarding_privacy_policy">Gizlilik Politikası</string>
@@ -2345,12 +2345,12 @@ Sonsuza dek senin.</string>
     <string name="onboarding_mini_qr_desc">QR kodları tarayın ve taramaları Kayıtlar\'a kaydedin.</string>
     <string name="onboarding_permissions_kicker">ERİŞİM // GEREKLİ</string>
     <string name="onboarding_human_kicker">YEMİN // KULLANIM KURALLARI</string>
-    <string name="onboarding_dossier_kicker">FADCAM // ÖZEL KAYIT CIHAZI</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // ÖZEL KAYIT CIHAZI</string>
     <string name="onboarding_dossier_title">1 numaralı arka plan video kayıt cihazı.</string>
-    <string name="onboarding_dossier_lede">FadCam\'in Hybrid MP4 hattıyla çalışır. Kayıtlarınız çökmelere, biten pillere ve ani kapanmalara dayanır — son saniyeye kadar oynatılabilir.</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // MULTİMEDYA SETİ</string>
+    <string name="onboarding_dossier_lede">LensLock\'in Hybrid MP4 hattıyla çalışır. Kayıtlarınız çökmelere, biten pillere ve ani kapanmalara dayanır — son saniyeye kadar oynatılabilir.</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // MULTİMEDYA SETİ</string>
     <string name="onboarding_capabilities_title">Birkaç uygulamayı\nkaldırma zamanı.</string>
-    <string name="onboarding_capabilities_lede">FadCam onların işini de yapar. Evet, hepsini. İzleyici veya karanlık desen olmadan.</string>
+    <string name="onboarding_capabilities_lede">LensLock onların işini de yapar. Evet, hepsini. İzleyici veya karanlık desen olmadan.</string>
     <string name="onboarding_feature_background_title">Arka plan kaydı</string>
     <string name="onboarding_feature_background_desc">Çökme dirençli Hybrid MP4 teknolojisiyle ekran kapalıyken bile kaydedin.</string>
     <string name="onboarding_feature_screen_title">Ekran kaydı</string>
@@ -2371,11 +2371,11 @@ Sonsuza dek senin.</string>
     <string name="onboarding_next">İleri</string>
     <string name="onboarding_done">Tamam</string>
     <string name="onboarding_mini_heading">Ve daha bitmedi.</string>
-    <string name="onboarding_mini_support">Mini uygulamalar. Günlük araçlar, doğrudan FadCam\'in içinde.</string>
+    <string name="onboarding_mini_support">Mini uygulamalar. Günlük araçlar, doğrudan LensLock\'in içinde.</string>
     <string name="onboarding_mini_more">Daha fazla mini uygulama yakında.</string>
-    <string name="onboarding_payoff_title">%1$d iş. Tek FadCam.</string>
+    <string name="onboarding_payoff_title">%1$d iş. Tek LensLock.</string>
     <string name="onboarding_payoff_support">O fazladan uygulamalara veda etme zamanı.</string>
-    <string name="onboarding_lite_full_note">FadCam Full 10 uygulamanın yerini alır.</string>
+    <string name="onboarding_lite_full_note">LensLock Full 10 uygulamanın yerini alır.</string>
     <string name="onboarding_demo_person">KİŞİ</string>
     <string name="onboarding_demo_evidence_gallery">KANIT GALERİSİ</string>
     <string name="onboarding_demo_saved">KAYDEDİLDİ</string>
@@ -2409,7 +2409,7 @@ Sonsuza dek senin.</string>
     <string name="support_on_patreon">Bizi Patreon\'da destekleyin</string>
     <string name="patreon_content_desc">Bizi Patreon\'da destekleyin</string>
     <string name="patreon_description">Açıklama kod içinde ayarlanacak.</string>
-    <string name="patreon_footer_text">FadSec Lab\'de sevgiyle yapıldı</string>
+    <string name="patreon_footer_text">LensLock\'de sevgiyle yapıldı</string>
     <string name="watermark_info_cd">Filigran bilgisi</string>
     <string name="watermark_info_title">Filigran</string>
     <string name="watermark_info_intro_title">İki ayrı filigran ayarı</string>
@@ -2443,8 +2443,8 @@ Sonsuza dek senin.</string>
         <item quantity="one">1 yıl önce</item>
         <item quantity="other">%d yıl önce</item>
     </plurals>
-    <string name="lite_promo_header">FadCam\'in küçük kardeşi</string>
-    <string name="lite_promo_subtitle">Günlük kayıt için daha küçük bir FadCam. Ücretsiz, reklamsız.</string>
+    <string name="lite_promo_header">LensLock\'in küçük kardeşi</string>
+    <string name="lite_promo_subtitle">Günlük kayıt için daha küçük bir LensLock. Ücretsiz, reklamsız.</string>
     <string name="setting_tab_transition_speed">Sekme geçiş hızı</string>
     <string name="helper_tab_transition_speed">Sekme değiştirirken kararmanın süresi. Anında geçiş için Kapalı seçin.</string>
     <string name="tab_transition_off">Kapalı (anında)</string>
@@ -2481,7 +2481,7 @@ Sonsuza dek senin.</string>
     <string name="assets_import_incomplete">Bu, %2$s paketinin yalnızca bir parçası. %1$s de gerekiyor. Tüm dosyalarını birlikte seçin.</string>
     <string name="assets_import_too_many">Çok fazla dosya seçildi. Yalnızca bu bileşene ait dosyaları seçin.</string>
     <string name="assets_remove_title">%1$s kaldırılsın mı?</string>
-    <string name="assets_remove_body">Bu FadCam özellikleri, bileşeni yeniden ekleyene kadar çalışmayacak: %1$s.\n\nZaten yaptığınız kayıtlar etkilenmez.</string>
+    <string name="assets_remove_body">Bu LensLock özellikleri, bileşeni yeniden ekleyene kadar çalışmayacak: %1$s.\n\nZaten yaptığınız kayıtlar etkilenmez.</string>
     <string name="assets_banner_meta">%1$s MB indirme · %2$s · internet bağlantısı gerektirir</string>
     <string name="assets_banner_manage">Yönet</string>
     <string name="assets_banner_dismiss">Şimdilik gizle</string>
@@ -2515,10 +2515,10 @@ Sonsuza dek senin.</string>
     <string name="asset_download_resume">Sürdür</string>
     <string name="asset_download_paused">Duraklatıldı · sürdürmek için Sürdür\'e dokunun</string>
     <string name="asset_download_summary_many">%1$d bileşen indiriliyor</string>
-    <string name="asset_download_summary_body">Bu indirmeleri yönetmek için FadCam\'i açın</string>
+    <string name="asset_download_summary_body">Bu indirmeleri yönetmek için LensLock\'i açın</string>
     <string name="settings_section_downloads">İndirme yöneticisi</string>
     <string name="assets_subtitle">Ekleyebileceğiniz veya kaldırabileceğiniz motorlar ve modeller</string>
-    <string name="assets_intro">Bazı FadCam özellikleri buraya bir bileşen ekleyene kadar kapalı kalır. İndir\'e dokunmadan hiçbir şey indirilmez. Her şey açık kaynak olup derleme tarifiyle birlikte [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) adresinde yayımlanmıştır.</string>
+    <string name="assets_intro">Bazı LensLock özellikleri buraya bir bileşen ekleyene kadar kapalı kalır. İndir\'e dokunmadan hiçbir şey indirilmez. Her şey açık kaynak olup derleme tarifiyle birlikte [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) adresinde yayımlanmıştır.</string>
     <string name="assets_source_row_title">Kaynak ve lisanslar</string>
     <string name="assets_source_row_subtitle">GitHub\'da açılır</string>
     <string name="assets_resume_hint">Kaldığı yerden devam eder. Hiçbir şey iki kez indirilmez.</string>
@@ -2588,7 +2588,7 @@ Sonsuza dek senin.</string>
     <string name="open_source_licenses_unavailable">Bu sürümde lisans bilgileri eksik.</string>
     <string name="open_source_licenses_external_terms">Bu koşullar paketlenemez ve çevrimiçi olarak sunulur:</string>
     <string name="open_source_licenses_no_text">Bu koşullar yeniden dağıtılamaz ve kayıtlı bir çevrimiçi kopya yok.</string>
-    <string name="open_source_licenses_footer">FadCam\'in kendisi GPL-3.0 ile lisanslanmıştır. Yukarıdaki bildirimler, üzerine inşa edildiği üçüncü taraf kodu kapsar.</string>
+    <string name="open_source_licenses_footer">LensLock\'in kendisi GPL-3.0 ile lisanslanmıştır. Yukarıdaki bildirimler, üzerine inşa edildiği üçüncü taraf kodu kapsar.</string>
 
 
     <!-- Records list density -->
@@ -2608,7 +2608,7 @@ Sonsuza dek senin.</string>
 
     <string name="digital_forensics_slow_device_notice">Bu telefonun GPU\'su algılama başına yaklaşık %1$d sn harcıyor; bu, her kareyi analiz etmek için çok yavaş. Kanıtlar yine de kaydedilir, yalnızca daha seyrek örneklenir; bu yüzden bir olay başladıktan birkaç saniye sonra yakalanabilir. Hareket Laboratuvarı analiz çözünürlüğünü 720p\'ye düşürmek ve herhangi bir hareket tetikleyicisini kullanmak telefonu akıcı tutar.</string>
 
-    <string name="follow_on_x_sub">FadSec Lab\'den haberler ve güncellemeler</string>
+    <string name="follow_on_x_sub">LensLock\'den haberler ve güncellemeler</string>
     <string name="whats_new_discord">Discord topluluğumuza katılın</string>
 
 
@@ -2616,9 +2616,9 @@ Sonsuza dek senin.</string>
     <string name="fadcam_pro_owned_note">Projeyi desteklediğiniz için teşekkürler. Sorunuz veya bir sorun mu var? Discord\'dan istediğiniz zaman ulaşın.</string>
     <string name="fadcam_pro_offer_after_beta">Tek ödeme, tüm gelecek güncellemeler dahil.</string>
     <string name="fadcam_pro_price_note">Üç uygulama · ömür boyu güncellemeler</string>
-    <string name="fadcam_pro_feature_notes_desc">Sade bir notlar uygulamasının arkasında FadCam.</string>
-    <string name="fadcam_pro_feature_calc_desc">Çalışan bir hesap makinesinin arkasında FadCam.</string>
-    <string name="fadcam_pro_feature_weather_desc">Bir hava durumu uygulamasının arkasında FadCam.</string>
+    <string name="fadcam_pro_feature_notes_desc">Sade bir notlar uygulamasının arkasında LensLock.</string>
+    <string name="fadcam_pro_feature_calc_desc">Çalışan bir hesap makinesinin arkasında LensLock.</string>
+    <string name="fadcam_pro_feature_weather_desc">Bir hava durumu uygulamasının arkasında LensLock.</string>
     <string name="watermark_disabled_message" translatable="false">Filigran devre dışı (kayıtlarda filigran görünmez).</string>
     <string name="helper_app_icon_option">Alternatif bir başlatıcı simgesi seçin.</string>
     <string name="setting_microphone">Mikrofon</string>

@@ -3,14 +3,14 @@
     <string name="app_icon_description">Vali ikoon ja nimi oma rakendusele. See muudab seda, kuidas see kuvatakse avalehel.</string>
     <string name="check_for_updates">Kontrolli uuendusi</string>
     <string name="accessibility_thumbnail_progress">%1$d%% vaadatud</string>
-    <string name="fadsec_info">FadCam on osa FadSec Labi rakenduste seeriast. Lisateabe saamiseks klõpsa allpool \'lähtekoodi vaatamist\'.</string>
+    <string name="fadsec_info">LensLock on osa LensLocki rakenduste seeriast. Lisateabe saamiseks klõpsa allpool \'lähtekoodi vaatamist\'.</string>
 
 
     <string name="app_description">
         <![CDATA[
-    FadCam on reklaamivaba, avatud lähtekoodiga videorakendus, mis seab esikohale privaatsuse, jälgimata ega kogumata mingeid andmeid. See on saadaval ainult GitHubis ja README-s mainitud ametlike linkide kaudu.
+    LensLock on reklaamivaba, avatud lähtekoodiga videorakendus, mis seab esikohale privaatsuse, jälgimata ega kogumata mingeid andmeid. See on saadaval ainult GitHubis ja README-s mainitud ametlike linkide kaudu.
     <br/><br/>
-    FadCam on olnud esindatud populaarsetes YouTube\'i kanalites nagu <font color="#cfbafd">HowToMen</font> ja <font color="#cfbafd">Xtream Droid</font>, samuti arutatud <font color="#cfbafd">GrapheneOS</font> ja 55+ muus märkimisväärses kohas.
+    LensLock on olnud esindatud populaarsetes YouTube\'i kanalites nagu <font color="#cfbafd">HowToMen</font> ja <font color="#cfbafd">Xtream Droid</font>, samuti arutatud <font color="#cfbafd">GrapheneOS</font> ja 55+ muus märkimisväärses kohas.
     ]]>
     </string>
 
@@ -23,7 +23,7 @@
     <string name="website_title">Veebisait</string>
     <string name="readme_website_subtitle">Ametlik sait</string>
     <string name="privacy_information">Privaatsusteave</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\nLitsentsitud GPL-3.0 alusel</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nLitsentsitud GPL-3.0 alusel</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -162,11 +162,11 @@
     <string name="home_elapsed_font_monospace_desc">Kasutab Androidi sisseehitatud monospace fonti selgemate fikseeritud laiusega numbrite jaoks</string>
     <string name="home_elapsed_font_doto_desc">Kasutab Doto fonti digitaalse taimeri eristuvama välimuse jaoks</string>
     <string name="home_elapsed_flag_option">Lipu aktsent</string>
-    <string name="home_elapsed_flag_option_desc">Kuva või peida FadSec Labi lipu aktsent taimeri taga</string>
-    <string name="home_elapsed_flag_helper">Vali, kas FadSec Labi lipu aktsent kuvatakse kulunud taimeri taga.</string>
-    <string name="home_elapsed_flag_show">Kuva FadSec Labi lipp (vaikimisi)</string>
+    <string name="home_elapsed_flag_option_desc">Kuva või peida LensLocki lipu aktsent taimeri taga</string>
+    <string name="home_elapsed_flag_helper">Vali, kas LensLocki lipu aktsent kuvatakse kulunud taimeri taga.</string>
+    <string name="home_elapsed_flag_show">Kuva LensLocki lipp (vaikimisi)</string>
     <string name="home_elapsed_flag_show_desc">Kuva bränditud lipu aktsent taimeri taga</string>
-    <string name="home_elapsed_flag_hide">Peida FadSec Labi lipp</string>
+    <string name="home_elapsed_flag_hide">Peida LensLocki lipp</string>
     <string name="home_elapsed_flag_hide_desc">Hoia kulunud taimeri ala puhtana ilma lipu aktsendita</string>
     <string name="home_elapsed_background_option">Taust</string>
     <string name="home_elapsed_background_option_desc">Vali, kas kulunud aeg asub mustal, valgel või läbipaistval kaardil</string>
@@ -515,13 +515,13 @@
     <string name="exposure_title">Särikompensatsioon (EV)</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>TÄHELEPANU</item>
-        <item>Kas FadCam kogub kasutajaandmeid?</item>
-        <item>Kas FadCamis on reklaame?</item>
-        <item>Miks FadCam küsib asukoha juurdepääsu?</item>
+        <item>Kas LensLock kogub kasutajaandmeid?</item>
+        <item>Kas LensLockis on reklaame?</item>
+        <item>Miks LensLock küsib asukoha juurdepääsu?</item>
         <item>Miks on interneti luba vajalik?</item>
         <item>Kas andmeid salvestatakse välistesse serveritesse?</item>
         <item>Mis juhtub minu videote pärast salvestamist?</item>
-        <item>Kas FadCam jagab mu andmeid kolmandate osapooltega?</item>
+        <item>Kas LensLock jagab mu andmeid kolmandate osapooltega?</item>
         <item></item>
         <item></item>
         <item>Üldine</item>
@@ -533,15 +533,15 @@
         <item></item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>FadCam ei mõista heaks ega toeta selle tarkvara ebaeetilist või ebaseaduslikku kasutamist. Väärkasutus, nagu loata jälgimine või privaatsuse riivamine, on rangelt vastu meie juhistele. Autor ei vastuta rakenduse võimaliku väärkasutuse eest.
+        <item>LensLock ei mõista heaks ega toeta selle tarkvara ebaeetilist või ebaseaduslikku kasutamist. Väärkasutus, nagu loata jälgimine või privaatsuse riivamine, on rangelt vastu meie juhistele. Autor ei vastuta rakenduse võimaliku väärkasutuse eest.
         </item>
-        <item>Ei, FadCam ei kogu ühtegi kasutajaandmeid.</item>
-        <item>Ei, FadCam on täiesti reklaamivaba.</item>
+        <item>Ei, LensLock ei kogu ühtegi kasutajaandmeid.</item>
+        <item>Ei, LensLock on täiesti reklaamivaba.</item>
         <item>Asukoha info lisamiseks vesimärkidele.</item>
         <item>Automaatse uuenduste kontrollimise jaoks.</item>
         <item>Ei, kõik andmed salvestatakse sinu seadmesse.</item>
         <item>Sinu videod salvestatakse kohalikult sinu seadmesse.</item>
-        <item>Ei, FadCam ei jaga ega kogu ühtegi andmeid, isegi mitte kokkujooksmise logisid.</item>
+        <item>Ei, LensLock ei jaga ega kogu ühtegi andmeid, isegi mitte kokkujooksmise logisid.</item>
         <item></item>
         <item></item>
         <item></item>
@@ -559,9 +559,9 @@
     <string name="full_changelog_info">Täieliku muudatuste logi jaoks ava avalehe vahekaart ja ava hamburgerimenüü, seejärel vali \"Mis on uut\".</string>
     <string name="button_readme_github">GitHubi hoidla</string>
     <string name="discord_title">Discordi server</string>
-    <string name="thankyou_msg">Täname FadCam\'i kasutamast!</string>
+    <string name="thankyou_msg">Täname LensLock\'i kasutamast!</string>
     <string name="settings_title">Seaded</string>
-    <string name="array_watermark_time_fadcam">Aeg FadCamiga</string>
+    <string name="array_watermark_time_fadcam">Aeg LensLockiga</string>
     <string name="array_watermark_timeonly">Ajatempel</string>
     <string name="array_watermark_nomark">Vesimärk puudub</string>
     <string name="toast_video_not_found">Viga: Videot ei leitud</string>
@@ -715,15 +715,15 @@
     <string name="torch_recording_note">Salvestamise ajal ei saa taskulampi muuta</string>
     <string name="torch_both">Mõlemad taskulambid</string>
     <string name="setting_debug_title">Silumislogi</string>
-    <string name="note_debug_detailed">Kui lubatud, kirjutab FadCam silumislogi HTML-faili (FADCAM_debug.html) avalikku Allalaadimised/FadCam/ kausta. Jaga seda faili probleemidest teatamisel. Lülita välja, et lõpetada tulevased kirjutamised.\nMärkus: Silumislogi võib salvestamise ajal lisada jõudluskulu — hoia see välja, kui sa ei tõrkeotsi.</string>
+    <string name="note_debug_detailed">Kui lubatud, kirjutab LensLock silumislogi HTML-faili (FADCAM_debug.html) avalikku Allalaadimised/LensLock/ kausta. Jaga seda faili probleemidest teatamisel. Lülita välja, et lõpetada tulevased kirjutamised.\nMärkus: Silumislogi võib salvestamise ajal lisada jõudluskulu — hoia see välja, kui sa ei tõrkeotsi.</string>
     <string name="watermark_preview_heading">Eelvaade</string>
     <string name="watermark_options_heading">Valikud</string>
     <string name="watermark_style_row_title">Vesimärgi stiil</string>
-    <string name="watermark_style_time_fadcam_label">Aeg FadCamiga</string>
+    <string name="watermark_style_time_fadcam_label">Aeg LensLockiga</string>
     <string name="watermark_style_timeonly_label">Ajatempel</string>
     <string name="watermark_style_badge_label">Ainult brändisilt</string>
     <string name="watermark_style_none_label">Vesimärk puudub</string>
-    <string name="helper_watermark_preview">Nii kuvatakse vesimärk salvestatud video vasakus ülanurgas.\nLõbus fakt: 10/juuli/2024 16:47 on aeg, mil FadCam v1.0 esmakordselt välja anti.</string>
+    <string name="helper_watermark_preview">Nii kuvatakse vesimärk salvestatud video vasakus ülanurgas.\nLõbus fakt: 10/juuli/2024 16:47 on aeg, mil LensLock v1.0 esmakordselt välja anti.</string>
     <string name="location_format_title">Asukoha vorming</string>
     <string name="location_format_coordinates">Ainult koordinaadid</string>
     <string name="location_format_address">Täielik aadress</string>
@@ -753,7 +753,7 @@
     <string name="widget_black_background_title">Must taust</string>
     <string name="widget_arabic_date_title">Araabia kuupäev</string>
     <string name="widget_arabic_date_format_title">Araabia kuupäeva vorming</string>
-    <string name="widget_branding_title">FadSecLab bränding</string>
+    <string name="widget_branding_title">LensLock bränding</string>
     <string name="widget_time_format_12h">12-tunnine (15:30)</string>
     <string name="widget_time_format_24h">24-tunnine (15:30)</string>
     <string name="widget_option_disabled">Keelatud</string>
@@ -856,9 +856,9 @@
     <string name="shortcut_purpose_stop">See otsetee peatab praeguse salvestamise.</string>
     <string name="shortcut_purpose_toggle">Üks dünaamiline otsetee, mis alustab või peatab salvestuse vaikekaameraga — käsitsi juhtimiseks kasuta eraldi Salvesta ja Peata otseteid.</string>
     <string name="shortcut_purpose_torch">See otsetee lülitab taskulampi.</string>
-    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle FadCam/FadShot asukohta.</string>
-    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle FadCam/FadShot asukohta.</string>
-    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle FadCam/FadShot asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
+    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle LensLock/FadShot asukohta.</string>
+    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle LensLock/FadShot asukohta.</string>
+    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle LensLock/FadShot asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
     <string name="widget_customize_action_label">Kohanda</string>
     <string name="widget_customize_action_subtitle">Aeg, kuupäev, teema valikud</string>
     <string name="more_options">Rohkem valikuid</string>
@@ -876,7 +876,7 @@
     <string name="screenshot_capture_failed">Ekraanipildi jäädvustamine nurjus</string>
     <string name="screenshot_capture_system_saved">Süsteem jäädvustas ekraanipildi. Salvestatud süsteemi ekraanipiltidesse.</string>
     <string name="screenshot_accessibility_enable_needed">Luba \"FadRec ekraanipilt\" juurdepääsetavuses, et kasutada seda otseteed ilma salvestusviipata.</string>
-    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi FadRec otsetee jaoks ja salvestab selle FadCam/FadShot kausta.</string>
+    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi FadRec otsetee jaoks ja salvestab selle LensLock/FadShot kausta.</string>
     <string name="shortcuts_video_category">Video salvestamine</string>
     <string name="shortcuts_picture_category">Pilt</string>
     <string name="preview_quick_actions_title">Eelvaate kiirtoimingud</string>
@@ -1003,9 +1003,9 @@
     <string name="faditor_info_title">Faditor Mini teave</string>
     <string name="faditor_info_subtitle">Kõik, mida pead teadma sisseehitatud redaktori kohta</string>
     <string name="faditor_info_how_title">Kuidas see töötab</string>
-    <string name="faditor_info_how_desc">Vali mis tahes video oma seadmest või FadCam\'i salvestistest. Lõika seda kaadrihaaval ajajoonelise abil, seejärel ekspordi. Kogu töötlemine toimub kohapeal sinu seadmes — midagi ei laadata üles.\n\nSinu redigeerimise edenemine salvestatakse automaatselt iga paari sekundi tagant ja iga kord, kui redaktorist lahkud, nii et töö ei kaoks, kui rakendus ootamatult sulgub.</string>
+    <string name="faditor_info_how_desc">Vali mis tahes video oma seadmest või LensLock\'i salvestistest. Lõika seda kaadrihaaval ajajoonelise abil, seejärel ekspordi. Kogu töötlemine toimub kohapeal sinu seadmes — midagi ei laadata üles.\n\nSinu redigeerimise edenemine salvestatakse automaatselt iga paari sekundi tagant ja iga kord, kui redaktorist lahkud, nii et töö ei kaoks, kui rakendus ootamatult sulgub.</string>
     <string name="faditor_info_convert_title">Tark teisendamine</string>
-    <string name="faditor_info_convert_desc">FadCam salvestab kokkujooksmiskindlas vormingus, mida kutsutakse killustatud MP4-ks (fMP4). Erinevalt standardsest MP4-st, millel on üks lõplik konteiner, kirjutab fMP4 video väikestesse sõltumatutesse tükkidesse. See tähendab, et sinu salvestised jäävad puutumata ka siis, kui rakendus jookseb kokku või salvestamine järsult peatub.\n\nKuid välised videomängijad, galeriirakendused ja failihaldurid ei saa neid faile kerida, liikuda ega kuvada õiget kestust. See ei ole viga — see on tahtlik disainikompromiss töökindluse nimel.\n\nKui plaanid salvestada oma videoid väljapoole FadCam\'i — Google Drive\'i, arvutisse või mujale — pead need esmalt teisendama. Vastasel juhul on failid tavapäraseks esitamiseks kasutamatud.\n\nTeisendamiseks: ava video siin Faditor Mini-s ja puuduta Ekspordi. Teisendatud standardne MP4 ilmub sinu Salvestiste vahekaarti, valmis galeriisse salvestamiseks või jagamiseks. Protsess on kohene ja kadudeta — ümberkodeerimist ega kvaliteedikadu pole.</string>
+    <string name="faditor_info_convert_desc">LensLock salvestab kokkujooksmiskindlas vormingus, mida kutsutakse killustatud MP4-ks (fMP4). Erinevalt standardsest MP4-st, millel on üks lõplik konteiner, kirjutab fMP4 video väikestesse sõltumatutesse tükkidesse. See tähendab, et sinu salvestised jäävad puutumata ka siis, kui rakendus jookseb kokku või salvestamine järsult peatub.\n\nKuid välised videomängijad, galeriirakendused ja failihaldurid ei saa neid faile kerida, liikuda ega kuvada õiget kestust. See ei ole viga — see on tahtlik disainikompromiss töökindluse nimel.\n\nKui plaanid salvestada oma videoid väljapoole LensLock\'i — Google Drive\'i, arvutisse või mujale — pead need esmalt teisendama. Vastasel juhul on failid tavapäraseks esitamiseks kasutamatud.\n\nTeisendamiseks: ava video siin Faditor Mini-s ja puuduta Ekspordi. Teisendatud standardne MP4 ilmub sinu Salvestiste vahekaarti, valmis galeriisse salvestamiseks või jagamiseks. Protsess on kohene ja kadudeta — ümberkodeerimist ega kvaliteedikadu pole.</string>
     <string name="faditor_info_export_title">Eksporditud failid</string>
     <string name="faditor_info_export_desc">Eksporditud videod salvestatakse sinu aktiivsesse salvestusasukohta (sama, mis seadetes konfigureeritud) eesliitega \"Faditor_\" ja ajatempliga. Need ilmuvad Salvestiste vahekaarti koos algsete salvestistega.</string>
     <string name="faditor_info_temp_title">Ajutised failid ja vahemälu</string>
@@ -1014,11 +1014,11 @@
     <string name="faditor_info_projects_desc">Kõik sinu redigeerimissessioonid on kuvatud kiireks juurdepääsuks. Iga projekt salvestatakse väikese JSON-failina sinu seadmesse, mis sisaldab video URI-d, lõikepunkte ja ajatempleid — videote koopiaid ei tehta. Projektid salvestatakse automaatselt iga paari sekundi tagant, nii et sinu edenemine ei kaotu kunagi.\n\nSaad kustutada projekte, mida enam ei vaja, kasutades mitmevaliku märkeruutu. Projekti kustutamine eemaldab ainult redigeerimissessiooni andmed; sinu originaalsed videofailid jäävad puutumata.</string>
     <string name="faditor_your_recordings">Sinu salvestised</string>
     <string name="faditor_browse_device">Sirvi seadet</string>
-    <string name="faditor_no_recordings">Salvestisi ei leitud. Alusta FadCam\'iga salvestamist, et oma videoid siin näha.</string>
+    <string name="faditor_no_recordings">Salvestisi ei leitud. Alusta LensLock\'iga salvestamist, et oma videoid siin näha.</string>
     <string name="faditor_browse_device_desc">Vali mis tahes video oma seadmest</string>
     <string name="faditor_scanning">Salvestiste skannimine…</string>
-    <string name="faditor_source_chooser_desc">Vali video galeriist või vali FadCam\'i salvestistest</string>
-    <string name="faditor_recordings_helper">FadCam\'iga salvestatud videod sinu aktiivsest salvestusasukohast</string>
+    <string name="faditor_source_chooser_desc">Vali video galeriist või vali LensLock\'i salvestistest</string>
+    <string name="faditor_recordings_helper">LensLock\'iga salvestatud videod sinu aktiivsest salvestusasukohast</string>
     <string name="setting_audio_title">Heli salvestamine</string>
     <string name="button_audio_settings">Heliseaded</string>
     <string name="dialog_audio_settings_title">Heliseaded</string>
@@ -1132,7 +1132,7 @@
     <string name="choose">Vali</string>
     <string name="audio_input_source_headphones_no_mic">Kõrvaklapid tuvastatud (ilma mikrofonita)</string>
     <string name="setting_onboarding_title">Kuva sissejuhatus</string>
-    <string name="note_onboarding">Luba, et näha rakenduse sissejuhatust ja lubade juhendit järgmisel korral, kui avad FadCam\'i.</string>
+    <string name="note_onboarding">Luba, et näha rakenduse sissejuhatust ja lubade juhendit järgmisel korral, kui avad LensLock\'i.</string>
     <string name="trash_select_all">Vali kõik</string>
     <string name="location_permission_message">Asukoha luba on vajalik GPS-koordinaatide lisamiseks videotele. Palun anna luba selle funktsiooni kasutamiseks.</string>
     <string name="setting_applock_title">Vahekaardi lukustus</string>
@@ -1173,7 +1173,7 @@
     <string name="app_icon_preview">Rakenduse ikooni eelvaade</string>
     <string name="changelog_label">Mis on uut</string>
     <string name="setting_auto_update_check_title">Automaatne uuenduste kontroll</string>
-    <string name="note_auto_update_check">Kui see on lubatud, kontrollib FadCam GitHubist uuemat versiooni. See töötab ainult rakenduse avamisel, kõige rohkem kord tunnis — mitte kunagi taustal.\n\nKontroll on lihtne GET-päring selle rakenduse avalikku väljaannete voogu. Sinu kohta ei saadeta midagi: ei kontot, ei identifikaatorit, ei analüütikat. Puuduta, et näha sama voogu, mida rakendus loeb:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nSee päring läheb GitHubile, seega kehtib selle kohta GitHubi privaatsuspoliitika, mitte FadCami oma.\n(Vaikeväärtus: Sees)</string>
+    <string name="note_auto_update_check">Kui see on lubatud, kontrollib LensLock GitHubist uuemat versiooni. See töötab ainult rakenduse avamisel, kõige rohkem kord tunnis — mitte kunagi taustal.\n\nKontroll on lihtne GET-päring selle rakenduse avalikku väljaannete voogu. Sinu kohta ei saadeta midagi: ei kontot, ei identifikaatorit, ei analüütikat. Puuduta, et näha sama voogu, mida rakendus loeb:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nSee päring läheb GitHubile, seega kehtib selle kohta GitHubi privaatsuspoliitika, mitte LensLocki oma.\n(Vaikeväärtus: Sees)</string>
     <string name="storage_location_title">Salvestusasukoht</string>
     <string name="storage_location_description">Vali, kuhu salvestised salvestatakse.</string>
     <string name="general">Üldine</string>
@@ -1190,7 +1190,7 @@
     <string name="digital_forensics_status_disabled">Keelatud</string>
     <string name="digital_forensics_overlay">Kuva AI ülekate otse-eelvaates</string>
     <string name="digital_forensics_helper">Digitaalsel kohtuekspertiisil on kaks osa: otse-eelvaate ülekate ja salvestatud tõendid. Kui soovid ainult live visuaalseid AI silte, hoia tõendite kogumine väljas. Kui vajad kohtuekspertiisi ajalugu, lülita tõendite kogumine sisse ja vali, mida salvestada.</string>
-    <string name="digital_forensics_enable_helper">Mõtle sellest kui oma targast tõendisensorist. Kui lubatud, hoiab FadCam tuvastatud tegevuste ajajoont, et saad hiljem olulistele hetkedele hüpata.</string>
+    <string name="digital_forensics_enable_helper">Mõtle sellest kui oma targast tõendisensorist. Kui lubatud, hoiab LensLock tuvastatud tegevuste ajajoont, et saad hiljem olulistele hetkedele hüpata.</string>
     <string name="digital_forensics_evidence_enable">Luba tõendite kogumine</string>
     <string name="digital_forensics_evidence_helper">Kui lubatud, kirjutatakse tuvastused reaalajas kohtuekspertiisi andmebaasi salvestatud tõendikaadritega. Hoia see väljas, kui soovid ainult otse-eelvaate silte ilma mahu kasvuta.</string>
     <string name="digital_forensics_capture_scope">Tõendite kogumise ulatus</string>
@@ -1383,7 +1383,7 @@
     <string name="notification_custom_title_placeholder">Pealkiri (nt Süsteemi uuendus)</string>
     <string name="notification_custom_text_placeholder">Kirjeldus (nt Uuendus pooleli)</string>
     <string-array name="notification_appearance_options">
-        <item>FadCam (vaikimisi)</item>
+        <item>LensLock (vaikimisi)</item>
         <item>Süsteemi uuendus</item>
         <item>Allalaadimine</item>
         <item>Sünkroonimine</item>
@@ -1420,7 +1420,7 @@
     <string name="scroll_to_bottom">Keri alla</string>
     <string name="restore_destination_title">Vali taastamise asukoht</string>
     <string name="restore_destination_downloads">Allalaadimiste kaust</string>
-    <string name="restore_destination_downloads_desc">Avalik Allalaadimised/FadCam/ kaust</string>
+    <string name="restore_destination_downloads_desc">Avalik Allalaadimised/LensLock/ kaust</string>
     <string name="restore_destination_internal">Sisemälu</string>
     <string name="restore_destination_internal_desc">Rakenduse privaatne mälu</string>
     <string name="restore_destination_original">Algne asukoht</string>
@@ -1450,9 +1450,9 @@
     <string name="new_project">Uus projekt</string>
     <string name="delete">Kustuta</string>
     <string name="fadcam_pro_subtitle">Premium funktsioonid täielikuks diskreetsuseks</string>
-    <string name="fadcam_pro_get_button">Hangi FadCam Pro</string>
-    <string name="fadcam_pro_support_message">FadCam jääb alati tasuta, ilma reklaamide ja jälgimiseta. Ma haldan kogu projekti üksi ja see nõuab pidevat aega ja tööd. Pro versioonile üleminek (hetkel tasuta) aitab arendust toetada ja vastutasuks saan pakkuda lisaväärtust Pro funktsioonide kaudu lisaks täielikule tasuta versioonile. Täname projekti toetamise eest :)</string>
-    <string name="fadcam_pro_separate_apk">Iseseisev rakendus • töötab koos FadCam\'iga</string>
+    <string name="fadcam_pro_get_button">Hangi LensLock Pro</string>
+    <string name="fadcam_pro_support_message">LensLock jääb alati tasuta, ilma reklaamide ja jälgimiseta. Ma haldan kogu projekti üksi ja see nõuab pidevat aega ja tööd. Pro versioonile üleminek (hetkel tasuta) aitab arendust toetada ja vastutasuks saan pakkuda lisaväärtust Pro funktsioonide kaudu lisaks täielikule tasuta versioonile. Täname projekti toetamise eest :)</string>
+    <string name="fadcam_pro_separate_apk">Iseseisev rakendus • töötab koos LensLock\'iga</string>
     <string name="fadcam_pro_feature_everything_icon">Kõik</string>
     <string name="fadcam_pro_feature_everything">Kõik</string>
     <string name="fadcam_pro_header_button">Hangi Pro</string>
@@ -1500,7 +1500,7 @@
     <string name="stream_notes_wifi">• Kliendid peavad olema samas WiFi võrgus, et voogu pääseda</string>
     <string name="stream_notes_quality">• Voo kvaliteet (MADAL/KESKMINE/KÕRGE/ULTRA) kontrollib FPS piiri ja bitikiirust võrguprobleemide vältimiseks</string>
     <string name="stream_notes_resolution">• Voo suund ja eraldusvõime võetakse sinu tavalistest salvestusseadetest (Video seaded → Eraldusvõime ja suund). Kohanda neid, kui soovid muuta voo mõõtmeid</string>
-    <string name="stream_notes_cellular">⚠️ Ainult WiFi piirang: mobiilivõrgud blokeerivad sissetulevad ühendused, seega voogedastus töötab ainult siis, kui sinu telefon ja vaataja on samas WiFi-võrgus.\n\nFadCam Pro+ on eraldi tase ja pole veel saadaval. See võimaldab voogedastust kõikjalt — WiFi või mobiilside — FadCami otsast-otsani krüpteeritud relay-serveri kaudu, ilma portide suunamise või ruuteri muudatusteta.</string>
+    <string name="stream_notes_cellular">⚠️ Ainult WiFi piirang: mobiilivõrgud blokeerivad sissetulevad ühendused, seega voogedastus töötab ainult siis, kui sinu telefon ja vaataja on samas WiFi-võrgus.\n\nLensLock Pro+ on eraldi tase ja pole veel saadaval. See võimaldab voogedastust kõikjalt — WiFi või mobiilside — LensLocki otsast-otsani krüpteeritud relay-serveri kaudu, ilma portide suunamise või ruuteri muudatusteta.</string>
     <string name="stream_notes_android14_screen">⚠️ Android 14+: Süsteemi piirang takistab salvestamist, kui ekraan on välja lülitatud. Töölahendused: (1) Luba \"Musta ekraani režiim\" seadetes → Turvalisus, või (2) Keela ekraani lukustus (ilma PIN/parool/sõrmejäljeta). Mõlemad võimaldavad sujuvat kaugsalvestamist</string>
     <string name="cloud_account_link">Linki seade</string>
     <string name="cloud_account_unlink">Eemalda linkimine</string>
@@ -1509,7 +1509,7 @@
     <string name="cloud_account_not_linked">Pole lingitud</string>
     <string name="cloud_account_device_name_hint">Sisesta seadme nimi (nt Minu telefon)</string>
     <string name="cloud_account_device_name_title">Nimeta oma seade</string>
-    <string name="cloud_account_device_name_desc">See nimi kuvatakse sinu FadSec Cloudi töölaual</string>
+    <string name="cloud_account_device_name_desc">See nimi kuvatakse sinu LensLock Cloudi töölaual</string>
     <string name="cloud_account_device_id">Seadme ID</string>
     <string name="cloud_account_link_success">Seade edukalt lingitud!</string>
     <string name="cloud_account_link_failed">Seadme linkimine nurjus. Palun proovi uuesti.</string>
@@ -1518,13 +1518,13 @@
     <string name="cloud_account_helper_text">Eemalda linkimine, et katkestada ühendus oma kontoga. Saad linkida uuesti teise nimega.</string>
     <string name="cloud_streaming_title">Pilve voogedastus</string>
     <string name="cloud_streaming_status_off">Ainult kohalik voogedastus</string>
-    <string name="cloud_streaming_status_on">Üleslaadimine FadSec Cloudi</string>
+    <string name="cloud_streaming_status_on">Üleslaadimine LensLock Cloudi</string>
     <string name="e2e_encryption_title">Otspunktkrüpteerimine</string>
     <string name="e2e_encryption_not_configured">Pole seadistatud — seadista pilve voogedastuse lubamiseks</string>
     <string name="e2e_encryption_configured">Seadistatud — segmendid on otspunktkrüpteeritud</string>
     <string name="e2e_encryption_setup_title">Määra otspunktkrüpteerimise parool</string>
-    <string name="e2e_encryption_setup_hint">Sisesta oma FadSec ID parool</string>
-    <string name="e2e_encryption_setup_desc">Sinu FadSec ID parooli kasutatakse voo krüpteerimisvõtme tuletamiseks. See peab vastama paroolile, mida kasutad FadCami töölaual voogude vaatamiseks.</string>
+    <string name="e2e_encryption_setup_hint">Sisesta oma LensLock ID parool</string>
+    <string name="e2e_encryption_setup_desc">Sinu LensLock ID parooli kasutatakse voo krüpteerimisvõtme tuletamiseks. See peab vastama paroolile, mida kasutad LensLocki töölaual voogude vaatamiseks.</string>
     <string name="e2e_encryption_change_title">Muuda otspunktkrüpteerimise parooli</string>
     <string name="streaming_mode_title">Voogedastuse sihtkoht</string>
     <string name="streaming_mode_local">Kohalik võrk</string>
@@ -1533,7 +1533,7 @@
     <string name="streaming_mode_cloud_featured">ESILE TÕSTETUD</string>
     <string name="streaming_mode_link_required">Linki seade, et lubada</string>
     <string name="streaming_mode_helper">Vali, kuidas soovid oma kaamerat voogedastada</string>
-    <string name="fullscreen_preview_enter">FadCam eelvaade</string>
+    <string name="fullscreen_preview_enter">LensLock eelvaade</string>
     <string name="fullscreen_preview_close">Sulge täisekraan</string>
     <string name="fullscreen_preview_not_recording">Alusta esmalt salvestamist, et kasutada täisekraani eelvaadet</string>
     <string name="fullscreen_focus_on">Teravus: SEES</string>
@@ -1557,7 +1557,7 @@
     <string name="automation_row_subtitle">Nuppude sidumine, Bluetooth-puldid, helitugevusklahvid</string>
     <string name="setting_volume_shutter_title">Helitugevusklahvi päästik</string>
     <string name="setting_volume_shutter_summary">Helitugevusklahvid toimivad avakuval kaamera päästikutena</string>
-    <string name="setting_volume_shutter_footer">Helitugevusklahvid saavad avakuval teie päästikuteks:\n• Puudutus — foto tegemine\n• Topeltpuudutus — kaamera vahetamine\n• Pikk vajutus — salvestuse alustamine või lõpetamine\n\nBluetooth-kaugpäästikud töötavad samuti ja käivitavad samu toiminguid. Klahvid töötavad, kui FadCami avakuva on avatud — tulevased versioonid võimaldavad mis tahes nupul käivitada FadCami toiminguid ka taustal.\n\nKasutage praegu MacroDroidi FadCami otseteede määramiseks — leiate need Seadetes → Otseteed ja vidinad.</string>
+    <string name="setting_volume_shutter_footer">Helitugevusklahvid saavad avakuval teie päästikuteks:\n• Puudutus — foto tegemine\n• Topeltpuudutus — kaamera vahetamine\n• Pikk vajutus — salvestuse alustamine või lõpetamine\n\nBluetooth-kaugpäästikud töötavad samuti ja käivitavad samu toiminguid. Klahvid töötavad, kui LensLocki avakuva on avatud — tulevased versioonid võimaldavad mis tahes nupul käivitada LensLocki toiminguid ka taustal.\n\nKasutage praegu MacroDroidi LensLocki otseteede määramiseks — leiate need Seadetes → Otseteed ja vidinad.</string>
     <string name="shortcuts_macrodroid_template">MacroDroidi ametlik mall: https://templates.macrodroid.com/view/28194</string>
     <string name="thermal_guardian_title">Soojuskaitse</string>
     <string name="thermal_guardian_row_subtitle">Kohanda salvestust automaatselt, et vältida ülekuumenemist</string>
@@ -1607,13 +1607,13 @@
     <string name="motion_lab_debug_metrics_value">Pindala %1$.3f, Tugev %2$.3f, Keskmine %3$.3f, Taust %4$.3f, Max %5$.3f, Globaalne %6$s</string>
     <string name="motion_lab_info_cd">Motion Lab teave</string>
     <string name="motion_lab_info_title">Automaatne salvestus liikumisel</string>
-    <string name="motion_lab_info_body">See on FadCam\'i automaatse liikumissalvestuse funktsioon.\n\nKuidas see lihtsalt töötab:\n- Sinu kaamera jääb aktiivseks ja analüüsib kaadreid seadmes reaalajas.\n- Seadmesisene masinõppe mudel ja liikumisloogika otsivad liikumist.\n- Kui kehtiv liikumine tuvastatakse, salvestamine alustub/jätkub.\n- Salvestamine jätkub seni, kuni liikumine jätkub.\n- Pärast liikumise lõppemist hoiab järelsalvestus veel sinu valitud lisasekundid salvestamist.\n- Seejärel salvestamine peatub ja ootab järgmist liikumissündmust.\n\nKui salvestamine on peatatud, analüüsib rakendus endiselt kaadreid mälus, kuid ei kirjuta uusi videoid enne, kui liikumine uuesti tuvastatakse.\n\nKuidas kasutada (enamik kasutajaid):\n- Hoia kõik valikud vaikimisi väärtustel.\n- Lülita SELLEL ekraanil liikumisandur SISSE.\n- Mine Avalehe vahekaardile ja alusta tavalist salvestamist.\n- Liikumispõhine automaatne salvestus käivitub automaatselt.\n\nLihtne test kaugelt:\n- Lülita SELLEL ekraanil Automaatne taskulamp SISSE.\n- Alusta salvestamist Avalehe vahekaardilt.\n- Aseta telefon lauale või riiulile toa poole kallutatult.\n- Lahku ruumist, seejärel sisene ja kõnni sisse.\n- Taskulambi sisselülitamine aitab sul kaugelt koheselt märgata, et salvestamine algas.\n- Salvestamine jätkub sinu valitud järelsalvestuse kestuse pärast liikumise lõppemist.\n\nVihje: See funktsioon töötab pidevalt, seega väga kõrged täpsemad väärtused võivad suurendada kuumust ja vähendada seadme tervist ajas. Pikkade sessioonide jaoks hoia vaikimisi, kui sul pole konkreetset põhjust.</string>
+    <string name="motion_lab_info_body">See on LensLock\'i automaatse liikumissalvestuse funktsioon.\n\nKuidas see lihtsalt töötab:\n- Sinu kaamera jääb aktiivseks ja analüüsib kaadreid seadmes reaalajas.\n- Seadmesisene masinõppe mudel ja liikumisloogika otsivad liikumist.\n- Kui kehtiv liikumine tuvastatakse, salvestamine alustub/jätkub.\n- Salvestamine jätkub seni, kuni liikumine jätkub.\n- Pärast liikumise lõppemist hoiab järelsalvestus veel sinu valitud lisasekundid salvestamist.\n- Seejärel salvestamine peatub ja ootab järgmist liikumissündmust.\n\nKui salvestamine on peatatud, analüüsib rakendus endiselt kaadreid mälus, kuid ei kirjuta uusi videoid enne, kui liikumine uuesti tuvastatakse.\n\nKuidas kasutada (enamik kasutajaid):\n- Hoia kõik valikud vaikimisi väärtustel.\n- Lülita SELLEL ekraanil liikumisandur SISSE.\n- Mine Avalehe vahekaardile ja alusta tavalist salvestamist.\n- Liikumispõhine automaatne salvestus käivitub automaatselt.\n\nLihtne test kaugelt:\n- Lülita SELLEL ekraanil Automaatne taskulamp SISSE.\n- Alusta salvestamist Avalehe vahekaardilt.\n- Aseta telefon lauale või riiulile toa poole kallutatult.\n- Lahku ruumist, seejärel sisene ja kõnni sisse.\n- Taskulambi sisselülitamine aitab sul kaugelt koheselt märgata, et salvestamine algas.\n- Salvestamine jätkub sinu valitud järelsalvestuse kestuse pärast liikumise lõppemist.\n\nVihje: See funktsioon töötab pidevalt, seega väga kõrged täpsemad väärtused võivad suurendada kuumust ja vähendada seadme tervist ajas. Pikkade sessioonide jaoks hoia vaikimisi, kui sul pole konkreetset põhjust.</string>
     <string name="motion_lab_footer">Kohanda ülaltoodud juhtnuppe ainult siis, kui vajad erilist käitumist. Enamike seadistuste jaoks on vaikimisi kõige turvalisem ja usaldusväärsem valik.</string>
     <string name="lab_hide_thumbnails_title">Klassifitseeritud režiim</string>
     <string name="lab_section_about">Teave</string>
     <string name="home_sidebar_discord_sub">Liitu kogukonnaga</string>
     <string name="privacy_black_mode_title">Privaatsuse must ekraan</string>
-    <string name="privacy_black_mode_helper">Kui sinu seade tapab rakenduse taustal, saad kasutada seda funktsiooni, et hoida rakendust esiplaanil töötamas.\n\nMusta ekraani ülekate ilmub, tehes sellest, nagu ekraan oleks välja lülitatud, samal ajal kui salvestamine jätkub.\n\nPuuduta FadCam ikooni avalehe vahekaardi ülemises päises, et seda aktiveerida.</string>
+    <string name="privacy_black_mode_helper">Kui sinu seade tapab rakenduse taustal, saad kasutada seda funktsiooni, et hoida rakendust esiplaanil töötamas.\n\nMusta ekraani ülekate ilmub, tehes sellest, nagu ekraan oleks välja lülitatud, samal ajal kui salvestamine jätkub.\n\nPuuduta LensLock ikooni avalehe vahekaardi ülemises päises, et seda aktiveerida.</string>
     <string name="privacy_black_mode_enable_title">Luba privaatsuse must režiim</string>
     <string name="privacy_black_mode_enabled_toast">Privaatsusrežiim lubatud</string>
     <string name="privacy_black_mode_disabled_toast">Privaatsusrežiim keelatud</string>
@@ -1658,7 +1658,7 @@
     <string name="screen_rec_settings_subtitle">Kvaliteet, heli ja väljundi seaded</string>
     <string name="screen_rec_resolution">Eraldusvõime</string>
     <string name="screen_rec_framerate">Kaadrisagedus</string>
-    <string name="note_screen_codec">Vali ekraanikirje koodek\n(Vaikimisi: %1$s)\nNäpunäide: H.265 (HEVC) annab sama kvaliteedi juures väiksemad failid. Kui seadmes pole kasutatavat HEVC-kooderit, salvestab FadCam automaatselt H.264-s.</string>
+    <string name="note_screen_codec">Vali ekraanikirje koodek\n(Vaikimisi: %1$s)\nNäpunäide: H.265 (HEVC) annab sama kvaliteedi juures väiksemad failid. Kui seadmes pole kasutatavat HEVC-kooderit, salvestab LensLock automaatselt H.264-s.</string>
     <string name="screen_rec_bitrate">Bitikiirus</string>
     <string name="screen_rec_orientation">Suund</string>
     <string name="screen_rec_bitrate_mode_manual">Manuaalne (CBR)</string>
@@ -1807,7 +1807,7 @@
     <string name="mini_app_qr_generator_title">QR-generaator</string>
     <string name="mini_app_qr_generator_desc">Loo QR-koode tekstist, URL-dest ja kontaktidest</string>
     <string name="mini_apps_planned_shortcuts_title">Planeeritud: Otseteed ja automatiseerimine</string>
-    <string name="mini_apps_planned_shortcuts_desc">Avalehe otseteed koheseks juurdepääsuks mis tahes mini-rakendusele ilma FadCam\'i esmalt avamata.\n\nIntent-põhine automatiseerimistugi (Tasker, MacroDroid jne) mini-rakenduste programmeeritavaks käivitamiseks — kasuta QR-skannimist, taskulampi ja muud oma automatiseeritud töövoogudest.</string>
+    <string name="mini_apps_planned_shortcuts_desc">Avalehe otseteed koheseks juurdepääsuks mis tahes mini-rakendusele ilma LensLock\'i esmalt avamata.\n\nIntent-põhine automatiseerimistugi (Tasker, MacroDroid jne) mini-rakenduste programmeeritavaks käivitamiseks — kasuta QR-skannimist, taskulampi ja muud oma automatiseeritud töövoogudest.</string>
 
     <string name="export_center">Ekspordikeskus</string>
 
@@ -1932,7 +1932,7 @@
 
     <string name="remote_access_endpoints_desc">Juurdepääs oma voogedastusserverile nende HTTP lõpp-punktide kaudu</string>
 
-    <string name="remote_control_via_api_desc">Juhtige FadCam\'i eemalt API päringute kaudu</string>
+    <string name="remote_control_via_api_desc">Juhtige LensLock\'i eemalt API päringute kaudu</string>
 
     <string name="remote_buffered_segments_desc">Puhverdatud segmendid voogedastuseks valmis</string>
 
@@ -1961,7 +1961,7 @@
 
     <string name="update_beta_title">Beetauuendus saadaval</string>
 
-    <string name="update_beta_desc">FadCam beeta on eraldiseisev rakendus, mida saab installida koos stabiilse versiooniga. See ei sega sinu stabiilset rakendust ega selle andmeid.\n\nInstalli beeta, et testida uusi funktsioone enne nende jõudmist stabiilsesse versiooni.</string>
+    <string name="update_beta_desc">LensLock beeta on eraldiseisev rakendus, mida saab installida koos stabiilse versiooniga. See ei sega sinu stabiilset rakendust ega selle andmeid.\n\nInstalli beeta, et testida uusi funktsioone enne nende jõudmist stabiilsesse versiooni.</string>
 
     <string name="update_get_beta">Hangi beetaversioon</string>
 
@@ -2041,9 +2041,9 @@
     <string name="setting_app_icon">Rakenduse ikoon</string>
     <string name="setting_splash_screen">Avakuva</string>
     <string name="splash_screen_dialog_title">Vali avakuva</string>
-    <string name="splash_screen_helper">Vali, mida FadCam käivitamisel näitab.</string>
+    <string name="splash_screen_helper">Vali, mida LensLock käivitamisel näitab.</string>
     <string name="splash_style_avatar_desc">Avatar ärkab, jääb magama ja maandub avakuvale</string>
-    <string name="splash_style_flag">FadSec Labi lipp</string>
+    <string name="splash_style_flag">LensLocki lipp</string>
     <string name="splash_style_flag_desc">Klassikaline lipuga avakuva</string>
 
     <!-- Audio Settings -->
@@ -2067,7 +2067,7 @@
     <string name="about_beta_available">\n\nBeeta v%s saadaval</string>
     <string name="about_dialog_error">Viga</string>
     <string name="about_get_beta">Hangi beeta</string>
-    <string name="about_fadcam_feedback">FadCam tagasiside</string>
+    <string name="about_fadcam_feedback">LensLock tagasiside</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">Lubatud (%s)</string>
@@ -2084,7 +2084,7 @@
     <string name="settings_location_update_interval_5s">5.0 sekundit</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">FadSec Labi poolt</string>
+    <string name="annotation_by_fadsec_lab">LensLocki poolt</string>
     <string name="annotation_quick_access">Kiirjuurdepääs</string>
     <string name="annotation_annotate">Annoteeri</string>
     <string name="annotation_enable_tools">Luba tööriistad</string>
@@ -2270,26 +2270,26 @@
     <string name="tutorial_dashcam_setup">Sõidukaamera seadistamine</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">FadCam iOS-ile</string>
-    <string name="ios_promo_title">FadCam on nüüd iOS-is saadaval!</string>
+    <string name="fadcam_for_ios_title">LensLock iOS-ile</string>
+    <string name="ios_promo_title">LensLock on nüüd iOS-is saadaval!</string>
     <string name="ios_promo_subtitle">Sama privaatsuskeskne kaamerarakendus, mida armastad, nüüd saadaval iPhone\'ile</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">Prügikast</string>
     <string name="trash_settings_subtitle">Taasta kustutatud salvestised ja failid</string>
-    <string name="trash_settings_info">See funktsioon oli juba saadaval — lihtsalt peidetud FadCam logo pika vajutuse taha avakuva ülemisel ribal. Oleme selle siia toonud, et seda oleks lihtsam leida.</string>
+    <string name="trash_settings_info">See funktsioon oli juba saadaval — lihtsalt peidetud LensLock logo pika vajutuse taha avakuva ülemisel ribal. Oleme selle siia toonud, et seda oleks lihtsam leida.</string>
     <string name="trash_settings_hide_button">Peida see jaotis</string>
     <string name="trash_settings_hide_dialog_title">Peida prügikasti jaotis?</string>
-    <string name="trash_settings_hide_dialog_message">Prügikasti jaotis kaob Seadetest. Selle tagasitoomiseks ava prügikast, vajutades pikalt FadCam logo avakuva ülemisel ribal, ja lülita sees sisse „Näita prügikasti Seadetes".</string>
+    <string name="trash_settings_hide_dialog_message">Prügikasti jaotis kaob Seadetest. Selle tagasitoomiseks ava prügikast, vajutades pikalt LensLock logo avakuva ülemisel ribal, ja lülita sees sisse „Näita prügikasti Seadetes".</string>
     <string name="trash_settings_hide_dialog_confirm">Peida</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">Näita Seadetes</string>
     <string name="trash_show_in_settings_desc">Lisab prügikasti rea Seadete lehele kiireks juurdepääsuks</string>
-    <string name="fadcam_full_title">FadCam edasijõudnud kasutaja</string>
+    <string name="fadcam_full_title">LensLock edasijõudnud kasutaja</string>
     <string name="fadcam_full_subtitle">Kaugjuhtimine, liikumissalvestus, forensika ja palju muud. Proovi täisversiooni.</string>
-    <string name="app_usage_since_install">Oled FadCami kasutanud juba %1$s</string>
-    <string name="app_usage_since_install_title">FadCam on kasutusel olnud</string>
+    <string name="app_usage_since_install">Oled LensLocki kasutanud juba %1$s</string>
+    <string name="app_usage_since_install_title">LensLock on kasutusel olnud</string>
 
 
     <string name="app_age_a_while">mõnda aega</string>
@@ -2298,17 +2298,17 @@
     <string name="pro_dossier_header">FADSEC LAB // SISEMINE TOIMIK</string>
     <string name="pro_dossier_got_it">Selge</string>
     <string name="pro_reminder_intro_title">Enne kui Pro hakkab draamat tegema</string>
-    <string name="pro_reminder_intro_subtitle">Oled FadCami kasutanud %1$s. Vaata, mida Pro pakub.</string>
+    <string name="pro_reminder_intro_subtitle">Oled LensLocki kasutanud %1$s. Vaata, mida Pro pakub.</string>
     <string name="pro_reminder_title_1">Meil on ajalugu</string>
     <string name="pro_reminder_title_2">Pro on hakanud kadestama</string>
     <string name="pro_reminder_title_3">Arva, kes on tagasi</string>
     <string name="pro_reminder_title_4">See on nüüd meie oma asi</string>
     <string name="pro_reminder_title_5">Palun tee üllatunud nägu</string>
     <string name="pro_reminder_title_6">Järgmisel nädalal samal ajal?</string>
-    <string name="pro_reminder_subtitle_1">%1$s FadCamiga ja Pro pole sa ikka veel kohanud.</string>
-    <string name="pro_reminder_subtitle_2">Oled FadCami kasutanud %1$s. Pro hakkab end kõrvale jäetuna tundma.</string>
-    <string name="pro_reminder_subtitle_3">%1$s FadCamiga. Olen tagasi, et Pro sulle meelde tuletada.</string>
-    <string name="pro_reminder_subtitle_4">%1$s FadCamiga. Pro tahaks ka veidi tähelepanu.</string>
+    <string name="pro_reminder_subtitle_1">%1$s LensLockiga ja Pro pole sa ikka veel kohanud.</string>
+    <string name="pro_reminder_subtitle_2">Oled LensLocki kasutanud %1$s. Pro hakkab end kõrvale jäetuna tundma.</string>
+    <string name="pro_reminder_subtitle_3">%1$s LensLockiga. Olen tagasi, et Pro sulle meelde tuletada.</string>
+    <string name="pro_reminder_subtitle_4">%1$s LensLockiga. Pro tahaks ka veidi tähelepanu.</string>
     <string name="pro_reminder_subtitle_5">%1$s sees ja siin ma jälle olen. Tõin Pro.</string>
     <string name="pro_reminder_subtitle_6">Möödunud on %1$s. Pro ütleb tere. Jälle.</string>
     <string name="pro_reminder_notification_title_1">Pro tunneb end kõrvale jäetuna</string>
@@ -2326,7 +2326,7 @@
     <string name="pro_reminder_back_toast_3">Peaaegu pääsesid. Lihtsalt vajuta Jätka.</string>
     <string name="pro_reminder_after_title">Võta Pro, ja ma lõpetan lõpuks sinu tülitamise. Igavesti.</string>
     <string name="pro_reminder_notification_channel_name">Pro meeldetuletused</string>
-    <string name="pro_reminder_notification_channel_description">Iganädalased meeldetuletused FadCam Pro kohta. Pro versioonis ei kuvata.</string>
+    <string name="pro_reminder_notification_channel_description">Iganädalased meeldetuletused LensLock Pro kohta. Pro versioonis ei kuvata.</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="one">Tulen tagasi %1$d päeva pärast. Naudi rahu, kuni see kestab.</item>
         <item quantity="other">Tulen tagasi %1$d päeva pärast. Naudi rahu, kuni see kestab.</item>
@@ -2336,7 +2336,7 @@
     <string name="pro_screen_calc_desc">Eraldi äpp, mis näeb välja nagu kalkulaator.</string>
     <string name="pro_screen_calc_feature">Kalkulaatori äpp</string>
     <string name="pro_screen_calculator">Kalkulaator</string>
-    <string name="pro_screen_claim_body">Põhineb FadCami ainulaadsel Hybrid MP4 torustikul — Androidi jaoks eritellimusel loodud, et salvestused jääksid esitatavaks krahhide, tühja aku ja ootamatu väljalülitumise järel, kuni viimase sekundini.</string>
+    <string name="pro_screen_claim_body">Põhineb LensLocki ainulaadsel Hybrid MP4 torustikul — Androidi jaoks eritellimusel loodud, et salvestused jääksid esitatavaks krahhide, tühja aku ja ootamatu väljalülitumise järel, kuni viimase sekundini.</string>
     <string name="pro_screen_claim_title">Taustavideo salvestaja nr 1</string>
     <string name="pro_screen_cloud">FadDrive\'i sünkroonimine</string>
     <string name="pro_screen_cloud_desc">Varunda oma salvestused turvaliselt meie krüpteeritud pilve.</string>
@@ -2351,14 +2351,14 @@
     <string name="pro_screen_direct_support">Arendaja tugi</string>
     <string name="pro_screen_direct_support_desc">Küsi abi arendajalt Discordis.</string>
         <string name="pro_screen_support_title">Muud võimalused toetamiseks</string>
-    <string name="pro_screen_support_body">Pro sind ei huvita? Saad FadCami siiski toetada Patreoni või krüptovaluuta annetustega. Iga panus aitab meil luua rohkem vaba avatud lähtekoodiga tarkvara.</string>
+    <string name="pro_screen_support_body">Pro sind ei huvita? Saad LensLocki siiski toetada Patreoni või krüptovaluuta annetustega. Iga panus aitab meil luua rohkem vaba avatud lähtekoodiga tarkvara.</string>
     <string name="pro_screen_patreon_desc">Ühekordsed annetused või igakuised liikmelisused.</string>
     <string name="pro_screen_crypto_title">Krüptovaluuta annetused</string>
     <string name="pro_screen_crypto_desc">Võta meiega ühendust Discordi või e-posti kaudu.</string>
     <string name="pro_screen_stay_connected_title">Püsi ühenduses</string>
     <string name="pro_screen_stay_connected_body">Küsimused, tagasiside või lihtsalt tere? Meil on hea meel sinust kuulda.</string>
     <string name="pro_screen_link_email">E-post</string>
-    <string name="pro_screen_support_email_subject">FadCami toe päring</string>
+    <string name="pro_screen_support_email_subject">LensLocki toe päring</string>
     <string name="pro_screen_everything">Kõik tasuta funktsioonid</string>
     <string name="pro_screen_everything_desc">Kõik tasuta versiooni funktsioonid on kaasas.</string>
     <string name="pro_screen_fan_desc">Usud tulevikku, kus avatud lähtekoodiga rakendused ja lahendused seavad privaatsuse esikohale.</string>
@@ -2384,10 +2384,10 @@
     <string name="pro_screen_owned_title">%1$s on aktiivne</string>
     <string name="pro_screen_price_detail">3 privaatset Pro äppi · Eluaegsed uuendused</string>
     <string name="pro_screen_price_terms">Ühekordne ost</string>
-    <string name="pro_screen_privacy_body">Usume, et privaatsus peaks olema kõigile. Seetõttu pole FadCamis reklaame, jälgijaid ega andmekogumist. Me ei kogu automaatselt isegi krahhiaruandeid.\n\nOleme 100%% avatud lähtekoodiga, nii et näed, kuidas äpp töötab. Olulised privaatsusfunktsioonid ei jää kunagi maksumüüri taha.</string>
+    <string name="pro_screen_privacy_body">Usume, et privaatsus peaks olema kõigile. Seetõttu pole LensLockis reklaame, jälgijaid ega andmekogumist. Me ei kogu automaatselt isegi krahhiaruandeid.\n\nOleme 100%% avatud lähtekoodiga, nii et näed, kuidas äpp töötab. Olulised privaatsusfunktsioonid ei jää kunagi maksumüüri taha.</string>
     <string name="pro_screen_privacy_title">Privaatsus täna. Homme. Igavesti.</string>
     <string name="pro_screen_purchase">Ava Pro pakett</string>
-    <string name="pro_screen_purchase_caption">Avab FadSec Labi poe</string>
+    <string name="pro_screen_purchase_caption">Avab LensLocki poe</string>
     <string name="pro_screen_scroll_hint">Keri edasi</string>
     <string name="pro_screen_scroll_top">Keri üles</string>
     <string name="pro_screen_soon_legend">Pro+ ja Lab tasemed tulevad varsti.</string>
@@ -2396,7 +2396,7 @@
     <string name="pro_screen_weather">Ilm</string>
     <string name="pro_screen_weather_desc">Eraldi äpp, mis näeb välja nagu ilmaäpp.</string>
     <string name="pro_screen_weather_feature">Ilmaäpp</string>
-    <string name="pro_screen_why_pro_body">FadCam Free sisaldab juba funktsioone, mille eest paljud teised äpid küsivad raha. Usume, et kasulik tarkvara ei tohiks tulla sinu privaatsuse arvelt.\n\nKui pead FadCami väärtuslikuks ja tahad meie tööd toetada, on Pro viis vastu anda ja samal ajal rohkem saada: kolm eraldiseisvat privaatset äppi, varased uuendused ja muud lisad lisaks kõigele, mida FadCam Free juba pakub.\n\nSinu toetus aitab meil FadSec Labis jätkata avatud lähtekoodiga, privaatsust esikohale seadvate äppide ja lahenduste loomist.</string>
+    <string name="pro_screen_why_pro_body">LensLock Free sisaldab juba funktsioone, mille eest paljud teised äpid küsivad raha. Usume, et kasulik tarkvara ei tohiks tulla sinu privaatsuse arvelt.\n\nKui pead LensLocki väärtuslikuks ja tahad meie tööd toetada, on Pro viis vastu anda ja samal ajal rohkem saada: kolm eraldiseisvat privaatset äppi, varased uuendused ja muud lisad lisaks kõigele, mida LensLock Free juba pakub.\n\nSinu toetus aitab meil LensLockis jätkata avatud lähtekoodiga, privaatsust esikohale seadvate äppide ja lahenduste loomist.</string>
     <string name="pro_screen_why_pro_title">Miks siis Pro?</string>
     <string name="pro_screen_bundle">Kolm privaatset rakendust.
 Igavesti sinu.</string>
@@ -2410,14 +2410,14 @@ Igavesti sinu.</string>
     <string name="pro_showcase_hint">Ava lukk ja uuri rakendusi.</string>
     <string name="pro_showcase_expand_desc">Ava telefon täisekraanil</string>
     <string name="pro_showcase_collapse_desc">Välju täisekraanilt</string>
-    <string name="pro_showcase_phone_desc">FadSec Labi seadme makett. Ekraanil on kolm Pro rakendust. Pööramiseks lohista küljele.</string>
+    <string name="pro_showcase_phone_desc">LensLocki seadme makett. Ekraanil on kolm Pro rakendust. Pööramiseks lohista küljele.</string>
     <string name="pro_showcase_privacy_mark">Privaatsus disainis</string>
     <string name="pro_showcase_notes_hint">Märkuse lisamiseks kirjuta</string>
     <string name="pro_showcase_weather_row1">Niiskus</string>
     <string name="pro_showcase_weather_row2">Tuul</string>
     <string name="pro_showcase_restart">Taaskäivita</string>
     <string name="pro_showcase_access_title">Kaamera ja mikrofon</string>
-    <string name="pro_showcase_access_body">Ilmaäpp kasutab selles eelvaates kaamerat ja mikrofoni. See on FadCami märkamatu teavituse tootedemo – midagi ei salvestata.</string>
+    <string name="pro_showcase_access_body">Ilmaäpp kasutab selles eelvaates kaamerat ja mikrofoni. See on LensLocki märkamatu teavituse tootedemo – midagi ei salvestata.</string>
     <string name="pro_showcase_access_ok">Selge</string>
     <string name="pro_showcase_shutting_down">Lülitan välja…</string>
     <string name="pro_showcase_starting">Käivitan</string>
@@ -2431,20 +2431,20 @@ Igavesti sinu.</string>
     <string name="pro_showcase_swipe_unlock">Avamiseks pühkige üles</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">Mõned load</string>
-    <string name="permissions_description">FadCam vajab videote salvestamiseks ja hoidmiseks mõningaid lube.</string>
+    <string name="permissions_description">LensLock vajab videote salvestamiseks ja hoidmiseks mõningaid lube.</string>
     <string name="grant_permissions">Anna load</string>
     <string name="permissions_note">Jätkamiseks pead andma kõik load.</string>
     <string name="permissions_granted">Kõik load on antud. Võid alustada!</string>
     <string name="disable_battery_optimization">Keela aku optimeerimine</string>
     <string name="battery_optimization_disabled">Aku optimeerimine on keelatud</string>
     <string name="onboarding_human_title">Maja reeglid</string>
-    <string name="onboarding_human_desc">Kaks kiiret asja ja oled sees. Kui ei nõustu, desinstalli FadCam kohe.</string>
+    <string name="onboarding_human_desc">Kaks kiiret asja ja oled sees. Kui ei nõustu, desinstalli LensLock kohe.</string>
     <string name="onboarding_human_button">Lase mind sisse!</string>
     <string name="onboarding_permissions_section">Load</string>
     <string name="onboarding_battery_section">Aku</string>
     <string name="onboarding_permission_granted">Antud</string>
     <string name="onboarding_permission_required">Nõutav</string>
-    <string name="onboarding_human_agreement_responsible">Kasutan FadCami vastutustundlikult ja austan teiste privaatsust.</string>
+    <string name="onboarding_human_agreement_responsible">Kasutan LensLocki vastutustundlikult ja austan teiste privaatsust.</string>
     <string name="onboarding_human_agreement_legal">Nõustun: %1$s. Kinnitan: %2$s.</string>
     <string name="onboarding_terms_of_use">Kasutustingimused</string>
     <string name="onboarding_privacy_policy">Privaatsuspoliitika</string>
@@ -2457,12 +2457,12 @@ Igavesti sinu.</string>
     <string name="onboarding_mini_qr_desc">Skaneeri QR-koode ja salvesta skaneeringud salvestistesse.</string>
     <string name="onboarding_permissions_kicker">JUURDEPÄÄS // NÕUTAV</string>
     <string name="onboarding_human_kicker">VANNUTUS // KASUTUSREEGLID</string>
-    <string name="onboarding_dossier_kicker">FADCAM // PRIVAATNE SALVESTI</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // PRIVAATNE SALVESTI</string>
     <string name="onboarding_dossier_title">Nr 1 taustavideo salvestaja.</string>
-    <string name="onboarding_dossier_lede">Töötab FadCami Hybrid MP4 torujuhtme jõul. Sinu salvestised peavad vastu krahhidele, tühjadele akudele ja ootamatutele väljalülitustele — esitatavad kuni viimase sekundini.</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // MULTIMEEDIA KOMPLEKT</string>
+    <string name="onboarding_dossier_lede">Töötab LensLocki Hybrid MP4 torujuhtme jõul. Sinu salvestised peavad vastu krahhidele, tühjadele akudele ja ootamatutele väljalülitustele — esitatavad kuni viimase sekundini.</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // MULTIMEEDIA KOMPLEKT</string>
     <string name="onboarding_capabilities_title">Aeg mõned\nrakendused desinstallida.</string>
-    <string name="onboarding_capabilities_lede">FadCam teeb ka nende tööd. Jah, kõiki neid. Ilma jälitajate ja tumedate mustriteta.</string>
+    <string name="onboarding_capabilities_lede">LensLock teeb ka nende tööd. Jah, kõiki neid. Ilma jälitajate ja tumedate mustriteta.</string>
     <string name="onboarding_feature_background_title">Taustasalvestus</string>
     <string name="onboarding_feature_background_desc">Salvesta ka väljalülitatud ekraaniga, tänu krahhikindlale Hybrid MP4 tehnoloogiale.</string>
     <string name="onboarding_feature_screen_title">Ekraanisalvestus</string>
@@ -2483,11 +2483,11 @@ Igavesti sinu.</string>
     <string name="onboarding_next">Edasi</string>
     <string name="onboarding_done">Valmis</string>
     <string name="onboarding_mini_heading">Ja me pole veel valmis.</string>
-    <string name="onboarding_mini_support">Minirakendused. Igapäevased tööriistad, otse FadCami sees.</string>
+    <string name="onboarding_mini_support">Minirakendused. Igapäevased tööriistad, otse LensLocki sees.</string>
     <string name="onboarding_mini_more">Rohkem minirakendusi tuleb varsti.</string>
-    <string name="onboarding_payoff_title">%1$d tööd. Üks FadCam.</string>
+    <string name="onboarding_payoff_title">%1$d tööd. Üks LensLock.</string>
     <string name="onboarding_payoff_support">Aeg nende lisarakendustega hüvasti jätta.</string>
-    <string name="onboarding_lite_full_note">FadCam Full asendab 10 rakendust.</string>
+    <string name="onboarding_lite_full_note">LensLock Full asendab 10 rakendust.</string>
     <string name="onboarding_demo_person">INIMENE</string>
     <string name="onboarding_demo_evidence_gallery">TÕENDITE GALERII</string>
     <string name="onboarding_demo_saved">SALVESTATUD</string>
@@ -2521,7 +2521,7 @@ Igavesti sinu.</string>
     <string name="support_on_patreon">Toeta meid Patreonis</string>
     <string name="patreon_content_desc">Toeta meid Patreonis</string>
     <string name="patreon_description">Kirjeldus määratakse koodis.</string>
-    <string name="patreon_footer_text">Tehtud armastusega    FadSec Labis    </string>
+    <string name="patreon_footer_text">Tehtud armastusega    LensLockis    </string>
     <string name="watermark_info_cd">Vesimärgi teave</string>
     <string name="watermark_info_title">Vesimärk</string>
     <string name="watermark_info_intro_title">Kaks eraldi vesimärgi seadet</string>
@@ -2555,8 +2555,8 @@ Igavesti sinu.</string>
         <item quantity="one">1 aasta tagasi</item>
         <item quantity="other">%d aastat tagasi</item>
     </plurals>
-    <string name="lite_promo_header">FadCami väike vend</string>
-    <string name="lite_promo_subtitle">Väiksem FadCam igapäevaseks salvestamiseks. Tasuta, ilma reklaamideta.</string>
+    <string name="lite_promo_header">LensLocki väike vend</string>
+    <string name="lite_promo_subtitle">Väiksem LensLock igapäevaseks salvestamiseks. Tasuta, ilma reklaamideta.</string>
     <string name="setting_tab_transition_speed">Vahekaartide ülemineku kiirus</string>
     <string name="helper_tab_transition_speed">Kui kaua vahekaardi vahetuse hämardumine kestab. Vali Väljas koheseks vahetuseks.</string>
     <string name="tab_transition_off">Väljas (kohene)</string>
@@ -2593,7 +2593,7 @@ Igavesti sinu.</string>
     <string name="assets_import_incomplete">See on ainult osa failist %2$s. Vaja läheb ka faili %1$s. Vali kõik selle failid korraga.</string>
     <string name="assets_import_too_many">Valitud on liiga palju faile. Vali ainult selle komponendi failid.</string>
     <string name="assets_remove_title">Eemaldada %1$s?</string>
-    <string name="assets_remove_body">Need FadCami funktsioonid lakkavad töötamast, kuni selle uuesti lisad: %1$s.\n\nJuba tehtud salvestised jäävad puutumata.</string>
+    <string name="assets_remove_body">Need LensLocki funktsioonid lakkavad töötamast, kuni selle uuesti lisad: %1$s.\n\nJuba tehtud salvestised jäävad puutumata.</string>
     <string name="assets_banner_meta">%1$s MB allalaadimine · %2$s · vajab internetiühendust</string>
     <string name="assets_banner_manage">Halda</string>
     <string name="assets_banner_dismiss">Peida esialgu</string>
@@ -2627,10 +2627,10 @@ Igavesti sinu.</string>
     <string name="asset_download_resume">Jätka</string>
     <string name="asset_download_paused">Peatatud · jätkamiseks vajuta Jätka</string>
     <string name="asset_download_summary_many">%1$d komponendi allalaadimine</string>
-    <string name="asset_download_summary_body">Ava FadCam, et neid allalaadimisi hallata</string>
+    <string name="asset_download_summary_body">Ava LensLock, et neid allalaadimisi hallata</string>
     <string name="settings_section_downloads">Allalaadimiste haldur</string>
     <string name="assets_subtitle">Mootorid ja mudelid, mida saad lisada või eemaldada</string>
-    <string name="assets_intro">Osa FadCami funktsioone on väljas, kuni lisad siin komponendi. Midagi ei laadita alla enne, kui vajutad Laadi alla. Kõik on avatud lähtekoodiga, avaldatud aadressil [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) koos koostamisretseptiga.</string>
+    <string name="assets_intro">Osa LensLocki funktsioone on väljas, kuni lisad siin komponendi. Midagi ei laadita alla enne, kui vajutad Laadi alla. Kõik on avatud lähtekoodiga, avaldatud aadressil [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) koos koostamisretseptiga.</string>
     <string name="assets_source_row_title">Allikas ja litsentsid</string>
     <string name="assets_source_row_subtitle">avaneb GitHubis</string>
     <string name="assets_resume_hint">Jätkab sealt, kus pooleli jäi. Midagi ei laadita kaks korda alla.</string>
@@ -2693,7 +2693,7 @@ Igavesti sinu.</string>
     <string name="open_source_licenses_unavailable">Litsentsiteave puudub sellest versioonist.</string>
     <string name="open_source_licenses_external_terms">Neid tingimusi ei saa rakendusega kaasa panna ja need on saadaval veebis:</string>
     <string name="open_source_licenses_no_text">Neid tingimusi ei tohi edasi levitada ja veebikoopiat pole salvestatud.</string>
-    <string name="open_source_licenses_footer">FadCam ise on litsentsitud GPL-3.0 alusel. Ülaltoodud teatised hõlmavad kolmandate osapoolte koodi, millele see on ehitatud.</string>
+    <string name="open_source_licenses_footer">LensLock ise on litsentsitud GPL-3.0 alusel. Ülaltoodud teatised hõlmavad kolmandate osapoolte koodi, millele see on ehitatud.</string>
 
     <!-- Records list density -->
     <string name="records_hide_details_title">Peida üksikasjad</string>
@@ -2712,7 +2712,7 @@ Igavesti sinu.</string>
     <string name="digital_forensics_slow_device_notice">Selle telefoni GPU kulutab ühe tuvastuse kohta umbes %1$d s, mis on iga kaadri analüüsimiseks liiga aeglane. Tõendeid salvestatakse siiski, lihtsalt harvema sagedusega, nii et sündmus võidakse jäädvustada paar sekundit pärast selle algust. Kui langetad Motion Labi analüüsi eraldusvõime 720p-le ja kasutad mis tahes liikumise päästikut, püsib telefon reageerimisvõimelisena.</string>
 
     <!-- About / community -->
-    <string name="follow_on_x_sub">Uudised ja uuendused FadSec Labilt</string>
+    <string name="follow_on_x_sub">Uudised ja uuendused LensLockilt</string>
     <string name="whats_new_discord">Liitu meie Discordi kogukonnaga</string>
 
 
@@ -2720,9 +2720,9 @@ Igavesti sinu.</string>
     <string name="fadcam_pro_owned_note">Aitäh, et projekti toetad. Küsimus või probleem? Kirjuta meile igal ajal Discordis.</string>
     <string name="fadcam_pro_offer_after_beta">Üks makse, kõik tulevased uuendused kaasas.</string>
     <string name="fadcam_pro_price_note">Kõik kolm rakendust · eluaegsed uuendused</string>
-    <string name="fadcam_pro_feature_notes_desc">FadCam tavalise märkmete rakenduse taga.</string>
-    <string name="fadcam_pro_feature_calc_desc">FadCam töötava kalkulaatori taga.</string>
-    <string name="fadcam_pro_feature_weather_desc">FadCam ilmarakenduse taga.</string>
+    <string name="fadcam_pro_feature_notes_desc">LensLock tavalise märkmete rakenduse taga.</string>
+    <string name="fadcam_pro_feature_calc_desc">LensLock töötava kalkulaatori taga.</string>
+    <string name="fadcam_pro_feature_weather_desc">LensLock ilmarakenduse taga.</string>
     <string name="watermark_disabled_message" translatable="false">Vesimärk on välja lülitatud (salvestustes vesimärki ei kuvata).</string>
     <string name="helper_app_icon_option" translatable="false">Select an alternative launcher icon.</string>
     <string name="setting_microphone">Mikrofon</string>

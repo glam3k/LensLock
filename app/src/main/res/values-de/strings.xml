@@ -4,19 +4,19 @@
     <string name="trash_auto_delete_info_immediate">Elemente werden sofort gelöscht.</string>
     <string name="app_icon_description">Wähle ein Symbol und einen Namen für die App. Dadurch wird die Anzeige der App auf dem Startbildschirm geändert.</string>
     <string name="check_for_updates">Auf Updates überprüfen</string>
-    <string name="fadsec_info">FadCam ist Teil der FadSec Lab Suite. Für weitere Informationen klicke unten auf \'Quellcode anzeigen\'.</string>
+    <string name="fadsec_info">LensLock ist Teil der LensLock Suite. Für weitere Informationen klicke unten auf \'Quellcode anzeigen\'.</string>
     <string name="app_description">
     <![CDATA[
-    FadCam ist eine werbefreie Open-Source-Videoaufzeichnungs-App, die den Datenschutz priorisiert, indem sie keine Daten verfolgt oder erfasst. Es ist exklusiv auf GitHub und über die im README genannten offiziellen Links erhältlich.
+    LensLock ist eine werbefreie Open-Source-Videoaufzeichnungs-App, die den Datenschutz priorisiert, indem sie keine Daten verfolgt oder erfasst. Es ist exklusiv auf GitHub und über die im README genannten offiziellen Links erhältlich.
     <br/><br/>
-    FadCam wurde auf bekannten YouTube-Kanälen wie <font color="#cfbafd">HowToMen</font> und <font color="#cfbafd">Xtream Droid</font> vorgestellt, als auch bei <font color="#cfbafd">GrapheneOS</font> und 55+ weiteren nennenswerten Stellen erwähnt.
+    LensLock wurde auf bekannten YouTube-Kanälen wie <font color="#cfbafd">HowToMen</font> und <font color="#cfbafd">Xtream Droid</font> vorgestellt, als auch bei <font color="#cfbafd">GrapheneOS</font> und 55+ weiteren nennenswerten Stellen erwähnt.
     ]]>
 </string>
     <string name="view_source_code">Quellcode anzeigen</string>
     <string name="send_email">E-Mail senden</string>
     <string name="join_community">Tritt der Community bei für Hilfe, Ideenaustausch und zukünftige App-Updates</string>
     <string name="privacy_information">Datenschutzinformationen</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\nLizenziert unter GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nLizenziert unter GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>
         <item>3840x2160</item>
@@ -105,13 +105,13 @@
     <string name="preview_disabled">Vorschau deaktiviert</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>HAFTUNGSAUSSCHLUSS</item>
-        <item>Sammelt FadCam irgendwelche Nutzerdaten?</item>
-        <item>Gibt es Werbung in FadCam?</item>
-        <item>Warum benötigt FadCam Zugriff auf den Standort?</item>
+        <item>Sammelt LensLock irgendwelche Nutzerdaten?</item>
+        <item>Gibt es Werbung in LensLock?</item>
+        <item>Warum benötigt LensLock Zugriff auf den Standort?</item>
         <item>Warum ist die Internet-Berechtigung erforderlich?</item>
         <item>Werden Daten auf externen Servern gespeichert?</item>
         <item>Was passiert nach der Aufnahme mit meinen Videos?</item>
-        <item>Teilt FadCam meine Daten mit Dritten?</item>
+        <item>Teilt LensLock meine Daten mit Dritten?</item>
         <item> </item>
         <item> </item>
         <item>Allgemein</item>
@@ -126,15 +126,15 @@
         <item> </item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>FadCam duldet oder unterstützt keine unethische oder illegale Nutzung dieser Software. Missbrauch, wie z.B. unerlaubte Überwachung oder Verletzung der Privatsphäre, verstößt strikt gegen unsere Richtlinien. Die Autoren sind nicht für den Missbrauch der Anwendung verantwortlich.
+        <item>LensLock duldet oder unterstützt keine unethische oder illegale Nutzung dieser Software. Missbrauch, wie z.B. unerlaubte Überwachung oder Verletzung der Privatsphäre, verstößt strikt gegen unsere Richtlinien. Die Autoren sind nicht für den Missbrauch der Anwendung verantwortlich.
         </item>
-        <item>Nein, FadCam sammelt keinerlei Nutzerdaten.</item>
-        <item>Nein, FadCam ist komplett werbefrei.</item>
+        <item>Nein, LensLock sammelt keinerlei Nutzerdaten.</item>
+        <item>Nein, LensLock ist komplett werbefrei.</item>
         <item>Um Standortinformationen zu deinen Wasserzeichen hinzuzufügen.</item>
         <item>Für die automatische Update-Prüfung.</item>
         <item>Nein, alle Daten werden auf deinem Gerät gespeichert.</item>
         <item>Deine Videos werden lokal auf deinem Gerät gespeichert.</item>
-        <item>Nein, FadCam teilt oder sammelt keine Daten, nicht einmal Absturzprotokolle.</item>
+        <item>Nein, LensLock teilt oder sammelt keine Daten, nicht einmal Absturzprotokolle.</item>
         <item> </item>
         <item> </item>
         <item> </item>
@@ -151,9 +151,9 @@
     <string name="note_under_dev">Wichtig: Diese App befindet sich derzeit in der Entwicklung. Neue Funktionen werden regelmäßig hinzugefügt.</string>
     <string name="button_readme_github">GitHub-Repository</string>
     <string name="discord_title">Discord-Server</string>
-    <string name="thankyou_msg">Danke, dass du FadCam nutzt!</string>
+    <string name="thankyou_msg">Danke, dass du LensLock nutzt!</string>
     <string name="settings_title">Einstellungen</string>
-    <string name="array_watermark_time_fadcam">Zeit mit Fadcam</string>
+    <string name="array_watermark_time_fadcam">Zeit mit LensLock</string>
     <string name="array_watermark_timeonly">Zeitstempel</string>
     <string name="array_watermark_nomark">Kein Wasserzeichen</string>
     <!-- recent_features and upcoming_features removed (not used in bottom sheet) -->
@@ -298,7 +298,7 @@
     <string name="audio_input_source_headphones_no_mic">Kopfhörer erkannt (kein Mikrofon)</string>
     <!-- Fix Start: Add onboarding toggle strings -->
     <string name="setting_onboarding_title">Onboarding beim nächsten Start anzeigen</string>
-    <string name="note_onboarding">Aktiviere dies, um die App-Einführung und die Berechtigungsanleitung beim nächsten Öffnen von FadCam zu sehen.</string>
+    <string name="note_onboarding">Aktiviere dies, um die App-Einführung und die Berechtigungsanleitung beim nächsten Öffnen von LensLock zu sehen.</string>
     <!-- Fix End: Add onboarding toggle strings -->
 
     <string name="trash_select_all">Alle auswählen</string>
@@ -344,7 +344,7 @@
     <string name="changelog_label">Was ist neu</string>
     <!-- Fix Start: Add auto update check toggle strings -->
     <string name="setting_auto_update_check_title">Automatische Update-Prüfung beim Start</string>
-    <string name="note_auto_update_check">Wenn aktiviert, prüft FadCam GitHub auf eine neuere Version. Das läuft nur beim Öffnen der App, höchstens einmal pro Stunde — niemals im Hintergrund.\n\nDie Prüfung ist eine einfache GET-Anfrage an den öffentlichen Release-Feed dieser App. Es werden keine Daten über dich gesendet: kein Konto, keine Kennung, keine Analyse. Tippe, um genau den Feed zu sehen, den die App liest:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nDiese Anfrage geht an GitHub, daher gilt GitHubs Datenschutzerklärung — nicht die von FadCam.\n(Standard: An)</string>
+    <string name="note_auto_update_check">Wenn aktiviert, prüft LensLock GitHub auf eine neuere Version. Das läuft nur beim Öffnen der App, höchstens einmal pro Stunde — niemals im Hintergrund.\n\nDie Prüfung ist eine einfache GET-Anfrage an den öffentlichen Release-Feed dieser App. Es werden keine Daten über dich gesendet: kein Konto, keine Kennung, keine Analyse. Tippe, um genau den Feed zu sehen, den die App liest:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nDiese Anfrage geht an GitHub, daher gilt GitHubs Datenschutzerklärung — nicht die von LensLock.\n(Standard: An)</string>
     <!-- Fix End: Add auto update check toggle strings -->
 
     <!-- Storage Location Settings -->
@@ -387,7 +387,7 @@
     <string name="notification_settings_saved">Benachrichtigungseinstellungen gespeichert</string>
     <string name="notification_stop">STOPP</string>
     <string-array name="notification_appearance_options">
-        <item>FadCam (Standard)</item>
+        <item>LensLock (Standard)</item>
         <item>Systemaktualisierung</item>
         <item>Herunterladen</item>
         <item>Synchronisierung</item>
@@ -500,11 +500,11 @@
     <string name="home_elapsed_font_monospace_desc">Verwendet die eingebaute Monospace-Schriftart von Android für klarere Festbreiten-Ziffern</string>
     <string name="home_elapsed_font_doto_desc">Verwendet die Doto-Schriftart für einen markanteren digitalen Timer-Look</string>
     <string name="home_elapsed_flag_option">Akzent-Flagge</string>
-    <string name="home_elapsed_flag_option_desc">FadSec Lab Akzent-Flagge hinter dem Timer anzeigen oder ausblenden</string>
-    <string name="home_elapsed_flag_helper">Wähle, ob die FadSec Lab Akzent-Flagge hinter der verstrichenen Zeit angezeigt wird.</string>
-    <string name="home_elapsed_flag_show">FadSec Lab Flagge anzeigen (Standard)</string>
+    <string name="home_elapsed_flag_option_desc">LensLock Akzent-Flagge hinter dem Timer anzeigen oder ausblenden</string>
+    <string name="home_elapsed_flag_helper">Wähle, ob die LensLock Akzent-Flagge hinter der verstrichenen Zeit angezeigt wird.</string>
+    <string name="home_elapsed_flag_show">LensLock Flagge anzeigen (Standard)</string>
     <string name="home_elapsed_flag_show_desc">Markierte Akzent-Flagge hinter dem Timer anzeigen</string>
-    <string name="home_elapsed_flag_hide">FadSec Lab Flagge ausblenden</string>
+    <string name="home_elapsed_flag_hide">LensLock Flagge ausblenden</string>
     <string name="home_elapsed_flag_hide_desc">Bereich der verstrichenen Zeit ohne Akzent-Flagge sauber halten</string>
     <string name="home_elapsed_background_option">Hintergrund</string>
     <string name="home_elapsed_background_option_desc">Wähle, ob die verstrichene Zeit auf einem schwarzen, weißen oder transparenten Hintergrund sitzt</string>
@@ -918,15 +918,15 @@
     <string name="raw_audio_banner">Vollständig unverarbeitetes Audio ist auf diesem Gerät nicht verfügbar</string>
     <string name="settings_location_watermark_title">Standort-Wasserzeichen</string>
     <string name="delete_single_video_subtitle">Diese Aufnahme entfernen</string>
-    <string name="note_debug_detailed">Wenn aktiviert, schreibt FadCam eine Debug-Protokoll-HTML-Datei (FADCAM_debug.html) im öffentlichen Ordner Downloads/FadCam/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
+    <string name="note_debug_detailed">Wenn aktiviert, schreibt LensLock eine Debug-Protokoll-HTML-Datei (FADCAM_debug.html) im öffentlichen Ordner Downloads/FadCam/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
     <string name="watermark_preview_heading">Vorschau</string>
     <string name="watermark_options_heading">Optionen</string>
     <string name="watermark_style_row_title">Wasserzeichen-Stil</string>
-    <string name="watermark_style_time_fadcam_label">Zeit mit FadCam</string>
+    <string name="watermark_style_time_fadcam_label">Zeit mit LensLock</string>
     <string name="watermark_style_timeonly_label">Zeitstempel</string>
     <string name="watermark_style_badge_label">Nur Marken-Label</string>
     <string name="watermark_style_none_label">Kein Wasserzeichen</string>
-    <string name="helper_watermark_preview">So wird das Wasserzeichen oben links in deinem aufgenommenen Video erscheinen.\nFun Fact: 10/Jul/2024 04:47 PM ist der Zeitpunkt, an dem FadCam v1.0 erstmals ausgeliefert wurde.</string>
+    <string name="helper_watermark_preview">So wird das Wasserzeichen oben links in deinem aufgenommenen Video erscheinen.\nFun Fact: 10/Jul/2024 04:47 PM ist der Zeitpunkt, an dem LensLock v1.0 erstmals ausgeliefert wurde.</string>
     <string name="location_format_title">Standort-Format</string>
     <string name="location_format_coordinates">Nur Koordinaten</string>
     <string name="location_format_address">Vollständige Adresse</string>
@@ -953,7 +953,7 @@
     <string name="widget_black_background_title">Schwarzer Hintergrund</string>
     <string name="widget_arabic_date_title">Arabisches Datum</string>
     <string name="widget_arabic_date_format_title">Arabisches Datumsformat</string>
-    <string name="widget_branding_title">FadSecLab-Branding</string>
+    <string name="widget_branding_title">LensLock-Branding</string>
     <string name="widget_time_format_12h">12-Stunden (3:30 PM)</string>
     <string name="widget_time_format_24h">24-Stunden (15:30)</string>
     <string name="widget_option_disabled">Deaktiviert</string>
@@ -1059,7 +1059,7 @@
     <string name="close">Schließen</string>
     <string name="cloud_account_connecting">Verbinde…</string>
     <string name="cloud_account_device_id">Geräte-ID</string>
-    <string name="cloud_account_device_name_desc">Dieser Name wird in deinem FadSec Cloud-Dashboard angezeigt</string>
+    <string name="cloud_account_device_name_desc">Dieser Name wird in deinem LensLock Cloud-Dashboard angezeigt</string>
     <string name="cloud_account_device_name_hint">Gerätenamen eingeben (z.B. Mein Telefon)</string>
     <string name="cloud_account_device_name_title">Gib deinem Gerät einen Namen</string>
     <string name="cloud_account_helper_text">Trenne die Verbindung, um dich von deinem Konto abzumelden. Du kannst dich erneut mit einem anderen Namen verbinden.</string>
@@ -1072,7 +1072,7 @@
     <string name="cloud_account_unlink_confirm">Bist du sicher, dass du dieses Gerät trennen möchtest?</string>
     <string name="cloud_account_unlink_success">Gerät getrennt</string>
     <string name="cloud_streaming_status_off">Nur lokal streamen</string>
-    <string name="cloud_streaming_status_on">Lade auf FadSec Cloud hoch</string>
+    <string name="cloud_streaming_status_on">Lade auf LensLock Cloud hoch</string>
     <string name="cloud_streaming_title">Cloud-Streaming</string>
     <string name="codec_hevc_incompatible_message">📡 Live-Streaming via HLS erfordert den H.264-Codec.\n\nH.265 ist nicht mit Browser-Playern kompatibel.\n\nMöchtest du zu H.264 wechseln und die Aufnahme starten?</string>
     <string name="codec_hevc_incompatible_title">H.265-Codec wird für Live-Streaming nicht unterstützt</string>
@@ -1099,7 +1099,7 @@
     <string name="delete_project">Projekt löschen</string>
     <string name="digital_forensics_capture_scope">Beweisaufnahme-Umfang</string>
     <string name="digital_forensics_enable">Digitale Forensik aktivieren</string>
-    <string name="digital_forensics_enable_helper">Stell dir das wie deinen intelligenten Beweissensor vor. Wenn aktiviert, führt FadCam eine Zeitleiste der erkannten Aktivitäten, sodass du später zu wichtigen Momenten springen kannst.</string>
+    <string name="digital_forensics_enable_helper">Stell dir das wie deinen intelligenten Beweissensor vor. Wenn aktiviert, führt LensLock eine Zeitleiste der erkannten Aktivitäten, sodass du später zu wichtigen Momenten springen kannst.</string>
     <string name="digital_forensics_evidence_enable">Beweissammlung aktivieren</string>
     <string name="digital_forensics_evidence_helper">Wenn aktiviert, werden Erkennungen in Echtzeit in die forensische Datenbank mit gespeicherten Beweisbildern geschrieben. Lasse dies ausgeschaltet, wenn du nur Live-Vorschaulabel ohne Speicherplatzverbrauch wünschst.</string>
     <string name="digital_forensics_helper">Digitale Forensik besteht aus zwei Teilen: Live-Vorschau-Overlay und gespeicherte Beweise. Wenn du nur visuelle Live-KI-Label wünschst, lasse die Beweissammlung ausgeschaltet. Wenn du einen forensischen Verlauf benötigst, schalte die Beweissammlung ein und wähle aus, was gespeichert werden soll.</string>
@@ -1125,8 +1125,8 @@
     <string name="e2e_encryption_change_title">E2E-Verschlüsselungspasswort ändern</string>
     <string name="e2e_encryption_configured">Konfiguriert – Segmente sind Ende-zu-Ende verschlüsselt</string>
     <string name="e2e_encryption_not_configured">Nicht konfiguriert – konfiguriere, um Cloud-Streaming zu aktivieren</string>
-    <string name="e2e_encryption_setup_desc">Dein FadSec-ID-Passwort wird verwendet, um den Stream-Verschlüsselungsschlüssel abzuleiten. Dies muss mit dem Passwort übereinstimmen, das du im FadCam-Dashboard zum Anzeigen von Streams verwendest.</string>
-    <string name="e2e_encryption_setup_hint">Gib dein FadSec-ID-Passwort ein</string>
+    <string name="e2e_encryption_setup_desc">Dein LensLock-ID-Passwort wird verwendet, um den Stream-Verschlüsselungsschlüssel abzuleiten. Dies muss mit dem Passwort übereinstimmen, das du im LensLock-Dashboard zum Anzeigen von Streams verwendest.</string>
+    <string name="e2e_encryption_setup_hint">Gib dein LensLock-ID-Passwort ein</string>
     <string name="e2e_encryption_setup_title">E2E-Verschlüsselungspasswort festlegen</string>
     <string name="e2e_encryption_title">E2E-Stream-Verschlüsselung</string>
     <string name="enabled">Aktiviert</string>
@@ -1138,11 +1138,11 @@
 
     <string name="fadcam_pro_feature_everything">Alles</string>
     <string name="fadcam_pro_feature_everything_icon">Alles</string>
-    <string name="fadcam_pro_get_button">FadCam Pro holen</string>
+    <string name="fadcam_pro_get_button">LensLock Pro holen</string>
     <string name="fadcam_pro_header_button">Pro holen</string>
-    <string name="fadcam_pro_separate_apk">Eigenständige App – funktioniert neben FadCam</string>
+    <string name="fadcam_pro_separate_apk">Eigenständige App – funktioniert neben LensLock</string>
     <string name="fadcam_pro_subtitle">Premium-Funktionen für absolute Diskretion</string>
-    <string name="fadcam_pro_support_message">FadCam wird für immer kostenlos bleiben, ohne Werbung und ohne Tracking. Ich betreibe das gesamte Projekt allein, und es erfordert kontinuierliche Zeit und Arbeit. Das Upgrade auf Pro (derzeit kostenlos) hilft, die Entwicklung zu unterstützen, und im Gegenzug kann ich durch die Pro-Funktionen zusätzlichen Mehrwert über die vollständige kostenlose Version hinaus bieten. Vielen Dank, dass du das Projekt unterstützt :)</string>
+    <string name="fadcam_pro_support_message">LensLock wird für immer kostenlos bleiben, ohne Werbung und ohne Tracking. Ich betreibe das gesamte Projekt allein, und es erfordert kontinuierliche Zeit und Arbeit. Das Upgrade auf Pro (derzeit kostenlos) hilft, die Entwicklung zu unterstützen, und im Gegenzug kann ich durch die Pro-Funktionen zusätzlichen Mehrwert über die vollständige kostenlose Version hinaus bieten. Vielen Dank, dass du das Projekt unterstützt :)</string>
     <string name="faditor_add_asset_image">Bild (5s Standbild)</string>
     <string name="faditor_add_asset_title">Asset hinzufügen</string>
     <string name="faditor_add_asset_video">Videoclip</string>
@@ -1199,11 +1199,11 @@
     <string name="faditor_exporting_percent">Exportiere… %1$d%%</string>
     <string name="faditor_flip_title">Spiegeln</string>
     <string name="faditor_home_tagline">Leichter Video-Editor</string>
-    <string name="faditor_info_convert_desc">FadCam zeichnet in einem absturzsicheren Format namens fragmentiertes MP4 (fMP4) auf. Im Gegensatz zu einem standard MP4 mit einem finalisierten Container schreibt fMP4 Video in kleinen unabhängigen Blöcken. Das bedeutet, dass dein Filmmaterial intakt bleibt, selbst wenn die App abstürzt oder die Aufnahme plötzlich stoppt.\n\nExterne Videoplayer, Galerie-Apps und Dateimanager können jedoch nicht in diesen Dateien suchen, durchspulen oder die korrekte Dauer anzeigen. Dies ist kein Fehler – es ist ein bewusster Design-Kompromiss für Zuverlässigkeit.\n\nWenn du deine Videos außerhalb von FadCam speichern möchtest – auf Google Drive, einem Computer oder einem anderen Ort – musst du sie zuerst konvertieren. Andernfalls sind die Dateien für die normale Wiedergabe unbrauchbar.\n\nSo konvertierst du: öffne das Video einfach hier im Faditor Mini und tippe auf Exportieren. Das konvertierte Standard-MP4 erscheint in deinem Aufnahmen-Tab und kann in deiner Galerie gespeichert oder überall geteilt werden. Der Vorgang ist sofort und verlustfrei – keine Neucodierung oder Qualitätsverlust.</string>
+    <string name="faditor_info_convert_desc">LensLock zeichnet in einem absturzsicheren Format namens fragmentiertes MP4 (fMP4) auf. Im Gegensatz zu einem standard MP4 mit einem finalisierten Container schreibt fMP4 Video in kleinen unabhängigen Blöcken. Das bedeutet, dass dein Filmmaterial intakt bleibt, selbst wenn die App abstürzt oder die Aufnahme plötzlich stoppt.\n\nExterne Videoplayer, Galerie-Apps und Dateimanager können jedoch nicht in diesen Dateien suchen, durchspulen oder die korrekte Dauer anzeigen. Dies ist kein Fehler – es ist ein bewusster Design-Kompromiss für Zuverlässigkeit.\n\nWenn du deine Videos außerhalb von LensLock speichern möchtest – auf Google Drive, einem Computer oder einem anderen Ort – musst du sie zuerst konvertieren. Andernfalls sind die Dateien für die normale Wiedergabe unbrauchbar.\n\nSo konvertierst du: öffne das Video einfach hier im Faditor Mini und tippe auf Exportieren. Das konvertierte Standard-MP4 erscheint in deinem Aufnahmen-Tab und kann in deiner Galerie gespeichert oder überall geteilt werden. Der Vorgang ist sofort und verlustfrei – keine Neucodierung oder Qualitätsverlust.</string>
     <string name="faditor_info_convert_title">Intelligente Konvertierung</string>
     <string name="faditor_info_export_desc">Exportierte Videos werden an deinem aktiven Speicherort gespeichert (dem gleichen, der in den Einstellungen konfiguriert ist) mit dem Präfix „Faditor_", gefolgt von einem Zeitstempel. Sie erscheinen im Aufnahmen-Tab neben deinen Originalaufnahmen.</string>
     <string name="faditor_info_export_title">Exportierte Dateien</string>
-    <string name="faditor_info_how_desc">Wähle ein beliebiges Video von deinem Gerät oder deinen FadCam-Aufnahmen aus. Schneide es Frame für Frame mit der Zeitleiste zu und exportiere es dann. Die gesamte Verarbeitung erfolgt lokal auf deinem Gerät – es wird nichts hochgeladen.\n\nDein Bearbeitungsfortschritt wird alle paar Sekunden automatisch gespeichert, auch wenn du den Editor verlässt, damit keine Arbeit verloren geht, falls die App unerwartet geschlossen wird.</string>
+    <string name="faditor_info_how_desc">Wähle ein beliebiges Video von deinem Gerät oder deinen LensLock-Aufnahmen aus. Schneide es Frame für Frame mit der Zeitleiste zu und exportiere es dann. Die gesamte Verarbeitung erfolgt lokal auf deinem Gerät – es wird nichts hochgeladen.\n\nDein Bearbeitungsfortschritt wird alle paar Sekunden automatisch gespeichert, auch wenn du den Editor verlässt, damit keine Arbeit verloren geht, falls die App unerwartet geschlossen wird.</string>
     <string name="faditor_info_how_title">So funktioniert es</string>
     <string name="faditor_info_projects_desc">Alle deine Bearbeitungssitzungen werden für den schnellen Zugriff angezeigt. Jedes Projekt wird als kleine JSON-Datei auf deinem Gerät gespeichert, die die Video-URI, Schnittpunkte und Zeitstempel enthält – es werden keine Kopien deiner Videos erstellt. Projekte werden alle paar Sekunden automatisch gespeichert, sodass dein Fortschritt nie verloren geht.\n\nDu kannst Projekte, die du nicht mehr benötigst, über das Multi-Auswahl-Checklisten-Symbol löschen. Das Löschen eines Projekts entfernt nur die Bearbeitungssitzungsdaten; deine Originalvideodateien bleiben unberührt.</string>
     <string name="faditor_info_projects_title">Letzte Projekte</string>
@@ -1211,10 +1211,10 @@
     <string name="faditor_info_temp_desc">Wenn du ein fMP4-Video zum Bearbeiten lädst, erkennt Faditor, ob die Datei „geremuxt" werden muss – eine schnelle Konvertierung, die Suchmarkierungen ohne Neucodierung hinzufügt. Remuxte Dateien werden auf deinem Gerät zwischengespeichert, sodass sie wiederverwendet werden können, wenn du dasselbe Video erneut bearbeitest, was Zeit und Verarbeitung spart.\n\nDu kannst die Cache-Größe für jedes Projekt neben dem Änderungsdatum sehen. Wenn dein Gerätespeicher knapp wird, kannst du nicht verwendete Projekte löschen, um ihre zwischengespeicherten Remux-Dateien zu entfernen.\n\nDiese temporären Cache-Dateien werden automatisch bereinigt, wenn du ein Projekt aus diesem Tab löschst.</string>
     <string name="faditor_info_temp_title">Temporäre Dateien und Cache</string>
     <string name="faditor_info_title">Über Faditor Mini</string>
-    <string name="faditor_no_recordings">Noch keine Aufnahmen gefunden. Starte eine Aufnahme mit FadCam, um deine Videos hier zu sehen.</string>
+    <string name="faditor_no_recordings">Noch keine Aufnahmen gefunden. Starte eine Aufnahme mit LensLock, um deine Videos hier zu sehen.</string>
     <string name="faditor_play_pause">Abspielen oder pausieren</string>
     <string name="faditor_recent_projects">Letzte Projekte</string>
-    <string name="faditor_recordings_helper">Mit FadCam aufgenommene Videos von deinem aktiven Speicherort</string>
+    <string name="faditor_recordings_helper">Mit LensLock aufgenommene Videos von deinem aktiven Speicherort</string>
     <string name="faditor_redo">Wiederholen</string>
     <string name="faditor_remuxing">Optimiere für Vorschau…</string>
     <string name="faditor_remuxing_percent">Optimiere… %1$ds verarbeitet</string>
@@ -1223,7 +1223,7 @@
     <string name="faditor_segment_duplicated">Segment dupliziert</string>
     <string name="faditor_select_items">Elemente auswählen</string>
     <string name="faditor_selected_count">%1$d ausgewählt</string>
-    <string name="faditor_source_chooser_desc">Wähle ein Video aus deiner Galerie oder eines deiner FadCam-Aufnahmen</string>
+    <string name="faditor_source_chooser_desc">Wähle ein Video aus deiner Galerie oder eines deiner LensLock-Aufnahmen</string>
     <string name="faditor_speed_title">Wiedergabegeschwindigkeit</string>
     <string name="faditor_split_error">Kann hier nicht teilen – zu nah am Rand</string>
     <string name="faditor_split_success">Segment in zwei geteilt</string>
@@ -1334,7 +1334,7 @@
     <string name="fullscreen_label_switch">Wechseln</string>
     <string name="fullscreen_label_torch">Taschenlampe</string>
     <string name="fullscreen_preview_close">Vollbild schließen</string>
-    <string name="fullscreen_preview_enter">FadCam-Vorschau</string>
+    <string name="fullscreen_preview_enter">LensLock-Vorschau</string>
     <string name="fullscreen_preview_not_recording">Starte zuerst eine Aufnahme, um die Vollbildvorschau zu nutzen</string>
     <string name="fullscreen_torch">Taschenlampe</string>
     <string name="general">Allgemein</string>
@@ -1419,7 +1419,7 @@
     <string name="mini_app_torch_desc">LED-Taschenlampe mit Mustern</string>
     <string name="mini_app_torch_patterns_title">Blinkmuster</string>
     <string name="mini_app_torch_title">Taschenlampe</string>
-    <string name="mini_apps_planned_shortcuts_desc">Startbildschirm-Shortcuts für sofortigen Zugriff auf jede Mini-App, ohne FadCam zu öffnen.\n\nIntent-basierte Automatisierungsunterstützung (Tasker, MacroDroid usw.) zum programmatischen Auslösen von Mini-Apps – verwende QR-Scanning, Taschenlampe und mehr aus deinen automatisierten Workflows.</string>
+    <string name="mini_apps_planned_shortcuts_desc">Startbildschirm-Shortcuts für sofortigen Zugriff auf jede Mini-App, ohne LensLock zu öffnen.\n\nIntent-basierte Automatisierungsunterstützung (Tasker, MacroDroid usw.) zum programmatischen Auslösen von Mini-Apps – verwende QR-Scanning, Taschenlampe und mehr aus deinen automatisierten Workflows.</string>
     <string name="mini_apps_planned_shortcuts_title">Geplant: Shortcuts &amp; Automatisierung</string>
     <string name="mini_apps_title">Mini-Apps</string>
     <string name="motion_lab_analysis_fps">Analyse-FPS</string>
@@ -1445,7 +1445,7 @@
     <string name="motion_lab_debug_title">Live-Bewegungsmonitor</string>
     <string name="motion_lab_enable_sensor">Bewegungssensor aktivieren</string>
     <string name="motion_lab_footer">Passe die Steuerungen oben nur an, wenn du ein spezielles Verhalten benötigst. Für die meisten Einrichtungen sind die Standardeinstellungen die sicherste und zuverlässigste Wahl.</string>
-    <string name="motion_lab_info_body">Dies ist die Auto-Aufnahme bei Bewegung von FadCam.\n\nEinfach erklärt:\n- Deine Kamera bleibt aktiv und analysiert Frames in Echtzeit auf dem Gerät.\n- Das On-Device-Machine-Learning-Modell und die Bewegungslogik suchen nach Bewegungen.\n- Bei erkannter Bewegung wird die Aufnahme gestartet/fortgesetzt.\n- Die Aufnahme läuft weiter, solange Bewegung vorhanden ist.\n- Nach Bewegungsende zeichnet Post-Roll für die gewählten zusätzlichen Sekunden weiter.\n- Dann pausiert die Aufnahme und wartet auf das nächste Bewegungsereignis.\n\nWenn die Aufnahme pausiert ist, analysiert die App weiterhin Frames im Arbeitsspeicher, schreibt aber keine neuen Videodaten, bis erneut Bewegung erkannt wird.\n\nAnwendung (die meisten Benutzer):\n- Lasse alle Optionen auf den Standardwerten.\n- Schalte den Bewegungssensor auf diesem Bildschirm EIN.\n- Gehe zum Home-Tab und starte die Aufnahme normal.\n- Die bewegungsbasierte Auto-Aufnahme läuft automatisch.\n\nEinfacher Test aus der Ferne:\n- Schalte Auto-Taschenlampe auf diesem Bildschirm EIN.\n- Starte die Aufnahme vom Home-Tab.\n- Stelle das Telefon geneigt auf einen Tisch oder ein Regal mit Blick in den Raum.\n- Verlasse den Raum, betrete ihn dann wieder und gehe hinein.\n- Das Einschalten der Taschenlampe hilft dir, sofort aus der Ferne zu erkennen, dass die Aufnahme gestartet wurde.\n- Die Aufnahme läuft für die gewählte Post-Roll-Dauer weiter, nachdem die Bewegung aufhört.\n\nTipp: Diese Funktion läuft kontinuierlich, daher können sehr hohe Werte die Hitze erhöhen und die Gerätegesundheit im Laufe der Zeit beeinträchtigen. Für lange Sitzungen behalte die Standardeinstellungen bei, es sei denn, du hast einen bestimmten Grund.</string>
+    <string name="motion_lab_info_body">Dies ist die Auto-Aufnahme bei Bewegung von LensLock.\n\nEinfach erklärt:\n- Deine Kamera bleibt aktiv und analysiert Frames in Echtzeit auf dem Gerät.\n- Das On-Device-Machine-Learning-Modell und die Bewegungslogik suchen nach Bewegungen.\n- Bei erkannter Bewegung wird die Aufnahme gestartet/fortgesetzt.\n- Die Aufnahme läuft weiter, solange Bewegung vorhanden ist.\n- Nach Bewegungsende zeichnet Post-Roll für die gewählten zusätzlichen Sekunden weiter.\n- Dann pausiert die Aufnahme und wartet auf das nächste Bewegungsereignis.\n\nWenn die Aufnahme pausiert ist, analysiert die App weiterhin Frames im Arbeitsspeicher, schreibt aber keine neuen Videodaten, bis erneut Bewegung erkannt wird.\n\nAnwendung (die meisten Benutzer):\n- Lasse alle Optionen auf den Standardwerten.\n- Schalte den Bewegungssensor auf diesem Bildschirm EIN.\n- Gehe zum Home-Tab und starte die Aufnahme normal.\n- Die bewegungsbasierte Auto-Aufnahme läuft automatisch.\n\nEinfacher Test aus der Ferne:\n- Schalte Auto-Taschenlampe auf diesem Bildschirm EIN.\n- Starte die Aufnahme vom Home-Tab.\n- Stelle das Telefon geneigt auf einen Tisch oder ein Regal mit Blick in den Raum.\n- Verlasse den Raum, betrete ihn dann wieder und gehe hinein.\n- Das Einschalten der Taschenlampe hilft dir, sofort aus der Ferne zu erkennen, dass die Aufnahme gestartet wurde.\n- Die Aufnahme läuft für die gewählte Post-Roll-Dauer weiter, nachdem die Bewegung aufhört.\n\nTipp: Diese Funktion läuft kontinuierlich, daher können sehr hohe Werte die Hitze erhöhen und die Gerätegesundheit im Laufe der Zeit beeinträchtigen. Für lange Sitzungen behalte die Standardeinstellungen bei, es sei denn, du hast einen bestimmten Grund.</string>
     <string name="motion_lab_info_cd">Motion Lab-Info</string>
     <string name="motion_lab_info_title">Auto-Aufnahme bei Bewegung</string>
     <string name="motion_lab_post_roll">Post-Roll</string>
@@ -1464,7 +1464,7 @@
     <string name="automation_row_subtitle">Tastenbelegung, Bluetooth-Fernbedienungen, Lautstärketasten</string>
     <string name="setting_volume_shutter_title">Lautstärketasten-Auslöser</string>
     <string name="setting_volume_shutter_summary">Die Lautstärketasten dienen als Kameraauslöser auf dem Start-Tab</string>
-    <string name="setting_volume_shutter_footer">Die Lautstärketasten werden auf dem Start-Tab zu Ihrem Auslöser:\n• Tippen — Foto aufnehmen\n• Doppeltippen — Kamera wechseln\n• Gedrückt halten — Aufnahme starten oder stoppen\n\nBluetooth-Fernauslöser funktionieren ebenfalls und lösen dieselben Aktionen aus. Die Tasten funktionieren, solange der FadCam-Start-Tab geöffnet ist — zukünftige Versionen lassen jede Taste FadCam-Aktionen auslösen, auch im Hintergrund.\n\nNutzen Sie vorerst MacroDroid, um FadCam-Verknüpfungen zuzuordnen — Sie finden sie unter Einstellungen → Verknüpfungen &amp; Widgets.</string>
+    <string name="setting_volume_shutter_footer">Die Lautstärketasten werden auf dem Start-Tab zu Ihrem Auslöser:\n• Tippen — Foto aufnehmen\n• Doppeltippen — Kamera wechseln\n• Gedrückt halten — Aufnahme starten oder stoppen\n\nBluetooth-Fernauslöser funktionieren ebenfalls und lösen dieselben Aktionen aus. Die Tasten funktionieren, solange der LensLock-Start-Tab geöffnet ist — zukünftige Versionen lassen jede Taste LensLock-Aktionen auslösen, auch im Hintergrund.\n\nNutzen Sie vorerst MacroDroid, um LensLock-Verknüpfungen zuzuordnen — Sie finden sie unter Einstellungen → Verknüpfungen &amp; Widgets.</string>
     <string name="shortcuts_macrodroid_template">Offizielle MacroDroid-Vorlage: https://templates.macrodroid.com/view/28194</string>
     <string name="thermal_guardian_title">Wärmeschutz</string>
     <string name="thermal_guardian_row_subtitle">Aufnahme automatisch anpassen, um Überhitzung zu vermeiden</string>
@@ -1522,7 +1522,7 @@
     <string name="privacy_black_mode_disabled_toast">Privacy-Modus deaktiviert</string>
     <string name="privacy_black_mode_enable_title">Privacy Black Mode aktivieren</string>
     <string name="privacy_black_mode_enabled_toast">Privacy-Modus aktiviert</string>
-    <string name="privacy_black_mode_helper">Wenn dein Gerät die App im Hintergrund beendet, kannst du diese Funktion nutzen, um die App im Vordergrund zu halten.\n\nEin schwarzer Overlay-Bildschirm erscheint, der wie ein ausgeschalteter Bildschirm aussieht, während die Aufnahme fortgesetzt wird.\n\nTippe auf das FadCam-Symbol im oberen Header des Home-Tabs, um es zu aktivieren.</string>
+    <string name="privacy_black_mode_helper">Wenn dein Gerät die App im Hintergrund beendet, kannst du diese Funktion nutzen, um die App im Vordergrund zu halten.\n\nEin schwarzer Overlay-Bildschirm erscheint, der wie ein ausgeschalteter Bildschirm aussieht, während die Aufnahme fortgesetzt wird.\n\nTippe auf das LensLock-Symbol im oberen Header des Home-Tabs, um es zu aktivieren.</string>
     <string name="privacy_black_mode_title">Datenschutz-Schwarzmodus</string>
     <string name="project_desc_hint">Worum geht es in diesem Projekt?</string>
     <string name="project_desc_label">Beschreibung (optional)</string>
@@ -1577,7 +1577,7 @@
     <string name="screen_rec_bitrate_low_hint">Niedrigere Werte sparen Speicher</string>
     <string name="screen_rec_bitrate_mode_manual">Manuell (CBR)</string>
     <string name="screen_rec_framerate">Bildrate</string>
-    <string name="note_screen_codec">Wähle den Codec für die Bildschirmaufnahme\n(Standard: %1$s)\nTipp: H.265 (HEVC) erzeugt bei gleicher Qualität kleinere Dateien. Hat dieses Gerät keinen nutzbaren HEVC-Encoder, nimmt FadCam automatisch in H.264 auf.</string>
+    <string name="note_screen_codec">Wähle den Codec für die Bildschirmaufnahme\n(Standard: %1$s)\nTipp: H.265 (HEVC) erzeugt bei gleicher Qualität kleinere Dateien. Hat dieses Gerät keinen nutzbaren HEVC-Encoder, nimmt LensLock automatisch in H.264 auf.</string>
     <string name="screen_rec_orientation">Ausrichtung</string>
     <string name="screen_rec_orientation_landscape">Querformat</string>
     <string name="screen_rec_orientation_auto">Automatisch</string>
@@ -1587,7 +1587,7 @@
     <string name="screen_rec_settings_subtitle">Qualität, Audio &amp; Ausgabeeinstellungen</string>
     <string name="screen_rec_settings_title">Bildschirmaufnahme</string>
     <string name="screenshot_accessibility_enable_needed">Aktiviere „FadRec-Screenshot" in den Bedienungshilfen, um diesen Shortcut ohne Aufnahmeaufforderung zu verwenden.</string>
-    <string name="screenshot_accessibility_service_desc">Erfasst einen Screenshot für den FadRec-Shortcut und speichert ihn in FadCam/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Erfasst einen Screenshot für den FadRec-Shortcut und speichert ihn in LensLock/FadShot.</string>
     <string name="screenshot_capture_failed">Screenshot konnte nicht erfasst werden</string>
     <string name="screenshot_capture_saved">Screenshot gespeichert</string>
     <string name="screenshot_capture_system_saved">Screenshot vom System erfasst. In System-Screenshots gespeichert.</string>
@@ -1608,9 +1608,9 @@
     <string name="settings_security_title">Sicherheit</string>
     <string name="settings_watermark_subtitle">Overlay-Branding-Modus</string>
     <string name="share_feedback">Feedback teilen</string>
-    <string name="shortcut_purpose_photo">Dieser Shortcut erfasst ein Foto mit der Rückkamera und speichert es unter FadCam/FadShot.</string>
-    <string name="shortcut_purpose_photo_front">Dieser Shortcut erfasst ein Foto mit der Frontkamera und speichert es unter FadCam/FadShot.</string>
-    <string name="shortcut_purpose_screenshot">Dieser Shortcut erfasst einen Screenshot und speichert ihn unter FadCam/FadShot (aktiviere die Bedienungshilfen-Berechtigung unter Einstellungen > Datenschutz > Bedienungshilfen).</string>
+    <string name="shortcut_purpose_photo">Dieser Shortcut erfasst ein Foto mit der Rückkamera und speichert es unter LensLock/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Dieser Shortcut erfasst ein Foto mit der Frontkamera und speichert es unter LensLock/FadShot.</string>
+    <string name="shortcut_purpose_screenshot">Dieser Shortcut erfasst einen Screenshot und speichert ihn unter LensLock/FadShot (aktiviere die Bedienungshilfen-Berechtigung unter Einstellungen > Datenschutz > Bedienungshilfen).</string>
     <string name="shortcut_purpose_start">Dieser Shortcut startet die Aufnahme mit der Rückkamera.</string>
     <string name="shortcut_purpose_start_current">Dieser Shortcut startet die Aufnahme mit dem aktuell ausgewählten Kameramodus.</string>
     <string name="shortcut_purpose_start_dual">Dieser Shortcut startet die Dual-Kamera-Aufnahme (PiP).</string>
@@ -1669,7 +1669,7 @@
     <string name="stream_memory_label">Arbeitsspeicher</string>
     <string name="stream_network_label">Netzwerk</string>
     <string name="stream_notes_android14_screen">⚠️ Android 14+: Systemeinschränkung verhindert Aufnahme bei ausgeschaltetem Bildschirm. Lösungen: (1) Aktiviere „Black Screen Mode" in den Einstellungen → Sicherheit, oder (2) Deaktiviere den Bildschirmsperre (keine PIN/kein Passwort/kein Fingerabdruck). Beide ermöglichen nahtlose Fernaufnahme.</string>
-    <string name="stream_notes_cellular">⚠️ Nur-WiFi-Einschränkung: Mobilfunknetze blockieren eingehende Verbindungen, daher funktioniert Streaming nur, wenn dein Telefon und der Betrachter im selben WiFi-Netz sind.\n\nFadCam Pro+ ist eine eigene Stufe und noch nicht verfügbar. Damit lässt sich von überall streamen — WiFi oder Mobilfunk — über FadCams Ende-zu-Ende-verschlüsselten Relay-Server, ohne Portweiterleitung oder Router-Änderungen.</string>
+    <string name="stream_notes_cellular">⚠️ Nur-WiFi-Einschränkung: Mobilfunknetze blockieren eingehende Verbindungen, daher funktioniert Streaming nur, wenn dein Telefon und der Betrachter im selben WiFi-Netz sind.\n\nLensLock Pro+ ist eine eigene Stufe und noch nicht verfügbar. Damit lässt sich von überall streamen — WiFi oder Mobilfunk — über LensLocks Ende-zu-Ende-verschlüsselten Relay-Server, ohne Portweiterleitung oder Router-Änderungen.</string>
     <string name="stream_notes_quality">• Die Stream-Qualität (NIEDRIG/MITTEL/HOCH/ULTRA) steuert die FPS-Grenze und Bitrate, um Netzwerkprobleme zu vermeiden</string>
     <string name="stream_notes_resolution">• Stream-Ausrichtung und Auflösung werden aus deinen normalen Aufnahmeeinstellungen übernommen (Video-Einstellungen → Auflösung &amp; Ausrichtung). Passe diese an, wenn du die Stream-Abmessungen ändern möchtest</string>
     <string name="stream_notes_title">Hinweise</string>
@@ -1894,7 +1894,7 @@
     <string name="remote_client_events">Client-Ereignisse</string>
     <string name="remote_layers">Ebenen</string>
     <string name="remote_access_endpoints_desc">Greife über diese HTTP-Endpunkte auf deinen Streaming-Server zu</string>
-    <string name="remote_control_via_api_desc">Steuere FadCam per API-Aufrufen aus der Ferne</string>
+    <string name="remote_control_via_api_desc">Steuere LensLock per API-Aufrufen aus der Ferne</string>
     <string name="remote_buffered_segments_desc">Gepufferte Segmente, bereit zum Streamen</string>
     <string name="remote_battery_low_warning">⚠️ Niedriger Akkustand - Ladegerät sofort anschließen</string>
     <string name="remote_enter_percentage_hint">Prozent eingeben</string>
@@ -1906,7 +1906,7 @@
     <string name="sidebar_beta_release">Beta-Version</string>
     <string name="update_maybe_later">Vielleicht später</string>
     <string name="update_beta_title">Beta-Update verfügbar</string>
-    <string name="update_beta_desc">Die FadCam Beta ist eine eigenständige App, die neben der stabilen Version installiert werden kann. Sie wird deine stabile App oder deren Daten nicht beeinträchtigen.\n\nInstalliere die Beta, um neue Funktionen zu testen, bevor sie in der stabilen Version erscheinen.</string>
+    <string name="update_beta_desc">Die LensLock Beta ist eine eigenständige App, die neben der stabilen Version installiert werden kann. Sie wird deine stabile App oder deren Daten nicht beeinträchtigen.\n\nInstalliere die Beta, um neue Funktionen zu testen, bevor sie in der stabilen Version erscheinen.</string>
     <string name="update_get_beta">Beta holen</string>
     <string name="mini_apps_about_title">Über Mini-Apps</string>
     <string name="mini_apps_current_tools">Aktuelle Werkzeuge</string>
@@ -1965,9 +1965,9 @@
     <string name="setting_app_icon">App-Symbol</string>
     <string name="setting_splash_screen">Startbildschirm</string>
     <string name="splash_screen_dialog_title">Startbildschirm wählen</string>
-    <string name="splash_screen_helper">Wähle, was FadCam beim Start anzeigt.</string>
+    <string name="splash_screen_helper">Wähle, was LensLock beim Start anzeigt.</string>
     <string name="splash_style_avatar_desc">Der Avatar wacht auf, schläft ein und gleitet nach Hause</string>
-    <string name="splash_style_flag">FadSec-Lab-Flagge</string>
+    <string name="splash_style_flag">LensLock-Lab-Flagge</string>
     <string name="splash_style_flag_desc">Klassischer Startbildschirm mit Flagge</string>
 
     <!-- Audio Settings -->
@@ -1991,7 +1991,7 @@
     <string name="about_beta_available">\n\nBeta v%s verfügbar</string>
     <string name="about_dialog_error">Fehler</string>
     <string name="about_get_beta">Beta holen</string>
-    <string name="about_fadcam_feedback">FadCam-Feedback</string>
+    <string name="about_fadcam_feedback">LensLock-Feedback</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">Aktiviert (%s)</string>
@@ -2008,7 +2008,7 @@
     <string name="settings_location_update_interval_5s">5,0 Sekunden</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">von FadSec Lab</string>
+    <string name="annotation_by_fadsec_lab">von LensLock</string>
     <string name="annotation_quick_access">Schnellzugriff</string>
     <string name="annotation_annotate">Annotieren</string>
     <string name="annotation_enable_tools">Werkzeuge aktivieren</string>
@@ -2194,26 +2194,26 @@
     <string name="tutorial_dashcam_setup">Dashcam einrichten</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">FadCam für iOS</string>
-    <string name="ios_promo_title">FadCam ist jetzt auf iOS!</string>
+    <string name="fadcam_for_ios_title">LensLock für iOS</string>
+    <string name="ios_promo_title">LensLock ist jetzt auf iOS!</string>
     <string name="ios_promo_subtitle">Dieselbe datenschutzorientierte Kamera-App, die du liebst, jetzt auch für iPhone verfügbar</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">Papierkorb</string>
     <string name="trash_settings_subtitle">Gelöschte Aufnahmen und Dateien wiederherstellen</string>
-    <string name="trash_settings_info">Diese Funktion war bereits verfügbar — nur versteckt hinter einem langen Druck auf das FadCam-Logo in der oberen Leiste des Startbildschirms. Wir haben sie hier platziert, damit sie leichter zu finden ist.</string>
+    <string name="trash_settings_info">Diese Funktion war bereits verfügbar — nur versteckt hinter einem langen Druck auf das LensLock-Logo in der oberen Leiste des Startbildschirms. Wir haben sie hier platziert, damit sie leichter zu finden ist.</string>
     <string name="trash_settings_hide_button">Diesen Bereich ausblenden</string>
     <string name="trash_settings_hide_dialog_title">Papierkorb-Bereich ausblenden?</string>
-    <string name="trash_settings_hide_dialog_message">Der Papierkorb-Bereich wird aus den Einstellungen verschwinden. Um ihn zurückzubringen, öffne den Papierkorb durch langes Drücken auf das FadCam-Logo in der oberen Leiste des Startbildschirms und aktiviere dort „Papierkorb in Einstellungen anzeigen".</string>
+    <string name="trash_settings_hide_dialog_message">Der Papierkorb-Bereich wird aus den Einstellungen verschwinden. Um ihn zurückzubringen, öffne den Papierkorb durch langes Drücken auf das LensLock-Logo in der oberen Leiste des Startbildschirms und aktiviere dort „Papierkorb in Einstellungen anzeigen".</string>
     <string name="trash_settings_hide_dialog_confirm">Ausblenden</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">In Einstellungen anzeigen</string>
     <string name="trash_show_in_settings_desc">Fügt eine Papierkorb-Zeile zur Einstellungsseite hinzu für schnellen Zugriff</string>
-    <string name="fadcam_full_title">FadCam Power-User</string>
+    <string name="fadcam_full_title">LensLock Power-User</string>
     <string name="fadcam_full_subtitle">Fernsteuerung, Bewegungsaufzeichnung, Forensik und mehr. Teste die Vollversion.</string>
-    <string name="app_usage_since_install">Du nutzt FadCam schon %1$s lang</string>
-    <string name="app_usage_since_install_title">Du nutzt FadCam seit</string>
+    <string name="app_usage_since_install">Du nutzt LensLock schon %1$s lang</string>
+    <string name="app_usage_since_install_title">Du nutzt LensLock seit</string>
 
 
     <string name="app_age_a_while">eine Weile</string>
@@ -2222,17 +2222,17 @@
     <string name="pro_dossier_header">FADSEC LAB // INTERNES DOSSIER</string>
     <string name="pro_dossier_got_it">Verstanden</string>
     <string name="pro_reminder_intro_title">Bevor Pro dramatisch wird</string>
-    <string name="pro_reminder_intro_subtitle">Du nutzt FadCam seit %1$s. Das hat Pro zu bieten.</string>
+    <string name="pro_reminder_intro_subtitle">Du nutzt LensLock seit %1$s. Das hat Pro zu bieten.</string>
     <string name="pro_reminder_title_1">Wir haben Geschichte</string>
     <string name="pro_reminder_title_2">Pro wird eifersüchtig</string>
     <string name="pro_reminder_title_3">Rate, wer zurück ist</string>
     <string name="pro_reminder_title_4">Das ist jetzt unser Ding</string>
     <string name="pro_reminder_title_5">Bitte tu überrascht</string>
     <string name="pro_reminder_title_6">Nächste Woche, gleiche Zeit?</string>
-    <string name="pro_reminder_subtitle_1">Seit %1$s mit FadCam unterwegs, und Pro hast du noch immer nicht getroffen.</string>
-    <string name="pro_reminder_subtitle_2">Du nutzt FadCam seit %1$s. Pro fühlt sich langsam übergangen.</string>
-    <string name="pro_reminder_subtitle_3">Seit %1$s mit FadCam. Ich bin zurück, um dich an Pro zu erinnern.</string>
-    <string name="pro_reminder_subtitle_4">Seit %1$s mit FadCam. Pro hätte auch gern etwas Aufmerksamkeit.</string>
+    <string name="pro_reminder_subtitle_1">Seit %1$s mit LensLock unterwegs, und Pro hast du noch immer nicht getroffen.</string>
+    <string name="pro_reminder_subtitle_2">Du nutzt LensLock seit %1$s. Pro fühlt sich langsam übergangen.</string>
+    <string name="pro_reminder_subtitle_3">Seit %1$s mit LensLock. Ich bin zurück, um dich an Pro zu erinnern.</string>
+    <string name="pro_reminder_subtitle_4">Seit %1$s mit LensLock. Pro hätte auch gern etwas Aufmerksamkeit.</string>
     <string name="pro_reminder_subtitle_5">Seit %1$s dabei, und hier bin ich wieder. Ich habe Pro mitgebracht.</string>
     <string name="pro_reminder_subtitle_6">Es ist %1$s her. Pro sagt Hallo. Schon wieder.</string>
     <string name="pro_reminder_notification_title_1">Pro fühlt sich übergangen</string>
@@ -2250,7 +2250,7 @@
     <string name="pro_reminder_back_toast_3">Fast entkommen. Tippe einfach auf Weiter.</string>
     <string name="pro_reminder_after_title">Hol dir Pro, und ich höre endlich auf, dich zu stören. Für immer.</string>
     <string name="pro_reminder_notification_channel_name">Pro-Erinnerungen</string>
-    <string name="pro_reminder_notification_channel_description">Wöchentliche Erinnerungen an FadCam Pro. In Pro nicht sichtbar.</string>
+    <string name="pro_reminder_notification_channel_description">Wöchentliche Erinnerungen an LensLock Pro. In Pro nicht sichtbar.</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="one">Ich bin in %1$d Tag zurück. Genieß die Ruhe, solange sie hält.</item>
         <item quantity="other">Ich bin in %1$d Tagen zurück. Genieß die Ruhe, solange sie hält.</item>
@@ -2260,7 +2260,7 @@
     <string name="pro_screen_calc_desc">Eine separate App, die wie ein Taschenrechner aussieht.</string>
     <string name="pro_screen_calc_feature">Taschenrechner-App</string>
     <string name="pro_screen_calculator">Taschenrechner</string>
-    <string name="pro_screen_claim_body">Angetrieben von FadCams exklusiver Hybrid-MP4-Pipeline – speziell für Android entwickelt, damit Aufnahmen bei Abstürzen, leerem Akku und plötzlichem Herunterfahren bis zur letzten Sekunde abspielbar bleiben.</string>
+    <string name="pro_screen_claim_body">Angetrieben von LensLocks exklusiver Hybrid-MP4-Pipeline – speziell für Android entwickelt, damit Aufnahmen bei Abstürzen, leerem Akku und plötzlichem Herunterfahren bis zur letzten Sekunde abspielbar bleiben.</string>
     <string name="pro_screen_claim_title">Der Hintergrund-Videorekorder Nr. 1</string>
     <string name="pro_screen_cloud">FadDrive-Sync</string>
     <string name="pro_screen_cloud_desc">Sichere deine Aufnahmen verschlüsselt in unserer Cloud.</string>
@@ -2275,14 +2275,14 @@
     <string name="pro_screen_direct_support">Entwickler-Support</string>
     <string name="pro_screen_direct_support_desc">Erhalte Hilfe vom Entwickler auf Discord.</string>
         <string name="pro_screen_support_title">Weitere Wege zur Unterstützung</string>
-    <string name="pro_screen_support_body">Kein Interesse an Pro? Du kannst FadCam trotzdem über Patreon oder Krypto-Spenden unterstützen. Jeder Beitrag hilft uns, mehr freie Open-Source-Software zu entwickeln.</string>
+    <string name="pro_screen_support_body">Kein Interesse an Pro? Du kannst LensLock trotzdem über Patreon oder Krypto-Spenden unterstützen. Jeder Beitrag hilft uns, mehr freie Open-Source-Software zu entwickeln.</string>
     <string name="pro_screen_patreon_desc">Einmalige Spenden oder monatliche Mitgliedschaften.</string>
     <string name="pro_screen_crypto_title">Krypto-Spenden</string>
     <string name="pro_screen_crypto_desc">Kontaktiere uns über Discord oder E-Mail.</string>
     <string name="pro_screen_stay_connected_title">Bleib verbunden</string>
     <string name="pro_screen_stay_connected_body">Fragen, Feedback oder einfach nur Hallo sagen? Wir freuen uns auf dich.</string>
     <string name="pro_screen_link_email">E-Mail</string>
-    <string name="pro_screen_support_email_subject">FadCam Support-Anfrage</string>
+    <string name="pro_screen_support_email_subject">LensLock Support-Anfrage</string>
     <string name="pro_screen_everything">Alle kostenlosen Funktionen</string>
     <string name="pro_screen_everything_desc">Alles aus der kostenlosen Version ist enthalten.</string>
     <string name="pro_screen_fan_desc">Du glaubst an eine Zukunft mit Open-Source-Apps und -Lösungen, bei denen Privatsphäre an erster Stelle steht.</string>
@@ -2308,10 +2308,10 @@
     <string name="pro_screen_owned_title">%1$s ist aktiv</string>
     <string name="pro_screen_price_detail">3 private Pro-Apps · Updates ein Leben lang</string>
     <string name="pro_screen_price_terms">Einmaliger Kauf</string>
-    <string name="pro_screen_privacy_body">Wir glauben, dass Privatsphäre für alle da sein sollte. Deshalb hat FadCam keine Werbung, Tracker oder Datensammlung. Wir sammeln nicht einmal automatisch Absturzberichte.\n\nWir sind zu 100%% Open Source, damit du sehen kannst, wie die App funktioniert. Wesentliche Datenschutzfunktionen werden niemals hinter einer Bezahlschranke landen.</string>
+    <string name="pro_screen_privacy_body">Wir glauben, dass Privatsphäre für alle da sein sollte. Deshalb hat LensLock keine Werbung, Tracker oder Datensammlung. Wir sammeln nicht einmal automatisch Absturzberichte.\n\nWir sind zu 100%% Open Source, damit du sehen kannst, wie die App funktioniert. Wesentliche Datenschutzfunktionen werden niemals hinter einer Bezahlschranke landen.</string>
     <string name="pro_screen_privacy_title">Privatsphäre heute. Morgen. Für immer.</string>
     <string name="pro_screen_purchase">Pro-Bundle freischalten</string>
-    <string name="pro_screen_purchase_caption">Öffnet den FadSec-Lab-Shop</string>
+    <string name="pro_screen_purchase_caption">Öffnet den LensLock-Lab-Shop</string>
     <string name="pro_screen_scroll_hint">Weiter scrollen</string>
     <string name="pro_screen_scroll_top">Nach oben scrollen</string>
     <string name="pro_screen_soon_legend">Pro+ und Lab kommen bald.</string>
@@ -2320,7 +2320,7 @@
     <string name="pro_screen_weather">Wetter</string>
     <string name="pro_screen_weather_desc">Eine separate App, die wie eine Wetter-App aussieht.</string>
     <string name="pro_screen_weather_feature">Wetter-App</string>
-    <string name="pro_screen_why_pro_body">FadCam Free enthält bereits Funktionen, für die viele andere Apps Geld verlangen. Wir glauben, dass nützliche Software nicht auf Kosten deiner Privatsphäre gehen sollte.\n\nWenn du FadCam wertvoll findest und unsere Arbeit unterstützen möchtest, ist Pro eine Möglichkeit, etwas zurückzugeben und gleichzeitig mehr zu erhalten: drei eigenständige private Apps, frühe Updates und weitere Extras – zusätzlich zu allem, was FadCam Free bereits bietet.\n\nDeine Unterstützung hilft uns auch, weiterhin Open-Source-Apps und -Lösungen mit Privatsphäre an erster Stelle bei FadSec Lab zu entwickeln.</string>
+    <string name="pro_screen_why_pro_body">LensLock Free enthält bereits Funktionen, für die viele andere Apps Geld verlangen. Wir glauben, dass nützliche Software nicht auf Kosten deiner Privatsphäre gehen sollte.\n\nWenn du LensLock wertvoll findest und unsere Arbeit unterstützen möchtest, ist Pro eine Möglichkeit, etwas zurückzugeben und gleichzeitig mehr zu erhalten: drei eigenständige private Apps, frühe Updates und weitere Extras – zusätzlich zu allem, was LensLock Free bereits bietet.\n\nDeine Unterstützung hilft uns auch, weiterhin Open-Source-Apps und -Lösungen mit Privatsphäre an erster Stelle bei LensLock zu entwickeln.</string>
     <string name="pro_screen_why_pro_title">Warum dann Pro?</string>
     <string name="pro_screen_bundle">Drei private Apps.
 Für immer dein.</string>
@@ -2334,14 +2334,14 @@ Für immer dein.</string>
     <string name="pro_showcase_hint">Entsperren und die Apps erkunden.</string>
     <string name="pro_showcase_expand_desc">Telefon im Vollbild öffnen</string>
     <string name="pro_showcase_collapse_desc">Vollbild verlassen</string>
-    <string name="pro_showcase_phone_desc">FadSec-Lab-Gerätemodell. Der Bildschirm zeigt die drei Pro-Apps. Ziehe seitwärts, um das Telefon zu drehen.</string>
+    <string name="pro_showcase_phone_desc">LensLock-Lab-Gerätemodell. Der Bildschirm zeigt die drei Pro-Apps. Ziehe seitwärts, um das Telefon zu drehen.</string>
     <string name="pro_showcase_privacy_mark">Privat gestaltet</string>
     <string name="pro_showcase_notes_hint">Tippen, um eine Notiz hinzuzufügen</string>
     <string name="pro_showcase_weather_row1">Luftfeuchtigkeit</string>
     <string name="pro_showcase_weather_row2">Wind</string>
     <string name="pro_showcase_restart">Neu starten</string>
     <string name="pro_showcase_access_title">Kamera &amp; Mikrofon</string>
-    <string name="pro_showcase_access_body">Die Wetter-App verwendet in dieser Vorschau Kamera und Mikrofon. Das ist eine Produktdemo von FadCams unauffälligen Benachrichtigungen – es wird nichts aufgezeichnet.</string>
+    <string name="pro_showcase_access_body">Die Wetter-App verwendet in dieser Vorschau Kamera und Mikrofon. Das ist eine Produktdemo von LensLocks unauffälligen Benachrichtigungen – es wird nichts aufgezeichnet.</string>
     <string name="pro_showcase_access_ok">Verstanden</string>
     <string name="pro_showcase_shutting_down">Wird heruntergefahren…</string>
     <string name="pro_showcase_starting">Wird gestartet</string>
@@ -2355,20 +2355,20 @@ Für immer dein.</string>
     <string name="pro_showcase_swipe_unlock">Nach oben wischen zum Entsperren</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">Ein paar Berechtigungen</string>
-    <string name="permissions_description">FadCam braucht ein paar Berechtigungen, um deine Videos aufzunehmen und zu speichern.</string>
+    <string name="permissions_description">LensLock braucht ein paar Berechtigungen, um deine Videos aufzunehmen und zu speichern.</string>
     <string name="grant_permissions">Berechtigungen erteilen</string>
     <string name="permissions_note">Du musst alle Berechtigungen erteilen, um fortzufahren.</string>
     <string name="permissions_granted">Alle Berechtigungen erteilt. Du kannst loslegen!</string>
     <string name="disable_battery_optimization">Akkuoptimierung deaktivieren</string>
     <string name="battery_optimization_disabled">Akkuoptimierung deaktiviert</string>
     <string name="onboarding_human_title">Die Hausregeln</string>
-    <string name="onboarding_human_desc">Zwei kurze Dinge, dann bist du drin. Wenn du nicht zustimmst, deinstalliere FadCam sofort.</string>
+    <string name="onboarding_human_desc">Zwei kurze Dinge, dann bist du drin. Wenn du nicht zustimmst, deinstalliere LensLock sofort.</string>
     <string name="onboarding_human_button">Lass mich rein!</string>
     <string name="onboarding_permissions_section">Berechtigungen</string>
     <string name="onboarding_battery_section">Akku</string>
     <string name="onboarding_permission_granted">Erteilt</string>
     <string name="onboarding_permission_required">Erforderlich</string>
-    <string name="onboarding_human_agreement_responsible">Ich nutze FadCam verantwortungsvoll und respektiere die Privatsphäre anderer.</string>
+    <string name="onboarding_human_agreement_responsible">Ich nutze LensLock verantwortungsvoll und respektiere die Privatsphäre anderer.</string>
     <string name="onboarding_human_agreement_legal">Ich stimme den %1$s zu und erkenne die %2$s an.</string>
     <string name="onboarding_terms_of_use">Nutzungsbedingungen</string>
     <string name="onboarding_privacy_policy">Datenschutzerklärung</string>
@@ -2381,12 +2381,12 @@ Für immer dein.</string>
     <string name="onboarding_mini_qr_desc">QR-Codes scannen und Scans in Aufnahmen speichern.</string>
     <string name="onboarding_permissions_kicker">ZUGRIFF // ERFORDERLICH</string>
     <string name="onboarding_human_kicker">EID // NUTZUNGSREGELN</string>
-    <string name="onboarding_dossier_kicker">FADCAM // PRIVATER REKORDER</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // PRIVATER REKORDER</string>
     <string name="onboarding_dossier_title">Der Rekorder Nr. 1 für Hintergrundvideos.</string>
-    <string name="onboarding_dossier_lede">Angetrieben von FadCams Hybrid-MP4-Pipeline. Deine Aufnahmen überstehen Abstürze, leere Akkus und plötzliches Herunterfahren — abspielbar bis zur letzten Sekunde.</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // MULTIMEDIA-SUITE</string>
+    <string name="onboarding_dossier_lede">Angetrieben von LensLocks Hybrid-MP4-Pipeline. Deine Aufnahmen überstehen Abstürze, leere Akkus und plötzliches Herunterfahren — abspielbar bis zur letzten Sekunde.</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // MULTIMEDIA-SUITE</string>
     <string name="onboarding_capabilities_title">Zeit, ein paar\nApps zu deinstallieren.</string>
-    <string name="onboarding_capabilities_lede">FadCam erledigt ihre Aufgaben auch. Ja, alle davon. Ohne Tracker oder Dark Patterns.</string>
+    <string name="onboarding_capabilities_lede">LensLock erledigt ihre Aufgaben auch. Ja, alle davon. Ohne Tracker oder Dark Patterns.</string>
     <string name="onboarding_feature_background_title">Hintergrundaufnahme</string>
     <string name="onboarding_feature_background_desc">Nimm selbst bei ausgeschaltetem Bildschirm auf — dank absturzsicherer Hybrid-MP4-Technologie.</string>
     <string name="onboarding_feature_screen_title">Bildschirmaufnahme</string>
@@ -2407,11 +2407,11 @@ Für immer dein.</string>
     <string name="onboarding_next">Weiter</string>
     <string name="onboarding_done">Fertig</string>
     <string name="onboarding_mini_heading">Und wir sind noch nicht fertig.</string>
-    <string name="onboarding_mini_support">Mini-Apps. Alltagswerkzeuge, direkt in FadCam integriert.</string>
+    <string name="onboarding_mini_support">Mini-Apps. Alltagswerkzeuge, direkt in LensLock integriert.</string>
     <string name="onboarding_mini_more">Weitere Mini-Apps folgen bald.</string>
-    <string name="onboarding_payoff_title">%1$d Aufgaben. Ein FadCam.</string>
+    <string name="onboarding_payoff_title">%1$d Aufgaben. Ein LensLock.</string>
     <string name="onboarding_payoff_support">Zeit, dich von diesen zusätzlichen Apps zu verabschieden.</string>
-    <string name="onboarding_lite_full_note">FadCam Full ersetzt 10 Apps.</string>
+    <string name="onboarding_lite_full_note">LensLock Full ersetzt 10 Apps.</string>
     <string name="onboarding_demo_person">PERSON</string>
     <string name="onboarding_demo_evidence_gallery">BEWEISGALERIE</string>
     <string name="onboarding_demo_saved">GESPEICHERT</string>
@@ -2445,7 +2445,7 @@ Für immer dein.</string>
     <string name="support_on_patreon">Unterstütze uns auf Patreon</string>
     <string name="patreon_content_desc">Unterstütze uns auf Patreon</string>
     <string name="patreon_description">Beschreibung wird im Code festgelegt.</string>
-    <string name="patreon_footer_text">Gemacht mit im FadSec Lab in</string>
+    <string name="patreon_footer_text">Gemacht mit im LensLock in</string>
     <string name="watermark_info_cd">Wasserzeichen-Info</string>
     <string name="watermark_info_title">Wasserzeichen</string>
     <string name="watermark_info_intro_title">Zwei getrennte Wasserzeichen-Einstellungen</string>
@@ -2479,8 +2479,8 @@ Für immer dein.</string>
         <item quantity="one">vor 1 Jahr</item>
         <item quantity="other">vor %d Jahren</item>
     </plurals>
-    <string name="lite_promo_header">FadCams kleiner Bruder</string>
-    <string name="lite_promo_subtitle">Ein kleineres FadCam für den Alltag. Kostenlos, keine Werbung.</string>
+    <string name="lite_promo_header">LensLocks kleiner Bruder</string>
+    <string name="lite_promo_subtitle">Ein kleineres LensLock für den Alltag. Kostenlos, keine Werbung.</string>
     <string name="setting_tab_transition_speed">Tab-Übergangsgeschwindigkeit</string>
     <string name="helper_tab_transition_speed">Wie lange die Überblendung beim Tabwechsel dauert. Wähle Aus für sofortiges Wechseln.</string>
     <string name="tab_transition_off">Aus (sofort)</string>
@@ -2517,7 +2517,7 @@ Für immer dein.</string>
     <string name="assets_import_incomplete">Dies ist nur ein Teil von %2$s. Es wird zusätzlich %1$s benötigt. Wähle alle zugehörigen Dateien gemeinsam aus.</string>
     <string name="assets_import_too_many">Zu viele Dateien ausgewählt. Wähle nur die Dateien für diese eine Komponente.</string>
     <string name="assets_remove_title">%1$s entfernen?</string>
-    <string name="assets_remove_body">Diese FadCam-Funktionen funktionieren erst wieder, wenn du die Komponente erneut hinzufügst: %1$s.\n\nBereits aufgenommene Videos sind nicht betroffen.</string>
+    <string name="assets_remove_body">Diese LensLock-Funktionen funktionieren erst wieder, wenn du die Komponente erneut hinzufügst: %1$s.\n\nBereits aufgenommene Videos sind nicht betroffen.</string>
     <string name="assets_banner_meta">%1$s MB Download · %2$s · benötigt eine Internetverbindung</string>
     <string name="assets_banner_manage">Verwalten</string>
     <string name="assets_banner_dismiss">Vorerst ausblenden</string>
@@ -2551,10 +2551,10 @@ Für immer dein.</string>
     <string name="asset_download_resume">Fortsetzen</string>
     <string name="asset_download_paused">Pausiert · tippe auf Fortsetzen, um weiterzumachen</string>
     <string name="asset_download_summary_many">%1$d Komponenten werden heruntergeladen</string>
-    <string name="asset_download_summary_body">Öffne FadCam, um diese Downloads zu verwalten</string>
+    <string name="asset_download_summary_body">Öffne LensLock, um diese Downloads zu verwalten</string>
     <string name="settings_section_downloads">Download-Manager</string>
     <string name="assets_subtitle">Engines und Modelle, die du hinzufügen oder entfernen kannst</string>
-    <string name="assets_intro">Einige FadCam-Funktionen bleiben aus, bis du hier eine Komponente hinzufügst. Nichts wird heruntergeladen, bis du auf Herunterladen tippst. Alles ist Open Source und unter [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) samt Build-Rezept veröffentlicht.</string>
+    <string name="assets_intro">Einige LensLock-Funktionen bleiben aus, bis du hier eine Komponente hinzufügst. Nichts wird heruntergeladen, bis du auf Herunterladen tippst. Alles ist Open Source und unter [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) samt Build-Rezept veröffentlicht.</string>
     <string name="assets_source_row_title">Quellen und Lizenzen</string>
     <string name="assets_source_row_subtitle">öffnet auf GitHub</string>
     <string name="assets_resume_hint">Setzt dort fort, wo es aufgehört hat. Nichts wird doppelt heruntergeladen.</string>
@@ -2591,7 +2591,7 @@ Für immer dein.</string>
     <string name="open_source_licenses_unavailable">Lizenzinformationen fehlen in diesem Build.</string>
     <string name="open_source_licenses_external_terms">Diese Bedingungen können nicht gebündelt werden und sind online verfügbar:</string>
     <string name="open_source_licenses_no_text">Diese Bedingungen sind nicht weiterverbreitbar und es ist keine Online-Kopie erfasst.</string>
-    <string name="open_source_licenses_footer">FadCam selbst steht unter GPL-3.0. Die Hinweise oben betreffen den Drittanbieter-Code.</string>
+    <string name="open_source_licenses_footer">LensLock selbst steht unter GPL-3.0. Die Hinweise oben betreffen den Drittanbieter-Code.</string>
     <string name="duration_picker_reset_hours">Stunden zurücksetzen</string>
     <string name="duration_picker_reset_minutes">Minuten zurücksetzen</string>
     <string name="duration_picker_reset_seconds">Sekunden zurücksetzen</string>
@@ -2608,11 +2608,11 @@ Für immer dein.</string>
     <string name="fadcam_pro_owned_subtitle">Diese App ist bereits freigeschaltet. Hier ist, was aktiv ist — und was die anderen Stufen hinzufügen.</string>
     <string name="fadcam_pro_owned_note">Danke für deine Unterstützung. Fragen oder Probleme? Melde dich jederzeit auf Discord.</string>
     <string name="fadcam_pro_price_note">Alle drei Apps · lebenslange Updates</string>
-    <string name="fadcam_pro_feature_notes_desc">FadCam hinter einer schlichten Notizen-App.</string>
-    <string name="fadcam_pro_feature_calc_desc">FadCam hinter einem funktionierenden Taschenrechner.</string>
-    <string name="fadcam_pro_feature_weather_desc">FadCam hinter einer Wetter-App.</string>
+    <string name="fadcam_pro_feature_notes_desc">LensLock hinter einer schlichten Notizen-App.</string>
+    <string name="fadcam_pro_feature_calc_desc">LensLock hinter einem funktionierenden Taschenrechner.</string>
+    <string name="fadcam_pro_feature_weather_desc">LensLock hinter einer Wetter-App.</string>
     <string name="digital_forensics_slow_device_notice">Die GPU dieses Telefons braucht etwa %1$d s pro Erkennung, zu langsam für jedes Frame. Die Beweise werden langsamer erfasst.</string>
-    <string name="follow_on_x_sub">Neuigkeiten und Updates von FadSec Lab</string>
+    <string name="follow_on_x_sub">Neuigkeiten und Updates von LensLock</string>
     <string name="whats_new_discord">Tritt unserer Discord-Community bei</string>
     <string name="stream_server_room">Serverraum</string>
     <string name="prefs_preview_ready">%1$d Einstellungen bereit zum Import</string>

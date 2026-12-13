@@ -3,13 +3,13 @@
     <string name="app_icon_description">Pilih ikon dan nama untuk aplikasi Anda. Ini akan mengubah tampilannya di layar utama Anda.</string>
     <string name="check_for_updates">Periksa pembaruan</string>
     <string name="accessibility_thumbnail_progress">%1$d%% ditonton</string>
-    <string name="fadsec_info">FadCam adalah bagian dari rangkaian FadSec Lab. Untuk informasi lebih lanjut, klik \'lihat kode sumber\' di bawah ini.</string>
+    <string name="fadsec_info">LensLock adalah bagian dari rangkaian LensLock. Untuk informasi lebih lanjut, klik \'lihat kode sumber\' di bawah ini.</string>
 
 
     <string name="app_description"><![CDATA[
-    FadCam adalah aplikasi perekaman video sumber terbuka bebas iklan yang mengutamakan privasi dengan tidak melacak atau mengumpulkan data apa pun. Aplikasi ini tersedia secara eksklusif di GitHub dan melalui tautan resmi yang disebutkan di README.
+    LensLock adalah aplikasi perekaman video sumber terbuka bebas iklan yang mengutamakan privasi dengan tidak melacak atau mengumpulkan data apa pun. Aplikasi ini tersedia secara eksklusif di GitHub dan melalui tautan resmi yang disebutkan di README.
     <br/><br/>
-    FadCam telah ditampilkan di saluran YouTube populer seperti <font color="#cfbafd">HowToMen</font> dan <font color="#cfbafd">Xtream Droid</font>, serta dibahas dalam <font color="#cfbafd">GrapheneOS</font> dan 55+ tempat penting lainnya.
+    LensLock telah ditampilkan di saluran YouTube populer seperti <font color="#cfbafd">HowToMen</font> dan <font color="#cfbafd">Xtream Droid</font>, serta dibahas dalam <font color="#cfbafd">GrapheneOS</font> dan 55+ tempat penting lainnya.
     ]]></string>
 
 
@@ -21,7 +21,7 @@
     <string name="website_title">Situs web</string>
     <string name="readme_website_subtitle">Situs resmi</string>
     <string name="privacy_information">Informasi Privasi</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\nDilisensikan di bawah GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nDilisensikan di bawah GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -160,11 +160,11 @@
     <string name="home_elapsed_font_monospace_desc">Menggunakan font monospace bawaan Android untuk digit lebar tetap yang lebih jelas</string>
     <string name="home_elapsed_font_doto_desc">Menggunakan font Doto untuk tampilan timer digital yang lebih khas</string>
     <string name="home_elapsed_flag_option">Bendera aksen</string>
-    <string name="home_elapsed_flag_option_desc">Tampilkan atau sembunyikan bendera aksen FadSec Lab di belakang timer</string>
-    <string name="home_elapsed_flag_helper">Pilih apakah bendera aksen FadSec Lab ditampilkan di belakang timer berjalan.</string>
-    <string name="home_elapsed_flag_show">Tampilkan bendera FadSec Lab (Default)</string>
+    <string name="home_elapsed_flag_option_desc">Tampilkan atau sembunyikan bendera aksen LensLock di belakang timer</string>
+    <string name="home_elapsed_flag_helper">Pilih apakah bendera aksen LensLock ditampilkan di belakang timer berjalan.</string>
+    <string name="home_elapsed_flag_show">Tampilkan bendera LensLock (Default)</string>
     <string name="home_elapsed_flag_show_desc">Tampilkan bendera merek aksen di belakang timer</string>
-    <string name="home_elapsed_flag_hide">Sembunyikan bendera FadSec Lab</string>
+    <string name="home_elapsed_flag_hide">Sembunyikan bendera LensLock</string>
     <string name="home_elapsed_flag_hide_desc">Jaga area timer berjalan tetap bersih tanpa bendera aksen</string>
     <string name="home_elapsed_background_option">Latar belakang</string>
     <string name="home_elapsed_background_option_desc">Pilih apakah timer berjalan berada di kartu hitam, putih, atau transparan</string>
@@ -517,13 +517,13 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="exposure_title">Kompensasi Eksposur (EV)</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>DISCLAIMER</item>
-        <item>Does FadCam collect any user data?</item>
-        <item>Are there any ads in FadCam?</item>
-        <item>Why does FadCam request location access?</item>
+        <item>Does LensLock collect any user data?</item>
+        <item>Are there any ads in LensLock?</item>
+        <item>Why does LensLock request location access?</item>
         <item>Why the internet permission is required?</item>
         <item>Is any data stored on external servers?</item>
         <item>What happens to my videos after recording?</item>
-        <item>Does FadCam share my data with third parties?</item>
+        <item>Does LensLock share my data with third parties?</item>
         <item></item>
         <item></item>
         <item>General</item>
@@ -535,15 +535,15 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
         <item></item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>FadCam does not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized surveillance or invasion of privacy, is strictly against our guidelines. The author is not responsible for any misuse of the application.
+        <item>LensLock does not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized surveillance or invasion of privacy, is strictly against our guidelines. The author is not responsible for any misuse of the application.
         </item>
-        <item>No, FadCam does not collect any user data.</item>
-        <item>No, FadCam is completely ad-free.</item>
+        <item>No, LensLock does not collect any user data.</item>
+        <item>No, LensLock is completely ad-free.</item>
         <item>For adding location info to your watermarks.</item>
         <item>For auto update checking.</item>
         <item>No, all data is stored on your device.</item>
         <item>Your videos are saved locally on your device.</item>
-        <item>No, FadCam does not share or collect any data, not even crash logs.</item>
+        <item>No, LensLock does not share or collect any data, not even crash logs.</item>
         <item></item>
         <item></item>
         <item></item>
@@ -561,9 +561,9 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="full_changelog_info">Untuk melihat changelog lengkap, buka tab Beranda, buka menu hamburger, lalu pilih «Apa yang Baru».</string>
     <string name="button_readme_github">Repositori GitHub</string>
     <string name="discord_title">Server Discord</string>
-    <string name="thankyou_msg">Terima kasih telah menggunakan FadCam!</string>
+    <string name="thankyou_msg">Terima kasih telah menggunakan LensLock!</string>
     <string name="settings_title">Pengaturan</string>
-    <string name="array_watermark_time_fadcam">Waktu dengan Fadcam</string>
+    <string name="array_watermark_time_fadcam">Waktu dengan LensLock</string>
     <string name="array_watermark_timeonly">Cap waktu</string>
     <string name="array_watermark_nomark">Tidak ada Watermark</string>
     <string name="toast_video_not_found">Error: Video tidak ditemukan</string>
@@ -719,16 +719,16 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="torch_recording_note">Tidak dapat mengubah senter saat merekam</string>
     <string name="torch_both">Kedua Senter</string>
     <string name="setting_debug_title">Pencatatan Debug</string>
-    <string name="note_debug_detailed">Saat diaktifkan, FadCam menulis file HTML log debug (FADCAM_debug.html) ke folder Downloads/FadCam/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
+    <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (FADCAM_debug.html) ke folder Downloads/FadCam/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Pratinjau</string>
     <string name="watermark_options_heading">Opsi</string>
     <string name="watermark_style_row_title">Gaya Tanda Air</string>
-    <string name="watermark_style_time_fadcam_label">Waktu bersama FadCam</string>
+    <string name="watermark_style_time_fadcam_label">Waktu bersama LensLock</string>
     <string name="watermark_style_timeonly_label">Stempel Waktu</string>
     <string name="watermark_style_badge_label">Label Merek Saja</string>
     <string name="watermark_style_none_label">Tanpa Tanda Air</string>
-    <string name="helper_watermark_preview">Ini adalah tampilan tanda air di pojok kiri atas video yang Anda rekam.\nFakta menarik: 10/Jul/2024 04:47 PM adalah saat FadCam v1.0 pertama kali dirilis.</string>
+    <string name="helper_watermark_preview">Ini adalah tampilan tanda air di pojok kiri atas video yang Anda rekam.\nFakta menarik: 10/Jul/2024 04:47 PM adalah saat LensLock v1.0 pertama kali dirilis.</string>
     <string name="location_format_title">Format Lokasi</string>
     <string name="location_format_coordinates">Hanya Koordinat</string>
     <string name="location_format_address">Alamat Lengkap</string>
@@ -761,7 +761,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="widget_black_background_title">Latar Belakang Hitam</string>
     <string name="widget_arabic_date_title">Tanggal Arab</string>
     <string name="widget_arabic_date_format_title">Format Tanggal Arab</string>
-    <string name="widget_branding_title">Merek FadSecLab</string>
+    <string name="widget_branding_title">Merek LensLock</string>
 
     <!-- Widget Option Descriptions -->
     <string name="widget_time_format_12h">12 jam (3:30 PM)</string>
@@ -877,9 +877,9 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="shortcut_purpose_stop">Pintasan ini menghentikan perekaman saat ini.</string>
     <string name="shortcut_purpose_toggle">Satu pintasan dinamis yang memulai atau menghentikan perekaman dengan kamera default — gunakan pintasan Mulai dan Hentikan terpisah untuk kontrol manual.</string>
     <string name="shortcut_purpose_torch">Pintasan ini mengaktifkan/menonaktifkan senter.</string>
-    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi FadCam/FadShot.</string>
-    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi FadCam/FadShot.</string>
-    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi FadCam/FadShot (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
+    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi LensLock/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi LensLock/FadShot.</string>
+    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi LensLock/FadShot (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
     <!-- Widget sheet action labels (avoid hardcoded) -->
     <string name="widget_customize_action_label">Kustomisasi</string>
     <string name="widget_customize_action_subtitle">Opsi waktu, tanggal, tema</string>
@@ -899,7 +899,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="screenshot_capture_failed">Tidak dapat mengambil tangkapan layar</string>
     <string name="screenshot_capture_system_saved">Tangkapan layar diambil oleh sistem. Disimpan di folder tangkapan layar sistem.</string>
     <string name="screenshot_accessibility_enable_needed">Aktifkan "FadRec Screenshot" di Aksesibilitas untuk memakai pintasan ini tanpa dialog perekaman.</string>
-    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan FadRec dan menyimpannya di FadCam/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan FadRec dan menyimpannya di LensLock/FadShot.</string>
     <string name="shortcuts_video_category">Perekaman Video</string>
     <string name="shortcuts_picture_category">Foto</string>
     <string name="preview_quick_actions_title">Aksi cepat pratinjau</string>
@@ -1038,9 +1038,9 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="faditor_info_title">Tentang Faditor Mini</string>
     <string name="faditor_info_subtitle">Semua yang perlu Anda ketahui tentang editor bawaan</string>
     <string name="faditor_info_how_title">Cara kerjanya</string>
-    <string name="faditor_info_how_desc">Pilih video mana pun dari perangkat Anda atau dari rekaman FadCam Anda. Pangkas per bingkai menggunakan linimasa, lalu ekspor. Semua pemrosesan terjadi secara lokal di perangkat Anda — tidak ada yang diunggah.\n\nProgres pengeditan Anda disimpan otomatis setiap beberapa detik dan setiap kali Anda meninggalkan editor, jadi tidak ada pekerjaan yang hilang jika aplikasi tertutup tanpa diduga.</string>
+    <string name="faditor_info_how_desc">Pilih video mana pun dari perangkat Anda atau dari rekaman LensLock Anda. Pangkas per bingkai menggunakan linimasa, lalu ekspor. Semua pemrosesan terjadi secara lokal di perangkat Anda — tidak ada yang diunggah.\n\nProgres pengeditan Anda disimpan otomatis setiap beberapa detik dan setiap kali Anda meninggalkan editor, jadi tidak ada pekerjaan yang hilang jika aplikasi tertutup tanpa diduga.</string>
     <string name="faditor_info_convert_title">Konversi pintar</string>
-    <string name="faditor_info_convert_desc">FadCam merekam dalam format tahan gangguan bernama MP4 terfragmentasi (fMP4). Berbeda dari MP4 standar yang memiliki satu wadah final, fMP4 menulis video dalam potongan kecil yang mandiri. Artinya rekaman Anda tetap utuh meskipun aplikasi berhenti mendadak atau perekaman terhenti tiba-tiba.\n\nNamun, pemutar video eksternal, aplikasi galeri, dan pengelola file tidak akan dapat mencari, menggeser, atau menampilkan durasi yang benar dari file ini. Ini bukan bug — ini kompromi desain yang disengaja demi keandalan.\n\nJika Anda berencana menyimpan video di luar FadCam — di Google Drive, komputer, atau lokasi lain — Anda harus mengonversinya terlebih dahulu. Jika tidak, file tidak akan dapat digunakan untuk pemutaran normal.\n\nUntuk mengonversi: cukup buka video di Faditor Mini dan ketuk Ekspor. MP4 standar hasil konversi muncul di tab Rekaman, siap disimpan ke galeri atau dibagikan ke mana saja. Prosesnya instan dan tanpa kehilangan kualitas — tanpa pengodean ulang.</string>
+    <string name="faditor_info_convert_desc">LensLock merekam dalam format tahan gangguan bernama MP4 terfragmentasi (fMP4). Berbeda dari MP4 standar yang memiliki satu wadah final, fMP4 menulis video dalam potongan kecil yang mandiri. Artinya rekaman Anda tetap utuh meskipun aplikasi berhenti mendadak atau perekaman terhenti tiba-tiba.\n\nNamun, pemutar video eksternal, aplikasi galeri, dan pengelola file tidak akan dapat mencari, menggeser, atau menampilkan durasi yang benar dari file ini. Ini bukan bug — ini kompromi desain yang disengaja demi keandalan.\n\nJika Anda berencana menyimpan video di luar LensLock — di Google Drive, komputer, atau lokasi lain — Anda harus mengonversinya terlebih dahulu. Jika tidak, file tidak akan dapat digunakan untuk pemutaran normal.\n\nUntuk mengonversi: cukup buka video di Faditor Mini dan ketuk Ekspor. MP4 standar hasil konversi muncul di tab Rekaman, siap disimpan ke galeri atau dibagikan ke mana saja. Prosesnya instan dan tanpa kehilangan kualitas — tanpa pengodean ulang.</string>
     <string name="faditor_info_export_title">File yang Diekspor</string>
     <string name="faditor_info_export_desc">Video hasil ekspor disimpan ke lokasi penyimpanan aktif Anda (yang sama dengan yang diatur di Pengaturan) dengan awalan \"Faditor_\" diikuti stempel waktu. File muncul di tab Rekaman bersama rekaman asli Anda.</string>
     <string name="faditor_info_temp_title">File sementara dan tembolok</string>
@@ -1049,11 +1049,11 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="faditor_info_projects_desc">Semua sesi pengeditan Anda ditampilkan untuk akses cepat. Setiap proyek disimpan sebagai file JSON kecil di perangkat Anda yang berisi URI video, titik pangkas, dan stempel waktu — tidak ada salinan video yang dibuat. Proyek disimpan otomatis setiap beberapa detik, jadi progres Anda tidak pernah hilang.\n\nAnda dapat menghapus proyek yang tidak lagi diperlukan menggunakan ikon daftar centang multi-pilih. Menghapus proyek hanya membuang data sesi pengeditan; file video asli Anda tetap tidak tersentuh.</string>
     <string name="faditor_your_recordings">Rekaman Anda</string>
     <string name="faditor_browse_device">Telusuri Perangkat</string>
-    <string name="faditor_no_recordings">Belum ada rekaman. Mulai merekam dengan FadCam untuk melihat video Anda di sini.</string>
+    <string name="faditor_no_recordings">Belum ada rekaman. Mulai merekam dengan LensLock untuk melihat video Anda di sini.</string>
     <string name="faditor_browse_device_desc">Pilih video mana pun dari perangkat Anda</string>
     <string name="faditor_scanning">Memindai rekaman…</string>
-    <string name="faditor_source_chooser_desc">Pilih video dari galeri Anda atau pilih salah satu dari rekaman FadCam Anda</string>
-    <string name="faditor_recordings_helper">Video yang direkam dengan FadCam dari lokasi penyimpanan aktif Anda</string>
+    <string name="faditor_source_chooser_desc">Pilih video dari galeri Anda atau pilih salah satu dari rekaman LensLock Anda</string>
+    <string name="faditor_recordings_helper">Video yang direkam dengan LensLock dari lokasi penyimpanan aktif Anda</string>
     <string name="setting_audio_title">Perekaman Audio</string>
     <string name="button_audio_settings">Pengaturan Audio</string>
     <string name="dialog_audio_settings_title">Pengaturan Audio</string>
@@ -1194,7 +1194,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
 
     <!-- Fix Start: Add onboarding toggle strings -->
     <string name="setting_onboarding_title">Tampilkan Pengenalan pada Peluncuran Berikutnya</string>
-    <string name="note_onboarding">Aktifkan untuk melihat pengenalan aplikasi dan panduan izin saat berikutnya Anda membuka FadCam.</string>
+    <string name="note_onboarding">Aktifkan untuk melihat pengenalan aplikasi dan panduan izin saat berikutnya Anda membuka LensLock.</string>
     <!-- Fix End: Add onboarding toggle strings -->
 
 
@@ -1272,7 +1272,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
 
     <!-- Fix Start: Add auto update check toggle strings -->
     <string name="setting_auto_update_check_title">Periksa Pembaruan Otomatis saat Startup</string>
-    <string name="note_auto_update_check">Saat aktif, FadCam memeriksa GitHub untuk rilis yang lebih baru. Ini hanya berjalan saat Anda membuka aplikasi, paling sering sekali per jam — tidak pernah di latar belakang.\n\nPemeriksaan ini adalah permintaan GET biasa ke feed rilis publik aplikasi ini. Tidak ada data tentang Anda yang dikirim: tanpa akun, tanpa pengenal, tanpa analitik. Ketuk untuk melihat feed yang sama dengan yang dibaca aplikasi:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nPermintaan itu ditujukan ke GitHub, jadi kebijakan privasi GitHub yang berlaku — bukan kebijakan FadCam.\n(Default: Aktif)</string>
+    <string name="note_auto_update_check">Saat aktif, LensLock memeriksa GitHub untuk rilis yang lebih baru. Ini hanya berjalan saat Anda membuka aplikasi, paling sering sekali per jam — tidak pernah di latar belakang.\n\nPemeriksaan ini adalah permintaan GET biasa ke feed rilis publik aplikasi ini. Tidak ada data tentang Anda yang dikirim: tanpa akun, tanpa pengenal, tanpa analitik. Ketuk untuk melihat feed yang sama dengan yang dibaca aplikasi:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nPermintaan itu ditujukan ke GitHub, jadi kebijakan privasi GitHub yang berlaku — bukan kebijakan LensLock.\n(Default: Aktif)</string>
     <!-- Fix End: Add auto update check toggle strings -->
 
     <!-- Storage Location Settings -->
@@ -1294,7 +1294,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="digital_forensics_status_disabled">Dinonaktifkan</string>
     <string name="digital_forensics_overlay">Tampilkan Overlay AI di Pratinjau Langsung</string>
     <string name="digital_forensics_helper">Forensik Digital memiliki dua bagian: overlay pratinjau langsung dan bukti tersimpan. Jika Anda hanya ingin label AI visual langsung, jaga Pengumpulan Bukti tetap mati. Jika Anda memerlukan riwayat forensik, aktifkan Pengumpulan Bukti dan pilih apa yang akan disimpan.</string>
-    <string name="digital_forensics_enable_helper">Anggap ini sebagai sensor bukti cerdas Anda. Saat diaktifkan, FadCam menyimpan timeline aktivitas terdeteksi sehingga Anda dapat melompat ke momen penting nanti.</string>
+    <string name="digital_forensics_enable_helper">Anggap ini sebagai sensor bukti cerdas Anda. Saat diaktifkan, LensLock menyimpan timeline aktivitas terdeteksi sehingga Anda dapat melompat ke momen penting nanti.</string>
     <string name="digital_forensics_evidence_enable">Aktifkan Pengumpulan Bukti</string>
     <string name="digital_forensics_evidence_helper">Saat diaktifkan, deteksi ditulis ke database forensik dengan frame bukti tersimpan secara real time. Jaga ini tetap mati jika Anda hanya ingin label pratinjau langsung tanpa pertumbuhan penyimpanan.</string>
     <string name="digital_forensics_capture_scope">Lingkup Pengambilan Bukti</string>
@@ -1505,7 +1505,7 @@ Untuk item yang tertaut video, gunakan detail bukti di dalam penampil foto untuk
     <string name="notification_custom_text_placeholder">Deskripsi (mis. Pembaruan sedang berlangsung)</string>
 
     <string-array name="notification_appearance_options">
-        <item>FadCam (default)</item>
+        <item>LensLock (default)</item>
         <item>System Update</item>
         <item>Download</item>
         <item>Syncing</item>
@@ -1587,11 +1587,11 @@ Untuk item yang tertaut video, gunakan detail bukti di dalam penampil foto untuk
     <string name="new_project">Proyek Baru</string>
     <string name="delete">Hapus</string>
 
-    <!-- FadCam Pro Strings -->
+    <!-- LensLock Pro Strings -->
     <string name="fadcam_pro_subtitle">Fitur premium untuk privasi penuh</string>
-    <string name="fadcam_pro_get_button">Dapatkan FadCam Pro</string>
-    <string name="fadcam_pro_support_message">FadCam akan selalu tetap gratis, tanpa iklan dan tanpa pelacakan. Saya mengelola seluruh proyek sendiri, dan itu membutuhkan waktu dan kerja yang berkelanjutan. Meningkatkan ke Pro (saat ini gratis) membantu mendukung pengembangan, dan sebagai imbalannya saya dapat menawarkan nilai tambahan melalui fitur Pro di atas versi gratis yang lengkap. Terima kasih telah mendukung proyek ini :)</string>
-    <string name="fadcam_pro_separate_apk">Aplikasi mandiri • Bekerja berdampingan dengan FadCam</string>
+    <string name="fadcam_pro_get_button">Dapatkan LensLock Pro</string>
+    <string name="fadcam_pro_support_message">LensLock akan selalu tetap gratis, tanpa iklan dan tanpa pelacakan. Saya mengelola seluruh proyek sendiri, dan itu membutuhkan waktu dan kerja yang berkelanjutan. Meningkatkan ke Pro (saat ini gratis) membantu mendukung pengembangan, dan sebagai imbalannya saya dapat menawarkan nilai tambahan melalui fitur Pro di atas versi gratis yang lengkap. Terima kasih telah mendukung proyek ini :)</string>
+    <string name="fadcam_pro_separate_apk">Aplikasi mandiri • Bekerja berdampingan dengan LensLock</string>
     <string name="fadcam_pro_feature_everything_icon">Semua</string>
     <string name="fadcam_pro_feature_everything">Semua</string>
     <string name="fadcam_pro_header_button">Dapatkan Pro</string>
@@ -1658,10 +1658,10 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <string name="stream_notes_wifi">- Klien harus berada di jaringan WiFi yang sama untuk mengakses stream</string>
     <string name="stream_notes_quality">- Kualitas stream (RENDAH/SEDANG/TINGGI/ULTRA) mengontrol batas FPS dan bitrate untuk mencegah masalah jaringan</string>
     <string name="stream_notes_resolution">- Orientasi dan resolusi stream diambil dari pengaturan perekaman normal Anda (Pengaturan Video → Resolusi &amp; Orientasi). Sesuaikan pengaturan tersebut jika Anda ingin mengubah dimensi stream</string>
-    <string name="stream_notes_cellular">⚠️ Batasan hanya WiFi: jaringan seluler memblokir koneksi masuk, jadi streaming hanya berfungsi saat ponsel Anda dan penonton berada di jaringan WiFi yang sama.\n\nFadCam Pro+ adalah tingkatan terpisah dan belum tersedia. Nanti bisa streaming dari mana saja — WiFi atau seluler — melalui server relay terenkripsi end-to-end milik FadCam, tanpa port forwarding atau mengubah router.</string>
+    <string name="stream_notes_cellular">⚠️ Batasan hanya WiFi: jaringan seluler memblokir koneksi masuk, jadi streaming hanya berfungsi saat ponsel Anda dan penonton berada di jaringan WiFi yang sama.\n\nLensLock Pro+ adalah tingkatan terpisah dan belum tersedia. Nanti bisa streaming dari mana saja — WiFi atau seluler — melalui server relay terenkripsi end-to-end milik LensLock, tanpa port forwarding atau mengubah router.</string>
     <string name="stream_notes_android14_screen">⚠️ Android 14+: Batasan sistem mencegah perekaman saat layar mati. Solusi: (1) Aktifkan "Mode Layar Hitam" di Pengaturan → Keamanan, atau (2) Nonaktifkan kunci layar (tanpa PIN/kata sandi/sidik jari). Keduanya memungkinkan perekaman jarak jauh yang mulus</string>
     
-    <!-- FadSec Cloud / Remote Streaming -->
+    <!-- LensLock Cloud / Remote Streaming -->
     <string name="cloud_account_link">Tautkan Perangkat</string>
     <string name="cloud_account_unlink">Lepas Tautan Perangkat</string>
     <string name="cloud_account_connecting">Menghubungkan…</string>
@@ -1669,7 +1669,7 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <string name="cloud_account_not_linked">Tidak Tertaut</string>
     <string name="cloud_account_device_name_hint">Masukkan nama perangkat (mis., Ponsel Saya)</string>
     <string name="cloud_account_device_name_title">Beri Nama Perangkat Anda</string>
-    <string name="cloud_account_device_name_desc">Nama ini akan muncul di dasbor FadSec Cloud Anda</string>
+    <string name="cloud_account_device_name_desc">Nama ini akan muncul di dasbor LensLock Cloud Anda</string>
     <string name="cloud_account_device_id">ID Perangkat</string>
     <string name="cloud_account_link_success">Perangkat berhasil ditautkan!</string>
     <string name="cloud_account_link_failed">Gagal menautkan perangkat. Silakan coba lagi.</string>
@@ -1680,15 +1680,15 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <!-- Cloud Streaming -->
     <string name="cloud_streaming_title">Streaming Cloud</string>
     <string name="cloud_streaming_status_off">Hanya stream lokal</string>
-    <string name="cloud_streaming_status_on">Mengunggah ke FadSec Cloud</string>
+    <string name="cloud_streaming_status_on">Mengunggah ke LensLock Cloud</string>
 
     <!-- E2E Stream Encryption -->
     <string name="e2e_encryption_title">Enkripsi Stream E2E</string>
     <string name="e2e_encryption_not_configured">Belum dikonfigurasi — konfigurasikan untuk mengaktifkan streaming cloud</string>
     <string name="e2e_encryption_configured">Terkonfigurasi — segmen dienkripsi end-to-end</string>
     <string name="e2e_encryption_setup_title">Atur Kata Sandi Enkripsi E2E</string>
-    <string name="e2e_encryption_setup_hint">Masukkan kata sandi FadSec ID Anda</string>
-    <string name="e2e_encryption_setup_desc">Kata sandi FadSec ID Anda digunakan untuk menurunkan kunci enkripsi stream. Ini harus cocok dengan kata sandi yang Anda gunakan di dasbor FadCam untuk melihat stream.</string>
+    <string name="e2e_encryption_setup_hint">Masukkan kata sandi LensLock ID Anda</string>
+    <string name="e2e_encryption_setup_desc">Kata sandi LensLock ID Anda digunakan untuk menurunkan kunci enkripsi stream. Ini harus cocok dengan kata sandi yang Anda gunakan di dasbor LensLock untuk melihat stream.</string>
     <string name="e2e_encryption_change_title">Ubah Kata Sandi Enkripsi E2E</string>
     
     <!-- Streaming Mode Selector -->
@@ -1701,7 +1701,7 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <string name="streaming_mode_helper">Pilih cara Anda ingin streaming kamera Anda</string>
 
     <!-- Fullscreen Preview -->
-    <string name="fullscreen_preview_enter">Pratinjau FadCam</string>
+    <string name="fullscreen_preview_enter">Pratinjau LensLock</string>
     <string name="fullscreen_preview_close">Tutup layar penuh</string>
     <string name="fullscreen_preview_not_recording">Mulai perekaman terlebih dahulu untuk menggunakan pratinjau layar penuh</string>
     <string name="fullscreen_focus_on">Fokus: AKTIF</string>
@@ -1727,7 +1727,7 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <string name="automation_row_subtitle">Pemetaan tombol, remote Bluetooth, tombol volume</string>
     <string name="setting_volume_shutter_title">Rana Tombol Volume</string>
     <string name="setting_volume_shutter_summary">Tombol volume berfungsi sebagai rana kamera di tab beranda</string>
-    <string name="setting_volume_shutter_footer">Tombol volume menjadi rana kamera Anda di tab beranda:\n• Ketuk — ambil foto\n• Ketuk dua kali — ganti kamera\n• Tahan — mulai atau hentikan rekaman\n\nRemote Bluetooth juga berfungsi dan memicu tindakan yang sama. Tombol berfungsi saat tab beranda FadCam terbuka — versi mendatang akan memungkinkan tombol mana pun memicu tindakan FadCam, bahkan di latar belakang.\n\nUntuk saat ini, gunakan MacroDroid untuk memetakan pintasan FadCam — temukan di Setelan → Pintasan &amp; Widget.</string>
+    <string name="setting_volume_shutter_footer">Tombol volume menjadi rana kamera Anda di tab beranda:\n• Ketuk — ambil foto\n• Ketuk dua kali — ganti kamera\n• Tahan — mulai atau hentikan rekaman\n\nRemote Bluetooth juga berfungsi dan memicu tindakan yang sama. Tombol berfungsi saat tab beranda LensLock terbuka — versi mendatang akan memungkinkan tombol mana pun memicu tindakan LensLock, bahkan di latar belakang.\n\nUntuk saat ini, gunakan MacroDroid untuk memetakan pintasan LensLock — temukan di Setelan → Pintasan &amp; Widget.</string>
     <string name="shortcuts_macrodroid_template">Template resmi MacroDroid: https://templates.macrodroid.com/view/28194</string>
     <string name="thermal_guardian_title">Pelindung Termal</string>
     <string name="thermal_guardian_row_subtitle">Sesuaikan perekaman secara otomatis untuk mencegah panas berlebih</string>
@@ -1777,7 +1777,7 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <string name="motion_lab_debug_metrics_value">Area %1$.3f, Kuat %2$.3f, Rata %3$.3f, BG %4$.3f, Maks %5$.3f, Global %6$s</string>
     <string name="motion_lab_info_cd">Info Motion Lab</string>
     <string name="motion_lab_info_title">Rekam Otomatis saat Motion</string>
-    <string name="motion_lab_info_body">Ini adalah fitur Rekam Otomatis saat Motion FadCam.
+    <string name="motion_lab_info_body">Ini adalah fitur Rekam Otomatis saat Motion LensLock.
 
 Cara kerjanya secara sederhana:
 - Kamera Anda tetap aktif dan menganalisis frame di perangkat secara real time.
@@ -1819,7 +1819,7 @@ Tips: Fitur ini berjalan terus menerus, sehingga nilai lanjutan yang sangat ting
 
 Overlay layar hitam muncul, membuatnya terlihat seperti layar mati sementara perekaman berlanjut.
 
-Ketuk ikon FadCam di header atas tab Beranda untuk mengaktifkannya.</string>
+Ketuk ikon LensLock di header atas tab Beranda untuk mengaktifkannya.</string>
     <string name="privacy_black_mode_enable_title">Aktifkan Mode Hitam Privasi</string>
     <string name="privacy_black_mode_enabled_toast">Mode Privasi Diaktifkan</string>
     <string name="privacy_black_mode_disabled_toast">Mode Privasi Dinonaktifkan</string>
@@ -1870,7 +1870,7 @@ Catatan: Setidaknya satu metode keluar harus tetap diaktifkan untuk mencegah ter
     <string name="screen_rec_settings_subtitle">Pengaturan kualitas, audio &amp; output</string>
     <string name="screen_rec_resolution">Resolusi</string>
     <string name="screen_rec_framerate">Kecepatan Bingkai</string>
-    <string name="note_screen_codec">Pilih codec perekaman layar\n(Default: %1$s)\nTips: H.265 (HEVC) menghasilkan file lebih kecil dengan kualitas sama. Jika perangkat ini tidak memiliki encoder HEVC yang dapat digunakan, FadCam akan merekam dalam H.264 secara otomatis.</string>
+    <string name="note_screen_codec">Pilih codec perekaman layar\n(Default: %1$s)\nTips: H.265 (HEVC) menghasilkan file lebih kecil dengan kualitas sama. Jika perangkat ini tidak memiliki encoder HEVC yang dapat digunakan, LensLock akan merekam dalam H.264 secara otomatis.</string>
     <string name="screen_rec_bitrate">Laju Bit</string>
     <string name="screen_rec_orientation">Orientasi</string>
     <string name="screen_rec_bitrate_mode_manual">Manual (CBR)</string>
@@ -2045,7 +2045,7 @@ Cara membaca: "Zona 42N — 372.684m T, 3.512.334m U" = Zona 42 di belahan utara
 
     <!-- Mini Apps Info Sheet -->
     <string name="mini_apps_planned_shortcuts_title">Direncanakan: Pintasan &amp; Otomasi</string>
-    <string name="mini_apps_planned_shortcuts_desc">Pintasan layar beranda untuk akses instan ke Aplikasi Mini mana pun tanpa membuka FadCam terlebih dahulu.
+    <string name="mini_apps_planned_shortcuts_desc">Pintasan layar beranda untuk akses instan ke Aplikasi Mini mana pun tanpa membuka LensLock terlebih dahulu.
 
 Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikasi Mini secara terprogram — gunakan pemindaian QR, senter, dan lainnya dari alur kerja otomatis Anda.</string>
     <string name="export_center">Pusat Ekspor</string>
@@ -2171,7 +2171,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
 
     <string name="remote_access_endpoints_desc">Akses server streaming Anda melalui endpoint HTTP ini</string>
 
-    <string name="remote_control_via_api_desc">Kontrol FadCam jarak jauh melalui panggilan API</string>
+    <string name="remote_control_via_api_desc">Kontrol LensLock jarak jauh melalui panggilan API</string>
 
     <string name="remote_buffered_segments_desc">Segmen buffer siap untuk streaming</string>
 
@@ -2198,7 +2198,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="update_maybe_later">Nanti Saja</string>
 
     <string name="update_beta_title">Pembaruan Beta Tersedia</string>
-    <string name="update_beta_desc">Beta FadCam adalah aplikasi mandiri yang dapat diinstal berdampingan dengan versi stabil. Ini tidak akan mengganggu aplikasi stabil Anda atau datanya.\n\nInstal beta untuk menguji fitur baru sebelum mencapai rilis stabil.</string>
+    <string name="update_beta_desc">Beta LensLock adalah aplikasi mandiri yang dapat diinstal berdampingan dengan versi stabil. Ini tidak akan mengganggu aplikasi stabil Anda atau datanya.\n\nInstal beta untuk menguji fitur baru sebelum mencapai rilis stabil.</string>
 
     <string name="update_get_beta">Dapatkan Beta</string>
 
@@ -2278,9 +2278,9 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="setting_app_icon">Ikon Aplikasi</string>
     <string name="setting_splash_screen">Layar Pembuka</string>
     <string name="splash_screen_dialog_title">Pilih Layar Pembuka</string>
-    <string name="splash_screen_helper">Pilih apa yang ditampilkan FadCam saat dimulai.</string>
+    <string name="splash_screen_helper">Pilih apa yang ditampilkan LensLock saat dimulai.</string>
     <string name="splash_style_avatar_desc">Avatar terbangun, tertidur, lalu mendarat di Beranda</string>
-    <string name="splash_style_flag">Bendera FadSec Lab</string>
+    <string name="splash_style_flag">Bendera LensLock</string>
     <string name="splash_style_flag_desc">Layar pembuka bendera klasik</string>
 
     <!-- Audio Settings -->
@@ -2304,7 +2304,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="about_beta_available">\n\nBeta v%s tersedia</string>
     <string name="about_dialog_error">Kesalahan</string>
     <string name="about_get_beta">Dapatkan Beta</string>
-    <string name="about_fadcam_feedback">Masukan FadCam</string>
+    <string name="about_fadcam_feedback">Masukan LensLock</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">Diaktifkan (%s)</string>
@@ -2321,7 +2321,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="settings_location_update_interval_5s">5,0 detik</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">oleh FadSec Lab</string>
+    <string name="annotation_by_fadsec_lab">oleh LensLock</string>
     <string name="annotation_quick_access">Akses Cepat</string>
     <string name="annotation_annotate">Anotasi</string>
     <string name="annotation_enable_tools">Aktifkan alat</string>
@@ -2507,26 +2507,26 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="tutorial_dashcam_setup">Pengaturan Dashcam</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">FadCam untuk iOS</string>
-    <string name="ios_promo_title">FadCam sekarang tersedia di iOS!</string>
+    <string name="fadcam_for_ios_title">LensLock untuk iOS</string>
+    <string name="ios_promo_title">LensLock sekarang tersedia di iOS!</string>
     <string name="ios_promo_subtitle">Aplikasi kamera yang mengutamakan privasi yang kamu sukai, kini tersedia untuk iPhone</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">Sampah</string>
     <string name="trash_settings_subtitle">Pulihkan rekaman dan file yang dihapus</string>
-    <string name="trash_settings_info">Fitur ini sudah tersedia — hanya tersembunyi di balik tekan lama logo FadCam di bilah atas layar beranda. Kami menampilkannya di sini agar lebih mudah ditemukan.</string>
+    <string name="trash_settings_info">Fitur ini sudah tersedia — hanya tersembunyi di balik tekan lama logo LensLock di bilah atas layar beranda. Kami menampilkannya di sini agar lebih mudah ditemukan.</string>
     <string name="trash_settings_hide_button">Sembunyikan bagian ini</string>
     <string name="trash_settings_hide_dialog_title">Sembunyikan bagian Sampah?</string>
-    <string name="trash_settings_hide_dialog_message">Bagian Sampah akan hilang dari Pengaturan. Untuk mengembalikannya, buka Sampah dengan tekan lama logo FadCam di bilah atas layar beranda, lalu aktifkan \"Tampilkan Sampah di Pengaturan\" di dalamnya.</string>
+    <string name="trash_settings_hide_dialog_message">Bagian Sampah akan hilang dari Pengaturan. Untuk mengembalikannya, buka Sampah dengan tekan lama logo LensLock di bilah atas layar beranda, lalu aktifkan \"Tampilkan Sampah di Pengaturan\" di dalamnya.</string>
     <string name="trash_settings_hide_dialog_confirm">Sembunyikan</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">Tampilkan di Pengaturan</string>
     <string name="trash_show_in_settings_desc">Menambahkan baris Sampah ke halaman Pengaturan untuk akses cepat</string>
-    <string name="fadcam_full_title">Pengguna Daya FadCam</string>
+    <string name="fadcam_full_title">Pengguna Daya LensLock</string>
     <string name="fadcam_full_subtitle">Kontrol jarak jauh, perekaman gerak, forensik, dan lainnya. Coba versi lengkapnya.</string>
-    <string name="app_usage_since_install">Kamu sudah menggunakan FadCam selama %1$s</string>
-    <string name="app_usage_since_install_title">Menggunakan FadCam selama</string>
+    <string name="app_usage_since_install">Kamu sudah menggunakan LensLock selama %1$s</string>
+    <string name="app_usage_since_install_title">Menggunakan LensLock selama</string>
 
 
     <string name="app_age_a_while">beberapa saat</string>
@@ -2535,17 +2535,17 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="pro_dossier_header">FADSEC LAB // DOSIER INTERNAL</string>
     <string name="pro_dossier_got_it">Mengerti</string>
     <string name="pro_reminder_intro_title">Sebelum Pro jadi dramatis</string>
-    <string name="pro_reminder_intro_subtitle">Kamu sudah memakai FadCam selama %1$s. Ini yang ditawarkan Pro.</string>
+    <string name="pro_reminder_intro_subtitle">Kamu sudah memakai LensLock selama %1$s. Ini yang ditawarkan Pro.</string>
     <string name="pro_reminder_title_1">Kita punya sejarah</string>
     <string name="pro_reminder_title_2">Pro mulai cemburu</string>
     <string name="pro_reminder_title_3">Tebak siapa yang kembali</string>
     <string name="pro_reminder_title_4">Ini sudah jadi kebiasaan kita</string>
     <string name="pro_reminder_title_5">Tolong pura-pura kaget</string>
     <string name="pro_reminder_title_6">Waktu yang sama minggu depan?</string>
-    <string name="pro_reminder_subtitle_1">%1$s dengan FadCam, dan kamu masih belum bertemu Pro.</string>
-    <string name="pro_reminder_subtitle_2">Kamu sudah memakai FadCam selama %1$s. Pro mulai merasa diabaikan.</string>
-    <string name="pro_reminder_subtitle_3">%1$s dengan FadCam. Aku kembali untuk mengingatkanmu tentang Pro.</string>
-    <string name="pro_reminder_subtitle_4">%1$s dengan FadCam. Pro juga ingin sedikit perhatian.</string>
+    <string name="pro_reminder_subtitle_1">%1$s dengan LensLock, dan kamu masih belum bertemu Pro.</string>
+    <string name="pro_reminder_subtitle_2">Kamu sudah memakai LensLock selama %1$s. Pro mulai merasa diabaikan.</string>
+    <string name="pro_reminder_subtitle_3">%1$s dengan LensLock. Aku kembali untuk mengingatkanmu tentang Pro.</string>
+    <string name="pro_reminder_subtitle_4">%1$s dengan LensLock. Pro juga ingin sedikit perhatian.</string>
     <string name="pro_reminder_subtitle_5">%1$s sudah, dan aku di sini lagi. Aku bawa Pro.</string>
     <string name="pro_reminder_subtitle_6">Sudah %1$s. Pro menyapa. Lagi.</string>
     <string name="pro_reminder_notification_title_1">Pro merasa diabaikan</string>
@@ -2563,7 +2563,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="pro_reminder_back_toast_3">Hampir kabur. Cukup ketuk Lanjutkan.</string>
     <string name="pro_reminder_after_title">Beralih ke Pro, dan aku akhirnya berhenti mengganggumu. Selamanya.</string>
     <string name="pro_reminder_notification_channel_name">Pengingat Pro</string>
-    <string name="pro_reminder_notification_channel_description">Pengingat mingguan tentang FadCam Pro. Tidak muncul di Pro.</string>
+    <string name="pro_reminder_notification_channel_description">Pengingat mingguan tentang LensLock Pro. Tidak muncul di Pro.</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="other">Aku kembali dalam %1$d hari. Nikmati ketenangan selama masih ada.</item>
     </plurals>
@@ -2572,7 +2572,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="pro_screen_calc_desc">Aplikasi terpisah yang tampak seperti kalkulator.</string>
     <string name="pro_screen_calc_feature">Aplikasi kalkulator</string>
     <string name="pro_screen_calculator">Kalkulator</string>
-    <string name="pro_screen_claim_body">Didukung pipeline Hybrid MP4 eksklusif FadCam — dirancang khusus untuk Android agar rekaman tetap bisa diputar setelah crash, baterai habis, dan mati mendadak, hingga detik terakhir.</string>
+    <string name="pro_screen_claim_body">Didukung pipeline Hybrid MP4 eksklusif LensLock — dirancang khusus untuk Android agar rekaman tetap bisa diputar setelah crash, baterai habis, dan mati mendadak, hingga detik terakhir.</string>
     <string name="pro_screen_claim_title">Perekam video latar belakang #1</string>
     <string name="pro_screen_cloud">Sinkronisasi FadDrive</string>
     <string name="pro_screen_cloud_desc">Cadangkan rekamanmu dengan aman ke cloud terenkripsi kami.</string>
@@ -2587,14 +2587,14 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="pro_screen_direct_support">Dukungan pengembang</string>
     <string name="pro_screen_direct_support_desc">Dapatkan bantuan dari pengembang di Discord.</string>
         <string name="pro_screen_support_title">Cara lain untuk mendukung</string>
-    <string name="pro_screen_support_body">Tidak tertarik dengan Pro? Kamu tetap bisa mendukung FadCam lewat Patreon atau donasi mata uang kripto. Setiap kontribusi membantu kami membangun lebih banyak perangkat lunak bebas dan open source.</string>
+    <string name="pro_screen_support_body">Tidak tertarik dengan Pro? Kamu tetap bisa mendukung LensLock lewat Patreon atau donasi mata uang kripto. Setiap kontribusi membantu kami membangun lebih banyak perangkat lunak bebas dan open source.</string>
     <string name="pro_screen_patreon_desc">Donasi sekali atau keanggotaan bulanan.</string>
     <string name="pro_screen_crypto_title">Donasi mata uang kripto</string>
     <string name="pro_screen_crypto_desc">Hubungi kami lewat Discord atau email.</string>
     <string name="pro_screen_stay_connected_title">Tetap terhubung</string>
     <string name="pro_screen_stay_connected_body">Pertanyaan, masukan, atau sekadar ingin menyapa? Kami senang mendengar darimu.</string>
     <string name="pro_screen_link_email">Surel</string>
-    <string name="pro_screen_support_email_subject">Permintaan dukungan FadCam</string>
+    <string name="pro_screen_support_email_subject">Permintaan dukungan LensLock</string>
     <string name="pro_screen_everything">Semua fitur gratis</string>
     <string name="pro_screen_everything_desc">Semua yang ada di versi gratis sudah termasuk.</string>
     <string name="pro_screen_fan_desc">Kamu percaya pada masa depan aplikasi dan solusi open-source yang mengutamakan privasi.</string>
@@ -2620,10 +2620,10 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="pro_screen_owned_title">%1$s aktif</string>
     <string name="pro_screen_price_detail">3 aplikasi Pro privat · Pembaruan seumur hidup</string>
     <string name="pro_screen_price_terms">Pembelian sekali bayar</string>
-    <string name="pro_screen_privacy_body">Kami percaya privasi harus untuk semua orang. Itu sebabnya FadCam tidak punya iklan, pelacak, atau pengumpulan data. Kami bahkan tidak mengumpulkan laporan crash secara otomatis.\n\nKami 100%% open source, jadi kamu bisa melihat cara kerja aplikasi. Fitur privasi penting tidak akan pernah dikunci di balik pembayaran.</string>
+    <string name="pro_screen_privacy_body">Kami percaya privasi harus untuk semua orang. Itu sebabnya LensLock tidak punya iklan, pelacak, atau pengumpulan data. Kami bahkan tidak mengumpulkan laporan crash secara otomatis.\n\nKami 100%% open source, jadi kamu bisa melihat cara kerja aplikasi. Fitur privasi penting tidak akan pernah dikunci di balik pembayaran.</string>
     <string name="pro_screen_privacy_title">Privasi hari ini. Besok. Selamanya.</string>
     <string name="pro_screen_purchase">Buka Pro Bundle</string>
-    <string name="pro_screen_purchase_caption">Membuka toko FadSec Lab</string>
+    <string name="pro_screen_purchase_caption">Membuka toko LensLock</string>
     <string name="pro_screen_scroll_hint">Geser untuk selengkapnya</string>
     <string name="pro_screen_scroll_top">Kembali ke atas</string>
     <string name="pro_screen_soon_legend">Tier Pro+ dan Lab segera hadir.</string>
@@ -2632,7 +2632,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="pro_screen_weather">Cuaca</string>
     <string name="pro_screen_weather_desc">Aplikasi terpisah yang tampak seperti aplikasi cuaca.</string>
     <string name="pro_screen_weather_feature">Aplikasi cuaca</string>
-    <string name="pro_screen_why_pro_body">FadCam Free sudah menyertakan fitur yang banyak ditagih aplikasi lain. Kami percaya perangkat lunak yang berguna tidak boleh mengorbankan privasimu.\n\nJika kamu merasa FadCam berharga dan ingin mendukung kerja kami, Pro adalah cara untuk memberi balik sekaligus mendapatkan lebih banyak: tiga aplikasi privat mandiri, pembaruan awal, dan ekstra lain, di atas semua yang sudah ditawarkan FadCam Free.\n\nDukunganmu juga membantu kami terus membangun aplikasi dan solusi open-source yang mengutamakan privasi di FadSec Lab.</string>
+    <string name="pro_screen_why_pro_body">LensLock Free sudah menyertakan fitur yang banyak ditagih aplikasi lain. Kami percaya perangkat lunak yang berguna tidak boleh mengorbankan privasimu.\n\nJika kamu merasa LensLock berharga dan ingin mendukung kerja kami, Pro adalah cara untuk memberi balik sekaligus mendapatkan lebih banyak: tiga aplikasi privat mandiri, pembaruan awal, dan ekstra lain, di atas semua yang sudah ditawarkan LensLock Free.\n\nDukunganmu juga membantu kami terus membangun aplikasi dan solusi open-source yang mengutamakan privasi di LensLock.</string>
     <string name="pro_screen_why_pro_title">Lalu kenapa Pro?</string>
     <string name="pro_screen_bundle">Tiga aplikasi privat.
 Milikmu selamanya.</string>
@@ -2646,14 +2646,14 @@ Milikmu selamanya.</string>
     <string name="pro_showcase_hint">Buka kunci dan jelajahi aplikasinya.</string>
     <string name="pro_showcase_expand_desc">Buka ponsel layar penuh</string>
     <string name="pro_showcase_collapse_desc">Keluar dari layar penuh</string>
-    <string name="pro_showcase_phone_desc">Mockup perangkat FadSec Lab. Layar menampilkan tiga aplikasi Pro. Geser ke samping untuk memutar ponsel.</string>
+    <string name="pro_showcase_phone_desc">Mockup perangkat LensLock. Layar menampilkan tiga aplikasi Pro. Geser ke samping untuk memutar ponsel.</string>
     <string name="pro_showcase_privacy_mark">Privasi sejak awal</string>
     <string name="pro_showcase_notes_hint">Ketik untuk menambah catatan</string>
     <string name="pro_showcase_weather_row1">Kelembapan</string>
     <string name="pro_showcase_weather_row2">Angin</string>
     <string name="pro_showcase_restart">Mulai ulang</string>
     <string name="pro_showcase_access_title">Kamera &amp; Mikrofon</string>
-    <string name="pro_showcase_access_body">Aplikasi Cuaca menggunakan kamera dan mikrofon Anda dalam pratinjau ini. Ini adalah demo notifikasi senyap FadCam — tidak ada yang benar-benar direkam.</string>
+    <string name="pro_showcase_access_body">Aplikasi Cuaca menggunakan kamera dan mikrofon Anda dalam pratinjau ini. Ini adalah demo notifikasi senyap LensLock — tidak ada yang benar-benar direkam.</string>
     <string name="pro_showcase_access_ok">Mengerti</string>
     <string name="pro_showcase_shutting_down">Mematikan…</string>
     <string name="pro_showcase_starting">Memulai</string>
@@ -2667,20 +2667,20 @@ Milikmu selamanya.</string>
     <string name="pro_showcase_swipe_unlock">Geser ke atas untuk membuka kunci</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">Beberapa izin</string>
-    <string name="permissions_description">FadCam memerlukan beberapa izin untuk merekam dan menyimpan video Anda.</string>
+    <string name="permissions_description">LensLock memerlukan beberapa izin untuk merekam dan menyimpan video Anda.</string>
     <string name="grant_permissions">Berikan Izin</string>
     <string name="permissions_note">Anda harus memberikan semua izin untuk melanjutkan.</string>
     <string name="permissions_granted">Semua izin diberikan. Anda siap beraksi!</string>
     <string name="disable_battery_optimization">Nonaktifkan optimasi baterai</string>
     <string name="battery_optimization_disabled">Optimasi baterai dinonaktifkan</string>
     <string name="onboarding_human_title">Aturan rumah</string>
-    <string name="onboarding_human_desc">Dua hal singkat, lalu Anda masuk. Jika tidak setuju, hapus FadCam sekarang.</string>
+    <string name="onboarding_human_desc">Dua hal singkat, lalu Anda masuk. Jika tidak setuju, hapus LensLock sekarang.</string>
     <string name="onboarding_human_button">Biarkan saya masuk!</string>
     <string name="onboarding_permissions_section">Izin</string>
     <string name="onboarding_battery_section">Baterai</string>
     <string name="onboarding_permission_granted">Diberikan</string>
     <string name="onboarding_permission_required">Diperlukan</string>
-    <string name="onboarding_human_agreement_responsible">Saya akan menggunakan FadCam secara bertanggung jawab dan menghormati privasi orang lain.</string>
+    <string name="onboarding_human_agreement_responsible">Saya akan menggunakan LensLock secara bertanggung jawab dan menghormati privasi orang lain.</string>
     <string name="onboarding_human_agreement_legal">Saya menyetujui %1$s dan mengakui %2$s.</string>
     <string name="onboarding_terms_of_use">Ketentuan Penggunaan</string>
     <string name="onboarding_privacy_policy">Kebijakan Privasi</string>
@@ -2693,12 +2693,12 @@ Milikmu selamanya.</string>
     <string name="onboarding_mini_qr_desc">Pindai kode QR dan simpan hasil pindai ke Rekaman.</string>
     <string name="onboarding_permissions_kicker">AKSES // DIPERLUKAN</string>
     <string name="onboarding_human_kicker">SUMPAH // ATURAN PENGGUNAAN</string>
-    <string name="onboarding_dossier_kicker">FADCAM // PEREKAM PRIBADI</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // PEREKAM PRIBADI</string>
     <string name="onboarding_dossier_title">Perekam video latar belakang nomor 1.</string>
-    <string name="onboarding_dossier_lede">Didukung pipeline Hybrid MP4 FadCam. Rekaman Anda bertahan dari crash, baterai habis, dan mati mendadak — dapat diputar hingga detik terakhir.</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // SUITE MULTIMEDIA</string>
+    <string name="onboarding_dossier_lede">Didukung pipeline Hybrid MP4 LensLock. Rekaman Anda bertahan dari crash, baterai habis, dan mati mendadak — dapat diputar hingga detik terakhir.</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // SUITE MULTIMEDIA</string>
     <string name="onboarding_capabilities_title">Saatnya menghapus\nbeberapa aplikasi.</string>
-    <string name="onboarding_capabilities_lede">FadCam juga melakukan pekerjaan mereka. Ya, semuanya. Tanpa pelacak atau pola gelap.</string>
+    <string name="onboarding_capabilities_lede">LensLock juga melakukan pekerjaan mereka. Ya, semuanya. Tanpa pelacak atau pola gelap.</string>
     <string name="onboarding_feature_background_title">Perekaman latar belakang</string>
     <string name="onboarding_feature_background_desc">Rekam bahkan dengan layar mati, didukung teknologi Hybrid MP4 yang tahan crash.</string>
     <string name="onboarding_feature_screen_title">Perekaman layar</string>
@@ -2719,11 +2719,11 @@ Milikmu selamanya.</string>
     <string name="onboarding_next">Berikutnya</string>
     <string name="onboarding_done">Selesai</string>
     <string name="onboarding_mini_heading">Dan kita belum selesai.</string>
-    <string name="onboarding_mini_support">Mini app. Alat sehari-hari, langsung di dalam FadCam.</string>
+    <string name="onboarding_mini_support">Mini app. Alat sehari-hari, langsung di dalam LensLock.</string>
     <string name="onboarding_mini_more">Lebih banyak mini app segera hadir.</string>
-    <string name="onboarding_payoff_title">%1$d pekerjaan. Satu FadCam.</string>
+    <string name="onboarding_payoff_title">%1$d pekerjaan. Satu LensLock.</string>
     <string name="onboarding_payoff_support">Saatnya mengucapkan selamat tinggal pada aplikasi ekstra itu.</string>
-    <string name="onboarding_lite_full_note">FadCam Full menggantikan 10 aplikasi.</string>
+    <string name="onboarding_lite_full_note">LensLock Full menggantikan 10 aplikasi.</string>
     <string name="onboarding_demo_person">ORANG</string>
     <string name="onboarding_demo_evidence_gallery">GALERI BUKTI</string>
     <string name="onboarding_demo_saved">TERSIMPAN</string>
@@ -2757,7 +2757,7 @@ Milikmu selamanya.</string>
     <string name="support_on_patreon">Dukung kami di Patreon</string>
     <string name="patreon_content_desc">Dukung kami di Patreon</string>
     <string name="patreon_description">Deskripsi akan diatur dalam kode.</string>
-    <string name="patreon_footer_text">Dibuat dengan penuh cinta di FadSec Lab di</string>
+    <string name="patreon_footer_text">Dibuat dengan penuh cinta di LensLock di</string>
     <string name="watermark_info_cd">Info tanda air</string>
     <string name="watermark_info_title">Tanda air</string>
     <string name="watermark_info_intro_title">Dua pengaturan tanda air terpisah</string>
@@ -2791,8 +2791,8 @@ Milikmu selamanya.</string>
         <item quantity="one">1 thn lalu</item>
         <item quantity="other">%d thn lalu</item>
     </plurals>
-    <string name="lite_promo_header">Adik kecil FadCam</string>
-    <string name="lite_promo_subtitle">FadCam yang lebih kecil untuk merekam sehari-hari. Gratis, tanpa iklan.</string>
+    <string name="lite_promo_header">Adik kecil LensLock</string>
+    <string name="lite_promo_subtitle">LensLock yang lebih kecil untuk merekam sehari-hari. Gratis, tanpa iklan.</string>
     <string name="setting_tab_transition_speed">Kecepatan transisi tab</string>
     <string name="helper_tab_transition_speed">Berapa lama transisi saat berpindah tab. Pilih Nonaktif untuk perpindahan instan.</string>
     <string name="tab_transition_off">Nonaktif (instan)</string>
@@ -2829,7 +2829,7 @@ Milikmu selamanya.</string>
     <string name="assets_import_incomplete">Ini hanya sebagian dari %2$s. Diperlukan juga %1$s. Pilih semua filenya sekaligus.</string>
     <string name="assets_import_too_many">Terlalu banyak file dipilih. Pilih hanya file untuk komponen ini.</string>
     <string name="assets_remove_title">Hapus %1$s?</string>
-    <string name="assets_remove_body">Fitur FadCam ini akan berhenti berfungsi sampai Anda menambahkannya lagi: %1$s.\n\nRekaman yang sudah Anda buat tidak terpengaruh.</string>
+    <string name="assets_remove_body">Fitur LensLock ini akan berhenti berfungsi sampai Anda menambahkannya lagi: %1$s.\n\nRekaman yang sudah Anda buat tidak terpengaruh.</string>
     <string name="assets_banner_meta">Unduhan %1$s MB · %2$s · memerlukan koneksi internet</string>
     <string name="assets_banner_manage">Kelola unduhan</string>
     <string name="assets_banner_dismiss">Sembunyikan untuk sekarang</string>
@@ -2863,10 +2863,10 @@ Milikmu selamanya.</string>
     <string name="asset_download_resume">Lanjutkan</string>
     <string name="asset_download_paused">Dijeda · ketuk Lanjutkan untuk meneruskan</string>
     <string name="asset_download_summary_many">Mengunduh %1$d komponen</string>
-    <string name="asset_download_summary_body">Buka FadCam untuk mengelola unduhan ini</string>
+    <string name="asset_download_summary_body">Buka LensLock untuk mengelola unduhan ini</string>
     <string name="settings_section_downloads">Pengelola unduhan</string>
     <string name="assets_subtitle">Mesin dan model yang dapat Anda tambahkan atau hapus</string>
-    <string name="assets_intro">Beberapa fitur FadCam tetap nonaktif sampai Anda menambahkan komponen di sini. Tidak ada yang diunduh sampai Anda mengetuk Unduh. Semuanya sumber terbuka, diterbitkan di [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) beserta resep build-nya.</string>
+    <string name="assets_intro">Beberapa fitur LensLock tetap nonaktif sampai Anda menambahkan komponen di sini. Tidak ada yang diunduh sampai Anda mengetuk Unduh. Semuanya sumber terbuka, diterbitkan di [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) beserta resep build-nya.</string>
     <string name="assets_source_row_title">Sumber dan lisensi</string>
     <string name="assets_source_row_subtitle">terbuka di GitHub</string>
     <string name="assets_resume_hint">Melanjutkan dari tempat berhenti. Tidak ada yang diunduh dua kali.</string>
@@ -2935,7 +2935,7 @@ Milikmu selamanya.</string>
     <string name="open_source_licenses_unavailable">Informasi lisensi tidak ada di versi ini.</string>
     <string name="open_source_licenses_external_terms">Ketentuan ini tidak dapat disertakan dan tersedia secara online:</string>
     <string name="open_source_licenses_no_text">Ketentuan ini tidak dapat didistribusikan ulang dan tidak ada salinan online yang tercatat.</string>
-    <string name="open_source_licenses_footer">FadCam sendiri dilisensikan di bawah GPL-3.0. Pemberitahuan di atas mencakup kode pihak ketiga yang menjadi dasarnya.</string>
+    <string name="open_source_licenses_footer">LensLock sendiri dilisensikan di bawah GPL-3.0. Pemberitahuan di atas mencakup kode pihak ketiga yang menjadi dasarnya.</string>
 
 
     <!-- Records: hide details -->
@@ -2957,7 +2957,7 @@ Milikmu selamanya.</string>
     <string name="digital_forensics_slow_device_notice">GPU ponsel ini membutuhkan sekitar %1$d dtk per deteksi, terlalu lambat untuk menganalisis setiap frame. Bukti tetap direkam, hanya diambil sampelnya lebih jarang, sehingga sebuah peristiwa mungkin terekam beberapa detik setelah dimulai. Menurunkan resolusi analisis Lab Gerakan ke 720p dan menggunakan pemicu gerakan apa pun menjaga ponsel tetap responsif.</string>
 
     <!-- About / community -->
-    <string name="follow_on_x_sub">Berita dan pembaruan dari FadSec Lab</string>
+    <string name="follow_on_x_sub">Berita dan pembaruan dari LensLock</string>
     <string name="whats_new_discord">Bergabunglah dengan komunitas Discord kami</string>
 
 
@@ -2968,9 +2968,9 @@ Milikmu selamanya.</string>
     <string name="fadcam_pro_offer_after_beta">Satu pembayaran, semua pembaruan mendatang termasuk.</string>
     <string name="fadcam_pro_price_note">Ketiga aplikasi · pembaruan seumur hidup</string>
 
-    <string name="fadcam_pro_feature_notes_desc">FadCam di balik aplikasi catatan biasa.</string>
-    <string name="fadcam_pro_feature_calc_desc">FadCam di balik kalkulator yang berfungsi.</string>
-    <string name="fadcam_pro_feature_weather_desc">FadCam di balik aplikasi cuaca.</string>
+    <string name="fadcam_pro_feature_notes_desc">LensLock di balik aplikasi catatan biasa.</string>
+    <string name="fadcam_pro_feature_calc_desc">LensLock di balik kalkulator yang berfungsi.</string>
+    <string name="fadcam_pro_feature_weather_desc">LensLock di balik aplikasi cuaca.</string>
 
 
 

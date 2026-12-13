@@ -2,14 +2,14 @@
     <string name="app_icon_description">Выберите значок и название для вашего приложения. Это изменит его вид на главном экране.</string>
     <string name="check_for_updates">Проверить наличие обновлений</string>
     <string name="accessibility_thumbnail_progress">%1$d%% просмотрено</string>
-    <string name="fadsec_info">FadCam является частью пакета FadSec Lab. Для получения дополнительной информации нажмите «Просмотреть исходный код» ниже.</string>
+    <string name="fadsec_info">LensLock является частью пакета LensLock. Для получения дополнительной информации нажмите «Просмотреть исходный код» ниже.</string>
 
 
     <string name="app_description">
         <![CDATA[
-    FadCam - это бесплатное приложение для записи видео с открытым исходным кодом, которое prioritizes конфиденциальность, не отслеживая и не собирая никаких данных. Оно доступно исключительно на GitHub и через официальные ссылки, упомянутые в README.
+    LensLock - это бесплатное приложение для записи видео с открытым исходным кодом, которое prioritizes конфиденциальность, не отслеживая и не собирая никаких данных. Оно доступно исключительно на GitHub и через официальные ссылки, упомянутые в README.
     <br/><br/>
-    FadCam был представлен на популярных YouTube-каналах, таких как <font color="#cfbafd">HowToMen</font> и <font color="#cfbafd">Xtream Droid</font>, а также обсуждался в <font color="#cfbafd">GrapheneOS</font> и 55+ других заметных местах.
+    LensLock был представлен на популярных YouTube-каналах, таких как <font color="#cfbafd">HowToMen</font> и <font color="#cfbafd">Xtream Droid</font>, а также обсуждался в <font color="#cfbafd">GrapheneOS</font> и 55+ других заметных местах.
     ]]>
     </string>
 
@@ -22,7 +22,7 @@
     <string name="website_title">Веб-сайт</string>
     <string name="readme_website_subtitle">Официальный сайт</string>
     <string name="privacy_information">Политика конфиденциальности</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\nРаспространяется по лицензии GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nРаспространяется по лицензии GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -191,13 +191,13 @@
     <string name="exposure_title">Компенсация экспозиции (EV)</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>ОТКАЗ ОТ ОТВЕТСТВЕННОСТИ</item>
-        <item>Собирает ли FadCam какие-либо пользовательские данные?</item>
-        <item>Есть ли реклама в FadCam?</item>
-        <item>Почему FadCam запрашивает доступ к местоположению?</item>
+        <item>Собирает ли LensLock какие-либо пользовательские данные?</item>
+        <item>Есть ли реклама в LensLock?</item>
+        <item>Почему LensLock запрашивает доступ к местоположению?</item>
         <item>Почему требуется разрешение на интернет?</item>
         <item>Хранятся ли данные на внешних серверах?</item>
         <item>Что происходит с моими видео после записи?</item>
-        <item>Делится ли FadCam моими данными с третьими сторонами?</item>
+        <item>Делится ли LensLock моими данными с третьими сторонами?</item>
         <item></item>
         <item></item>
         <item>Общее</item>
@@ -209,15 +209,15 @@
         <item></item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>FadCam не одобряет и не поддерживает любое неэтичное или незаконное использование этого программного обеспечения. Злоупотребление, такое как несанкционированное наблюдение или вторжение в частную жизнь, строго противоречит нашим рекомендациям. Автор не несёт ответственности за любое злоупотребление приложением.
+        <item>LensLock не одобряет и не поддерживает любое неэтичное или незаконное использование этого программного обеспечения. Злоупотребление, такое как несанкционированное наблюдение или вторжение в частную жизнь, строго противоречит нашим рекомендациям. Автор не несёт ответственности за любое злоупотребление приложением.
         </item>
-        <item>Нет, FadCam не собирает никаких пользовательских данных.</item>
-        <item>Нет, FadCam полностью без рекламы.</item>
+        <item>Нет, LensLock не собирает никаких пользовательских данных.</item>
+        <item>Нет, LensLock полностью без рекламы.</item>
         <item>Для добавления информации о местоположении в ваши водяные знаки.</item>
         <item>Для автоматической проверки обновлений.</item>
         <item>Нет, все данные хранятся на вашем устройстве.</item>
         <item>Ваши видео сохраняются локально на вашем устройстве.</item>
-        <item>Нет, FadCam не делится и не собирает никаких данных, даже журналы сбоев.</item>
+        <item>Нет, LensLock не делится и не собирает никаких данных, даже журналы сбоев.</item>
         <item></item>
         <item></item>
         <item></item>
@@ -235,9 +235,9 @@
     <string name="full_changelog_info">Для полного списка изменений перейдите на вкладку Главная и откройте гамбургер-меню, затем выберите "Что нового".</string>
     <string name="button_readme_github">Репозиторий GitHub</string>
     <string name="discord_title">Сервер Discord</string>
-    <string name="thankyou_msg">Спасибо за использование FadCam!</string>
+    <string name="thankyou_msg">Спасибо за использование LensLock!</string>
     <string name="settings_title">Настройки</string>
-    <string name="array_watermark_time_fadcam">Время с Fadcam</string>
+    <string name="array_watermark_time_fadcam">Время с LensLock</string>
     <string name="array_watermark_timeonly">Временная метка</string>
     <string name="array_watermark_nomark">Без водяного знака</string>
     <string name="toast_video_not_found">Ошибка: Видео не найдено</string>
@@ -392,16 +392,16 @@
     <string name="torch_recording_note">Невозможно изменить фонарик во время записи</string>
     <string name="torch_both">Оба фонарика</string>
     <string name="setting_debug_title">Отладочное логирование</string>
-    <string name="note_debug_detailed">При включении FadCam записывает файл отладочного журнала HTML (FADCAM_debug.html) в общедоступную папку Downloads/FadCam/. Поделитесь этим файлом при сообщении о проблемах. Выключите, чтобы остановить будущие записи.\nПримечание: Отладочное логирование может добавить накладные расходы на производительность во время записи — держите выключенным, если не устраняете неисправности.</string>
+    <string name="note_debug_detailed">При включении LensLock записывает файл отладочного журнала HTML (FADCAM_debug.html) в общедоступную папку Downloads/FadCam/. Поделитесь этим файлом при сообщении о проблемах. Выключите, чтобы остановить будущие записи.\nПримечание: Отладочное логирование может добавить накладные расходы на производительность во время записи — держите выключенным, если не устраняете неисправности.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Предпросмотр</string>
     <string name="watermark_options_heading">Параметры</string>
     <string name="watermark_style_row_title">Стиль водяного знака</string>
-    <string name="watermark_style_time_fadcam_label">Время с FadCam</string>
+    <string name="watermark_style_time_fadcam_label">Время с LensLock</string>
     <string name="watermark_style_timeonly_label">Временная метка</string>
     <string name="watermark_style_badge_label">Только метка бренда</string>
     <string name="watermark_style_none_label">Без водяного знака</string>
-    <string name="helper_watermark_preview">Так водяной знак будет отображаться в верхнем левом углу вашего записанного видео.\nЗабавный факт: 10/Июл/2024 04:47 PM - когда FadCam v1.0 впервые вышел.</string>
+    <string name="helper_watermark_preview">Так водяной знак будет отображаться в верхнем левом углу вашего записанного видео.\nЗабавный факт: 10/Июл/2024 04:47 PM - когда LensLock v1.0 впервые вышел.</string>
     <string name="location_watermark_sheet_title">Наложение местоположения</string>
     <string name="location_watermark_switch_label">Наложение местоположения</string>
     <string name="helper_location_overlay_short">Добавляет приблизительные координаты под водяным знаком.</string>
@@ -428,7 +428,7 @@
     <string name="widget_black_background_title">Чёрный фон</string>
     <string name="widget_arabic_date_title">Арабская дата</string>
     <string name="widget_arabic_date_format_title">Формат арабской даты</string>
-    <string name="widget_branding_title">Брендинг FadSecLab</string>
+    <string name="widget_branding_title">Брендинг LensLock</string>
 
     <!-- Widget Option Descriptions -->
     <string name="widget_time_format_12h">12-часовой (3:30 PM)</string>
@@ -713,7 +713,7 @@
 
     <!-- Fix Start: Add onboarding toggle strings -->
     <string name="setting_onboarding_title">Показать введение</string>
-    <string name="note_onboarding">Включите, чтобы увидеть введение в приложение и руководство по разрешениям при следующем открытии FadCam.</string>
+    <string name="note_onboarding">Включите, чтобы увидеть введение в приложение и руководство по разрешениям при следующем открытии LensLock.</string>
     <!-- Fix End: Add onboarding toggle strings -->
 
 
@@ -782,7 +782,7 @@
 
     <!-- Fix Start: Add auto update check toggle strings -->
     <string name="setting_auto_update_check_title">Автоматическая проверка обновлений</string>
-    <string name="note_auto_update_check">Если включено, FadCam проверяет на GitHub, есть ли более новая версия. Проверка выполняется только при открытии приложения, не чаще одного раза в час — никогда в фоне.\n\nЭто обычный GET-запрос к публичной ленте релизов этого приложения. О вас ничего не передаётся: ни аккаунта, ни идентификатора, ни аналитики. Нажмите, чтобы увидеть ту же ленту, которую читает приложение:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nЗапрос идёт на GitHub, поэтому к нему применяется политика конфиденциальности GitHub, а не FadCam.\n(По умолчанию: включено)</string>
+    <string name="note_auto_update_check">Если включено, LensLock проверяет на GitHub, есть ли более новая версия. Проверка выполняется только при открытии приложения, не чаще одного раза в час — никогда в фоне.\n\nЭто обычный GET-запрос к публичной ленте релизов этого приложения. О вас ничего не передаётся: ни аккаунта, ни идентификатора, ни аналитики. Нажмите, чтобы увидеть ту же ленту, которую читает приложение:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nЗапрос идёт на GitHub, поэтому к нему применяется политика конфиденциальности GitHub, а не LensLock.\n(По умолчанию: включено)</string>
     <!-- Fix End: Add auto update check toggle strings -->
 
     <!-- Storage Location Settings -->
@@ -881,7 +881,7 @@
     <string name="notification_custom_text_placeholder">Описание (например, Обновление в процессе)</string>
 
     <string-array name="notification_appearance_options">
-        <item>FadCam (по умолчанию)</item>
+        <item>LensLock (по умолчанию)</item>
         <item>Системное обновление</item>
         <item>Загрузка</item>
         <item>Синхронизация</item>
@@ -963,11 +963,11 @@
     <string name="new_project">Новый проект</string>
     <string name="delete">Удалить</string>
 
-    <!-- FadCam Pro Strings -->
+    <!-- LensLock Pro Strings -->
     <string name="fadcam_pro_subtitle">Премиум-функции для полной дискретности</string>
-    <string name="fadcam_pro_get_button">Получить FadCam Pro</string>
-    <string name="fadcam_pro_support_message">FadCam will always remain free, with no ads and no tracking. I handle the entire project on my own, and it takes ongoing time and work. Upgrading to Pro (currently free) helps support development, and in return I’m able to offer additional value through the Pro features on top of the full free version. Thank you for supporting the project :)</string>
-    <string name="fadcam_pro_separate_apk">Отдельное приложение • Работает рядом с FadCam</string>
+    <string name="fadcam_pro_get_button">Получить LensLock Pro</string>
+    <string name="fadcam_pro_support_message">LensLock will always remain free, with no ads and no tracking. I handle the entire project on my own, and it takes ongoing time and work. Upgrading to Pro (currently free) helps support development, and in return I’m able to offer additional value through the Pro features on top of the full free version. Thank you for supporting the project :)</string>
+    <string name="fadcam_pro_separate_apk">Отдельное приложение • Работает рядом с LensLock</string>
     <string name="fadcam_pro_feature_everything_icon">Всё</string>
     <string name="fadcam_pro_feature_everything">Всё</string>
     <string name="fadcam_pro_header_button">Получить Pro</string>
@@ -1028,7 +1028,7 @@
     <string name="stream_notes_wifi">• Клиенты должны быть в той же WiFi-сети для доступа к стриму</string>
     <string name="stream_notes_quality">• Качество стрима (LOW/MEDIUM/HIGH/ULTRA) контролирует ограничение FPS и битрейта для предотвращения сетевых проблем</string>
     <string name="stream_notes_resolution">• Ориентация и разрешение стрима берутся из ваших обычных настроек записи (Настройки видео → Разрешение и ориентация). Измените их, если хотите изменить размеры стрима</string>
-    <string name="stream_notes_cellular">⚠️ Ограничение только WiFi: сотовые сети блокируют входящие соединения, поэтому трансляция работает только когда телефон и зритель в одной сети WiFi.\n\nFadCam Pro+ — отдельный уровень, и он пока недоступен. Он позволит транслировать из любого места — по WiFi или сотовой сети — через сквозной зашифрованный relay-сервер FadCam, без проброса портов и настроек роутера.</string>
+    <string name="stream_notes_cellular">⚠️ Ограничение только WiFi: сотовые сети блокируют входящие соединения, поэтому трансляция работает только когда телефон и зритель в одной сети WiFi.\n\nLensLock Pro+ — отдельный уровень, и он пока недоступен. Он позволит транслировать из любого места — по WiFi или сотовой сети — через сквозной зашифрованный relay-сервер LensLock, без проброса портов и настроек роутера.</string>
     <string name="stream_notes_android14_screen">⚠️ Android 14+: Системное ограничение блокирует запись при выключенном экране. Решения: (1) Включите «Черный экран» в Настройки → Безопасность, или (2) Отключите блокировку экрана (без PIN/пароля/отпечатка). Оба способа позволяют беспроблемной удаленной записи</string>
 
 
@@ -1136,15 +1136,15 @@
 
     <string name="home_elapsed_flag_option">Флаг акцента</string>
 
-    <string name="home_elapsed_flag_option_desc">Показать или скрыть флаг акцента FadSec Lab за таймером</string>
+    <string name="home_elapsed_flag_option_desc">Показать или скрыть флаг акцента LensLock за таймером</string>
 
-    <string name="home_elapsed_flag_helper">Выберите, показывать ли флаг акцента FadSec Lab за таймером прошедшего времени.</string>
+    <string name="home_elapsed_flag_helper">Выберите, показывать ли флаг акцента LensLock за таймером прошедшего времени.</string>
 
-    <string name="home_elapsed_flag_show">Показать флаг FadSec Lab (По умолчанию)</string>
+    <string name="home_elapsed_flag_show">Показать флаг LensLock (По умолчанию)</string>
 
     <string name="home_elapsed_flag_show_desc">Отображать фирменный флаг акцента за таймером</string>
 
-    <string name="home_elapsed_flag_hide">Скрыть флаг FadSec Lab</string>
+    <string name="home_elapsed_flag_hide">Скрыть флаг LensLock</string>
 
     <string name="home_elapsed_flag_hide_desc">Оставить область таймера без флага акцента</string>
 
@@ -1680,11 +1680,11 @@
 
     <string name="shortcut_purpose_start_dual">Этот ярлык начинает запись с двойной камеры (PiP).</string>
 
-    <string name="shortcut_purpose_photo">Этот ярлык делает фото задней камерой и сохраняет в FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo">Этот ярлык делает фото задней камерой и сохраняет в LensLock/FadShot.</string>
 
-    <string name="shortcut_purpose_photo_front">Этот ярлык делает фото фронтальной камерой и сохраняет в FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Этот ярлык делает фото фронтальной камерой и сохраняет в LensLock/FadShot.</string>
 
-    <string name="shortcut_purpose_screenshot">Этот ярлык делает скриншот и сохраняет в FadCam/FadShot (включите разрешение специальных возможностей в Настройки > Конфиденциальность > Специальные возможности).</string>
+    <string name="shortcut_purpose_screenshot">Этот ярлык делает скриншот и сохраняет в LensLock/FadShot (включите разрешение специальных возможностей в Настройки > Конфиденциальность > Специальные возможности).</string>
 
     <string name="shortcut_start_back">Старт задняя</string>
 
@@ -1709,7 +1709,7 @@
 
     <string name="screenshot_accessibility_enable_needed">Включите «FadRec Screenshot» в специальных возможностях для использования этого ярлыка без запроса записи.</string>
 
-    <string name="screenshot_accessibility_service_desc">Делает скриншот для ярлыка FadRec и сохраняет в FadCam/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Делает скриншот для ярлыка FadRec и сохраняет в LensLock/FadShot.</string>
 
     <string name="shortcuts_video_category">Запись видео</string>
 
@@ -1953,11 +1953,11 @@
 
     <string name="faditor_info_how_title">Как это работает</string>
 
-    <string name="faditor_info_how_desc">Выберите любое видео с устройства или записей FadCam. Обрежьте покадрово с помощью таймлайна, затем экспортируйте. Вся обработка происходит локально на вашем устройстве — ничего не загружается.\n\nВаш прогресс редактирования сохраняется автоматически каждые несколько секунд и при выходе из редактора, поэтому работа не будет потеряна при неожиданном закрытии приложения.</string>
+    <string name="faditor_info_how_desc">Выберите любое видео с устройства или записей LensLock. Обрежьте покадрово с помощью таймлайна, затем экспортируйте. Вся обработка происходит локально на вашем устройстве — ничего не загружается.\n\nВаш прогресс редактирования сохраняется автоматически каждые несколько секунд и при выходе из редактора, поэтому работа не будет потеряна при неожиданном закрытии приложения.</string>
 
     <string name="faditor_info_convert_title">Умная конвертация</string>
 
-    <string name="faditor_info_convert_desc">FadCam записывает в формате фрагментированного MP4 (fMP4) с защитой от сбоев. В отличие от стандартного MP4 с одним финализированным контейнером, fMP4 записывает видео небольшими независимыми фрагментами. Это означает, что ваши записи остаются целыми даже при сбое приложения или внезапной остановке записи.\n\nОднако внешние видеоплееры, приложения галереи и файловые менеджеры не смогут выполнять поиск, перемотку или отображать правильную длительность этих файлов. Это не баг — это преднамеренная жертва надёжности.\n\nЕсли вы планируете хранить видео за пределами FadCam — на Google Drive, компьютере или в другом месте — вы должны сначала конвертировать их. Иначе файлы будут непригодны для обычного воспроизведения.\n\nДля конвертации: просто откройте видео здесь в Faditor Mini и нажмите Экспорт. Конвертированный стандартный MP4 появится во вкладке Записи, готовый к сохранению в галерею или отправке куда угодно. Процесс мгновенный и без потерь — без перекодирования или потери качества.</string>
+    <string name="faditor_info_convert_desc">LensLock записывает в формате фрагментированного MP4 (fMP4) с защитой от сбоев. В отличие от стандартного MP4 с одним финализированным контейнером, fMP4 записывает видео небольшими независимыми фрагментами. Это означает, что ваши записи остаются целыми даже при сбое приложения или внезапной остановке записи.\n\nОднако внешние видеоплееры, приложения галереи и файловые менеджеры не смогут выполнять поиск, перемотку или отображать правильную длительность этих файлов. Это не баг — это преднамеренная жертва надёжности.\n\nЕсли вы планируете хранить видео за пределами LensLock — на Google Drive, компьютере или в другом месте — вы должны сначала конвертировать их. Иначе файлы будут непригодны для обычного воспроизведения.\n\nДля конвертации: просто откройте видео здесь в Faditor Mini и нажмите Экспорт. Конвертированный стандартный MP4 появится во вкладке Записи, готовый к сохранению в галерею или отправке куда угодно. Процесс мгновенный и без потерь — без перекодирования или потери качества.</string>
 
     <string name="faditor_info_export_title">Экспортированные файлы</string>
 
@@ -1975,7 +1975,7 @@
 
     <string name="faditor_browse_device">Обзор устройства</string>
 
-    <string name="faditor_no_recordings">Записей пока не найдено. Начните запись с FadCam, чтобы увидеть ваши видео здесь.</string>
+    <string name="faditor_no_recordings">Записей пока не найдено. Начните запись с LensLock, чтобы увидеть ваши видео здесь.</string>
 
 
 
@@ -1984,9 +1984,9 @@
 
     <string name="faditor_scanning">Сканирование записей…</string>
 
-    <string name="faditor_source_chooser_desc">Выберите видео из галереи или из записей FadCam</string>
+    <string name="faditor_source_chooser_desc">Выберите видео из галереи или из записей LensLock</string>
 
-    <string name="faditor_recordings_helper">Видео, записанные FadCam из активного места хранения</string>
+    <string name="faditor_recordings_helper">Видео, записанные LensLock из активного места хранения</string>
 
     <string name="setting_eye_color_title">Цвет глаз</string>
 
@@ -2035,7 +2035,7 @@
 
     <string name="digital_forensics_helper">Цифровая форензика состоит из двух частей: наложение живого предпросмотра и сохранённые улики. Если вам нужны только визуальные ИИ-метки в реальном времени, оставьте сбор улик выключенным. Если нужна форензика-история, включите сбор улик и выберите, что хранить.</string>
 
-    <string name="digital_forensics_enable_helper">Думайте об этом как об умном датчике улик. При включении FadCam сохраняет хронологию обнаруженной активности, чтобы вы могли позже перейти к важным моментам.</string>
+    <string name="digital_forensics_enable_helper">Думайте об этом как об умном датчике улик. При включении LensLock сохраняет хронологию обнаруженной активности, чтобы вы могли позже перейти к важным моментам.</string>
 
     <string name="digital_forensics_evidence_enable">Включить сбор улик</string>
 
@@ -2150,7 +2150,7 @@
     <!-- Cloud Account -->
     <string name="cloud_account_connecting">Подключение…</string>
     <string name="cloud_account_device_id">ID устройства</string>
-    <string name="cloud_account_device_name_desc">Это имя будет отображаться в панели FadSec Cloud</string>
+    <string name="cloud_account_device_name_desc">Это имя будет отображаться в панели LensLock Cloud</string>
     <string name="cloud_account_device_name_hint">Введите имя устройства (например, Мой телефон)</string>
     <string name="cloud_account_device_name_title">Назовите устройство</string>
     <string name="cloud_account_helper_text">Отвяжите устройство для отключения от учётной записи. Вы можете привязать его снова с другим именем.</string>
@@ -2163,7 +2163,7 @@
     <string name="cloud_account_unlink_confirm">Вы уверены, что хотите отвязать это устройство?</string>
     <string name="cloud_account_unlink_success">Устройство отвязано</string>
     <string name="cloud_streaming_status_off">Только локальная трансляция</string>
-    <string name="cloud_streaming_status_on">Загрузка в FadSec Cloud</string>
+    <string name="cloud_streaming_status_on">Загрузка в LensLock Cloud</string>
     <string name="cloud_streaming_title">Облачная трансляция</string>
 
     <!-- Digital Forensics Preview -->
@@ -2174,8 +2174,8 @@
     <string name="e2e_encryption_change_title">Изменить пароль E2E-шифрования</string>
     <string name="e2e_encryption_configured">Настроено — сегменты зашифрованы сквозным шифрованием</string>
     <string name="e2e_encryption_not_configured">Не настроено — настройте для включения облачной трансляции</string>
-    <string name="e2e_encryption_setup_desc">Ваш пароль FadSec ID используется для создания ключа шифрования трансляции. Он должен совпадать с паролем, используемым на панели FadCam для просмотра трансляций.</string>
-    <string name="e2e_encryption_setup_hint">Введите ваш пароль FadSec ID</string>
+    <string name="e2e_encryption_setup_desc">Ваш пароль LensLock ID используется для создания ключа шифрования трансляции. Он должен совпадать с паролем, используемым на панели LensLock для просмотра трансляций.</string>
+    <string name="e2e_encryption_setup_hint">Введите ваш пароль LensLock ID</string>
     <string name="e2e_encryption_setup_title">Установить пароль E2E-шифрования</string>
     <string name="e2e_encryption_title">E2E-шифрование трансляции</string>
 
@@ -2260,7 +2260,7 @@
     <string name="fullscreen_label_switch">Переключить</string>
     <string name="fullscreen_label_torch">Фонарик</string>
     <string name="fullscreen_preview_close">Закрыть полноэкранный режим</string>
-    <string name="fullscreen_preview_enter">Превью FadCam</string>
+    <string name="fullscreen_preview_enter">Превью LensLock</string>
     <string name="fullscreen_preview_not_recording">Сначала начните запись для использования полноэкранного предпросмотра</string>
     <string name="fullscreen_torch">Фонарик</string>
 
@@ -2327,7 +2327,7 @@
     <string name="mini_app_qr_generator_title">Генератор QR</string>
     <string name="mini_app_qr_generator_desc">Создание QR-кодов из текста, URL и контактов</string>
     <string name="mini_apps_planned_shortcuts_title">Планируется: Ярлыки и автоматизация</string>
-    <string name="mini_apps_planned_shortcuts_desc">Ярлыки главного экрана для мгновенного доступа к любому мини-приложению без открытия FadCam.\n\nПоддержка автоматизации на основе Intent (Tasker, MacroDroid и т.д.) для программного запуска мини-приложений — используйте QR-сканирование, фонарик и другое из ваших автоматических рабочих процессов.</string>
+    <string name="mini_apps_planned_shortcuts_desc">Ярлыки главного экрана для мгновенного доступа к любому мини-приложению без открытия LensLock.\n\nПоддержка автоматизации на основе Intent (Tasker, MacroDroid и т.д.) для программного запуска мини-приложений — используйте QR-сканирование, фонарик и другое из ваших автоматических рабочих процессов.</string>
 
     <!-- Motion Lab -->
     <string name="motion_lab_title">Лаборатория движения</string>
@@ -2336,7 +2336,7 @@
     <string name="automation_row_subtitle">Назначение кнопок, Bluetooth-пульты, клавиши громкости</string>
     <string name="setting_volume_shutter_title">Затвор клавишами громкости</string>
     <string name="setting_volume_shutter_summary">Клавиши громкости работают как затвор камеры на главной вкладке</string>
-    <string name="setting_volume_shutter_footer">Клавиши громкости становятся затвором на главной вкладке:\n• Касание — фото\n• Двойное касание — смена камеры\n• Долгое нажатие — начать или остановить запись\n\nBluetooth-пульты-затворы тоже работают и запускают те же действия. Клавиши работают, пока открыта главная вкладка FadCam — будущие версии позволят любой кнопке запускать действия FadCam, даже в фоне.\n\nПока используйте MacroDroid для назначения ярлыков FadCam — они в разделе «Настройки → Ярлыки и виджеты».</string>
+    <string name="setting_volume_shutter_footer">Клавиши громкости становятся затвором на главной вкладке:\n• Касание — фото\n• Двойное касание — смена камеры\n• Долгое нажатие — начать или остановить запись\n\nBluetooth-пульты-затворы тоже работают и запускают те же действия. Клавиши работают, пока открыта главная вкладка LensLock — будущие версии позволят любой кнопке запускать действия LensLock, даже в фоне.\n\nПока используйте MacroDroid для назначения ярлыков LensLock — они в разделе «Настройки → Ярлыки и виджеты».</string>
     <string name="shortcuts_macrodroid_template">Официальный шаблон MacroDroid: https://templates.macrodroid.com/view/28194</string>
     <string name="thermal_guardian_title">Тепловой Защитник</string>
     <string name="thermal_guardian_row_subtitle">Автоматическая настройка записи для предотвращения перегрева</string>
@@ -2386,7 +2386,7 @@
     <string name="motion_lab_debug_metrics_value">Область %1$.3f, Сильная %2$.3f, Сред %3$.3f, Фон %4$.3f, Макс %5$.3f, Глобал %6$s</string>
     <string name="motion_lab_info_cd">Информация о Motion Lab</string>
     <string name="motion_lab_info_title">Автозапись по движению</string>
-    <string name="motion_lab_info_body">Это функция автоматической записи по движению FadCam.\n\nКак это работает простыми словами:\n- Ваша камера остаётся активной и анализирует кадры на устройстве в реальном времени.\n- Встроенная модель машинного обучения и логика движения ищут движение.\n- Когда обнаружено допустимое движение, запись начинается/возобновляется.\n- Запись продолжается, пока движение активно.\n- После остановки движения пост-запись продолжает запись на выбранные дополнительные секунды.\n- Затем запись приостанавливается и ждёт следующего события движения.\n\nКогда запись приостановлена, приложение всё ещё анализирует кадры в памяти, но не записывает новые видеоданные до повторного обнаружения движения.\n\nКак использовать (большинство пользователей):\n- Оставьте все опции по умолчанию.\n- Включите Датчик движения на этом экране.\n- Перейдите на вкладку Главная и начните запись как обычно.\n- Автоматическая запись по движению будет работать автоматически.\n\nПростой тест с расстояния:\n- Включите Автофонарик на этом экране.\n- Начните запись с вкладки Главная.\n- Разместите телефон наклонённым на столе или полке лицом в комнату.\n- Выйдите из комнаты, затем войдите и пройдите.\n- Включение фонарика поможет мгновенно заметить издалека, что запись началась.\n- Запись продолжится на выбранную длительность пост-записи после остановки движения.\n\nСовет: Эта функция работает непрерывно, поэтому очень высокие продвинутые значения могут увеличить нагрев и снизить ресурс устройства со временем. Для длительных сессий держите настройки по умолчанию, если нет особой причины.</string>
+    <string name="motion_lab_info_body">Это функция автоматической записи по движению LensLock.\n\nКак это работает простыми словами:\n- Ваша камера остаётся активной и анализирует кадры на устройстве в реальном времени.\n- Встроенная модель машинного обучения и логика движения ищут движение.\n- Когда обнаружено допустимое движение, запись начинается/возобновляется.\n- Запись продолжается, пока движение активно.\n- После остановки движения пост-запись продолжает запись на выбранные дополнительные секунды.\n- Затем запись приостанавливается и ждёт следующего события движения.\n\nКогда запись приостановлена, приложение всё ещё анализирует кадры в памяти, но не записывает новые видеоданные до повторного обнаружения движения.\n\nКак использовать (большинство пользователей):\n- Оставьте все опции по умолчанию.\n- Включите Датчик движения на этом экране.\n- Перейдите на вкладку Главная и начните запись как обычно.\n- Автоматическая запись по движению будет работать автоматически.\n\nПростой тест с расстояния:\n- Включите Автофонарик на этом экране.\n- Начните запись с вкладки Главная.\n- Разместите телефон наклонённым на столе или полке лицом в комнату.\n- Выйдите из комнаты, затем войдите и пройдите.\n- Включение фонарика поможет мгновенно заметить издалека, что запись началась.\n- Запись продолжится на выбранную длительность пост-записи после остановки движения.\n\nСовет: Эта функция работает непрерывно, поэтому очень высокие продвинутые значения могут увеличить нагрев и снизить ресурс устройства со временем. Для длительных сессий держите настройки по умолчанию, если нет особой причины.</string>
     <string name="motion_lab_footer">Настройте элементы управления выше, только если вам нужно особое поведение. Для большинства конфигураций настройки по умолчанию — самый безопасный и надёжный выбор.</string>
 
 
@@ -2399,7 +2399,7 @@
 
     <!-- Privacy Black Mode -->
     <string name="privacy_black_mode_title">Чёрный экран конфиденциальности</string>
-    <string name="privacy_black_mode_helper">Если ваше устройство убивает приложение в фоне, вы можете использовать эту функцию, чтобы держать приложение работающим на переднем плане.\n\nПоявляется чёрный оверлей, создавая видимость выключенного экрана, пока запись продолжается.\n\nНажмите на иконку FadCam в верхнем заголовке вкладки Главная для активации.</string>
+    <string name="privacy_black_mode_helper">Если ваше устройство убивает приложение в фоне, вы можете использовать эту функцию, чтобы держать приложение работающим на переднем плане.\n\nПоявляется чёрный оверлей, создавая видимость выключенного экрана, пока запись продолжается.\n\nНажмите на иконку LensLock в верхнем заголовке вкладки Главная для активации.</string>
     <string name="privacy_black_mode_enable_title">Включить чёрный экран конфиденциальности</string>
     <string name="privacy_black_mode_enabled_toast">Режим конфиденциальности включён</string>
     <string name="privacy_black_mode_disabled_toast">Режим конфиденциальности отключён</string>
@@ -2428,7 +2428,7 @@
     <string name="screen_rec_settings_subtitle">Качество, аудио и настройки вывода</string>
     <string name="screen_rec_resolution">Разрешение</string>
     <string name="screen_rec_framerate">Частота кадров</string>
-    <string name="note_screen_codec">Выберите кодек записи экрана\n(По умолчанию: %1$s)\nСовет: H.265 (HEVC) даёт файлы меньшего размера при том же качестве. Если на устройстве нет рабочего кодировщика HEVC, FadCam автоматически запишет в H.264.</string>
+    <string name="note_screen_codec">Выберите кодек записи экрана\n(По умолчанию: %1$s)\nСовет: H.265 (HEVC) даёт файлы меньшего размера при том же качестве. Если на устройстве нет рабочего кодировщика HEVC, LensLock автоматически запишет в H.264.</string>
     <string name="screen_rec_bitrate">Битрейт</string>
     <string name="screen_rec_orientation">Ориентация</string>
     <string name="screen_rec_bitrate_mode_manual">Вручную (CBR)</string>
@@ -2623,7 +2623,7 @@
     <string name="remote_client_events">События клиентов</string>
     <string name="remote_layers">Слои</string>
     <string name="remote_access_endpoints_desc">Получите доступ к вашему серверу трансляции через эти HTTP-конечные точки</string>
-    <string name="remote_control_via_api_desc">Управляйте FadCam удалённо через API-вызовы</string>
+    <string name="remote_control_via_api_desc">Управляйте LensLock удалённо через API-вызовы</string>
     <string name="remote_buffered_segments_desc">Буферизированные сегменты, готовые к трансляции</string>
     <string name="remote_battery_low_warning">⚠️ Низкий заряд батареи - подключите зарядное устройство</string>
     <string name="remote_enter_percentage_hint">Введите процент</string>
@@ -2635,7 +2635,7 @@
     <string name="sidebar_beta_release">Бета-релиз</string>
     <string name="update_maybe_later">Может быть позже</string>
     <string name="update_beta_title">Доступно бета-обновление</string>
-    <string name="update_beta_desc">Бета-версия FadCam — это отдельное приложение, которое можно установить вместе со стабильной версией. Она не повлияет на ваше стабильное приложение или его данные.\n\nУстановите бета-версию, чтобы тестировать новые функции до их выхода в стабильном релизе.</string>
+    <string name="update_beta_desc">Бета-версия LensLock — это отдельное приложение, которое можно установить вместе со стабильной версией. Она не повлияет на ваше стабильное приложение или его данные.\n\nУстановите бета-версию, чтобы тестировать новые функции до их выхода в стабильном релизе.</string>
     <string name="update_get_beta">Получить бета-версию</string>
     <string name="mini_apps_about_title">О мини-приложениях</string>
     <string name="mini_apps_current_tools">Текущие инструменты</string>
@@ -2695,9 +2695,9 @@
     <string name="setting_app_icon">Иконка приложения</string>
     <string name="setting_splash_screen">Экран запуска</string>
     <string name="splash_screen_dialog_title">Выберите экран запуска</string>
-    <string name="splash_screen_helper">Выберите, что FadCam показывает при запуске.</string>
+    <string name="splash_screen_helper">Выберите, что LensLock показывает при запуске.</string>
     <string name="splash_style_avatar_desc">Аватар просыпается, засыпает и опускается на главный экран</string>
-    <string name="splash_style_flag">Флаг FadSec Lab</string>
+    <string name="splash_style_flag">Флаг LensLock</string>
     <string name="splash_style_flag_desc">Классический экран запуска с флагом</string>
 
     <!-- Audio Settings -->
@@ -2721,7 +2721,7 @@
     <string name="about_beta_available">\n\nБета-версия v%s доступна</string>
     <string name="about_dialog_error">Ошибка</string>
     <string name="about_get_beta">Получить бета-версию</string>
-    <string name="about_fadcam_feedback">Обратная связь FadCam</string>
+    <string name="about_fadcam_feedback">Обратная связь LensLock</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">Включено (%s)</string>
@@ -2738,7 +2738,7 @@
     <string name="settings_location_update_interval_5s">5.0 секунд</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">от FadSec Lab</string>
+    <string name="annotation_by_fadsec_lab">от LensLock</string>
     <string name="annotation_quick_access">Быстрый доступ</string>
     <string name="annotation_annotate">Аннотировать</string>
     <string name="annotation_enable_tools">Включить инструменты</string>
@@ -2924,26 +2924,26 @@
     <string name="tutorial_dashcam_setup">Настройка видеорегистратора</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">FadCam для iOS</string>
-    <string name="ios_promo_title">FadCam теперь на iOS!</string>
+    <string name="fadcam_for_ios_title">LensLock для iOS</string>
+    <string name="ios_promo_title">LensLock теперь на iOS!</string>
     <string name="ios_promo_subtitle">То же приложение камеры, уважающее вашу конфиденциальность, теперь доступно для iPhone</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">Корзина</string>
     <string name="trash_settings_subtitle">Восстановление удалённых записей и файлов</string>
-    <string name="trash_settings_info">Эта функция уже была доступна — просто спрятана за долгим нажатием на логотип FadCam в верхней панели главного экрана. Мы разместили её здесь, чтобы её было легче найти.</string>
+    <string name="trash_settings_info">Эта функция уже была доступна — просто спрятана за долгим нажатием на логотип LensLock в верхней панели главного экрана. Мы разместили её здесь, чтобы её было легче найти.</string>
     <string name="trash_settings_hide_button">Скрыть этот раздел</string>
     <string name="trash_settings_hide_dialog_title">Скрыть раздел Корзины?</string>
-    <string name="trash_settings_hide_dialog_message">Раздел Корзины исчезнет из Настроек. Чтобы вернуть его, откройте Корзину долгим нажатием на логотип FadCam в верхней панели главного экрана и включите «Показывать Корзину в Настройках».</string>
+    <string name="trash_settings_hide_dialog_message">Раздел Корзины исчезнет из Настроек. Чтобы вернуть его, откройте Корзину долгим нажатием на логотип LensLock в верхней панели главного экрана и включите «Показывать Корзину в Настройках».</string>
     <string name="trash_settings_hide_dialog_confirm">Скрыть</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">Показывать в Настройках</string>
     <string name="trash_show_in_settings_desc">Добавляет строку Корзины на страницу Настроек для быстрого доступа</string>
-    <string name="fadcam_full_title">FadCam для требовательных</string>
+    <string name="fadcam_full_title">LensLock для требовательных</string>
     <string name="fadcam_full_subtitle">Удалённое управление, запись по движению, криминалистика и другое. Попробуйте полную версию.</string>
-    <string name="app_usage_since_install">Вы пользуетесь FadCam уже %1$s</string>
-    <string name="app_usage_since_install_title">Вы пользуетесь FadCam уже</string>
+    <string name="app_usage_since_install">Вы пользуетесь LensLock уже %1$s</string>
+    <string name="app_usage_since_install_title">Вы пользуетесь LensLock уже</string>
 
 
     <string name="app_age_a_while">некоторое время</string>
@@ -2952,17 +2952,17 @@
     <string name="pro_dossier_header">FADSEC LAB // ВНУТРЕННЕЕ ДЕЛО</string>
     <string name="pro_dossier_got_it">Понятно</string>
     <string name="pro_reminder_intro_title">Пока Pro не начал драму</string>
-    <string name="pro_reminder_intro_subtitle">Вы пользуетесь FadCam %1$s. Вот что предлагает Pro.</string>
+    <string name="pro_reminder_intro_subtitle">Вы пользуетесь LensLock %1$s. Вот что предлагает Pro.</string>
     <string name="pro_reminder_title_1">У нас есть история</string>
     <string name="pro_reminder_title_2">Pro начинает ревновать</string>
     <string name="pro_reminder_title_3">Угадайте, кто вернулся</string>
     <string name="pro_reminder_title_4">Теперь это наше</string>
     <string name="pro_reminder_title_5">Пожалуйста, сделайте вид, что удивлены</string>
     <string name="pro_reminder_title_6">В то же время на следующей неделе?</string>
-    <string name="pro_reminder_subtitle_1">%1$s с FadCam, а вы так и не познакомились с Pro.</string>
-    <string name="pro_reminder_subtitle_2">Вы пользуетесь FadCam %1$s. Pro начинает чувствовать себя брошенным.</string>
-    <string name="pro_reminder_subtitle_3">%1$s с FadCam. Я вернулся напомнить вам о Pro.</string>
-    <string name="pro_reminder_subtitle_4">%1$s с FadCam. Pro тоже хочет немного внимания.</string>
+    <string name="pro_reminder_subtitle_1">%1$s с LensLock, а вы так и не познакомились с Pro.</string>
+    <string name="pro_reminder_subtitle_2">Вы пользуетесь LensLock %1$s. Pro начинает чувствовать себя брошенным.</string>
+    <string name="pro_reminder_subtitle_3">%1$s с LensLock. Я вернулся напомнить вам о Pro.</string>
+    <string name="pro_reminder_subtitle_4">%1$s с LensLock. Pro тоже хочет немного внимания.</string>
     <string name="pro_reminder_subtitle_5">%1$s вместе, и вот я снова здесь. Я принёс Pro.</string>
     <string name="pro_reminder_subtitle_6">Прошло %1$s. Pro передаёт привет. Снова.</string>
     <string name="pro_reminder_notification_title_1">Pro чувствует себя брошенным</string>
@@ -2980,7 +2980,7 @@
     <string name="pro_reminder_back_toast_3">Почти сбежали. Просто нажмите «Продолжить».</string>
     <string name="pro_reminder_after_title">Перейдите на Pro, и я наконец перестану вас беспокоить. Навсегда.</string>
     <string name="pro_reminder_notification_channel_name">Напоминания Pro</string>
-    <string name="pro_reminder_notification_channel_description">Еженедельные напоминания о FadCam Pro. В версии Pro не показываются.</string>
+    <string name="pro_reminder_notification_channel_description">Еженедельные напоминания о LensLock Pro. В версии Pro не показываются.</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="one">Я вернусь через %1$d день. Наслаждайтесь тишиной, пока она длится.</item>
         <item quantity="few">Я вернусь через %1$d дня. Наслаждайтесь тишиной, пока она длится.</item>
@@ -2992,7 +2992,7 @@
     <string name="pro_screen_calc_desc">Отдельное приложение, похожее на калькулятор.</string>
     <string name="pro_screen_calc_feature">Приложение «Калькулятор»</string>
     <string name="pro_screen_calculator">Калькулятор</string>
-    <string name="pro_screen_claim_body">На основе эксклюзивного конвейера Hybrid MP4 от FadCam — специально разработанного для Android, чтобы записи оставались воспроизводимыми после сбоев, разряда батареи и внезапного выключения, вплоть до последней секунды.</string>
+    <string name="pro_screen_claim_body">На основе эксклюзивного конвейера Hybrid MP4 от LensLock — специально разработанного для Android, чтобы записи оставались воспроизводимыми после сбоев, разряда батареи и внезапного выключения, вплоть до последней секунды.</string>
     <string name="pro_screen_claim_title">Видеорегистратор в фоне №1</string>
     <string name="pro_screen_cloud">Синхронизация FadDrive</string>
     <string name="pro_screen_cloud_desc">Безопасно сохраняйте записи в наше зашифрованное облако.</string>
@@ -3007,14 +3007,14 @@
     <string name="pro_screen_direct_support">Поддержка разработчика</string>
     <string name="pro_screen_direct_support_desc">Получите помощь от разработчика в Discord.</string>
         <string name="pro_screen_support_title">Другие способы поддержки</string>
-    <string name="pro_screen_support_body">Pro вам не интересен? Вы всё равно можете поддержать FadCam через Patreon или пожертвования в криптовалюте. Любой вклад помогает нам создавать больше свободного ПО с открытым исходным кодом.</string>
+    <string name="pro_screen_support_body">Pro вам не интересен? Вы всё равно можете поддержать LensLock через Patreon или пожертвования в криптовалюте. Любой вклад помогает нам создавать больше свободного ПО с открытым исходным кодом.</string>
     <string name="pro_screen_patreon_desc">Разовые пожертвования или ежемесячная подписка.</string>
     <string name="pro_screen_crypto_title">Пожертвования в криптовалюте</string>
     <string name="pro_screen_crypto_desc">Свяжитесь с нами через Discord или почту.</string>
     <string name="pro_screen_stay_connected_title">Оставайтесь на связи</string>
     <string name="pro_screen_stay_connected_body">Вопросы, отзывы или просто хотите поздороваться? Мы будем рады вам ответить.</string>
     <string name="pro_screen_link_email">Почта</string>
-    <string name="pro_screen_support_email_subject">Запрос в поддержку FadCam</string>
+    <string name="pro_screen_support_email_subject">Запрос в поддержку LensLock</string>
     <string name="pro_screen_everything">Все бесплатные функции</string>
     <string name="pro_screen_everything_desc">Всё из бесплатной версии включено.</string>
     <string name="pro_screen_fan_desc">Вы верите в будущее приложений и решений с открытым кодом, где приватность на первом месте.</string>
@@ -3040,10 +3040,10 @@
     <string name="pro_screen_owned_title">%1$s активно</string>
     <string name="pro_screen_price_detail">3 приватных Pro-приложения · Обновления навсегда</string>
     <string name="pro_screen_price_terms">Разовая покупка</string>
-    <string name="pro_screen_privacy_body">Мы считаем, что приватность должна быть для всех. Поэтому в FadCam нет рекламы, трекеров и сбора данных. Мы даже не собираем отчёты о сбоях автоматически.\n\nМы на 100%% открытый код, так что вы можете видеть, как работает приложение. Важные функции приватности никогда не будут заблокированы за оплатой.</string>
+    <string name="pro_screen_privacy_body">Мы считаем, что приватность должна быть для всех. Поэтому в LensLock нет рекламы, трекеров и сбора данных. Мы даже не собираем отчёты о сбоях автоматически.\n\nМы на 100%% открытый код, так что вы можете видеть, как работает приложение. Важные функции приватности никогда не будут заблокированы за оплатой.</string>
     <string name="pro_screen_privacy_title">Приватность сегодня. Завтра. Навсегда.</string>
     <string name="pro_screen_purchase">Открыть Pro Bundle</string>
-    <string name="pro_screen_purchase_caption">Открывает магазин FadSec Lab</string>
+    <string name="pro_screen_purchase_caption">Открывает магазин LensLock</string>
     <string name="pro_screen_scroll_hint">Прокрутите дальше</string>
     <string name="pro_screen_scroll_top">Наверх</string>
     <string name="pro_screen_soon_legend">Тарифы Pro+ и Lab скоро появятся.</string>
@@ -3052,7 +3052,7 @@
     <string name="pro_screen_weather">Погода</string>
     <string name="pro_screen_weather_desc">Отдельное приложение, похожее на приложение погоды.</string>
     <string name="pro_screen_weather_feature">Приложение «Погода»</string>
-    <string name="pro_screen_why_pro_body">FadCam Free уже включает функции, за которые многие другие приложения берут деньги. Мы считаем, что полезное ПО не должно идти в ущерб вашей приватности.\n\nЕсли вы находите FadCam полезным и хотите поддержать нашу работу, Pro — способ отблагодарить и получить ещё больше: три отдельных приватных приложения, ранние обновления и другие бонусы вдобавок ко всему, что уже предлагает FadCam Free.\n\nВаша поддержка также помогает нам продолжать создавать приложения и решения с открытым кодом и приоритетом приватности в FadSec Lab.</string>
+    <string name="pro_screen_why_pro_body">LensLock Free уже включает функции, за которые многие другие приложения берут деньги. Мы считаем, что полезное ПО не должно идти в ущерб вашей приватности.\n\nЕсли вы находите LensLock полезным и хотите поддержать нашу работу, Pro — способ отблагодарить и получить ещё больше: три отдельных приватных приложения, ранние обновления и другие бонусы вдобавок ко всему, что уже предлагает LensLock Free.\n\nВаша поддержка также помогает нам продолжать создавать приложения и решения с открытым кодом и приоритетом приватности в LensLock.</string>
     <string name="pro_screen_why_pro_title">Тогда почему Pro?</string>
     <string name="pro_screen_bundle">Три приватных приложения.
 Ваши навсегда.</string>
@@ -3066,14 +3066,14 @@
     <string name="pro_showcase_hint">Разблокируйте и изучите приложения.</string>
     <string name="pro_showcase_expand_desc">Открыть телефон на весь экран</string>
     <string name="pro_showcase_collapse_desc">Выйти из полноэкранного режима</string>
-    <string name="pro_showcase_phone_desc">Макет устройства FadSec Lab. На экране три приложения Pro. Потяните в сторону, чтобы повернуть телефон.</string>
+    <string name="pro_showcase_phone_desc">Макет устройства LensLock. На экране три приложения Pro. Потяните в сторону, чтобы повернуть телефон.</string>
     <string name="pro_showcase_privacy_mark">Приватность в дизайне</string>
     <string name="pro_showcase_notes_hint">Введите текст, чтобы добавить заметку</string>
     <string name="pro_showcase_weather_row1">Влажность</string>
     <string name="pro_showcase_weather_row2">Ветер</string>
     <string name="pro_showcase_restart">Перезапустить</string>
     <string name="pro_showcase_access_title">Камера и микрофон</string>
-    <string name="pro_showcase_access_body">Приложение «Погода» использует камеру и микрофон в этом предпросмотре. Это демонстрация незаметных уведомлений FadCam — на самом деле ничего не записывается.</string>
+    <string name="pro_showcase_access_body">Приложение «Погода» использует камеру и микрофон в этом предпросмотре. Это демонстрация незаметных уведомлений LensLock — на самом деле ничего не записывается.</string>
     <string name="pro_showcase_access_ok">Понятно</string>
     <string name="pro_showcase_shutting_down">Завершение работы…</string>
     <string name="pro_showcase_starting">Запуск</string>
@@ -3087,20 +3087,20 @@
     <string name="pro_showcase_swipe_unlock">Смахните вверх, чтобы разблокировать</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">Несколько разрешений</string>
-    <string name="permissions_description">FadCam нужно несколько разрешений, чтобы записывать и сохранять ваши видео.</string>
+    <string name="permissions_description">LensLock нужно несколько разрешений, чтобы записывать и сохранять ваши видео.</string>
     <string name="grant_permissions">Предоставить разрешения</string>
     <string name="permissions_note">Чтобы продолжить, нужно предоставить все разрешения.</string>
     <string name="permissions_granted">Все разрешения предоставлены. Можно начинать!</string>
     <string name="disable_battery_optimization">Отключить оптимизацию батареи</string>
     <string name="battery_optimization_disabled">Оптимизация батареи отключена</string>
     <string name="onboarding_human_title">Правила дома</string>
-    <string name="onboarding_human_desc">Два быстрых пункта, и вы внутри. Если не согласны — удалите FadCam прямо сейчас.</string>
+    <string name="onboarding_human_desc">Два быстрых пункта, и вы внутри. Если не согласны — удалите LensLock прямо сейчас.</string>
     <string name="onboarding_human_button">Впустите меня!</string>
     <string name="onboarding_permissions_section">Разрешения</string>
     <string name="onboarding_battery_section">Батарея</string>
     <string name="onboarding_permission_granted">Предоставлено</string>
     <string name="onboarding_permission_required">Требуется</string>
-    <string name="onboarding_human_agreement_responsible">Я буду использовать FadCam ответственно и уважать чужую приватность.</string>
+    <string name="onboarding_human_agreement_responsible">Я буду использовать LensLock ответственно и уважать чужую приватность.</string>
     <string name="onboarding_human_agreement_legal">Я принимаю «%1$s» и подтверждаю ознакомление с документом «%2$s».</string>
     <string name="onboarding_terms_of_use">Условия использования</string>
     <string name="onboarding_privacy_policy">Политика конфиденциальности</string>
@@ -3113,12 +3113,12 @@
     <string name="onboarding_mini_qr_desc">Сканируйте QR-коды и сохраняйте сканы в записи.</string>
     <string name="onboarding_permissions_kicker">ДОСТУП // ТРЕБУЕТСЯ</string>
     <string name="onboarding_human_kicker">КЛЯТВА // ПРАВИЛА ИСПОЛЬЗОВАНИЯ</string>
-    <string name="onboarding_dossier_kicker">FADCAM // ЛИЧНЫЙ РЕКОРДЕР</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // ЛИЧНЫЙ РЕКОРДЕР</string>
     <string name="onboarding_dossier_title">Видеорекордер №1 для фоновой записи.</string>
-    <string name="onboarding_dossier_lede">На базе конвейера Hybrid MP4 от FadCam. Ваши записи переживают сбои, разряженные батареи и внезапные отключения — воспроизводятся до последней секунды.</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // МУЛЬТИМЕДИЙНЫЙ НАБОР</string>
+    <string name="onboarding_dossier_lede">На базе конвейера Hybrid MP4 от LensLock. Ваши записи переживают сбои, разряженные батареи и внезапные отключения — воспроизводятся до последней секунды.</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // МУЛЬТИМЕДИЙНЫЙ НАБОР</string>
     <string name="onboarding_capabilities_title">Пора удалить\nнесколько приложений.</string>
-    <string name="onboarding_capabilities_lede">FadCam справляется и с их задачами. Да, со всеми. Без трекеров и тёмных паттернов.</string>
+    <string name="onboarding_capabilities_lede">LensLock справляется и с их задачами. Да, со всеми. Без трекеров и тёмных паттернов.</string>
     <string name="onboarding_feature_background_title">Фоновая запись</string>
     <string name="onboarding_feature_background_desc">Записывайте даже с выключенным экраном благодаря устойчивой к сбоям технологии Hybrid MP4.</string>
     <string name="onboarding_feature_screen_title">Запись экрана</string>
@@ -3139,11 +3139,11 @@
     <string name="onboarding_next">Далее</string>
     <string name="onboarding_done">Готово</string>
     <string name="onboarding_mini_heading">И это ещё не всё.</string>
-    <string name="onboarding_mini_support">Мини-приложения. Повседневные инструменты прямо в FadCam.</string>
+    <string name="onboarding_mini_support">Мини-приложения. Повседневные инструменты прямо в LensLock.</string>
     <string name="onboarding_mini_more">Новые мини-приложения уже скоро.</string>
-    <string name="onboarding_payoff_title">%1$d задач. Один FadCam.</string>
+    <string name="onboarding_payoff_title">%1$d задач. Один LensLock.</string>
     <string name="onboarding_payoff_support">Пора попрощаться с этими лишними приложениями.</string>
-    <string name="onboarding_lite_full_note">FadCam Full заменяет 10 приложений.</string>
+    <string name="onboarding_lite_full_note">LensLock Full заменяет 10 приложений.</string>
     <string name="onboarding_demo_person">ЧЕЛОВЕК</string>
     <string name="onboarding_demo_evidence_gallery">ГАЛЕРЕЯ УЛИК</string>
     <string name="onboarding_demo_saved">СОХРАНЕНО</string>
@@ -3177,7 +3177,7 @@
     <string name="support_on_patreon">Поддержите нас на Patreon</string>
     <string name="patreon_content_desc">Поддержите нас на Patreon</string>
     <string name="patreon_description">Описание будет установлено в коде.</string>
-    <string name="patreon_footer_text">Сделано    в FadSec Lab в   </string>
+    <string name="patreon_footer_text">Сделано    в LensLock в   </string>
     <string name="watermark_info_cd">О водяном знаке</string>
     <string name="watermark_info_title">Водяной знак</string>
     <string name="watermark_info_intro_title">Два отдельных набора настроек водяного знака</string>
@@ -3223,8 +3223,8 @@
         <item quantity="few">%d г назад</item>
         <item quantity="many">%d лет назад</item>
     </plurals>
-    <string name="lite_promo_header">Младший брат FadCam</string>
-    <string name="lite_promo_subtitle">Уменьшенный FadCam для повседневной записи. Бесплатно, без рекламы.</string>
+    <string name="lite_promo_header">Младший брат LensLock</string>
+    <string name="lite_promo_subtitle">Уменьшенный LensLock для повседневной записи. Бесплатно, без рекламы.</string>
     <string name="setting_tab_transition_speed">Скорость переключения вкладок</string>
     <string name="helper_tab_transition_speed">Длительность затухания при переключении вкладок. Выберите Выкл для мгновенного переключения.</string>
     <string name="tab_transition_off">Выкл (мгновенно)</string>
@@ -3261,7 +3261,7 @@
     <string name="assets_import_incomplete">Это только часть %2$s. Также требуется %1$s. Выберите все его файлы сразу.</string>
     <string name="assets_import_too_many">Выбрано слишком много файлов. Выберите только файлы этого компонента.</string>
     <string name="assets_remove_title">Удалить %1$s?</string>
-    <string name="assets_remove_body">Эти функции FadCam перестанут работать, пока вы не добавите компонент снова: %1$s.\n\nУже сделанные записи не затрагиваются.</string>
+    <string name="assets_remove_body">Эти функции LensLock перестанут работать, пока вы не добавите компонент снова: %1$s.\n\nУже сделанные записи не затрагиваются.</string>
     <string name="assets_banner_meta">Загрузка %1$s МБ · %2$s · требуется подключение к интернету</string>
     <string name="assets_banner_manage">Управление</string>
     <string name="assets_banner_dismiss">Скрыть пока</string>
@@ -3295,10 +3295,10 @@
     <string name="asset_download_resume">Продолжить</string>
     <string name="asset_download_paused">Приостановлено · нажмите «Продолжить»</string>
     <string name="asset_download_summary_many">Загрузка компонентов: %1$d</string>
-    <string name="asset_download_summary_body">Откройте FadCam, чтобы управлять этими загрузками</string>
+    <string name="asset_download_summary_body">Откройте LensLock, чтобы управлять этими загрузками</string>
     <string name="settings_section_downloads">Диспетчер загрузок</string>
     <string name="assets_subtitle">Движки и модели, которые можно добавить или удалить</string>
-    <string name="assets_intro">Некоторые функции FadCam остаются выключенными, пока вы не добавите компонент здесь. Ничего не загружается, пока вы не нажмёте «Скачать». Всё это открытый код, опубликованный на [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) вместе с рецептом сборки.</string>
+    <string name="assets_intro">Некоторые функции LensLock остаются выключенными, пока вы не добавите компонент здесь. Ничего не загружается, пока вы не нажмёте «Скачать». Всё это открытый код, опубликованный на [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) вместе с рецептом сборки.</string>
     <string name="assets_source_row_title">Источник и лицензии</string>
     <string name="assets_source_row_subtitle">открывается на GitHub</string>
     <string name="assets_resume_hint">Продолжает с места остановки. Ничего не скачивается дважды.</string>
@@ -3359,7 +3359,7 @@
     <string name="open_source_licenses_unavailable">В этой сборке нет сведений о лицензиях.</string>
     <string name="open_source_licenses_external_terms">Эти условия нельзя включить в сборку, они доступны онлайн:</string>
     <string name="open_source_licenses_no_text">Эти условия нельзя распространять, и онлайн-копия не указана.</string>
-    <string name="open_source_licenses_footer">Сам FadCam распространяется по лицензии GPL-3.0. Уведомления выше относятся к стороннему коду, на котором он построен.</string>
+    <string name="open_source_licenses_footer">Сам LensLock распространяется по лицензии GPL-3.0. Уведомления выше относятся к стороннему коду, на котором он построен.</string>
 
 
     <string name="records_hide_details_title">Скрыть подробности</string>
@@ -3375,7 +3375,7 @@
 
     <string name="digital_forensics_slow_device_notice">GPU этого телефона тратит около %1$d с на одно обнаружение — слишком медленно, чтобы анализировать каждый кадр. Улики всё равно записываются, просто реже, поэтому событие может быть зафиксировано через несколько секунд после начала. Если снизить разрешение анализа в Лаборатории движения до 720p и включить триггер «Любое движение», телефон будет отзывчивее.</string>
 
-    <string name="follow_on_x_sub">Новости и обновления от FadSec Lab</string>
+    <string name="follow_on_x_sub">Новости и обновления от LensLock</string>
     <string name="whats_new_discord">Присоединяйтесь к нашему Discord</string>
 
 
@@ -3383,9 +3383,9 @@
     <string name="fadcam_pro_owned_note">Спасибо за поддержку проекта. Есть вопросы или проблемы? Пишите в Discord в любое время.</string>
     <string name="fadcam_pro_offer_after_beta">Один платёж — все будущие обновления включены.</string>
     <string name="fadcam_pro_price_note">Все три приложения · обновления навсегда</string>
-    <string name="fadcam_pro_feature_notes_desc">FadCam под видом обычных заметок.</string>
-    <string name="fadcam_pro_feature_calc_desc">FadCam под видом работающего калькулятора.</string>
-    <string name="fadcam_pro_feature_weather_desc">FadCam под видом приложения погоды.</string>
+    <string name="fadcam_pro_feature_notes_desc">LensLock под видом обычных заметок.</string>
+    <string name="fadcam_pro_feature_calc_desc">LensLock под видом работающего калькулятора.</string>
+    <string name="fadcam_pro_feature_weather_desc">LensLock под видом приложения погоды.</string>
     <string name="watermark_disabled_message" translatable="false">Водяной знак отключён (водяной знак не будет появляться в записях).</string>
     <string name="helper_app_icon_option" translatable="false">Выберите альтернативный значок запуска.</string>
     <string name="setting_microphone">Микрофон</string>

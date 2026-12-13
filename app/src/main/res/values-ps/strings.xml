@@ -2,12 +2,12 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_icon_description">Da khpal app lapara yao icon aw num entekhab ka. Da ba staso pa home screen bandi da shakaridalo tarika badla ki.</string>
     <string name="check_for_updates">Updates kho nesta?</string>
-    <string name="fadsec_info">FadCam app da FadSec Lab suite yo hissa da. Nur maloomat da paara, laandi \'Source Code ogorai\' bandi click kai.</string>
+    <string name="fadsec_info">LensLock app da LensLock suite yo hissa da. Nur maloomat da paara, laandi \'Source Code ogorai\' bandi click kai.</string>
     <string name="app_description">
     <![CDATA[
-    FadCam yao ad-free, open-source video recording app da che privacy ta tarjeeh warkawi aw sta data na track kai aw na ye jama kai. Da sirf pa GitHub aw pa README ke che kam official links di, sirf alta dastiyab de.
+    LensLock yao ad-free, open-source video recording app da che privacy ta tarjeeh warkawi aw sta data na track kai aw na ye jama kai. Da sirf pa GitHub aw pa README ke che kam official links di, sirf alta dastiyab de.
     <br/><br/>
-    FadCam pa mashhoor YouTube channels bandi feature shawe de, agha ke <font color="#cfbafd">HowToMen</font> aw <font color="#cfbafd">Xtream Droid</font> shamil di, aw da <font color="#cfbafd">GrapheneOS</font> aw 55+ nor articles ki ham feature shwe de.
+    LensLock pa mashhoor YouTube channels bandi feature shawe de, agha ke <font color="#cfbafd">HowToMen</font> aw <font color="#cfbafd">Xtream Droid</font> shamil di, aw da <font color="#cfbafd">GrapheneOS</font> aw 55+ nor articles ki ham feature shwe de.
     ]]>
     </string>
     <string name="view_source_code">Source Code ogorai</string>
@@ -60,19 +60,19 @@
     <string name="resolution_subtitle_both">Da barah ghwandar kamera swaps la para saaf</string>
     <string name="resolution_subtitle_current">Yawaz da aanwaany kamera saar kaar kawi</string>
     <string name="resolution_helper_all">Hagh resolution ki che "Duwe Kamera" di, da makhki aw shata kamaruno pa lar malati ki aw da recording pa wakht ke da kamara badalwalo (live switching) ijazat warkawi. Hagh resolution ki che "Current Camera" di, yawaz da aanwaany intikhab shawi kamera saar kaar kawi.</string>
-    <string name="button_setting_review">Rate FadCam</string>
+    <string name="button_setting_review">Rate LensLock</string>
     <string name="dialog_clock_timeonly">Sirf wakh</string>
     <string name="dialog_clock_englishtime">English Tarikh aw wakh</string>
     <string name="ui_preview_area">Katalo zay</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>DISCLAIMER</item>
-        <item>FadCam da user data jama kai zan sara?</item>
+        <item>LensLock da user data jama kai zan sara?</item>
         <item>Di app ki ishtehar am shta?</item>
-        <item>FadCam da location access wali gwari?</item>
+        <item>LensLock da location access wali gwari?</item>
         <item>Da internet permission walae zarurat de?</item>
         <item>Hes runga data pa external servers bande store kegi?</item>
         <item>Zama videos sara sa kegi record kolo na pas?</item>
-        <item>FadCam zama data third party services ta legi?</item>
+        <item>LensLock zama data third party services ta legi?</item>
         <item> </item>
         <item> </item>
         <item>General</item>
@@ -86,15 +86,15 @@
         <item> </item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>FadCam hes am ghair akhlaqi ya illegal istemal la nade. Misuse, da cha surveillance ya privacy ki da dakhal, zamung da guidelines khilaf di. Da de app authors hes qisam am misuse jawabgar na di.
+        <item>LensLock hes am ghair akhlaqi ya illegal istemal la nade. Misuse, da cha surveillance ya privacy ki da dakhal, zamung da guidelines khilaf di. Da de app authors hes qisam am misuse jawabgar na di.
 </item>
-        <item>Na, FadCam hes kisam user data na jama kai.</item>
-        <item>Na, FadCam bilkul ad-free dai.</item>
+        <item>Na, LensLock hes kisam user data na jama kai.</item>
+        <item>Na, LensLock bilkul ad-free dai.</item>
         <item>Da location info watermark ke shaamil kawalo dapara.</item>
         <item>Da automatic update checking da para.</item>
         <item>Na, tola data sta pa device bandi store kigi.</item>
         <item>Sta videos sta pa device ki internal app storage ke save kigi.</item>
-        <item>Na, FadCam hes data na share kai ao na jama kai, hatta crash logs hum na.</item>
+        <item>Na, LensLock hes data na share kai ao na jama kai, hatta crash logs hum na.</item>
         <item> </item>
         <item> </item>
         <item> </item>
@@ -110,9 +110,9 @@
     <string name="note_under_dev">Zaruri khabara: Da app la development ki de. Nawi features wakh sara add kegi.</string>
     <string name="button_readme_github">GitHub repository</string>
     <string name="discord_title">Da Discord Server</string>
-    <string name="thankyou_msg">FadCam istemal kolo dapara manana!</string>
+    <string name="thankyou_msg">LensLock istemal kolo dapara manana!</string>
     <string name="settings_title">Tanzimaat</string>
-    <string name="array_watermark_time_fadcam">Wakh, sara da Fadcam</string>
+    <string name="array_watermark_time_fadcam">Wakh, sara da LensLock</string>
     <string name="array_watermark_timeonly">Da wakht nishan</string>
     <string name="array_watermark_nomark">Bla watermark</string>
     <string name="toast_video_not_found">Error: Video milao na shwa</string>
@@ -204,10 +204,10 @@ Yadona: da H.265 (HEVC) sara, taso kawalai shai da H.264 pa nisbatan neema bitra
     <string name="setting_debug_title">Debug</string>
     <!-- Onboarding Settings -->
     <string name="setting_onboarding_title">Pa Raatluky Sho Ke Onboarding Warshayi</string>
-    <string name="note_onboarding">Faal ka che pa raatluky karazan ke da FadCam da app pezhandana aw ejazat larshowuna wuwiny.</string>
+    <string name="note_onboarding">Faal ka che pa raatluky karazan ke da LensLock da app pezhandana aw ejazat larshowuna wuwiny.</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">Pa Sho Ke Automatic Update Check</string>
-    <string name="note_auto_update_check">Kala aktifada, FadCam pa GitHub katala che nawi release razi. Haga yawaz kala che tase app pranazhe, pa yaw sa\'a ke zyada na kawi — pa background ke hich kala na kawi.\n\nDa katal da da app da awmiz releases feed ta yaw sada GET request da. Sta pa hage hich na legegi: na account, na identifier, na analytics. Tap kawa che aw feed winay che app lwali:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nHagha request GitHub ta zi, no pa haghwe GitHub privacy policy apply kegi — da FadCam na.\n(Default: On)</string>
+    <string name="note_auto_update_check">Kala aktifada, LensLock pa GitHub katala che nawi release razi. Haga yawaz kala che tase app pranazhe, pa yaw sa\'a ke zyada na kawi — pa background ke hich kala na kawi.\n\nDa katal da da app da awmiz releases feed ta yaw sada GET request da. Sta pa hage hich na legegi: na account, na identifier, na analytics. Tap kawa che aw feed winay che app lwali:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nHagha request GitHub ta zi, no pa haghwe GitHub privacy policy apply kegi — da LensLock na.\n(Default: On)</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">Da Zakhira Zai</string>
     <string name="storage_location_description">Ka zakhira kawal chi videos cherta sakli.</string>
@@ -283,7 +283,7 @@ Yadona: da H.265 (HEVC) sara, taso kawalai shai da H.264 pa nisbatan neema bitra
     <string name="notification_video_recording_progress_description">Recording rawan de</string>
     <string name="notification_stop">BAND</string>
     <string-array name="notification_appearance_options">
-        <item>FadCam (default)</item>
+        <item>LensLock (default)</item>
         <item>Da system update</item>
         <item>Download kawol</item>
         <item>Sync kawol</item>
@@ -384,7 +384,7 @@ Yadona: da H.265 (HEVC) sara, taso kawalai shai da H.264 pa nisbatan neema bitra
     <string name="close">Band kri</string>
     <string name="cloud_account_connecting">Wasal kigi…</string>
     <string name="cloud_account_device_id">Da Device ID</string>
-    <string name="cloud_account_device_name_desc">Da num ba sta FadSec Cloud dashboard ke zaher shi</string>
+    <string name="cloud_account_device_name_desc">Da num ba sta LensLock Cloud dashboard ke zaher shi</string>
     <string name="cloud_account_device_name_hint">Da device num dakhel ka (masalan, Zama Telefon)</string>
     <string name="cloud_account_device_name_title">Num Your Device</string>
     <string name="cloud_account_helper_text">Unlink ka che sta account na jude shi. Ta ba bela num sara bya link kol shaye.</string>
@@ -397,7 +397,7 @@ Yadona: da H.265 (HEVC) sara, taso kawalai shai da H.264 pa nisbatan neema bitra
     <string name="cloud_account_unlink_confirm">Aya yaqin lari che ta da device unlink kol gware?</string>
     <string name="cloud_account_unlink_success">Device unlink sho</string>
     <string name="cloud_streaming_status_off">Sirf mahali stream</string>
-    <string name="cloud_streaming_status_on">FadSec Cloud ta porta kegi</string>
+    <string name="cloud_streaming_status_on">LensLock Cloud ta porta kegi</string>
     <string name="cloud_streaming_title">Da Cloud Streaming</string>
     <string name="codec_hevc_incompatible_message">📡 Live streaming via HLS requires H.264 codec.
 
@@ -431,7 +431,7 @@ Would you like to switch to H.264 and start recording?</string>
     <string name="delete_video_error_null_toast">Ghalati: Cannot delete null item.</string>
     <string name="digital_forensics_capture_scope">Da Saboot Akhistalo Dayra</string>
     <string name="digital_forensics_enable">Digital Forensics Faal Ka</string>
-    <string name="digital_forensics_enable_helper">Think of da as sta / khpal smart evidence sensor. When enabled, FadCam keeps a timeline of detected activity so you can jump to important moments later.</string>
+    <string name="digital_forensics_enable_helper">Think of da as sta / khpal smart evidence sensor. When enabled, LensLock keeps a timeline of detected activity so you can jump to important moments later.</string>
     <string name="digital_forensics_evidence_enable">Saboot Jama Kolo Faal Ka</string>
     <string name="digital_forensics_evidence_helper">Kala che faal wi, detections forensic database ke real time ki proof frames sara likhel kegi. Da pat sawa ka che ta sirf live preview labels gware bela storage growth.</string>
     <string name="digital_forensics_helper">Digital Forensics dwa hissa lari: live preview overlay aw saved evidence. Che ta sirf live visual AI labels gware, nu Evidence Collection band sawa ka. Che ta forensic history pakar de, nu Evidence Collection faal ka aw intikhab ka che store kawalai gware.</string>
@@ -496,8 +496,8 @@ Would you like to switch to H.264 and start recording?</string>
     <string name="e2e_encryption_change_title">Da E2E Encryption Password Badal Ka</string>
     <string name="e2e_encryption_configured">Tanzim shwi — segmentuna da pail na wakh ta codeband di</string>
     <string name="e2e_encryption_not_configured">Tanzim na shwi — cloud streaming faalolo dapara tanzim ka</string>
-    <string name="e2e_encryption_setup_desc">Sta FadSec ID password na stream encryption key hasil kegi. Da ba da password sara match kawalai shi che ta FadCam dashboard ke streams ogorlo dapara istemal kai.</string>
-    <string name="e2e_encryption_setup_hint">Enter sta / khpal FadSec ID password</string>
+    <string name="e2e_encryption_setup_desc">Sta LensLock ID password na stream encryption key hasil kegi. Da ba da password sara match kawalai shi che ta LensLock dashboard ke streams ogorlo dapara istemal kai.</string>
+    <string name="e2e_encryption_setup_hint">Enter sta / khpal LensLock ID password</string>
     <string name="e2e_encryption_setup_title">Da E2E Encryption Password Tanzim Ka</string>
     <string name="e2e_encryption_title">Da E2E Stream Codebandi</string>
     <string name="edit_with_faditorx">Tabdeel Ka with Faditor Mini</string>
@@ -510,11 +510,11 @@ Would you like to switch to H.264 and start recording?</string>
     <string name="export_status">Export Haisiyat</string>
     <string name="fadcam_pro_feature_everything">Har Shay</string>
     <string name="fadcam_pro_feature_everything_icon">Har Shay</string>
-    <string name="fadcam_pro_get_button">FadCam Pro Wokhla Ka</string>
+    <string name="fadcam_pro_get_button">LensLock Pro Wokhla Ka</string>
     <string name="fadcam_pro_header_button">Pro Wokhla Ka</string>
-    <string name="fadcam_pro_separate_apk">Juda app • Da FadCam sara yawdze kar kai</string>
+    <string name="fadcam_pro_separate_apk">Juda app • Da LensLock sara yawdze kar kai</string>
     <string name="fadcam_pro_subtitle">Da mukammal penhanwali dapara premium features</string>
-    <string name="fadcam_pro_support_message">FadCam ba hamesha free pati de, ishtehar na aw tracking na. Za pura project pa khpala handel kawam. Pro ta upgrade kol (os waqt free) development ke madad kai. Da project da mali mard dapara manana :)</string>
+    <string name="fadcam_pro_support_message">LensLock ba hamesha free pati de, ishtehar na aw tracking na. Za pura project pa khpala handel kawam. Pro ta upgrade kol (os waqt free) development ke madad kai. Da project da mali mard dapara manana :)</string>
     <string name="faditor_add_asset_image">Tasweer (5s be harkat)</string>
     <string name="faditor_add_asset_title">Asset Zaat Ka</string>
     <string name="faditor_add_asset_video">Video Tukra</string>
@@ -563,27 +563,27 @@ Would you like to switch to H.264 and start recording?</string>
     <string name="faditor_exporting">Export kigi…</string>
     <string name="faditor_exporting_percent">Export kigi… %1$d%%</string>
     <string name="faditor_flip_title">Aina Ka</string>
-    <string name="faditor_info_convert_desc">FadCam records in a crash-safe format called fragmented MP4 (fMP4). Unlike a standard MP4 which has one finalized container, fMP4 writes video in small independent chunks. This means sta / khpal footage stays intact even if the app crashes or recording stops suddenly.\n\nHowever, external video players, gallery apps, and file managers will not be able to seek, scrub, or display the correct duration of these files. This is not a bug — it is a deliberate design trade-off for reliability.\n\nIf you plan to store sta / khpal videos outside FadCam — on Google Drive, a computer, or any other location — you must convert them first. Otherwise the files will be unusable for normal playback.\n\nTo convert: simply open the video here in Faditor Mini and tap Export ka. The converted standard MP4 will appear in sta / khpal Records tab, ready to save to sta / khpal gallery or share anywhere. The process is instant and lossless — no re-encoding or quality loss.</string>
+    <string name="faditor_info_convert_desc">LensLock records in a crash-safe format called fragmented MP4 (fMP4). Unlike a standard MP4 which has one finalized container, fMP4 writes video in small independent chunks. This means sta / khpal footage stays intact even if the app crashes or recording stops suddenly.\n\nHowever, external video players, gallery apps, and file managers will not be able to seek, scrub, or display the correct duration of these files. This is not a bug — it is a deliberate design trade-off for reliability.\n\nIf you plan to store sta / khpal videos outside LensLock — on Google Drive, a computer, or any other location — you must convert them first. Otherwise the files will be unusable for normal playback.\n\nTo convert: simply open the video here in Faditor Mini and tap Export ka. The converted standard MP4 will appear in sta / khpal Records tab, ready to save to sta / khpal gallery or share anywhere. The process is instant and lossless — no re-encoding or quality loss.</string>
     <string name="faditor_info_convert_title">Hooshyar Badal</string>
     <string name="faditor_info_export_desc">Exported videos are saved to sta / khpal active storage location (the same one configured in Tanzimaat) with the prefix \"Faditor_\" followed by a timestamp. They appear in the Records tab alongside sta / khpal original recordings.</string>
     <string name="faditor_info_export_title">Export shwi files</string>
-    <string name="faditor_info_how_desc">Intikhab Ka any video from sta / khpal device or sta / khpal FadCam recordings. Trim it frame-by-frame using the timeline, then export. All processing happens locally on sta / khpal device — nothing is uploaded.\n\nYour editing progress is auto-saved every few seconds and whenever you leave the editor, so no work is lost if the app closes unexpectedly.</string>
+    <string name="faditor_info_how_desc">Intikhab Ka any video from sta / khpal device or sta / khpal LensLock recordings. Trim it frame-by-frame using the timeline, then export. All processing happens locally on sta / khpal device — nothing is uploaded.\n\nYour editing progress is auto-saved every few seconds and whenever you leave the editor, so no work is lost if the app closes unexpectedly.</string>
     <string name="faditor_info_how_title">Tsanga kar kawi</string>
     <string name="faditor_info_projects_desc">All sta / khpal editing sessions are shown for quick access. Each project is stored as a small JSON file on sta / khpal device containing the video URI, trim points, and timestamps — no copies of sta / khpal videos are made. Projects are auto-saved every few seconds, so sta / khpal progress is never lost.\n\nYou can delete projects you no longer need using the multi-select checklist icon. Deleting a project only removes the editing session data; sta / khpal original video files remain untouched.</string>
     <string name="faditor_info_projects_title">Taza projects</string>
     <string name="faditor_info_subtitle">Har shay che ta da built-in editor dapara poho lari gware</string>
     <string name="faditor_info_temp_desc">When you load an fMP4 video for editing, Faditor detects if the file needs \"remuxing\" — a fast conversion agha adds seeking markers without re-encoding. Remuxed files are cached on sta / khpal device so they can be reused if you edit the same video again, saving time and processing.\n\nYou can see the cache size for each project listed next to its modified date. If sta / khpal device storage is running low, you can delete unused projects to clear their cached remuxed files.\n\nThese temporary cache files are automatically cleaned up when you delete a project from da tab.</string>
     <string name="faditor_info_title">Maloomat Faditor Mini</string>
-    <string name="faditor_no_recordings">No recordings found yet. Recording shuru ka with FadCam to see sta / khpal videos here.</string>
+    <string name="faditor_no_recordings">No recordings found yet. Recording shuru ka with LensLock to see sta / khpal videos here.</string>
     <string name="faditor_play_pause">Play ya pause ka</string>
     <string name="faditor_recent_projects">Taza Projects</string>
-    <string name="faditor_recordings_helper">FadCam sara record shwi videos sta chalu storage location na</string>
+    <string name="faditor_recordings_helper">LensLock sara record shwi videos sta chalu storage location na</string>
     <string name="faditor_redo">Bela</string>
     <string name="faditor_segment_deleted">Segment delete shu</string>
     <string name="faditor_segment_duplicated">Segment naql shu</string>
     <string name="faditor_select_items">Intikhab Ka items</string>
     <string name="faditor_selected_count">%1$d intikhab shwi</string>
-    <string name="faditor_source_chooser_desc">Intikhab Ka a video from sta / khpal gallery or pick one from sta / khpal FadCam recordings</string>
+    <string name="faditor_source_chooser_desc">Intikhab Ka a video from sta / khpal gallery or pick one from sta / khpal LensLock recordings</string>
     <string name="faditor_speed_title">Playback Suraat</string>
     <string name="faditor_start_project">Shuru Nawai Project</string>
     <string name="faditor_tool_add">Zaat Ka</string>
@@ -736,7 +736,7 @@ Da video-linked items dapara, photo viewer ke evidence details istemal ka che so
     <string name="fullscreen_label_switch">Badal</string>
     <string name="fullscreen_label_torch">Batthi</string>
     <string name="fullscreen_preview_close">Fullscreen band ka</string>
-    <string name="fullscreen_preview_enter">FadCam Namoona</string>
+    <string name="fullscreen_preview_enter">LensLock Namoona</string>
     <string name="fullscreen_preview_not_recording">Recording shuru ka first to use fullscreen preview</string>
     <string name="fullscreen_torch">Batthi</string>
     <string name="general">Aam</string>
@@ -754,7 +754,7 @@ Da video-linked items dapara, photo viewer ke evidence details istemal ka che so
 Misaluna: ABC-1234 (dashcam), Camera #3, Conference Hall A</string>
     <string name="helper_watermark_option">Overlay content intikhab ka: timestamp + brand, sirf timestamp, ya hes na.</string>
     <string name="helper_watermark_preview">Da agha shan de che watermark sta recorded video pa pas-kuch ki zaher shi.
-Fun fact: 10/Jul/2024 04:47 PM wakht ke FadCam v1.0 first shipped.</string>
+Fun fact: 10/Jul/2024 04:47 PM wakht ke LensLock v1.0 first shipped.</string>
     <string name="home_cards_fold_toggle">Toggle Kor cards</string>
     <string name="home_clock_color_choice_desc">Clock rang %1$s</string>
     <string name="home_clock_color_helper">Da Kor palette na yao clock card rang intikhab ka.</string>
@@ -791,11 +791,11 @@ Fun fact: 10/Jul/2024 04:47 PM wakht ke FadCam v1.0 first shipped.</string>
     <string name="home_elapsed_display_helper">Intikhab ka che elapsed timer pa card ke tsanga zaher kai.</string>
     <string name="home_elapsed_display_option">Rayaz format</string>
     <string name="home_elapsed_display_option_desc">Compact inline elapsed time aw digital clock format ka maniz ke badal ka</string>
-    <string name="home_elapsed_flag_helper">Intikhab ka che FadSec Lab flag accent da elapsed timer shata zaher shi ke na.</string>
-    <string name="home_elapsed_flag_hide">Pat Ka FadSec Lab flag</string>
+    <string name="home_elapsed_flag_helper">Intikhab ka che LensLock flag accent da elapsed timer shata zaher shi ke na.</string>
+    <string name="home_elapsed_flag_hide">Pat Ka LensLock flag</string>
     <string name="home_elapsed_flag_hide_desc">Elapsed timer area flag accent bela saaf sawa ka</string>
     <string name="home_elapsed_flag_option">Flag rang</string>
-    <string name="home_elapsed_flag_option_desc">Da timer shata da FadSec Lab flag accent woyai ya pat ka</string>
+    <string name="home_elapsed_flag_option_desc">Da timer shata da LensLock flag accent woyai ya pat ka</string>
     <string name="home_elapsed_flag_show_desc">Rayaz the branded flag accent behind the timer</string>
     <string name="home_elapsed_font_doto_desc">Doto font istemal kai da zeati khas digital timer look dapara</string>
     <string name="home_elapsed_font_helper">Da elapsed timer numbers istemal shwi font intikhab ka.</string>
@@ -895,7 +895,7 @@ Fun fact: 10/Jul/2024 04:47 PM wakht ke FadCam v1.0 first shipped.</string>
     <string name="mini_app_speedometer_title">Suraat Paima</string>
     <string name="mini_app_torch_patterns_title">Flash Pattern</string>
     <string name="mini_app_torch_title">Tsiragh</string>
-    <string name="mini_apps_planned_shortcuts_desc">Da Kor screen shortcuts da har Mini App ta osani rasai dapara FadCam pehla khola na.
+    <string name="mini_apps_planned_shortcuts_desc">Da Kor screen shortcuts da har Mini App ta osani rasai dapara LensLock pehla khola na.
 
 Intent-based automation support (Tasker, MacroDroid, etc.) da Mini Apps programmatically trigger kolo dapara — QR scanning, torch, aw nor automated workflows ke istemal ka.</string>
     <string name="mini_apps_title">Mini Appuna</string>
@@ -914,7 +914,7 @@ Intent-based automation support (Tasker, MacroDroid, etc.) da Mini Apps programm
     <string name="motion_lab_debug_title">Live Harkat Monitor</string>
     <string name="motion_lab_enable_sensor">Motion Sensor Faal Ka</string>
     <string name="motion_lab_footer">Pas ki controls khoso ya kri che ta khas rawai darkar wi. Da aksar setups dapara, defaults enha barkari aw mohtam intikhab de.</string>
-    <string name="motion_lab_info_body">This is FadCam\'s Auto Record on Motion feature.\n\nHow it works in simple words:\n- Your camera stays active and analyzes frames on-device in real time.\n- The on-device machine learning model and motion logic look for movement.\n- When valid motion is detected, recording starts/resumes.\n- Recording keeps going while motion continues.\n- After motion stops, Post-roll keeps recording for sta / khpal selected extra seconds.\n- Then recording pauses and waits for the next motion event.\n\nWhen recording is paused, the app is still analyzing frames in memory, but it is not writing new video data until motion is detected again.\n\nHow to use (most users):\n- Keep all options at default values.\n- Turn ON Motion Sensor on da screen.\n- Go to Kor tab and start recording normally.\n- Motion-based auto record will run automatically.\n\nEasy test from far distance:\n- Turn ON Auto Torch on da screen.\n- Recording shuru ka from Kor tab.\n- Place the phone tilted on a table or shelf facing the room.\n- Leave the room, then enter and walk in.\n- Torch turning ON helps you instantly notice from far away agha recording started.\n- Recording will continue for sta / khpal selected Post-roll duration after motion stops.\n\nTip: This feature runs continuously, so very high advanced values can increase heat and can reduce device health over time. For long sessions, keep defaults unless you have a specific reason.</string>
+    <string name="motion_lab_info_body">This is LensLock\'s Auto Record on Motion feature.\n\nHow it works in simple words:\n- Your camera stays active and analyzes frames on-device in real time.\n- The on-device machine learning model and motion logic look for movement.\n- When valid motion is detected, recording starts/resumes.\n- Recording keeps going while motion continues.\n- After motion stops, Post-roll keeps recording for sta / khpal selected extra seconds.\n- Then recording pauses and waits for the next motion event.\n\nWhen recording is paused, the app is still analyzing frames in memory, but it is not writing new video data until motion is detected again.\n\nHow to use (most users):\n- Keep all options at default values.\n- Turn ON Motion Sensor on da screen.\n- Go to Kor tab and start recording normally.\n- Motion-based auto record will run automatically.\n\nEasy test from far distance:\n- Turn ON Auto Torch on da screen.\n- Recording shuru ka from Kor tab.\n- Place the phone tilted on a table or shelf facing the room.\n- Leave the room, then enter and walk in.\n- Torch turning ON helps you instantly notice from far away agha recording started.\n- Recording will continue for sta / khpal selected Post-roll duration after motion stops.\n\nTip: This feature runs continuously, so very high advanced values can increase heat and can reduce device health over time. For long sessions, keep defaults unless you have a specific reason.</string>
     <string name="motion_lab_info_cd">Harkat Lab maloomat</string>
     <string name="motion_lab_post_roll">Pati Wakh</string>
     <string name="motion_lab_post_roll_hint">Movement band sho na pas recording der wakh jari pati shi. Misal: che chok kor na watan shi, da recording jari sawi che akhar kat na shi. 10 seconds aksar kayo dapara sawa ka.</string>
@@ -931,7 +931,7 @@ Intent-based automation support (Tasker, MacroDroid, etc.) da Mini Apps programm
     <string name="automation_row_subtitle">MacroDroid aw tasker lapa shortcuts</string>
     <string name="setting_volume_shutter_title">Volume shutter</string>
     <string name="setting_volume_shutter_summary">Da volume tano da khor tab ke da camera shutter pa shey kar kawi</string>
-    <string name="setting_volume_shutter_footer">Da volume tano da khor tab ke sta shutter keegi:\n• Tap — aksa wokha\n• Double-tap — camera wobada\n• Wrokhi sa — recording pila ya band ka\n\nBluetooth remote shutters ham kar kawi aw hamagha akhtiyarat pila kawi. Tano kar kawi kala che da FadCam khor tab khali we — raatloonky wee bandono ke che har tano da FadCam intents pila kawi, chey pa shalide ki ham.\n\nDa anhaa waqto, da FadCam shortcuts de map karolow lapara MacroDroid wokara — da Settings → Shortcuts &amp; Widgets ke yee mooma.</string>
+    <string name="setting_volume_shutter_footer">Da volume tano da khor tab ke sta shutter keegi:\n• Tap — aksa wokha\n• Double-tap — camera wobada\n• Wrokhi sa — recording pila ya band ka\n\nBluetooth remote shutters ham kar kawi aw hamagha akhtiyarat pila kawi. Tano kar kawi kala che da LensLock khor tab khali we — raatloonky wee bandono ke che har tano da LensLock intents pila kawi, chey pa shalide ki ham.\n\nDa anhaa waqto, da LensLock shortcuts de map karolow lapara MacroDroid wokara — da Settings → Shortcuts &amp; Widgets ke yee mooma.</string>
     <string name="shortcuts_macrodroid_template">Da MacroDroid rasmi template: https://templates.macrodroid.com/view/28194</string>
 
     <string name="thermal_guardian_title">Harara Sati</string>
@@ -957,7 +957,7 @@ Intent-based automation support (Tasker, MacroDroid, etc.) da Mini Apps programm
     <string name="new_project">Nawai Project</string>
     <string name="next">Bela</string>
     <string name="note_cam_dual_unsupported">Sta device dual camera recording support nadi kai.</string>
-    <string name="note_debug_detailed">When enabled, FadCam writes a debug log HTML file (FADCAM_debug.html) into the public Downloads/FadCam/ folder. Share Ka da file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
+    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (FADCAM_debug.html) into the public Downloads/FadCam/ folder. Share Ka da file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
     <string name="note_from_developer_subtitle">README, links aw updates</string>
     <string name="note_from_developer_title">Da Developer Note</string>
     <string name="notification_custom_editor_helper">Da lapa title aw description liap kri. Badal automatically save ki.</string>
@@ -1018,7 +1018,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="privacy_black_mode_disabled_toast">Privasy Mode Ghair faal de</string>
     <string name="privacy_black_mode_enable_title">Privacy Black Mode Faal Ka</string>
     <string name="privacy_black_mode_enabled_toast">Privasy Mode Faal de</string>
-    <string name="privacy_black_mode_helper">If sta / khpal device kills the app in the background, you can use da feature to keep the app running in the foreground.\n\nA black screen overlay appears, making it look like the screen is off while recording continues.\n\nTap the FadCam icon in the top header of the Kor tab to activate it.</string>
+    <string name="privacy_black_mode_helper">If sta / khpal device kills the app in the background, you can use da feature to keep the app running in the foreground.\n\nA black screen overlay appears, making it look like the screen is off while recording continues.\n\nTap the LensLock icon in the top header of the Kor tab to activate it.</string>
     <string name="privacy_black_mode_title">Privacy Tiyar Screen</string>
     <string name="project_desc_hint">What is da project about?</string>
     <string name="project_desc_label">Tafseel (Optional)</string>
@@ -1240,7 +1240,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="screen_rec_bitrate_helper">VBR da content complexity bandi fit kai. CBR yao fixed target bitrate istemal kai.</string>
     <string name="screen_rec_bitrate_mode_manual">Dasti (CBR)</string>
     <string name="screen_rec_framerate">Da Screen Framerate</string>
-    <string name="note_screen_codec">Da skrin sabt codec wutaka\n(Talawala: %1$s)\nLarxhowuna: H.265 (HEVC) pa warta kayfiyat ke kochni fayluna war-kawi. Ka da wasila da karawalo war HEVC encoder wan-lari, FadCam ba pa automatiki dol H.264 ke sabt kri.</string>
+    <string name="note_screen_codec">Da skrin sabt codec wutaka\n(Talawala: %1$s)\nLarxhowuna: H.265 (HEVC) pa warta kayfiyat ke kochni fayluna war-kawi. Ka da wasila da karawalo war HEVC encoder wan-lari, LensLock ba pa automatiki dol H.264 ke sabt kri.</string>
     <string name="screen_rec_orientation">Samt</string>
     <string name="screen_rec_orientation_landscape">Paltano</string>
     <string name="screen_rec_orientation_auto">Automatiki</string>
@@ -1250,7 +1250,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="screen_rec_settings_subtitle">Quality, audio aw output settings</string>
     <string name="screen_rec_settings_title">Screen Sabt</string>
     <string name="screenshot_accessibility_enable_needed">Faal Ka "FadRec Screenshot" in Accessibility to use da shortcut without recording prompt.</string>
-    <string name="screenshot_accessibility_service_desc">Da FadRec shortcut dapara screenshot akhesti kai aw FadCam/FadShot ki save kai.</string>
+    <string name="screenshot_accessibility_service_desc">Da FadRec shortcut dapara screenshot akhesti kai aw LensLock/FadShot ki save kai.</string>
     <string name="screenshot_capture_failed">Screenshot akhestel na shwa</string>
     <string name="screenshot_capture_saved">Screenshot save sho</string>
     <string name="scroll_to_bottom">Landey ta scroll ka</string>
@@ -1315,9 +1315,9 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="settings_watermark_subtitle">Branding overlay mode</string>
     <string name="settings_watermark_title">Obo Nishan</string>
     <string name="share_feedback">Feedback share kri</string>
-    <string name="shortcut_purpose_photo">Da shortcut da shata camera photo akhli aw FadCam/FadShot folder ke zakhira kwi.</string>
-    <string name="shortcut_purpose_photo_front">Da shortcut da mukhi camera photo akhli aw FadCam/FadShot folder ke zakhira kwi.</string>
-    <string name="shortcut_purpose_screenshot">Da shortcut screen capture kwi aw FadCam/FadShot folder ke zakhira kwi.</string>
+    <string name="shortcut_purpose_photo">Da shortcut da shata camera photo akhli aw LensLock/FadShot folder ke zakhira kwi.</string>
+    <string name="shortcut_purpose_photo_front">Da shortcut da mukhi camera photo akhli aw LensLock/FadShot folder ke zakhira kwi.</string>
+    <string name="shortcut_purpose_screenshot">Da shortcut screen capture kwi aw LensLock/FadShot folder ke zakhira kwi.</string>
     <string name="shortcut_purpose_start">Da shortcut da shata camera sara recording pail kwi.</string>
     <string name="shortcut_purpose_start_current">Da shortcut da currently selected camera mode sara recording pail kwi.</string>
     <string name="shortcut_purpose_start_dual">Da shortcut da dual camera (PiP) recording pail kwi.</string>
@@ -1385,7 +1385,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="stream_memory_label">Hafiza</string>
     <string name="stream_network_label">Shabaka</string>
     <string name="stream_notes_android14_screen">⚠️ Android 14+: System restriction prevents recording when screen is off. Workarounds: (1) Faal Ka "Black Screen Mode" in Tanzimaat → Amniyat, or (2) Ghair Faal Ka screen lock (no PIN/password/fingerprint). Both allow seamless remote recording</string>
-    <string name="stream_notes_cellular">⚠️ Yawaz WiFi had: cellular network da rasi link bband kawi, no streaming yawaz kala kar kawi che sta phone aw viewer yaw WiFi network ke wi.\n\nFadCam Pro+ yaw jila tier de aw haan wroz nishta. Da ba pa hara jagah stream kawi — WiFi ya cellular — da FadCam da e2e encrypted relay server pa wasila, no port forwarding ya router tabdeeli.</string>
+    <string name="stream_notes_cellular">⚠️ Yawaz WiFi had: cellular network da rasi link bband kawi, no streaming yawaz kala kar kawi che sta phone aw viewer yaw WiFi network ke wi.\n\nLensLock Pro+ yaw jila tier de aw haan wroz nishta. Da ba pa hara jagah stream kawi — WiFi ya cellular — da LensLock da e2e encrypted relay server pa wasila, no port forwarding ya router tabdeeli.</string>
     <string name="stream_notes_quality">• Stream quality (LOW/MEDIUM/HIGH/ULTRA) FPS cap aw bitrate control kai che network problems na shi</string>
     <string name="stream_notes_resolution">• Stream orientation aw resolution sta normal recording settings na akhestali shi (Video Settings → Resolution &amp; Orientation). Che ta stream dimensions badal kol gware nu adjust ka</string>
     <string name="stream_notes_title">Yadashtuna</string>
@@ -1617,7 +1617,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="watermark_style_badge_label">Sirf Brand Label</string>
     <string name="watermark_style_none_label">Watermark Nadi</string>
     <string name="watermark_style_row_title">Watermark Tarz</string>
-    <string name="watermark_style_time_fadcam_label">Wakh sara da FadCam</string>
+    <string name="watermark_style_time_fadcam_label">Wakh sara da LensLock</string>
     <string name="watermark_style_timeonly_label">Wakh (Timestamp)</string>
     <string name="watermark_timezone_format_gmt_name">GMT Offset + Num</string>
     <string name="watermark_timezone_format_gmt_only">Sirf GMT Offset</string>
@@ -1643,7 +1643,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="widget_black_background_title">Tiyar Pasmanzar</string>
     <string name="widget_branding_disabled">Ghair faal de</string>
     <string name="widget_branding_enabled">Faal de (with Tiyar Pasmanzar)</string>
-    <string name="widget_branding_title">Da FadSecLab nishan</string>
+    <string name="widget_branding_title">Da LensLock nishan</string>
     <string name="widget_clock_title">Da saat widget</string>
     <string name="widget_label_clock">Gharyee</string>
     <string name="widget_customize_action_label">Khoso Ka</string>
@@ -1784,7 +1784,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
 
     <string name="remote_access_endpoints_desc">Da HTTP endpoints da lari sara streaming server ta rasai wala ka</string>
 
-    <string name="remote_control_via_api_desc">API calls da lari sara FadCam remote control ka</string>
+    <string name="remote_control_via_api_desc">API calls da lari sara LensLock remote control ka</string>
 
     <string name="remote_buffered_segments_desc">Buffer shwi segments streaming da para tiyar shwal</string>
 
@@ -1811,7 +1811,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="update_maybe_later">Shaied wrasta</string>
 
     <string name="update_beta_title">Beta Update Mojood</string>
-    <string name="update_beta_desc">Da FadCam beta yao separata app de che da stable version pa neben instala kedale shi. Da ba sta stable app ya da data se nalara kai.\n\nBeta install ka da nawi khasiatono test kolo dapara che stable release ta ra sawlao.</string>
+    <string name="update_beta_desc">Da LensLock beta yao separata app de che da stable version pa neben instala kedale shi. Da ba sta stable app ya da data se nalara kai.\n\nBeta install ka da nawi khasiatono test kolo dapara che stable release ta ra sawlao.</string>
 
     <string name="update_get_beta">Beta wala ka</string>
 
@@ -1889,9 +1889,9 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="setting_app_icon">App icon</string>
     <string name="setting_splash_screen">Da Start Screen</string>
     <string name="splash_screen_dialog_title">Start Screen Wacha</string>
-    <string name="splash_screen_helper">Wacha che FadCam da start pa waqt sa nishanee.</string>
+    <string name="splash_screen_helper">Wacha che LensLock da start pa waqt sa nishanee.</string>
     <string name="splash_style_avatar_desc">Avatar paida kegi, khwab wali shi, ao Home ta rasi</string>
-    <string name="splash_style_flag">FadSec Lab Bayraq</string>
+    <string name="splash_style_flag">LensLock Bayraq</string>
     <string name="splash_style_flag_desc">Zaghlai bayraq wala start screen</string>
 
     <!-- Audio Settings -->
@@ -1915,7 +1915,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="about_beta_available">\n\nBeta v%s mojood de</string>
     <string name="about_dialog_error">Ghalati</string>
     <string name="about_get_beta">Beta Wala Ka</string>
-    <string name="about_fadcam_feedback">Da FadCam raya</string>
+    <string name="about_fadcam_feedback">Da LensLock raya</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">Faal De (%s)</string>
@@ -1932,7 +1932,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="settings_location_update_interval_5s">5.0 saniyah</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">da FadSec Lab</string>
+    <string name="annotation_by_fadsec_lab">da LensLock</string>
     <string name="annotation_quick_access">Zarur Rasai</string>
     <string name="annotation_annotate">Tashrih Kawl</string>
     <string name="annotation_enable_tools">Alate Faal Kawl</string>
@@ -2118,27 +2118,27 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="tutorial_dashcam_setup">Dashcam Tanzim</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">FadCam iOS paara</string>
-    <string name="ios_promo_title">FadCam os waqt pa iOS ke mojood de!</string>
+    <string name="fadcam_for_ios_title">LensLock iOS paara</string>
+    <string name="ios_promo_title">LensLock os waqt pa iOS ke mojood de!</string>
     <string name="ios_promo_subtitle">Haman da miar privacy-first camera app che ta kha soom, os da iPhone dapara mojood de</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">Kachara</string>
     <string name="trash_settings_subtitle">Delete shwi recording au files berta restore ka</string>
-    <string name="trash_settings_info">Da ficha pehla dalta mojood wa — yawaz da FadCam logo pa home screen ke top bar ke long-press kawlo pa shan posh wa. Mo da dalta yawaz zaha karo che payda kawal asan shi.</string>
+    <string name="trash_settings_info">Da ficha pehla dalta mojood wa — yawaz da LensLock logo pa home screen ke top bar ke long-press kawlo pa shan posh wa. Mo da dalta yawaz zaha karo che payda kawal asan shi.</string>
     <string name="trash_settings_hide_button">Da section posh ka</string>
     <string name="trash_settings_hide_dialog_title">Trash section posh sho?</string>
-    <string name="trash_settings_hide_dialog_message">Trash section da Settings na wawrti shi. Da berta rawstalo dapara, da home screen ke top bar ke FadCam logo long-press ka, Trash khole, au paki \"Show Trash in Settings\" faal ka.</string>
+    <string name="trash_settings_hide_dialog_message">Trash section da Settings na wawrti shi. Da berta rawstalo dapara, da home screen ke top bar ke LensLock logo long-press ka, Trash khole, au paki \"Show Trash in Settings\" faal ka.</string>
     <string name="trash_settings_hide_dialog_confirm">Posh Ka</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">Settings ke Woyai</string>
     <string name="trash_show_in_settings_desc">Settings page ke Trash row zayed kai che ta jaldi rasai woyai</string>
 
-    <string name="fadcam_full_title">FadCam Qudrat User</string>
+    <string name="fadcam_full_title">LensLock Qudrat User</string>
     <string name="fadcam_full_subtitle">Larwaen kontorol, mozment recording, forensic ao noor. Full version wahaarai.</string>
-    <string name="app_usage_since_install">Tase FadCam %1$s da paara kaari</string>
-    <string name="app_usage_since_install_title">Tase FadCam karawal</string>
+    <string name="app_usage_since_install">Tase LensLock %1$s da paara kaari</string>
+    <string name="app_usage_since_install_title">Tase LensLock karawal</string>
 
     <string name="app_age_a_while">yawa wakht</string>
     <!-- Roman Pashto age units: ICU's ps data is Arabic script, so these are written by hand. -->
@@ -2167,17 +2167,17 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="pro_dossier_header">FADSEC LAB // DAKHILI DOSIER</string>
     <string name="pro_dossier_got_it">Poh shwa</string>
     <string name="pro_reminder_intro_title">Pro da drama start kolo mukhpoh</string>
-    <string name="pro_reminder_intro_subtitle">Tase %1$s FadCam kaari. Pro da de features lari.</string>
+    <string name="pro_reminder_intro_subtitle">Tase %1$s LensLock kaari. Pro da de features lari.</string>
     <string name="pro_reminder_title_1">Mung tareekh laro</string>
     <string name="pro_reminder_title_2">Pro rashk kawi</string>
     <string name="pro_reminder_title_3">Waya sok bia raghai</string>
     <string name="pro_reminder_title_4">Da os zamung she</string>
     <string name="pro_reminder_title_5">Lutfan hairaan sha</string>
     <string name="pro_reminder_title_6">Bia hafta hamda wakht?</string>
-    <string name="pro_reminder_subtitle_1">%1$s FadCam sara, aw tase la Pro sara na lidel.</string>
-    <string name="pro_reminder_subtitle_2">Tase %1$s FadCam kaari. Pro khpal zan pateel.</string>
-    <string name="pro_reminder_subtitle_3">%1$s FadCam sara. Za bia raghai da Pro yaad wraka.</string>
-    <string name="pro_reminder_subtitle_4">%1$s FadCam sara. Pro ham yaw tsa attention ghwarri.</string>
+    <string name="pro_reminder_subtitle_1">%1$s LensLock sara, aw tase la Pro sara na lidel.</string>
+    <string name="pro_reminder_subtitle_2">Tase %1$s LensLock kaari. Pro khpal zan pateel.</string>
+    <string name="pro_reminder_subtitle_3">%1$s LensLock sara. Za bia raghai da Pro yaad wraka.</string>
+    <string name="pro_reminder_subtitle_4">%1$s LensLock sara. Pro ham yaw tsa attention ghwarri.</string>
     <string name="pro_reminder_subtitle_5">%1$s tag shwe, aw za bia dalta yam. Pro me raawrai.</string>
     <string name="pro_reminder_subtitle_6">%1$s tag shwe. Pro salaam kawi. Bia.</string>
     <string name="pro_reminder_notification_title_1">Pro khpal zan pateel</string>
@@ -2195,7 +2195,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="pro_reminder_back_toast_3">Nazde wotlase. Yawazi Dwam ta tap kawa.</string>
     <string name="pro_reminder_after_title">Pro ta upgrade kawa, aw za bia takleef na kawama. Da hamesha la paara.</string>
     <string name="pro_reminder_notification_channel_name">Pro yaad wrakawi</string>
-    <string name="pro_reminder_notification_channel_description">Da FadCam Pro da paara awrtaize yaad wrakawi. Pa Pro ke na khkari.</string>
+    <string name="pro_reminder_notification_channel_description">Da LensLock Pro da paara awrtaize yaad wrakawi. Pa Pro ke na khkari.</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="one">Za bia %1$d wradze ke raazma. Khpal sokali wogora.</item>
         <item quantity="other">Za bia %1$d wradze ke raazma. Khpal sokali wogora.</item>
@@ -2205,7 +2205,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="pro_screen_calc_desc">Yaw juda app che calculator ghwandi.</string>
     <string name="pro_screen_calc_feature">Hisab App</string>
     <string name="pro_screen_calculator">Hisab App</string>
-    <string name="pro_screen_claim_body">Da FadCam da khaas Hybrid MP4 pipeline pa zari — da Android da paara khaas jor shwe, da dasee che recordings da crash, da battery khatma aw naa khati bandedo la wrusta ham, ter wrusti sekand porsa da katlo wradi.</string>
+    <string name="pro_screen_claim_body">Da LensLock da khaas Hybrid MP4 pipeline pa zari — da Android da paara khaas jor shwe, da dasee che recordings da crash, da battery khatma aw naa khati bandedo la wrusta ham, ter wrusti sekand porsa da katlo wradi.</string>
     <string name="pro_screen_claim_title">Da background video recorder #1</string>
     <string name="pro_screen_cloud_desc">Khpal recordings pa khaas encrypted cloud ke safely backup kawa.</string>
     <string name="pro_screen_coming_soon_status">Nzdi ke razi</string>
@@ -2219,14 +2219,14 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="pro_screen_direct_support">Da developer support</string>
     <string name="pro_screen_direct_support_desc">Pa Discord ke la developer mrasta wakhla.</string>
         <string name="pro_screen_support_title">Da support nor lare</string>
-    <string name="pro_screen_support_body">Pro ta alaqa nasta? Taso FadCam la Patreon ya cryptocurrency donation pa wasila support kawali shi. Hara contribution pa mrasta bia ziyat free, open-source software jorawu.</string>
+    <string name="pro_screen_support_body">Pro ta alaqa nasta? Taso LensLock la Patreon ya cryptocurrency donation pa wasila support kawali shi. Hara contribution pa mrasta bia ziyat free, open-source software jorawu.</string>
     <string name="pro_screen_patreon_desc">Yaw wari donation ya miashtani membership.</string>
     <string name="pro_screen_crypto_title">Cryptocurrency donation</string>
     <string name="pro_screen_crypto_desc">La mung sara pa Discord ya email ke pa yaw tab ke osa.</string>
     <string name="pro_screen_stay_connected_title">Pa yaw tab ke osa</string>
     <string name="pro_screen_stay_connected_body">Pawsto, feedback ya yawazi salaam? Mung ba khwara khe da taso pa khwa poha kawu.</string>
     <string name="pro_screen_link_email">Brekhnalik</string>
-    <string name="pro_screen_support_email_subject">Da FadCam support poxshtna</string>
+    <string name="pro_screen_support_email_subject">Da LensLock support poxshtna</string>
     <string name="pro_screen_everything">Tsel free features</string>
     <string name="pro_screen_everything_desc">Tsal che pa free version ke de, ham shamil de.</string>
     <string name="pro_screen_fan_desc">Tase da open-source, privacy-first apps aw solutions da rhatoonke baawar lari.</string>
@@ -2252,10 +2252,10 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="pro_screen_owned_title">%1$s active de</string>
     <string name="pro_screen_price_detail">3 khaas Pro apps · Da umar updates</string>
     <string name="pro_screen_price_terms">Yawwari purchase</string>
-    <string name="pro_screen_privacy_body">Mung baawar laro che privacy da hargaw kha da. Da de sabab de che FadCam ads, trackers ya data collection nishta. Mung automatically crash reports ham na raghawaro.\n\nMung 100%% open source yaw, no daasee che tase wogori app chirang kaar kawi. Muhim privacy features ba hich kala da payment la wrusta band na si.</string>
+    <string name="pro_screen_privacy_body">Mung baawar laro che privacy da hargaw kha da. Da de sabab de che LensLock ads, trackers ya data collection nishta. Mung automatically crash reports ham na raghawaro.\n\nMung 100%% open source yaw, no daasee che tase wogori app chirang kaar kawi. Muhim privacy features ba hich kala da payment la wrusta band na si.</string>
     <string name="pro_screen_privacy_title">Privacy non. Sabaa. Da hamesha la paara.</string>
     <string name="pro_screen_purchase">Pro Bundle prani kawa</string>
-    <string name="pro_screen_purchase_caption">Da FadSec Lab shop prani kawi</string>
+    <string name="pro_screen_purchase_caption">Da LensLock shop prani kawi</string>
     <string name="pro_screen_scroll_hint">Da ziyat la paara scroll kawa</string>
     <string name="pro_screen_scroll_top">Bara ta scroll kawa</string>
     <string name="pro_screen_soon_legend">Pro+ aw Lab tiers nzdi ke razi.</string>
@@ -2264,7 +2264,7 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="pro_screen_weather">Mausam</string>
     <string name="pro_screen_weather_desc">Yaw juda app che weather app ghwandi.</string>
     <string name="pro_screen_weather_feature">Mausam app</string>
-    <string name="pro_screen_why_pro_body">FadCam Free ham daase features lari che bal apps pa hoy paisa ghwari. Mung baawar laro che ghat war software ba da khpal privacy pa qeemat na razi.\n\nKa tase FadCam ghat war wogori aw da zamung kar mlatr kawal ghwari, no Pro yaw lari da che pa badal ke ziyat things wakhla: dre juda khaas apps, wradi updates aw bal extras, da FadCam Free pa tsal features sara.\n\nSta mlatr zamung sara komak kawi che pa FadSec Lab ke da open-source, privacy-first apps aw solutions jorolo ta yawazi wradi.</string>
+    <string name="pro_screen_why_pro_body">LensLock Free ham daase features lari che bal apps pa hoy paisa ghwari. Mung baawar laro che ghat war software ba da khpal privacy pa qeemat na razi.\n\nKa tase LensLock ghat war wogori aw da zamung kar mlatr kawal ghwari, no Pro yaw lari da che pa badal ke ziyat things wakhla: dre juda khaas apps, wradi updates aw bal extras, da LensLock Free pa tsal features sara.\n\nSta mlatr zamung sara komak kawi che pa LensLock ke da open-source, privacy-first apps aw solutions jorolo ta yawazi wradi.</string>
     <string name="pro_screen_why_pro_title">No wale Pro?</string>
     <string name="pro_screen_bundle">Dre zaati apps.
 Da tase da hamisha paara.</string>
@@ -2278,14 +2278,14 @@ Da tase da hamisha paara.</string>
     <string name="pro_showcase_hint">Unlock kawa aw apps wogori.</string>
     <string name="pro_showcase_expand_desc">Phone full screen kawa</string>
     <string name="pro_showcase_collapse_desc">Da full screen woza</string>
-    <string name="pro_showcase_phone_desc">Da FadSec Lab device mockup. Screen dre Pro apps show kawi. Phone droundolo da paara tsale kae.</string>
+    <string name="pro_showcase_phone_desc">Da LensLock device mockup. Screen dre Pro apps show kawi. Phone droundolo da paara tsale kae.</string>
     <string name="pro_showcase_privacy_mark">Privacy pa design</string>
     <string name="pro_showcase_notes_hint">Da note ziyatolo la paara type kae</string>
     <string name="pro_showcase_weather_row1">Lambdi</string>
     <string name="pro_showcase_weather_row2">Baad</string>
     <string name="pro_showcase_restart">Bya Shuru</string>
     <string name="pro_showcase_access_title">Camera aw Microphone</string>
-    <string name="pro_showcase_access_body">Weather app pa de preview ke sta camera aw microphone kari. Da FadCam da petawe notifications product demo de — pa raseedanee hich tsal na kegee.</string>
+    <string name="pro_showcase_access_body">Weather app pa de preview ke sta camera aw microphone kari. Da LensLock da petawe notifications product demo de — pa raseedanee hich tsal na kegee.</string>
     <string name="pro_showcase_access_ok">Poh shod</string>
     <string name="pro_showcase_shutting_down">Off kegee…</string>
     <string name="pro_showcase_starting">Start kegee</string>
@@ -2299,20 +2299,20 @@ Da tase da hamisha paara.</string>
     <string name="pro_showcase_swipe_unlock">Da unlock la paara bara tsale kae</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">Yaw chand ejazat</string>
-    <string name="permissions_description">FadCam ta da staso videos recording aw save kawalo lapara yaw chand ejazat darkar de.</string>
+    <string name="permissions_description">LensLock ta da staso videos recording aw save kawalo lapara yaw chand ejazat darkar de.</string>
     <string name="grant_permissions">Ejazat Werka</string>
     <string name="permissions_note">Da dwam lapara bayad tol ejazat werka.</string>
     <string name="permissions_granted">Tol ejazat warkel shwe. Os shuru kawali shi!</string>
     <string name="disable_battery_optimization">Battery Optimization Ghair Faal Ka</string>
     <string name="battery_optimization_disabled">Battery optimization ghair faal shu</string>
     <string name="onboarding_human_title">Da Kor Qawaneed</string>
-    <string name="onboarding_human_desc">Dwa chatek khabare, bia ba dakhil ye. Ka razi na ye, FadCam os uninstall ka.</string>
+    <string name="onboarding_human_desc">Dwa chatek khabare, bia ba dakhil ye. Ka razi na ye, LensLock os uninstall ka.</string>
     <string name="onboarding_human_button">Dakhil me ka!</string>
     <string name="onboarding_permissions_section">Ejazat</string>
     <string name="onboarding_battery_section">Batri</string>
     <string name="onboarding_permission_granted">Warkel shwe</string>
     <string name="onboarding_permission_required">Zaroori</string>
-    <string name="onboarding_human_agreement_responsible">Za ba FadCam pa masulyat sara karawam aw da noro privacy ba manam.</string>
+    <string name="onboarding_human_agreement_responsible">Za ba LensLock pa masulyat sara karawam aw da noro privacy ba manam.</string>
     <string name="onboarding_human_agreement_legal">Za %1$s ta razee yam aw %2$s manam.</string>
     <string name="onboarding_terms_of_use">Da Estefada Sharte</string>
     <string name="onboarding_privacy_policy">Da Privacy Palisi</string>
@@ -2326,9 +2326,9 @@ Da tase da hamisha paara.</string>
     <string name="onboarding_permissions_kicker">ACCESS // ZAROORI</string>
     <string name="onboarding_human_kicker">OATH // DA ESTEFADA QAWANEED</string>
     <string name="onboarding_dossier_title">Da background video no. 1 recorder.</string>
-    <string name="onboarding_dossier_lede">Da FadCam da Hybrid MP4 pipeline pa maddad chalu. Sta recordings crashes, khali batteries aw nagahani shutdowns ta muqawimat kawi — da akhri second pory playable.</string>
+    <string name="onboarding_dossier_lede">Da LensLock da Hybrid MP4 pipeline pa maddad chalu. Sta recordings crashes, khali batteries aw nagahani shutdowns ta muqawimat kawi — da akhri second pory playable.</string>
     <string name="onboarding_capabilities_title">Wakht rasedale chi yaw chand\napps uninstall ka.</string>
-    <string name="onboarding_capabilities_lede">FadCam da haghwi karuna ham kawi. Ho, tol. Bela trackers aw dark patterns.</string>
+    <string name="onboarding_capabilities_lede">LensLock da haghwi karuna ham kawi. Ho, tol. Bela trackers aw dark patterns.</string>
     <string name="onboarding_feature_background_desc">Hatta chi screen off wi ham recording ka, da crash-resistant Hybrid MP4 technology pa maddad.</string>
     <string name="onboarding_feature_screen_title">Skrin recording</string>
     <string name="onboarding_feature_screen_desc">Khpal screen da drawing tools, layers aw pages sara recording ka.</string>
@@ -2347,11 +2347,11 @@ Da tase da hamisha paara.</string>
     <string name="onboarding_next">Bela</string>
     <string name="onboarding_done">Mukammal</string>
     <string name="onboarding_mini_heading">Aw mung la os khatam na yu.</string>
-    <string name="onboarding_mini_support">Mini apps. Da harge wara tools, da FadCam dakhil ke.</string>
+    <string name="onboarding_mini_support">Mini apps. Da harge wara tools, da LensLock dakhil ke.</string>
     <string name="onboarding_mini_more">Noro mini apps zur razee.</string>
-    <string name="onboarding_payoff_title">%1$d karuna. Yaw FadCam.</string>
+    <string name="onboarding_payoff_title">%1$d karuna. Yaw LensLock.</string>
     <string name="onboarding_payoff_support">Wakht rasedale chi da haghwi extra apps ta khuda hafiz wai.</string>
-    <string name="onboarding_lite_full_note">FadCam Full da 10 apps badal kawi.</string>
+    <string name="onboarding_lite_full_note">LensLock Full da 10 apps badal kawi.</string>
     <string name="onboarding_demo_person">SARI</string>
     <string name="onboarding_demo_car">GAREY</string>
     <string name="onboarding_demo_knife">CHAKU</string>
@@ -2417,8 +2417,8 @@ Da tase da hamisha paara.</string>
         <item quantity="one">1 kaal wakh sara</item>
         <item quantity="other">%d kaala wakh sara</item>
     </plurals>
-    <string name="lite_promo_header">Da FadCam kuchni wror</string>
-    <string name="lite_promo_subtitle">Da FadCam las kuchni version pa hara wraz recording. Wazol, no ads.</string>
+    <string name="lite_promo_header">Da LensLock kuchni wror</string>
+    <string name="lite_promo_subtitle">Da LensLock las kuchni version pa hara wraz recording. Wazol, no ads.</string>
     <string name="setting_tab_transition_speed">Da Tabduno Badal Suraat</string>
     <string name="helper_tab_transition_speed">Da tab pa badalolo ke da fade wakht. Wakh sara badal lapara Band intikhab ka.</string>
     <string name="tab_transition_off">Band (wakh sara)</string>
@@ -2455,7 +2455,7 @@ Da tase da hamisha paara.</string>
     <string name="assets_import_incomplete">Da yawazi da %2$s hissa de. %1$s ham ta ariyati lari. Tol fileuna ye yawzay wutakai.</string>
     <string name="assets_import_too_many">Der fileuna intikhab shwi. Yawazi da de hisse fileuna wutakai.</string>
     <string name="assets_remove_title">%1$s lari kri?</string>
-    <string name="assets_remove_body">Da FadCam khasiyati ba tar hagh kar na kawi che bya ye warzyatu: %1$s.\n\nHagh recordings che pehla mo kri asar na lari.</string>
+    <string name="assets_remove_body">Da LensLock khasiyati ba tar hagh kar na kawi che bya ye warzyatu: %1$s.\n\nHagh recordings che pehla mo kri asar na lari.</string>
     <string name="assets_banner_meta">%1$s MB download · %2$s · internet connection ta ariyati lari</string>
     <string name="assets_banner_manage">Download Manager</string>
     <string name="assets_banner_dismiss">Os wakh penhan kri</string>
@@ -2489,10 +2489,10 @@ Da tase da hamisha paara.</string>
     <string name="asset_download_resume">Dwam</string>
     <string name="asset_download_paused">Wadral shu · da dwam lapara tap kri</string>
     <string name="asset_download_summary_many">%1$d hissay download kegi</string>
-    <string name="asset_download_summary_body">Da dagho downloaduno manager lapara FadCam pranzi</string>
+    <string name="asset_download_summary_body">Da dagho downloaduno manager lapara LensLock pranzi</string>
     <string name="settings_section_downloads">Download Manager</string>
     <string name="assets_subtitle">Hagh engines aw models che taso ye warzyat ya lari kawalai shi</string>
-    <string name="assets_intro">Dzinay FadCam khasiyati tar hagh pore bandi pati kegi che dalta yawa hissa warzyatu. Hich na download kegi tar hagh che Download ta tap kri. Tol open-source di, pa [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) ke da jorolo larkhawono sara khpara shwi.</string>
+    <string name="assets_intro">Dzinay LensLock khasiyati tar hagh pore bandi pati kegi che dalta yawa hissa warzyatu. Hich na download kegi tar hagh che Download ta tap kri. Tol open-source di, pa [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) ke da jorolo larkhawono sara khpara shwi.</string>
     <string name="assets_source_row_title">Sarchina aw Licenseuna</string>
     <string name="assets_source_row_subtitle">Pa GitHub ke pranistal kegi</string>
     <string name="assets_resume_hint">La hagh zay na dwam kawi che wadred. Hich dwa wara na download kegi.</string>
@@ -2518,9 +2518,9 @@ Da tase da hamisha paara.</string>
     <string name="fadcam_pro_owned_note">Da project pa mlatarr manana. Pwoshtane ya kda masala lari? Har wakht pa Discord rabta ka.</string>
     <string name="fadcam_pro_offer_after_beta">Yaw payment, har mustaqbil update shamil de.</string>
     <string name="fadcam_pro_price_note">Tol dre app una · da umar updates</string>
-    <string name="fadcam_pro_feature_notes_desc">FadCam da yaw sada yadashtuno app pa shaa.</string>
-    <string name="fadcam_pro_feature_calc_desc">FadCam da yaw kari calculator pa shaa.</string>
-    <string name="fadcam_pro_feature_weather_desc">FadCam da yaw mausam app pa shaa.</string>
+    <string name="fadcam_pro_feature_notes_desc">LensLock da yaw sada yadashtuno app pa shaa.</string>
+    <string name="fadcam_pro_feature_calc_desc">LensLock da yaw kari calculator pa shaa.</string>
+    <string name="fadcam_pro_feature_weather_desc">LensLock da yaw mausam app pa shaa.</string>
 
     <string name="video_menu_save_move_desc">File Downloads/FadCam ta move ka (storage zay save kawi)</string>
     <string name="records_delete_notification_channel_desc">Da Records ke pasmanzar delete kawalo pishraft aw nateejay.</string>
@@ -2593,7 +2593,7 @@ Da tase da hamisha paara.</string>
     <string name="home_elapsed_size_small_desc">Da zyada tight card dapara tar warak timer qadd</string>
     <string name="home_elapsed_size_medium_desc">Da elapsed timer dapara manzani default qadd</string>
     <string name="home_elapsed_size_large_desc">Da zeati emphasis dapara tar lwar timer qadd</string>
-    <string name="home_elapsed_flag_show">FadSec Lab flag woyai (Default)</string>
+    <string name="home_elapsed_flag_show">LensLock flag woyai (Default)</string>
     <string name="home_elapsed_background_black">Tor card (Default)</string>
     <string name="home_storage_indicator_ring_desc">Mojood jai yao compact daira ke woyai</string>
     <string name="home_storage_total_option_desc">Slash aw jumla zakhira qimat woyai ya pat ka</string>
@@ -2709,8 +2709,8 @@ Da tase da hamisha paara.</string>
     <string name="restore_success_message">%1$d items %2$s ta successfully restore shwe</string>
     <string name="project_name_hint">lapa, Tutorial video, Game recording</string>
     <string name="tap_to_add_description">Description ziyatolo lapa tap ka</string>
-    <string name="onboarding_dossier_kicker">FADCAM // ZAATI SABTAWUNKAI</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // MULTIMEDIA TOLGA</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // ZAATI SABTAWUNKAI</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // MULTIMEDIA TOLGA</string>
     <string name="onboarding_feature_background_title">Pasmanzar recording</string>
     <string name="onboarding_feature_forensic_title">Forensic tahlil</string>
     <string name="prefs_reset_subtitle">Factory defaults (DELETE waleekay)</string>
@@ -2734,7 +2734,7 @@ Da tase da hamisha paara.</string>
     <string name="shape_picker_triangle">Sulas</string>
     <string name="remote_excellent">Der Kha</string>
     <string name="home_elapsed_font_ubuntu">Ubuntu (Default)</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\nDa GPL-3.0 laisans landi de</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nDa GPL-3.0 laisans landi de</string>
     <string name="arabic_date_month_arabic_numbers_english">Arabi miwasht, English shmere</string>
     <string name="arabic_date_description_full_arabic">Pura Arabi (7 Safar 1447)</string>
     <string name="arabic_date_description_mixed">Arabi miwasht, English shmere</string>
@@ -2751,14 +2751,14 @@ Da tase da hamisha paara.</string>
     <string name="open_source_licenses_unavailable">Da laisans maloomat pa de build ki nishta.</string>
     <string name="open_source_licenses_external_terms">Da sharte pa build ki shamil nedai shi aw online dastiyab di:</string>
     <string name="open_source_licenses_no_text">Da sharte bia wesh kawalai nedai shi aw online copy nishta.</string>
-    <string name="open_source_licenses_footer">FadCam khpal da GPL-3.0 laisans landi de. Porta yadawane da hagh dreyam-lar code pura kigi che FadCam pa bandi jor shwe de.</string>
+    <string name="open_source_licenses_footer">LensLock khpal da GPL-3.0 laisans landi de. Porta yadawane da hagh dreyam-lar code pura kigi che LensLock pa bandi jor shwe de.</string>
     <string name="storage_helper_current_custom_prefix">Osany khoso folder:</string>
     <string name="stream_bitrate">Bitreyt: %1$s</string>
-    <string name="follow_on_x_sub">Khabaruna aw updates da FadSec Lab na</string>
+    <string name="follow_on_x_sub">Khabaruna aw updates da LensLock na</string>
     <string name="whats_new_discord">Zamung Discord community ki shamil shae</string>
     <string name="privacy_black_min_one_method">La na yao watan lara ba faal pati shi.</string>
     <string name="pro_screen_cloud">FadDrive sync kawal</string>
-    <string name="patreon_footer_text">Jor shwa    pa FadSec Lab ki   </string>
+    <string name="patreon_footer_text">Jor shwa    pa LensLock ki   </string>
     <string name="duration_unit_days">w</string>
     <string name="duration_unit_hours">saa</string>
     <string name="duration_unit_minutes">dq</string>

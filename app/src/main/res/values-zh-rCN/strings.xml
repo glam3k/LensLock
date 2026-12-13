@@ -4,17 +4,17 @@
     <string name="trash_auto_delete_info_immediate">项目将立即删除。</string>
     <string name="app_icon_description">为您的应用选择图标和名称。这将更改其在主屏幕上的显示方式。</string>
     <string name="check_for_updates">检查更新</string>
-    <string name="fadsec_info">FadCam是FadSec实验室套件的一部分。欲了解更多详情，请点击下方查看源码按钮。</string>
+    <string name="fadsec_info">LensLock是LensLock实验室套件的一部分。欲了解更多详情，请点击下方查看源码按钮。</string>
     <string name="app_description"><![CDATA[
-    FadCam是一个以隐私为首要重心的开源无广告的视频录制软件. 此软件能通过Github和README中的官方链接获取.
+    LensLock是一个以隐私为首要重心的开源无广告的视频录制软件. 此软件能通过Github和README中的官方链接获取.
     <br/><br/>
-    FadCam 已在热门的 YouTube 频道中亮相，如 <font color="#cfbafd">HowToMen</font> 和 <font color="#cfbafd">Xtream Droid</font>，还在 <font color="#cfbafd">GrapheneOS</font> 及其他 55+ 著名平台上被讨论。
+    LensLock 已在热门的 YouTube 频道中亮相，如 <font color="#cfbafd">HowToMen</font> 和 <font color="#cfbafd">Xtream Droid</font>，还在 <font color="#cfbafd">GrapheneOS</font> 及其他 55+ 著名平台上被讨论。
     ]]></string>
     <string name="view_source_code">查看源码</string>
     <string name="send_email">发送邮件</string>
     <string name="join_community">加入社区获得帮助，分享点子以及获得软件更新</string>
     <string name="privacy_information">隐私须知</string>
-    <string name="copyright_info">© FadSec Lab  2024-2026\nhttps://fadcam.fadseclab.com\n根据 GPL-3.0 许可授权</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\n根据 GPL-3.0 许可授权</string>
     <string-array name="tips_widget">
         <item>1/11 | 长按画面预览区可以关掉它</item>
         <item>2/11 | 长按时间小组件选择其显示方式</item>
@@ -56,13 +56,13 @@
     <string name="ui_preview_area">预览区</string>
     <string-array name="questions_array" tools:ignore="InconsistentArrays">
         <item>免责声明</item>
-        <item>FadCam会收集用户数据吗?</item>
-        <item>FadCam是否有广告?</item>
-        <item>为什么FadCam会请求访问位置信息?</item>
+        <item>LensLock会收集用户数据吗?</item>
+        <item>LensLock是否有广告?</item>
+        <item>为什么LensLock会请求访问位置信息?</item>
         <item>为什么需要互联网权限？</item>
         <item>是否会有数据存储在外部服务器?</item>
         <item>视频录制完后会发生什么?</item>
-        <item>FadCam有没有将我的数据分享给第三方?</item>
+        <item>LensLock有没有将我的数据分享给第三方?</item>
         <item> </item>
         <item> </item>
         <item>使用问题</item>
@@ -77,15 +77,15 @@
         <item> </item>
     </string-array>
     <string-array name="answers_array" tools:ignore="InconsistentArrays">
-        <item>FadCam不支持任何不道德或非法使用本软件的行为。未经允许的监视或侵犯隐私等滥用行为均严重违反我们的原则. FadCam作者对任何滥用本应用程序的行为以及导致的结果概不负责.
+        <item>LensLock不支持任何不道德或非法使用本软件的行为。未经允许的监视或侵犯隐私等滥用行为均严重违反我们的原则. LensLock作者对任何滥用本应用程序的行为以及导致的结果概不负责.
         </item>
-        <item>不, FadCam不收集任何用户数据.</item>
-        <item>不, FadCam无广告.</item>
+        <item>不, LensLock不收集任何用户数据.</item>
+        <item>不, LensLock无广告.</item>
         <item>用于添加位置信息水印的功能.</item>
         <item>用于自动检查更新。</item>
         <item>不, 所有数据都会存储在你的设备上.</item>
         <item>你录制的视频都只会存储在手机里.</item>
-        <item>不，FadCam 不会共享或收集任何数据，甚至不会收集崩溃日志。</item>
+        <item>不，LensLock 不会共享或收集任何数据，甚至不会收集崩溃日志。</item>
         <item> </item>
         <item> </item>
         <item> </item>
@@ -102,9 +102,9 @@
     <string name="note_under_dev">重要提示: 本软件仍处于开发阶段，新功能会逐步加入。</string>
     <string name="button_readme_github">GitHub仓库</string>
     <string name="discord_title">Discord服务器</string>
-    <string name="thankyou_msg">感谢你使用FadCam!</string>
+    <string name="thankyou_msg">感谢你使用LensLock!</string>
     <string name="settings_title">设置</string>
-    <string name="array_watermark_time_fadcam">时间与\"Fadcam\"字样</string>
+    <string name="array_watermark_time_fadcam">时间与\"LensLock\"字样</string>
     <string name="array_watermark_timeonly">仅时间</string>
     <string name="array_watermark_nomark">无水印</string>
     <string name="toast_video_not_found">出错：视频未找到</string>
@@ -193,10 +193,10 @@
     <string name="setting_debug_title">调试日志</string>
     <!-- Onboarding Settings -->
     <string name="setting_onboarding_title">下次启动时显示引导</string>
-    <string name="note_onboarding">启用后，下次打开FadCam时将看到应用介绍和权限指南。</string>
+    <string name="note_onboarding">启用后，下次打开LensLock时将看到应用介绍和权限指南。</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">启动时自动检查更新</string>
-    <string name="note_auto_update_check">启用后，FadCam 会向 GitHub 检查是否有更新的版本。它只在你打开应用时运行，最多每小时一次——绝不在后台运行。\n\n该检查是向本应用的公开发布订阅源发送的普通 GET 请求。不会发送任何关于你的信息：没有账号、没有标识符、没有统计分析。点按可查看应用读取的同一个订阅源：\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\n该请求发往 GitHub，因此适用 GitHub 的隐私政策，而不是 FadCam 的。\n（默认：开启）</string>
+    <string name="note_auto_update_check">启用后，LensLock 会向 GitHub 检查是否有更新的版本。它只在你打开应用时运行，最多每小时一次——绝不在后台运行。\n\n该检查是向本应用的公开发布订阅源发送的普通 GET 请求。不会发送任何关于你的信息：没有账号、没有标识符、没有统计分析。点按可查看应用读取的同一个订阅源：\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\n该请求发往 GitHub，因此适用 GitHub 的隐私政策，而不是 LensLock 的。\n（默认：开启）</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">存储位置</string>
     <string name="storage_location_description">选择保存录像的位置。</string>
@@ -462,11 +462,11 @@
     <string name="watermark_preview_heading">预览</string>
     <string name="watermark_options_heading">选项</string>
     <string name="watermark_style_row_title">水印样式</string>
-    <string name="watermark_style_time_fadcam_label">FadCam 时间</string>
+    <string name="watermark_style_time_fadcam_label">LensLock 时间</string>
     <string name="watermark_style_timeonly_label">时间戳</string>
     <string name="watermark_style_badge_label">仅品牌标签</string>
     <string name="watermark_style_none_label">无水印</string>
-    <string name="helper_watermark_preview">水印将以此样式显示在录制视频的左上角。\n冷知识：FadCam v1.0 的首发时间为 2024年7月10日 下午04:47。</string>
+    <string name="helper_watermark_preview">水印将以此样式显示在录制视频的左上角。\n冷知识：LensLock v1.0 的首发时间为 2024年7月10日 下午04:47。</string>
     <string name="location_watermark_sheet_title">位置叠加</string>
     <string name="location_watermark_switch_label">位置叠加</string>
     <string name="helper_location_overlay_short">在水印下方添加大致坐标。</string>
@@ -486,7 +486,7 @@
     <string name="widget_black_background_title">黑色背景</string>
     <string name="widget_arabic_date_title">阿拉伯历日期</string>
     <string name="widget_arabic_date_format_title">阿拉伯历日期格式</string>
-    <string name="widget_branding_title">FadSecLab 品牌标识</string>
+    <string name="widget_branding_title">LensLock 品牌标识</string>
     <string name="widget_time_format_12h">12小时制 (3:30 PM)</string>
     <string name="widget_time_format_24h">24小时制 (15:30)</string>
     <string name="widget_option_disabled">已禁用</string>
@@ -805,9 +805,9 @@
     <string name="new_project">新建项目</string>
     <string name="delete">删除</string>
     <string name="fadcam_pro_subtitle">完全私密的高级功能</string>
-    <string name="fadcam_pro_get_button">获取 FadCam Pro</string>
-    <string name="fadcam_pro_support_message">FadCam 将永远保持免费，无广告、无追踪。这个项目完全由我一个人独立维护，需要持续的时间和精力。升级到 Pro（目前免费）有助于支持开发，作为回报，我能够在完整的免费版本之外，通过 Pro 功能提供额外价值。感谢您支持这个项目 :)</string>
-    <string name="fadcam_pro_separate_apk">独立应用 • 与 FadCam 配合使用</string>
+    <string name="fadcam_pro_get_button">获取 LensLock Pro</string>
+    <string name="fadcam_pro_support_message">LensLock 将永远保持免费，无广告、无追踪。这个项目完全由我一个人独立维护，需要持续的时间和精力。升级到 Pro（目前免费）有助于支持开发，作为回报，我能够在完整的免费版本之外，通过 Pro 功能提供额外价值。感谢您支持这个项目 :)</string>
+    <string name="fadcam_pro_separate_apk">独立应用 • 与 LensLock 配合使用</string>
     <string name="fadcam_pro_feature_everything_icon">全部</string>
     <string name="fadcam_pro_feature_everything">全部</string>
     <string name="codec_hevc_incompatible_title">不支持 H.265 编解码器进行直播</string>
@@ -905,7 +905,7 @@
 <string name="cloud_account_device_id">设备ID</string>
 
 <!-- cloud_account_device_name_desc -->
-<string name="cloud_account_device_name_desc">此名称将显示在您的FadSec Cloud仪表盘中</string>
+<string name="cloud_account_device_name_desc">此名称将显示在您的LensLock Cloud仪表盘中</string>
 
 <!-- cloud_account_device_name_hint -->
 <string name="cloud_account_device_name_hint">输入设备名称（例如：我的手机）</string>
@@ -953,7 +953,7 @@
 <string name="cloud_streaming_status_off">仅在本地直播</string>
 
 <!-- cloud_streaming_status_on -->
-<string name="cloud_streaming_status_on">正在上传到FadSec Cloud</string>
+<string name="cloud_streaming_status_on">正在上传到LensLock Cloud</string>
 
 <!-- cloud_streaming_title -->
 <string name="cloud_streaming_title">云直播</string>
@@ -972,7 +972,7 @@
 <string name="digital_forensics_enable">启用数字取证</string>
 
 <!-- digital_forensics_enable_helper -->
-<string name="digital_forensics_enable_helper">将此视为您的智能证据传感器。启用后，FadCam会保存检测活动的时间线，方便您稍后跳转到重要时刻。</string>
+<string name="digital_forensics_enable_helper">将此视为您的智能证据传感器。启用后，LensLock会保存检测活动的时间线，方便您稍后跳转到重要时刻。</string>
 
 
 
@@ -1200,10 +1200,10 @@
 <string name="e2e_encryption_not_configured">未配置 — 配置以启用云直播</string>
 
 <!-- e2e_encryption_setup_desc -->
-<string name="e2e_encryption_setup_desc">您的FadSec ID密码用于生成流加密密钥。此密码必须与您在FadCam仪表盘上查看直播时使用的密码一致。</string>
+<string name="e2e_encryption_setup_desc">您的LensLock ID密码用于生成流加密密钥。此密码必须与您在LensLock仪表盘上查看直播时使用的密码一致。</string>
 
 <!-- e2e_encryption_setup_hint -->
-<string name="e2e_encryption_setup_hint">输入您的FadSec ID密码</string>
+<string name="e2e_encryption_setup_hint">输入您的LensLock ID密码</string>
 
 <!-- e2e_encryption_setup_title -->
 <string name="e2e_encryption_setup_title">设置端到端加密密码</string>
@@ -1429,11 +1429,11 @@
 <string name="faditor_home_tagline">轻量级视频编辑器</string>
 
 <!-- faditor_info_convert_desc -->
-<string name="faditor_info_convert_desc">FadCam以防崩溃格式（称为分段MP4即fMP4）录制。与具有一个最终容器的标准MP4不同，fMP4将视频写入小的独立块。这意味着即使应用崩溃或录制突然停止，您的录像也能保持完整。
+<string name="faditor_info_convert_desc">LensLock以防崩溃格式（称为分段MP4即fMP4）录制。与具有一个最终容器的标准MP4不同，fMP4将视频写入小的独立块。这意味着即使应用崩溃或录制突然停止，您的录像也能保持完整。
 
 然而，外部视频播放器、相册应用和文件管理器将无法拖动、预览或显示这些文件的正确时长。这不是一个缺陷 — 这是为提高可靠性而做出的有意的设计权衡。
 
-如果您计划将视频存储在FadCam之外（Google Drive、计算机或任何其他位置），必须先进行转换。否则文件将无法正常播放。
+如果您计划将视频存储在LensLock之外（Google Drive、计算机或任何其他位置），必须先进行转换。否则文件将无法正常播放。
 
 转换方法：只需在此处（Faditor Mini）打开视频并点击导出。转换后的标准MP4将出现在您的记录选项卡中，即可保存到相册或分享到任何地方。该过程即时且无损 — 无需重新编码或降低质量。</string>
 
@@ -1447,7 +1447,7 @@
 <string name="faditor_info_export_title">导出的文件</string>
 
 <!-- faditor_info_how_desc -->
-<string name="faditor_info_how_desc">从您的设备或FadCam录制中选择任意视频。使用时间线逐帧裁剪，然后导出。所有处理均在您的设备本地完成 — 没有任何内容上传。
+<string name="faditor_info_how_desc">从您的设备或LensLock录制中选择任意视频。使用时间线逐帧裁剪，然后导出。所有处理均在您的设备本地完成 — 没有任何内容上传。
 
 您的编辑进度每几秒自动保存一次，在离开编辑器时也会保存，因此即使应用意外关闭也不会丢失工作。</string>
 
@@ -1481,7 +1481,7 @@
 
 
 <!-- faditor_no_recordings -->
-<string name="faditor_no_recordings">尚未找到录制文件。开始使用FadCam录制即可在这里看到您的视频。</string>
+<string name="faditor_no_recordings">尚未找到录制文件。开始使用LensLock录制即可在这里看到您的视频。</string>
 
 <!-- faditor_play_pause -->
 <string name="faditor_play_pause">播放或暂停</string>
@@ -1490,7 +1490,7 @@
 <string name="faditor_recent_projects">最近项目</string>
 
 <!-- faditor_recordings_helper -->
-<string name="faditor_recordings_helper">从您的活跃存储位置使用FadCam录制的视频</string>
+<string name="faditor_recordings_helper">从您的活跃存储位置使用LensLock录制的视频</string>
 
 <!-- faditor_redo -->
 <string name="faditor_redo">重做</string>
@@ -1518,7 +1518,7 @@
 <string name="faditor_selected_count">已选 %1$d 项</string>
 
 <!-- faditor_source_chooser_desc -->
-<string name="faditor_source_chooser_desc">从相册选择视频或从FadCam录制中选择</string>
+<string name="faditor_source_chooser_desc">从相册选择视频或从LensLock录制中选择</string>
 
 
 <!-- faditor_speed_title -->
@@ -1913,7 +1913,7 @@
 <string name="fullscreen_preview_close">关闭全屏</string>
 
 <!-- fullscreen_preview_enter -->
-<string name="fullscreen_preview_enter">FadCam预览</string>
+<string name="fullscreen_preview_enter">LensLock预览</string>
 
 <!-- fullscreen_preview_not_recording -->
 <string name="fullscreen_preview_not_recording">请先开始录制以使用全屏预览</string>
@@ -2060,10 +2060,10 @@
 <string name="home_elapsed_display_option_desc">在紧凑内联已用时间和数字时钟格式之间切换</string>
 
 <!-- home_elapsed_flag_helper -->
-<string name="home_elapsed_flag_helper">选择是否在已用时间后显示FadSec Lab标志。</string>
+<string name="home_elapsed_flag_helper">选择是否在已用时间后显示LensLock标志。</string>
 
 <!-- home_elapsed_flag_hide -->
-<string name="home_elapsed_flag_hide">隐藏FadSec Lab标志</string>
+<string name="home_elapsed_flag_hide">隐藏LensLock标志</string>
 
 <!-- home_elapsed_flag_hide_desc -->
 <string name="home_elapsed_flag_hide_desc">保持已用计时器区域简洁，不带旗帜装饰</string>
@@ -2072,10 +2072,10 @@
 <string name="home_elapsed_flag_option">标志强调</string>
 
 <!-- home_elapsed_flag_option_desc -->
-<string name="home_elapsed_flag_option_desc">显示或隐藏计时器后的FadSec Lab标志</string>
+<string name="home_elapsed_flag_option_desc">显示或隐藏计时器后的LensLock标志</string>
 
 <!-- home_elapsed_flag_show -->
-<string name="home_elapsed_flag_show">显示FadSec Lab标志（默认）</string>
+<string name="home_elapsed_flag_show">显示LensLock标志（默认）</string>
 
 <!-- home_elapsed_flag_show_desc -->
 <string name="home_elapsed_flag_show_desc">在计时器后显示品牌旗帜装饰</string>
@@ -2422,7 +2422,7 @@
 <string name="mini_app_torch_title">手电筒</string>
 
 <!-- mini_apps_planned_shortcuts_desc -->
-<string name="mini_apps_planned_shortcuts_desc">主屏幕快捷方式，无需先打开FadCam即可即时访问任何迷你应用。
+<string name="mini_apps_planned_shortcuts_desc">主屏幕快捷方式，无需先打开LensLock即可即时访问任何迷你应用。
 
 基于Intent的自动化支持（Tasker、MacroDroid等），用于以编程方式触发迷你应用 — 从自动化工作流中使用二维码扫描、手电筒等功能。</string>
 
@@ -2509,7 +2509,7 @@
 <!-- motion_lab_fps_value -->
 
 <!-- motion_lab_info_body -->
-<string name="motion_lab_info_body">这是FadCam的运动自动录制功能。
+<string name="motion_lab_info_body">这是LensLock的运动自动录制功能。
 
 简单来说的工作原理：
 - 您的摄像头保持活动状态，在设备上实时分析帧。
@@ -2590,7 +2590,7 @@
 <string name="automation_row_subtitle">按键映射、蓝牙遥控器、音量键</string>
 <string name="setting_volume_shutter_title">音量键快门</string>
 <string name="setting_volume_shutter_summary">音量键在主标签页用作相机快门</string>
-<string name="setting_volume_shutter_footer">在主标签页，音量键就是您的快门：\n• 单击 — 拍照\n• 双击 — 切换相机\n• 长按 — 开始或停止录制\n\n蓝牙遥控快门同样适用，可触发相同的操作。按键在 FadCam 主标签页打开时有效 — 未来版本将允许任意按键触发 FadCam 操作，即使在后台也可以。\n\n目前，可使用 MacroDroid 映射 FadCam 快捷方式 — 可在“设置 → 快捷方式和微件”中找到。</string>
+<string name="setting_volume_shutter_footer">在主标签页，音量键就是您的快门：\n• 单击 — 拍照\n• 双击 — 切换相机\n• 长按 — 开始或停止录制\n\n蓝牙遥控快门同样适用，可触发相同的操作。按键在 LensLock 主标签页打开时有效 — 未来版本将允许任意按键触发 LensLock 操作，即使在后台也可以。\n\n目前，可使用 MacroDroid 映射 LensLock 快捷方式 — 可在“设置 → 快捷方式和微件”中找到。</string>
 <string name="shortcuts_macrodroid_template">MacroDroid 官方模板：https://templates.macrodroid.com/view/28194</string>
 <string name="thermal_guardian_title">热力守护</string>
 <string name="thermal_guardian_row_subtitle">自动调整录制设置以防止过热</string>
@@ -2631,7 +2631,7 @@
 <string name="note_cam_dual_unsupported">您的设备不支持并发双摄像头录制。</string>
 
 <string-array name="notification_appearance_options">
-        <item>FadCam（默认）</item>
+        <item>LensLock（默认）</item>
         <item>系统更新</item>
         <item>下载</item>
         <item>同步</item>
@@ -2722,7 +2722,7 @@
 
 会出现一个黑色屏幕叠加层，使屏幕看起来像关闭了一样，同时录制仍在继续。
 
-点击主页选项卡顶部标题中的FadCam图标即可激活。</string>
+点击主页选项卡顶部标题中的LensLock图标即可激活。</string>
 
 <!-- privacy_black_mode_title -->
 <string name="privacy_black_mode_title">隐私黑屏</string>
@@ -3189,7 +3189,7 @@
 
 <!-- screen_rec_framerate -->
 <string name="screen_rec_framerate">帧率</string>
-    <string name="note_screen_codec">选择屏幕录制编码格式\n（默认：%1$s）\n提示：H.265 (HEVC) 在相同画质下文件更小。如果此设备没有可用的 HEVC 编码器，FadCam 将自动使用 H.264 录制。</string>
+    <string name="note_screen_codec">选择屏幕录制编码格式\n（默认：%1$s）\n提示：H.265 (HEVC) 在相同画质下文件更小。如果此设备没有可用的 HEVC 编码器，LensLock 将自动使用 H.264 录制。</string>
 
 <!-- screen_rec_orientation -->
 <string name="screen_rec_orientation">方向</string>
@@ -3217,7 +3217,7 @@
 <string name="screenshot_accessibility_enable_needed">在无障碍中启用"FadRec截图"以在无录制提示的情况下使用此快捷方式。</string>
 
 <!-- screenshot_accessibility_service_desc -->
-<string name="screenshot_accessibility_service_desc">为FadRec快捷方式捕获截图并保存到FadCam/FadShot。</string>
+<string name="screenshot_accessibility_service_desc">为FadRec快捷方式捕获截图并保存到LensLock/FadShot。</string>
 
 <!-- screenshot_capture_failed -->
 <string name="screenshot_capture_failed">无法捕获截图</string>
@@ -3243,13 +3243,13 @@
 <string name="fadcrypt_row_subtitle">加密并保护您的录制内容</string>
 
 <!-- shortcut_purpose_photo -->
-<string name="shortcut_purpose_photo">此快捷方式捕获后置摄像头照片并保存到FadCam/FadShot位置。</string>
+<string name="shortcut_purpose_photo">此快捷方式捕获后置摄像头照片并保存到LensLock/FadShot位置。</string>
 
 <!-- shortcut_purpose_photo_front -->
-<string name="shortcut_purpose_photo_front">此快捷方式捕获前置摄像头照片并保存到FadCam/FadShot位置。</string>
+<string name="shortcut_purpose_photo_front">此快捷方式捕获前置摄像头照片并保存到LensLock/FadShot位置。</string>
 
 <!-- shortcut_purpose_screenshot -->
-<string name="shortcut_purpose_screenshot">此快捷方式捕获屏幕截图并保存到FadCam/FadShot位置（请在设置 > 隐私 > 无障碍中启用无障碍权限）。</string>
+<string name="shortcut_purpose_screenshot">此快捷方式捕获屏幕截图并保存到LensLock/FadShot位置（请在设置 > 隐私 > 无障碍中启用无障碍权限）。</string>
 
 <!-- shortcut_purpose_start_current -->
 <string name="shortcut_purpose_start_current">此快捷方式使用当前选择的摄像头模式开始录制。</string>
@@ -3316,7 +3316,7 @@
 <string name="stream_notes_android14_screen">⚠️ Android 14+：系统限制阻止了屏幕关闭时的录制。解决方法：（1）在设置→安全中启用"黑屏模式"，或（2）禁用屏幕锁定（无PIN码/密码/指纹）。两者均可实现无缝远程录制。</string>
 
 <!-- stream_notes_cellular -->
-    <string name="stream_notes_cellular">⚠️ 仅限 WiFi：蜂窝网络会阻止传入连接，因此只有当手机和观看者处于同一 WiFi 网络时才能直播。\n\nFadCam Pro+ 是单独的层级，目前尚不可用。它将通过 FadCam 端到端加密的中继服务器，实现从任何位置（WiFi 或蜂窝网络）直播，无需端口转发或更改路由器。</string>
+    <string name="stream_notes_cellular">⚠️ 仅限 WiFi：蜂窝网络会阻止传入连接，因此只有当手机和观看者处于同一 WiFi 网络时才能直播。\n\nLensLock Pro+ 是单独的层级，目前尚不可用。它将通过 LensLock 端到端加密的中继服务器，实现从任何位置（WiFi 或蜂窝网络）直播，无需端口转发或更改路由器。</string>
 
 <!-- stream_only_desc -->
 <string name="stream_only_desc">直播但不保存到存储</string>
@@ -3627,7 +3627,7 @@
 <string name="watch_video_menu_desc">视频选项</string>
 
 <!-- watch_video_saved_toast -->
-<string name="watch_video_saved_toast">已保存到下载s/FadCam</string>
+<string name="watch_video_saved_toast">已保存到下载s/LensLock</string>
 
 <!-- watermark_accuracy_off -->
 <string name="watermark_accuracy_off">关</string>
@@ -3795,7 +3795,7 @@
     <string name="remote_client_events">客户端事件</string>
     <string name="remote_layers">图层</string>
     <string name="remote_access_endpoints_desc">通过以下 HTTP 端点访问您的流媒体服务器</string>
-    <string name="remote_control_via_api_desc">通过 API 调用远程控制 FadCam</string>
+    <string name="remote_control_via_api_desc">通过 API 调用远程控制 LensLock</string>
     <string name="remote_buffered_segments_desc">已缓冲的片段，准备进行流式传输</string>
     <string name="remote_battery_low_warning">⚠️ 电量不足 - 请立即连接充电器</string>
     <string name="remote_enter_percentage_hint">输入百分比</string>
@@ -3807,7 +3807,7 @@
     <string name="sidebar_beta_release">测试版</string>
     <string name="update_maybe_later">稍后再说</string>
     <string name="update_beta_title">测试版更新可用</string>
-    <string name="update_beta_desc">FadCam 测试版是一款独立应用，可与稳定版同时安装。它不会影响您的稳定版应用或其数据。\n\n安装测试版，在功能到达稳定版之前抢先体验。</string>
+    <string name="update_beta_desc">LensLock 测试版是一款独立应用，可与稳定版同时安装。它不会影响您的稳定版应用或其数据。\n\n安装测试版，在功能到达稳定版之前抢先体验。</string>
     <string name="update_get_beta">获取测试版</string>
     <string name="mini_apps_about_title">关于迷你应用</string>
     <string name="mini_apps_current_tools">当前工具</string>
@@ -3866,9 +3866,9 @@
     <string name="setting_app_icon">应用图标</string>
     <string name="setting_splash_screen">启动画面</string>
     <string name="splash_screen_dialog_title">选择启动画面</string>
-    <string name="splash_screen_helper">选择 FadCam 启动时显示的内容。</string>
+    <string name="splash_screen_helper">选择 LensLock 启动时显示的内容。</string>
     <string name="splash_style_avatar_desc">头像醒来、入睡并落入主页</string>
-    <string name="splash_style_flag">FadSec Lab 旗帜</string>
+    <string name="splash_style_flag">LensLock 旗帜</string>
     <string name="splash_style_flag_desc">经典旗帜启动画面</string>
 
     <!-- Audio Settings -->
@@ -3892,7 +3892,7 @@
     <string name="about_beta_available">\n\n测试版 v%s 可用</string>
     <string name="about_dialog_error">错误</string>
     <string name="about_get_beta">获取测试版</string>
-    <string name="about_fadcam_feedback">FadCam 反馈</string>
+    <string name="about_fadcam_feedback">LensLock 反馈</string>
 
     <!-- Video split sizes -->
     <string name="video_split_enabled_format">已启用 (%s)</string>
@@ -3909,7 +3909,7 @@
     <string name="settings_location_update_interval_5s">5.0 秒</string>
 
     <!-- Annotation toolbar -->
-    <string name="annotation_by_fadsec_lab">来自 FadSec Lab</string>
+    <string name="annotation_by_fadsec_lab">来自 LensLock</string>
     <string name="annotation_quick_access">快速访问</string>
     <string name="annotation_annotate">标注</string>
     <string name="annotation_enable_tools">启用工具</string>
@@ -4095,26 +4095,26 @@
     <string name="tutorial_dashcam_setup">行车记录仪设置</string>
 
     <!-- iOS Promo -->
-    <string name="fadcam_for_ios_title">FadCam iOS版</string>
-    <string name="ios_promo_title">FadCam 现已登陆 iOS！</string>
+    <string name="fadcam_for_ios_title">LensLock iOS版</string>
+    <string name="ios_promo_title">LensLock 现已登陆 iOS！</string>
     <string name="ios_promo_subtitle">你喜爱的同样注重隐私的相机应用，现已支持 iPhone</string>
 
     <!-- Trash section in Settings -->
     <string name="trash_settings_title">回收站</string>
     <string name="trash_settings_subtitle">恢复已删除的录制和文件</string>
-    <string name="trash_settings_info">此功能早已可用 — 只是隐藏在长按主屏幕顶部栏中的 FadCam 徽标之后。我们将其放在此处以便更容易发现。</string>
+    <string name="trash_settings_info">此功能早已可用 — 只是隐藏在长按主屏幕顶部栏中的 LensLock 徽标之后。我们将其放在此处以便更容易发现。</string>
     <string name="trash_settings_hide_button">隐藏此部分</string>
     <string name="trash_settings_hide_dialog_title">隐藏回收站部分？</string>
-    <string name="trash_settings_hide_dialog_message">回收站部分将从设置中消失。要恢复它，请通过长按主屏幕顶部栏中的 FadCam 徽标打开回收站，然后在其中启用「在设置中显示回收站」。</string>
+    <string name="trash_settings_hide_dialog_message">回收站部分将从设置中消失。要恢复它，请通过长按主屏幕顶部栏中的 LensLock 徽标打开回收站，然后在其中启用「在设置中显示回收站」。</string>
     <string name="trash_settings_hide_dialog_confirm">隐藏</string>
 
     <!-- Trash: Show in Settings toggle -->
     <string name="trash_show_in_settings_title">在设置中显示</string>
     <string name="trash_show_in_settings_desc">在设置页面添加回收站行以便快速访问</string>
-    <string name="fadcam_full_title">FadCam 高级用户</string>
+    <string name="fadcam_full_title">LensLock 高级用户</string>
     <string name="fadcam_full_subtitle">远程控制、运动侦测录像、取证分析等功能。试用完整版。</string>
-    <string name="app_usage_since_install">你已经使用 FadCam %1$s 了</string>
-    <string name="app_usage_since_install_title">已使用 FadCam</string>
+    <string name="app_usage_since_install">你已经使用 LensLock %1$s 了</string>
+    <string name="app_usage_since_install_title">已使用 LensLock</string>
 
 
     <string name="app_age_a_while">一段时间</string>
@@ -4123,17 +4123,17 @@
     <string name="pro_dossier_header">FADSEC LAB // 内部档案</string>
     <string name="pro_dossier_got_it">知道了</string>
     <string name="pro_reminder_intro_title">趁 Pro 还没开始演</string>
-    <string name="pro_reminder_intro_subtitle">你已经使用 FadCam %1$s 了。看看 Pro 能带来什么。</string>
+    <string name="pro_reminder_intro_subtitle">你已经使用 LensLock %1$s 了。看看 Pro 能带来什么。</string>
     <string name="pro_reminder_title_1">我们之间有故事</string>
     <string name="pro_reminder_title_2">Pro 开始吃醋了</string>
     <string name="pro_reminder_title_3">猜猜谁回来了</string>
     <string name="pro_reminder_title_4">这已经是我们的默契</string>
     <string name="pro_reminder_title_5">请装出惊讶的样子</string>
     <string name="pro_reminder_title_6">下周同一时间？</string>
-    <string name="pro_reminder_subtitle_1">和 FadCam 相伴 %1$s，你却还没见过 Pro。</string>
-    <string name="pro_reminder_subtitle_2">你已经使用 FadCam %1$s 了。Pro 开始觉得自己被冷落了。</string>
-    <string name="pro_reminder_subtitle_3">和 FadCam 相伴 %1$s。我回来提醒你 Pro 的事了。</string>
-    <string name="pro_reminder_subtitle_4">和 FadCam 相伴 %1$s。Pro 也想要一点关注。</string>
+    <string name="pro_reminder_subtitle_1">和 LensLock 相伴 %1$s，你却还没见过 Pro。</string>
+    <string name="pro_reminder_subtitle_2">你已经使用 LensLock %1$s 了。Pro 开始觉得自己被冷落了。</string>
+    <string name="pro_reminder_subtitle_3">和 LensLock 相伴 %1$s。我回来提醒你 Pro 的事了。</string>
+    <string name="pro_reminder_subtitle_4">和 LensLock 相伴 %1$s。Pro 也想要一点关注。</string>
     <string name="pro_reminder_subtitle_5">%1$s 过去了，我又来了。我把 Pro 也带来了。</string>
     <string name="pro_reminder_subtitle_6">已经 %1$s 了。Pro 来打个招呼。又来了。</string>
     <string name="pro_reminder_notification_title_1">Pro 觉得自己被冷落了</string>
@@ -4151,7 +4151,7 @@
     <string name="pro_reminder_back_toast_3">差点就逃掉了。点一下继续吧。</string>
     <string name="pro_reminder_after_title">升级到 Pro，我终于不会再烦你了。永远。</string>
     <string name="pro_reminder_notification_channel_name">Pro 提醒</string>
-    <string name="pro_reminder_notification_channel_description">关于 FadCam Pro 的每周提醒。Pro 版本不会显示。</string>
+    <string name="pro_reminder_notification_channel_description">关于 LensLock Pro 的每周提醒。Pro 版本不会显示。</string>
     <plurals name="pro_reminder_after_body">
         <item quantity="other">我 %1$d 天后回来。趁安静好好享受。</item>
     </plurals>
@@ -4160,7 +4160,7 @@
     <string name="pro_screen_calc_desc">一个看起来像计算器的独立应用。</string>
     <string name="pro_screen_calc_feature">计算器应用</string>
     <string name="pro_screen_calculator">计算器</string>
-    <string name="pro_screen_claim_body">由 FadCam 独家 Hybrid MP4 管线驱动——专为 Android 定制，让录制在崩溃、电量耗尽和突然关机后仍可播放，直到最后一秒。</string>
+    <string name="pro_screen_claim_body">由 LensLock 独家 Hybrid MP4 管线驱动——专为 Android 定制，让录制在崩溃、电量耗尽和突然关机后仍可播放，直到最后一秒。</string>
     <string name="pro_screen_claim_title">排名第一的后台录像应用</string>
     <string name="pro_screen_cloud">FadDrive 同步</string>
     <string name="pro_screen_cloud_desc">将你的录制安全备份到我们的加密云端。</string>
@@ -4175,14 +4175,14 @@
     <string name="pro_screen_direct_support">开发者支持</string>
     <string name="pro_screen_direct_support_desc">在 Discord 上获得开发者的帮助。</string>
         <string name="pro_screen_support_title">其他支持方式</string>
-    <string name="pro_screen_support_body">对 Pro 不感兴趣？你仍然可以通过 Patreon 或加密货币捐赠支持 FadCam。每一份贡献都帮助我们打造更多免费的开源软件。</string>
+    <string name="pro_screen_support_body">对 Pro 不感兴趣？你仍然可以通过 Patreon 或加密货币捐赠支持 LensLock。每一份贡献都帮助我们打造更多免费的开源软件。</string>
     <string name="pro_screen_patreon_desc">一次性捐赠或月度会员。</string>
     <string name="pro_screen_crypto_title">加密货币捐赠</string>
     <string name="pro_screen_crypto_desc">通过 Discord 或电子邮件联系我们。</string>
     <string name="pro_screen_stay_connected_title">保持联系</string>
     <string name="pro_screen_stay_connected_body">有问题、反馈，还是只想打个招呼？我们很乐意听到你的声音。</string>
     <string name="pro_screen_link_email">电子邮件</string>
-    <string name="pro_screen_support_email_subject">FadCam 支持咨询</string>
+    <string name="pro_screen_support_email_subject">LensLock 支持咨询</string>
     <string name="pro_screen_everything">所有免费功能</string>
     <string name="pro_screen_everything_desc">免费版中的一切均已包含。</string>
     <string name="pro_screen_fan_desc">你相信一个开源、隐私优先的应用与解决方案的未来。</string>
@@ -4208,10 +4208,10 @@
     <string name="pro_screen_owned_title">%1$s 已激活</string>
     <string name="pro_screen_price_detail">3 个私有 Pro 应用 · 终身更新</string>
     <string name="pro_screen_price_terms">一次性购买</string>
-    <string name="pro_screen_privacy_body">我们相信隐私应属于每个人。因此 FadCam 没有广告、跟踪器或数据收集。我们甚至不会自动收集崩溃报告。\n\n我们 100%% 开源，你可以看到应用如何运作。核心隐私功能永远不会被付费墙锁住。</string>
+    <string name="pro_screen_privacy_body">我们相信隐私应属于每个人。因此 LensLock 没有广告、跟踪器或数据收集。我们甚至不会自动收集崩溃报告。\n\n我们 100%% 开源，你可以看到应用如何运作。核心隐私功能永远不会被付费墙锁住。</string>
     <string name="pro_screen_privacy_title">隐私，今天。明天。永远。</string>
     <string name="pro_screen_purchase">解锁 Pro Bundle</string>
-    <string name="pro_screen_purchase_caption">打开 FadSec Lab 商店</string>
+    <string name="pro_screen_purchase_caption">打开 LensLock 商店</string>
     <string name="pro_screen_scroll_hint">滚动查看更多</string>
     <string name="pro_screen_scroll_top">回到顶部</string>
     <string name="pro_screen_soon_legend">Pro+ 和 Lab 等级即将推出。</string>
@@ -4220,7 +4220,7 @@
     <string name="pro_screen_weather">天气</string>
     <string name="pro_screen_weather_desc">一个看起来像天气应用的独立应用。</string>
     <string name="pro_screen_weather_feature">天气应用</string>
-    <string name="pro_screen_why_pro_body">FadCam 免费版已经包含许多其他应用收费的功能。我们相信好用的软件不应以你的隐私为代价。\n\n如果你觉得 FadCam 有价值并想支持我们的工作，Pro 是一种回馈方式，同时还能获得更多：三个独立的私有应用、抢先更新和其他额外内容，外加 FadCam 免费版已有的一切。\n\n你的支持也帮助我们在 FadSec Lab 继续打造开源、隐私优先的应用与解决方案。</string>
+    <string name="pro_screen_why_pro_body">LensLock 免费版已经包含许多其他应用收费的功能。我们相信好用的软件不应以你的隐私为代价。\n\n如果你觉得 LensLock 有价值并想支持我们的工作，Pro 是一种回馈方式，同时还能获得更多：三个独立的私有应用、抢先更新和其他额外内容，外加 LensLock 免费版已有的一切。\n\n你的支持也帮助我们在 LensLock 继续打造开源、隐私优先的应用与解决方案。</string>
     <string name="pro_screen_why_pro_title">那为什么还要 Pro？</string>
     <string name="pro_screen_bundle">三款私密应用。
 永久属于你。</string>
@@ -4234,14 +4234,14 @@
     <string name="pro_showcase_hint">解锁并探索应用。</string>
     <string name="pro_showcase_expand_desc">全屏打开手机</string>
     <string name="pro_showcase_collapse_desc">退出全屏</string>
-    <string name="pro_showcase_phone_desc">FadSec Lab 设备模型。屏幕显示三款 Pro 应用。向侧面拖动可旋转手机。</string>
+    <string name="pro_showcase_phone_desc">LensLock 设备模型。屏幕显示三款 Pro 应用。向侧面拖动可旋转手机。</string>
     <string name="pro_showcase_privacy_mark">隐私源于设计</string>
     <string name="pro_showcase_notes_hint">输入以添加备注</string>
     <string name="pro_showcase_weather_row1">湿度</string>
     <string name="pro_showcase_weather_row2">风力</string>
     <string name="pro_showcase_restart">重启</string>
     <string name="pro_showcase_access_title">摄像头和麦克风</string>
-    <string name="pro_showcase_access_body">天气应用在此预览中正在使用你的摄像头和麦克风。这是 FadCam 隐蔽通知的产品演示——实际上不会录制任何内容。</string>
+    <string name="pro_showcase_access_body">天气应用在此预览中正在使用你的摄像头和麦克风。这是 LensLock 隐蔽通知的产品演示——实际上不会录制任何内容。</string>
     <string name="pro_showcase_access_ok">知道了</string>
     <string name="pro_showcase_shutting_down">正在关机…</string>
     <string name="pro_showcase_starting">正在启动</string>
@@ -4255,20 +4255,20 @@
     <string name="pro_showcase_swipe_unlock">上滑解锁</string>
     <!-- Onboarding (redesigned) -->
     <string name="permissions_required">几项权限</string>
-    <string name="permissions_description">FadCam 需要几项权限来录制并保存你的视频。</string>
+    <string name="permissions_description">LensLock 需要几项权限来录制并保存你的视频。</string>
     <string name="grant_permissions">授予权限</string>
     <string name="permissions_note">你必须授予所有权限才能继续。</string>
     <string name="permissions_granted">已授予所有权限。你可以开始了！</string>
     <string name="disable_battery_optimization">关闭电池优化</string>
     <string name="battery_optimization_disabled">电池优化已关闭</string>
     <string name="onboarding_human_title">使用守则</string>
-    <string name="onboarding_human_desc">两件小事，之后即可进入。如果不同意，请立即卸载 FadCam。</string>
+    <string name="onboarding_human_desc">两件小事，之后即可进入。如果不同意，请立即卸载 LensLock。</string>
     <string name="onboarding_human_button">让我进去！</string>
     <string name="onboarding_permissions_section">权限</string>
     <string name="onboarding_battery_section">电池</string>
     <string name="onboarding_permission_granted">已授予</string>
     <string name="onboarding_permission_required">必需</string>
-    <string name="onboarding_human_agreement_responsible">我会负责任地使用 FadCam，并尊重他人的隐私。</string>
+    <string name="onboarding_human_agreement_responsible">我会负责任地使用 LensLock，并尊重他人的隐私。</string>
     <string name="onboarding_human_agreement_legal">我同意%1$s，并确认%2$s。</string>
     <string name="onboarding_terms_of_use">使用条款</string>
     <string name="onboarding_privacy_policy">隐私政策</string>
@@ -4281,12 +4281,12 @@
     <string name="onboarding_mini_qr_desc">扫描二维码并将扫描结果保存到录像。</string>
     <string name="onboarding_permissions_kicker">访问 // 必需</string>
     <string name="onboarding_human_kicker">誓言 // 使用规则</string>
-    <string name="onboarding_dossier_kicker">FADCAM // 私人录像机</string>
+    <string name="onboarding_dossier_kicker">LENSLOCK // 私人录像机</string>
     <string name="onboarding_dossier_title">排名第一的后台视频录像机。</string>
-    <string name="onboarding_dossier_lede">由 FadCam 的 Hybrid MP4 管线驱动。你的录像能经受崩溃、电量耗尽和突然关机——可播放到最后一秒。</string>
-    <string name="onboarding_capabilities_kicker">FADCAM // 多媒体套件</string>
+    <string name="onboarding_dossier_lede">由 LensLock 的 Hybrid MP4 管线驱动。你的录像能经受崩溃、电量耗尽和突然关机——可播放到最后一秒。</string>
+    <string name="onboarding_capabilities_kicker">LENSLOCK // 多媒体套件</string>
     <string name="onboarding_capabilities_title">是时候卸载\n几个应用了。</string>
-    <string name="onboarding_capabilities_lede">FadCam 也能完成它们的工作。是的，全部都能。没有任何追踪器或暗黑模式。</string>
+    <string name="onboarding_capabilities_lede">LensLock 也能完成它们的工作。是的，全部都能。没有任何追踪器或暗黑模式。</string>
     <string name="onboarding_feature_background_title">后台录制</string>
     <string name="onboarding_feature_background_desc">即使屏幕关闭也能录制，采用抗崩溃的 Hybrid MP4 技术。</string>
     <string name="onboarding_feature_screen_title">屏幕录制</string>
@@ -4307,11 +4307,11 @@
     <string name="onboarding_next">下一步</string>
     <string name="onboarding_done">完成</string>
     <string name="onboarding_mini_heading">还没结束。</string>
-    <string name="onboarding_mini_support">迷你应用。日常工具，直接内置在 FadCam 中。</string>
+    <string name="onboarding_mini_support">迷你应用。日常工具，直接内置在 LensLock 中。</string>
     <string name="onboarding_mini_more">更多迷你应用即将推出。</string>
-    <string name="onboarding_payoff_title">%1$d 项工作。一个 FadCam。</string>
+    <string name="onboarding_payoff_title">%1$d 项工作。一个 LensLock。</string>
     <string name="onboarding_payoff_support">是时候和那些多余的应用说再见了。</string>
-    <string name="onboarding_lite_full_note">FadCam Full 可替代 10 个应用。</string>
+    <string name="onboarding_lite_full_note">LensLock Full 可替代 10 个应用。</string>
     <string name="onboarding_demo_person">人物</string>
     <string name="onboarding_demo_evidence_gallery">证据图库</string>
     <string name="onboarding_demo_saved">已保存</string>
@@ -4345,7 +4345,7 @@
     <string name="support_on_patreon">在 Patreon 上支持我们</string>
     <string name="patreon_content_desc">在 Patreon 上支持我们</string>
     <string name="patreon_description">描述信息将由代码设置。</string>
-    <string name="patreon_footer_text">匠心打造于 FadSecLab</string>
+    <string name="patreon_footer_text">匠心打造于 LensLock</string>
     <string name="watermark_info_cd">水印信息</string>
     <string name="watermark_info_title">水印</string>
     <string name="watermark_info_intro_title">两套独立的水印设置</string>
@@ -4379,8 +4379,8 @@
         <item quantity="one">1 年前</item>
         <item quantity="other">%d 年前</item>
     </plurals>
-    <string name="lite_promo_header">FadCam 的小兄弟</string>
-    <string name="lite_promo_subtitle">更小巧的 FadCam，适合日常录制。免费，无广告。</string>
+    <string name="lite_promo_header">LensLock 的小兄弟</string>
+    <string name="lite_promo_subtitle">更小巧的 LensLock，适合日常录制。免费，无广告。</string>
     <string name="setting_tab_transition_speed">标签页切换速度</string>
     <string name="helper_tab_transition_speed">切换标签页时淡入淡出的持续时间。选择关闭可立即切换。</string>
     <string name="tab_transition_off">关闭（立即）</string>
@@ -4417,7 +4417,7 @@
     <string name="assets_import_incomplete">这只是 %2$s 的一部分。还需要 %1$s。请一次性选中它的所有文件。</string>
     <string name="assets_import_too_many">选择的文件过多。请只选择此组件的文件。</string>
     <string name="assets_remove_title">移除 %1$s？</string>
-    <string name="assets_remove_body">在你重新添加之前，以下 FadCam 功能将停止工作：%1$s。\n\n已完成的录制不受影响。</string>
+    <string name="assets_remove_body">在你重新添加之前，以下 LensLock 功能将停止工作：%1$s。\n\n已完成的录制不受影响。</string>
     <string name="assets_banner_meta">下载 %1$s MB · %2$s · 需要网络连接</string>
     <string name="assets_banner_manage">管理下载</string>
     <string name="assets_banner_dismiss">暂时隐藏</string>
@@ -4451,10 +4451,10 @@
     <string name="asset_download_resume">继续</string>
     <string name="asset_download_paused">已暂停 · 点击“继续”恢复</string>
     <string name="asset_download_summary_many">正在下载 %1$d 个组件</string>
-    <string name="asset_download_summary_body">打开 FadCam 管理这些下载</string>
+    <string name="asset_download_summary_body">打开 LensLock 管理这些下载</string>
     <string name="settings_section_downloads">下载管理器</string>
     <string name="assets_subtitle">可添加或移除的引擎与模型</string>
-    <string name="assets_intro">在你于此添加组件之前，部分 FadCam 功能将保持关闭。未点击“下载”前不会下载任何内容。全部为开源，已连同构建方法发布在 [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets)。</string>
+    <string name="assets_intro">在你于此添加组件之前，部分 LensLock 功能将保持关闭。未点击“下载”前不会下载任何内容。全部为开源，已连同构建方法发布在 [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets)。</string>
     <string name="assets_source_row_title">来源与许可</string>
     <string name="assets_source_row_subtitle">在 GitHub 中打开</string>
     <string name="assets_resume_hint">从上次中断处继续。不会重复下载任何内容。</string>
@@ -4507,7 +4507,7 @@
     <string name="open_source_licenses_unavailable">此版本缺少许可证信息。</string>
     <string name="open_source_licenses_external_terms">以下条款无法随应用一并分发，可在线查看：</string>
     <string name="open_source_licenses_no_text">这些条款不可再分发，且未记录在线副本。</string>
-    <string name="open_source_licenses_footer">FadCam 本身以 GPL-3.0 许可发布。以上声明涵盖其所依赖的第三方代码。</string>
+    <string name="open_source_licenses_footer">LensLock 本身以 GPL-3.0 许可发布。以上声明涵盖其所依赖的第三方代码。</string>
     <string name="records_hide_details_title">隐藏详情</string>
     <string name="motion_lab_analysis_resolution">分析分辨率</string>
     <string name="motion_lab_analysis_resolution_480_hint">CPU 负载最低。可捕捉附近的大幅运动，远处细节较为粗糙。</string>
@@ -4518,15 +4518,15 @@
     <string name="digital_forensics_slow_device_notice">此手机的 GPU 每次检测约需 %1$d 秒，速度过慢，无法分析每一帧。证据仍会记录，只是采样频率更低，因此事件可能在开始数秒后才被捕捉。将运动实验室的分析分辨率降至 720p 并使用任意运动触发，可让手机保持流畅。</string>
     <string name="motion_lab_ai_interval_hint">识别物体和人物的频率。自动模式会适配此手机的实测速度。固定值会严格按设定使用，并立即生效。</string>
     <string name="motion_lab_ai_interval_auto">自动</string>
-    <string name="follow_on_x_sub">来自 FadSec Lab 的新闻与更新</string>
+    <string name="follow_on_x_sub">来自 LensLock 的新闻与更新</string>
     <string name="whats_new_discord">加入我们的 Discord 社区</string>
     <string name="fadcam_pro_owned_subtitle">此应用已解锁。以下是已启用的功能，以及其他等级额外提供的内容。</string>
     <string name="fadcam_pro_owned_note">感谢你支持这个项目。有疑问或遇到问题？随时在 Discord 联系我们。</string>
     <string name="fadcam_pro_offer_after_beta">一次付费，包含未来所有更新。</string>
     <string name="fadcam_pro_price_note">全部三款应用 · 终身更新</string>
-    <string name="fadcam_pro_feature_notes_desc">一个普通笔记应用背后的 FadCam。</string>
-    <string name="fadcam_pro_feature_calc_desc">一个可正常使用的计算器背后的 FadCam。</string>
-    <string name="fadcam_pro_feature_weather_desc">一个天气应用背后的 FadCam。</string>
+    <string name="fadcam_pro_feature_notes_desc">一个普通笔记应用背后的 LensLock。</string>
+    <string name="fadcam_pro_feature_calc_desc">一个可正常使用的计算器背后的 LensLock。</string>
+    <string name="fadcam_pro_feature_weather_desc">一个天气应用背后的 LensLock。</string>
     <string name="setting_microphone">麦克风</string>
     <string name="fadrec_audio_source_mic">麦克风</string>
     <string name="onboarding_microphone">麦克风</string>
