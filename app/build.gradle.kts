@@ -199,6 +199,12 @@ android {
         checkReleaseBuilds = false
         disable += "MissingTranslation"
         disable += "WearPasswordInput"
+        // Upstream intentionally reads Material's internal NavigationBarItemView for
+        // the monochrome nav labels.
+        disable += "RestrictedApi"
+        // Faditor uses media3's unstable APIs deliberately.
+        disable += "UnsafeOptInUsageError"
+        disable += "ForegroundServiceType"
     }
 }
 

@@ -2700,7 +2700,11 @@ public class MainActivity extends AppCompatActivity {
                 path.addRoundRect(bounds,
                         new float[]{0f, 0f, 0f, 0f, radius, radius, radius, radius},
                         Path.Direction.CW);
-                outline.setPath(path);
+                if (android.os.Build.VERSION.SDK_INT >= 30) {
+                    outline.setPath(path);
+                } else {
+                    outline.setConvexPath(path);
+                }
             }
         });
         fragmentContainer.setClipToOutline(true);

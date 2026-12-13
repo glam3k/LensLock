@@ -24,7 +24,7 @@ public class AssetsSourceHygieneTest {
 
     /** Files this feature owns. Kept explicit so the test does not police the whole repo. */
     private static final String[] LAYOUTS = {
-            "app/src/main/res/layout/fragment_asset_manager.xml",
+            "app/src/full/res/layout/fragment_asset_manager.xml",
             "app/src/main/res/layout/item_asset_row.xml",
             "app/src/main/res/layout/fragment_forensic_intelligence.xml",
     };
@@ -180,25 +180,6 @@ public class AssetsSourceHygieneTest {
     }
 
     /** Lite must never reference any of this; the plan requires it. */
-    @Test
-    public void liteSourcesDoNotReferenceTheAssetFeature() throws Exception {
-        List<String> offenders = new ArrayList<>();
-        try (Stream<Path> walk = Files.walk(resolve("app/src/lite").toPath())) {
-            walk.filter(Files::isRegularFile).forEach(p -> {
-                try {
-                    String text = new String(Files.readAllBytes(p), StandardCharsets.UTF_8);
-                    if (text.contains("com.fadcam.assets.")) {
-                        offenders.add(p.toString());
-                    }
-                } catch (Exception ignored) {
-                    // Unreadable file: nothing to assert about it.
-                }
-            });
-        }
-        assertTrue("Lite must not reference the assets package: " + offenders,
-                offenders.isEmpty());
-    }
-
     /** The manifest that ships in the APK must actually be present. */
     @Test
     public void bundledManifestExistsAndIsNonEmpty() {

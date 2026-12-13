@@ -3953,7 +3953,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="app_age_a_while">un moment</string>
     <string name="app_usage_installed_on">Installé le</string>
     <string name="app_usage_updated_on">Mis à jour le</string>
-    <string name="pro_dossier_header">FADSEC LAB // DOSSIER INTERNE</string>
     <string name="pro_dossier_got_it">Compris</string>
     <string name="pro_reminder_intro_title">Avant que Pro ne devienne dramatique</string>
     <string name="pro_reminder_intro_subtitle">Tu utilises LensLock depuis %1$s. Voici ce que Pro propose.</string>

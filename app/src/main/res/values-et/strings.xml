@@ -2295,7 +2295,6 @@ Licensed under GPL-3.0</string>
     <string name="app_age_a_while">mõnda aega</string>
     <string name="app_usage_installed_on">Paigaldatud</string>
     <string name="app_usage_updated_on">Viimati uuendatud</string>
-    <string name="pro_dossier_header">FADSEC LAB // SISEMINE TOIMIK</string>
     <string name="pro_dossier_got_it">Selge</string>
     <string name="pro_reminder_intro_title">Enne kui Pro hakkab draamat tegema</string>
     <string name="pro_reminder_intro_subtitle">Oled LensLocki kasutanud %1$s. Vaata, mida Pro pakub.</string>

@@ -4120,7 +4120,6 @@ Licensed under GPL-3.0</string>
     <string name="app_age_a_while">一段时间</string>
     <string name="app_usage_installed_on">安装于</string>
     <string name="app_usage_updated_on">上次更新于</string>
-    <string name="pro_dossier_header">FADSEC LAB // 内部档案</string>
     <string name="pro_dossier_got_it">知道了</string>
     <string name="pro_reminder_intro_title">趁 Pro 还没开始演</string>
     <string name="pro_reminder_intro_subtitle">你已经使用 LensLock %1$s 了。看看 Pro 能带来什么。</string>

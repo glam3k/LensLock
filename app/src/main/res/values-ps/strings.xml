@@ -2163,7 +2163,6 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     </plurals>
     <string name="app_usage_installed_on">Install nita</string>
     <string name="app_usage_updated_on">Wroostu update nita</string>
-    <string name="pro_dossier_header">FADSEC LAB // DAKHILI DOSIER</string>
     <string name="pro_dossier_got_it">Poh shwa</string>
     <string name="pro_reminder_intro_title">Pro da drama start kolo mukhpoh</string>
     <string name="pro_reminder_intro_subtitle">Tase %1$s LensLock kaari. Pro da de features lari.</string>

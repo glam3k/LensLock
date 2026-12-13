@@ -2949,7 +2949,6 @@ Licensed under GPL-3.0</string>
     <string name="app_age_a_while">некоторое время</string>
     <string name="app_usage_installed_on">Установлено</string>
     <string name="app_usage_updated_on">Обновлено</string>
-    <string name="pro_dossier_header">FADSEC LAB // ВНУТРЕННЕЕ ДЕЛО</string>
     <string name="pro_dossier_got_it">Понятно</string>
     <string name="pro_reminder_intro_title">Пока Pro не начал драму</string>
     <string name="pro_reminder_intro_subtitle">Вы пользуетесь LensLock %1$s. Вот что предлагает Pro.</string>
