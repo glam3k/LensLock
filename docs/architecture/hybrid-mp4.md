@@ -479,9 +479,6 @@ We encourage anyone interested in the implementation details to explore the proj
 
 ## References
 
-- **LensLock**
-  https://github.com/glam3k/LensLock
-
 - **Patched AndroidX Media3**
   https://github.com/anonfaded/media3-patched
 

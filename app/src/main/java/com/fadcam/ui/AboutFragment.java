@@ -93,38 +93,6 @@ public class AboutFragment extends BaseFragment {
         MaterialCardView privacyInfoCard = view.findViewById(R.id.privacy_info_card);
         ScrollView scrollView = view.findViewById(R.id.scroll_view);
 
-        // Copyright footer: make the project URL part clickable (opens browser)
-        TextView tvCopyright = view.findViewById(R.id.tv_copyright_info);
-        if (tvCopyright != null) {
-            String copyright = tvCopyright.getText().toString();
-            int urlStart = copyright.indexOf("https://");
-            if (urlStart >= 0) {
-                int urlEnd = copyright.indexOf('\n', urlStart);
-                if (urlEnd == -1) urlEnd = copyright.length();
-                android.text.SpannableString sp = new android.text.SpannableString(copyright);
-                sp.setSpan(new android.text.style.ClickableSpan() {
-                    @Override
-                    public void onClick(@NonNull View widget) {
-                        try {
-                            widget.getContext().startActivity(new Intent(
-                                    Intent.ACTION_VIEW,
-                                    Uri.parse("https://github.com/glam3k/LensLock")));
-                        } catch (Exception e) {
-                            FLog.w("About", "open website failed", e);
-                        }
-                    }
-                    @Override
-                    public void updateDrawState(android.text.TextPaint ds) {
-                        super.updateDrawState(ds);
-                        ds.setColor(Color.parseColor("#E43C3C"));
-                        ds.setUnderlineText(false);
-                    }
-                }, urlStart, urlEnd, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-                tvCopyright.setText(sp);
-                tvCopyright.setMovementMethod(android.text.method.LinkMovementMethod.getInstance());
-            }
-        }
-
         int colorHeading = resolveThemeColor(R.attr.colorHeading);
         int colorButton = resolveThemeColor(R.attr.colorButton);
         int colorDialog = resolveThemeColor(R.attr.colorDialog);

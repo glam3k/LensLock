@@ -37,9 +37,6 @@ android {
         buildConfigField("boolean", "LITE_EDITION", "false")
         buildConfigField("boolean", "ENABLE_PRO_REMINDER", "false")
         buildConfigField("String", "TIER", "\"FREE\"")
-        buildConfigField("String", "UPDATE_ORG", "\"glam3k\"")
-        buildConfigField("String", "UPDATE_REPO", "\"LensLock\"")
-        buildConfigField("String", "UPDATE_PRO_REPO", "\"LensLockPro\"")
         vectorDrawables.useSupportLibrary = true
         
         ndk {
