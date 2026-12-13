@@ -187,7 +187,7 @@
 
                     <com.google.android.material.chip.Chip
                         android:id="@+id/chip_trash_all"
-                        style="@style/Widget.FadCam.RecordsFilterChip"
+                        style="@style/Widget.LensLock.RecordsFilterChip"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:checked="true"
@@ -195,14 +195,14 @@
 
                     <com.google.android.material.chip.Chip
                         android:id="@+id/chip_trash_videos"
-                        style="@style/Widget.FadCam.RecordsFilterChip"
+                        style="@style/Widget.LensLock.RecordsFilterChip"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/nav_records" />
 
                     <com.google.android.material.chip.Chip
                         android:id="@+id/chip_trash_evidence"
-                        style="@style/Widget.FadCam.RecordsFilterChip"
+                        style="@style/Widget.LensLock.RecordsFilterChip"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/forensics_gallery_title" />
@@ -299,7 +299,7 @@
                     android:textSize="11sp"
                     android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.fadcam.ui.AvatarToggleView
+            <com.fadcam.ui.LensSwitch
                 android:id="@+id/switch_show_trash_in_settings"
                 android:layout_width="52dp"
                 android:layout_height="32dp"

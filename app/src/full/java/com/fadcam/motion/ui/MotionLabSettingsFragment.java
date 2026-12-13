@@ -31,7 +31,7 @@ import com.fadcam.motion.presentation.MotionLabViewState;
 import com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment;
 import com.fadcam.ui.picker.OptionItem;
 import com.fadcam.ui.picker.PickerBottomSheetFragment;
-import com.fadcam.ui.AvatarToggleView;
+import com.fadcam.ui.LensSwitch;
 import com.fadcam.ui.MotionLabInfoBottomSheetFragment;
 import com.fadcam.ui.OverlayNavUtil;
 
@@ -59,8 +59,8 @@ public class MotionLabSettingsFragment extends Fragment {
     private TextView valueDebugSource;
     private com.fadcam.ui.animations.AnimationView animationMotionDebug;
     private View buttonDebugCopy;
-    private AvatarToggleView switchMotionEnabled;
-    private AvatarToggleView switchMotionAutoTorch;
+    private LensSwitch switchMotionEnabled;
+    private LensSwitch switchMotionAutoTorch;
     private String latestDebugSnapshot = "";
     private boolean motionDebugReceiverRegistered = false;
     private final BroadcastReceiver motionDebugReceiver = new BroadcastReceiver() {

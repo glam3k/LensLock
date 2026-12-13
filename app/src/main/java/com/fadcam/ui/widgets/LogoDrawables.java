@@ -17,7 +17,7 @@ import java.util.Map;
  * use exactly the same idle/sleep artwork (including the user's eye-colour
  * variant) so the hand-off into Home is invisible.</p>
  */
-public final class AvatarDrawables {
+public final class LogoDrawables {
 
     public static final int RES_IDLE = 0;
     public static final int RES_BLINK = 1;
@@ -34,7 +34,7 @@ public final class AvatarDrawables {
     };
 
 
-    private AvatarDrawables() {
+    private LogoDrawables() {
     }
 
     /**

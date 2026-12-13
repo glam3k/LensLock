@@ -16,7 +16,7 @@ import java.util.List;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import com.fadcam.ui.AvatarToggleView;
+import com.fadcam.ui.LensSwitch;
 import androidx.fragment.app.DialogFragment;
 import com.fadcam.R;
 import com.fadcam.MainActivity;
@@ -146,7 +146,7 @@ public class HomeSidebarFragment extends DialogFragment {
             if (previewRow != null) {
                 TextView tvTitle = previewRow.findViewById(R.id.tv_preview_toggle_title);
                 TextView tvSub   = previewRow.findViewById(R.id.tv_preview_toggle_sub);
-                AvatarToggleView swPreview = previewRow.findViewById(R.id.iv_preview_toggle);
+                LensSwitch swPreview = previewRow.findViewById(R.id.iv_preview_toggle);
 
                 if (tvTitle != null) tvTitle.setText(R.string.ui_preview_area);
 
@@ -178,7 +178,7 @@ public class HomeSidebarFragment extends DialogFragment {
             View quickActionsRow = view.findViewById(R.id.row_preview_quick_actions_toggle);
             if (quickActionsRow != null) {
                 TextView tvSub = quickActionsRow.findViewById(R.id.tv_preview_quick_actions_sub);
-                AvatarToggleView sw = quickActionsRow.findViewById(R.id.switch_preview_quick_actions_toggle);
+                LensSwitch sw = quickActionsRow.findViewById(R.id.switch_preview_quick_actions_toggle);
                 if (sw != null) {
                     boolean current = sp.isPreviewQuickActionsAlwaysVisible();
                     sw.setChecked(current);
@@ -207,7 +207,7 @@ public class HomeSidebarFragment extends DialogFragment {
             View gridRow = view.findViewById(R.id.row_grid_lines);
             if (gridRow != null) {
                 TextView tvGridSub = gridRow.findViewById(R.id.tv_grid_lines_sub);
-                AvatarToggleView swGrid = gridRow.findViewById(R.id.switch_grid_lines);
+                LensSwitch swGrid = gridRow.findViewById(R.id.switch_grid_lines);
                 if (swGrid != null) {
                     boolean gridEnabled = sp.isGridLinesEnabled();
                     swGrid.setChecked(gridEnabled);
@@ -302,7 +302,7 @@ public class HomeSidebarFragment extends DialogFragment {
     public void onDestroyView() {
         super.onDestroyView();
         if (sActiveInstance == this) sActiveInstance = null;
-        // AvatarToggleView handles its own animation cleanup via onDetachedFromWindow().
+        // LensSwitch handles its own animation cleanup via onDetachedFromWindow().
     }
 
     private void setupMiniAppRows(View view) {

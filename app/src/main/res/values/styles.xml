@@ -1,7 +1,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Always-dark floating host for the weekly Pro reminder. The showcase card supplies
          the visible surface; the window itself stays transparent. -->
-    <style name="ProReminderDialogTheme" parent="FadCamProTheme">
+    <style name="ProReminderDialogTheme" parent="LensLockProTheme">
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowIsFloating">true</item>
@@ -186,7 +186,7 @@
         <item name="android:windowDrawsSystemBarBackgrounds">true</item>
     </style>
 
-    <style name="Widget.FadCam.BottomSheetSlider" parent="Widget.Material3.Slider">
+    <style name="Widget.LensLock.BottomSheetSlider" parent="Widget.Material3.Slider">
         <item name="trackColorActive">?attr/pickerSliderActive</item>
         <item name="trackColorInactive">?attr/pickerSliderInactive</item>
         <item name="tickColorActive">?attr/pickerSliderActive</item>
@@ -199,7 +199,7 @@
         <item name="haloRadius">18dp</item>
     </style>
 
-    <style name="Widget.FadCam.RecordsFilterChip" parent="Widget.Material3.Chip.Filter">
+    <style name="Widget.LensLock.RecordsFilterChip" parent="Widget.Material3.Chip.Filter">
         <item name="chipMinHeight">28dp</item>
         <item name="android:minHeight">28dp</item>
         <item name="ensureMinTouchTargetSize">false</item>
@@ -316,7 +316,7 @@
     </style>
 
     <!-- Isolated Pro palette: native feedback must not inherit Material's purple defaults. -->
-    <style name="FadCamProTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <style name="LensLockProTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="android:fontFamily">sans-serif</item>
         <item name="android:windowBackground">@color/pro_background</item>
         <item name="android:colorAccent">@color/pro_gold</item>
@@ -339,7 +339,7 @@
 
     <!-- What's New: fixed dark dossier surface with Pro gold accents. The activity runs on
          its own theme so Material ripples/links never fall back to the stock purple baseline. -->
-    <style name="Theme.FadCam.WhatsNew" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <style name="Theme.LensLock.WhatsNew" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/pro_gold</item>
         <item name="colorPrimaryVariant">@color/pro_gold</item>
         <item name="colorSecondary">@color/pro_gold</item>
@@ -361,7 +361,7 @@
 
     <!-- Faditor Editor dark immersive theme. Shares the Pro screen's champagne-gold
          palette so the editor reads as part of the premium Faditor suite. -->
-    <style name="Theme.FadCam.FaditorEditor" parent="Theme.Material3.Dark.NoActionBar">
+    <style name="Theme.LensLock.FaditorEditor" parent="Theme.Material3.Dark.NoActionBar">
         <item name="colorSurface">@color/pro_surface</item>
         <item name="colorSurfaceVariant">#FF252525</item>
         <item name="colorOnSurface">@color/pro_text</item>
@@ -423,7 +423,7 @@
 
     <!-- Dark, edge-to-edge intro. A light DayNight theme makes some OEMs paint the
          three-button navigation bar white when it peeks in. -->
-    <style name="Theme.FadCam.Onboarding" parent="Theme.Material3.Dark.NoActionBar">
+    <style name="Theme.LensLock.Onboarding" parent="Theme.Material3.Dark.NoActionBar">
         <!-- Keep the Material 3 dialog, but tint every M3 accent to the dossier
              palette so ripples and surfaces never fall back to the purple baseline. -->
         <item name="colorPrimary">@color/dossier_olive_bright</item>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Explains that the watermark screen holds two independent settings sets: one for camera
-     recording (FadCam) and one for screen recording (FadRec). -->
+     recording (LensLock) and one for screen recording (FadRec). -->
 <LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/picker_root"
     android:layout_width="match_parent"

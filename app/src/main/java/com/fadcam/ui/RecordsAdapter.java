@@ -1609,10 +1609,10 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
         SharedPreferencesManager spm = SharedPreferencesManager.getInstance(context);
         String currentTheme = spm.sharedPreferences.getString(Constants.PREF_APP_THEME, Constants.DEFAULT_APP_THEME);
         if ("Crimson Bloom".equals(currentTheme)) {
-            popupMenuStyle = R.style.Widget_FadCam_Red_PopupMenu; // Use underscore, not dot
+            popupMenuStyle = R.style.Widget_LensLock_Red_PopupMenu; // Use underscore, not dot
         } else if ("Faded Night".equals(currentTheme)) {
             // If you have a custom style for AMOLED, set it here
-            // popupMenuStyle = R.style.Widget_FadCam_Amoled_PopupMenu;
+            // popupMenuStyle = R.style.Widget_LensLock_Amoled_PopupMenu;
             popupMenuStyle = 0; // fallback to default
         }
         PopupMenu popup = (popupMenuStyle != 0)
@@ -3698,15 +3698,15 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
 
     // For dialogs, use themed MaterialAlertDialogBuilder as in SettingsFragment
     private MaterialAlertDialogBuilder themedDialogBuilder(Context context) {
-        int dialogTheme = R.style.ThemeOverlay_FadCam_Dialog;
+        int dialogTheme = R.style.ThemeOverlay_LensLock_Dialog;
         SharedPreferencesManager spm = SharedPreferencesManager.getInstance(context);
         String currentTheme = spm.sharedPreferences.getString(Constants.PREF_APP_THEME, Constants.DEFAULT_APP_THEME);
         if ("Crimson Bloom".equals(currentTheme))
-            dialogTheme = R.style.ThemeOverlay_FadCam_Red_Dialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_Red_Dialog;
         else if ("Faded Night".equals(currentTheme))
-            dialogTheme = R.style.ThemeOverlay_FadCam_Amoled_MaterialAlertDialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_Amoled_MaterialAlertDialog;
         else if ("Snow Veil".equals(currentTheme))
-            dialogTheme = R.style.ThemeOverlay_FadCam_SnowVeil_Dialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_SnowVeil_Dialog;
         return new MaterialAlertDialogBuilder(context, dialogTheme);
     }
 

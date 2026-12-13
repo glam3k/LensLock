@@ -22,7 +22,7 @@
         android:layout_marginTop="22dp" />
 
     <!-- Streaming toggle -->
-    <com.fadcam.ui.AvatarToggleView
+    <com.fadcam.ui.LensSwitch
         android:id="@+id/watch_remote_toggle"
         android:layout_width="52dp"
         android:layout_height="32dp"

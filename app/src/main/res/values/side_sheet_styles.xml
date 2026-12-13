@@ -5,7 +5,7 @@
       sheet panel can slide inside it. Any window animation (the platform's
       default scale/fade or a translate) produces the diagonal "dance".
     -->
-    <style name="FadCamSideSheetAnimation">
+    <style name="LensLockSideSheetAnimation">
         <item name="android:windowEnterAnimation">@anim/side_sheet_none</item>
         <item name="android:windowExitAnimation">@anim/side_sheet_none</item>
     </style>

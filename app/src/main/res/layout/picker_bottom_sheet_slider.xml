@@ -146,7 +146,7 @@
                             android:textSize="16sp"
                             android:textAlignment="viewStart" />
 
-                        <com.fadcam.ui.AvatarToggleView
+                        <com.fadcam.ui.LensSwitch
                             android:id="@+id/picker_switch"
                             android:layout_width="52dp"
                             android:layout_height="32dp"
@@ -179,7 +179,7 @@
 
                         <com.fadcam.ui.custom.ThumbOnlySlider
                             android:id="@+id/picker_slider"
-                            style="@style/Widget.FadCam.BottomSheetSlider"
+                            style="@style/Widget.LensLock.BottomSheetSlider"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="6dp"

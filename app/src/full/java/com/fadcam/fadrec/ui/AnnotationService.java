@@ -56,7 +56,7 @@ import androidx.core.app.NotificationCompat;
 
 import com.fadcam.R;
 import com.fadcam.SharedPreferencesManager;
-import com.fadcam.ui.AvatarToggleView;
+import com.fadcam.ui.LensSwitch;
 import com.fadcam.fadrec.MediaProjectionHelper;
 import com.fadcam.fadrec.ui.annotation.AnnotationState;
 import com.fadcam.fadrec.ui.annotation.ProjectFileManager;
@@ -139,7 +139,7 @@ public class AnnotationService extends Service {
     private TextView annotationsExpandIcon;
     private View annotationsContent;
     private TextView iconSnapGuides, labelSnapGuides;
-    private AvatarToggleView snapGuidesSwitch;
+    private LensSwitch snapGuidesSwitch;
     private boolean isAnnotationsExpanded = false;
 
     // Annotation toolbar controls
@@ -441,7 +441,7 @@ public class AnnotationService extends Service {
      * Show confirmation dialog for deleting all projects
      */
     private void showDeleteAllConfirmation(android.app.AlertDialog parentDialog) {
-        Context themedContext = new ContextThemeWrapper(this, R.style.Base_Theme_FadCam);
+        Context themedContext = new ContextThemeWrapper(this, R.style.Base_Theme_LensLock);
         MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(themedContext);
 
         androidx.appcompat.app.AlertDialog deleteAllDialog = builder
@@ -570,7 +570,7 @@ public class AnnotationService extends Service {
         }
 
         private void showDeleteProjectConfirmation(String displayName, String folderName) {
-            Context themedContext = new ContextThemeWrapper(AnnotationService.this, R.style.Base_Theme_FadCam);
+            Context themedContext = new ContextThemeWrapper(AnnotationService.this, R.style.Base_Theme_LensLock);
             MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(themedContext);
 
             androidx.appcompat.app.AlertDialog deleteDialog = builder
@@ -3572,7 +3572,7 @@ public class AnnotationService extends Service {
             @StringRes int messageRes,
             String currentName,
             RenameConfirmListener confirmListener) {
-        Context themedContext = new ContextThemeWrapper(this, R.style.Base_Theme_FadCam);
+        Context themedContext = new ContextThemeWrapper(this, R.style.Base_Theme_LensLock);
         View dialogView = LayoutInflater.from(themedContext).inflate(R.layout.dialog_material_rename, null);
 
         TextInputLayout inputLayout = dialogView.findViewById(R.id.inputLayout);

@@ -60,7 +60,7 @@ public class HapticsSettingsFragment extends Fragment {
         }
 
         // ── Master switch (header) ──────────────────────────────────────────
-        final com.fadcam.ui.AvatarToggleView master = view.findViewById(R.id.toggle_haptics_master);
+        final com.fadcam.ui.LensSwitch master = view.findViewById(R.id.toggle_haptics_master);
         if (master != null) {
             // Without a vibration motor, the master is meaningless — disable it
             // so the banner + dimmed rows tell the whole story.
@@ -152,7 +152,7 @@ public class HapticsSettingsFragment extends Fragment {
                 });
 
         // ── UI feedback toggles (whole row clickable, switch is the feedback) ──
-        final com.fadcam.ui.AvatarToggleView uiToggle = view.findViewById(R.id.toggle_haptics_ui);
+        final com.fadcam.ui.LensSwitch uiToggle = view.findViewById(R.id.toggle_haptics_ui);
         if (uiToggle != null) {
             uiToggle.setChecked(prefs.isHapticUiEnabled());
             uiToggle.setOnCheckedChangeListener((b, checked) -> prefs.setHapticUiEnabled(checked));
@@ -163,7 +163,7 @@ public class HapticsSettingsFragment extends Fragment {
             uiRow.setOnClickListener(v -> uiToggle.performClick());
         }
 
-        final com.fadcam.ui.AvatarToggleView pickerToggle = view.findViewById(R.id.toggle_haptics_picker);
+        final com.fadcam.ui.LensSwitch pickerToggle = view.findViewById(R.id.toggle_haptics_picker);
         if (pickerToggle != null) {
             pickerToggle.setChecked(prefs.isHapticPickerEnabled());
             pickerToggle.setOnCheckedChangeListener((b, checked) -> prefs.setHapticPickerEnabled(checked));

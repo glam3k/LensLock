@@ -236,11 +236,11 @@ public class VideoPlayerActivity extends AppCompatActivity {
             );
 
         if ("Crimson Bloom".equals(savedTheme)) {
-            setTheme(R.style.Theme_FadCam_Red);
+            setTheme(R.style.Theme_LensLock_Red);
         } else if ("Faded Night".equals(savedTheme)) {
-            setTheme(R.style.Theme_FadCam_Amoled);
+            setTheme(R.style.Theme_LensLock_Amoled);
         } else {
-            setTheme(R.style.Base_Theme_FadCam);
+            setTheme(R.style.Base_Theme_LensLock);
         }
 
         super.onCreate(savedInstanceState);
@@ -3631,7 +3631,7 @@ public class VideoPlayerActivity extends AppCompatActivity {
     // --- End Lifecycle Management ---
 
     private MaterialAlertDialogBuilder themedDialogBuilder() {
-        int dialogTheme = R.style.ThemeOverlay_FadCam_Dialog;
+        int dialogTheme = R.style.ThemeOverlay_LensLock_Dialog;
         return new MaterialAlertDialogBuilder(this, dialogTheme);
     }
 

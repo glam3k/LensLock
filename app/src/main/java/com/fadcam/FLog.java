@@ -12,7 +12,7 @@ import java.util.regex.Pattern;
  * Use this for user-facing debug logging to avoid leaking sensitive data.
  */
 public final class FLog {
-    private static final String DEFAULT_TAG = "FadCam";
+    private static final String DEFAULT_TAG = "LensLock";
 
     /**
      * Redactor hook for custom scrubbing. Called after default redactions.

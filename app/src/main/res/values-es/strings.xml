@@ -232,10 +232,10 @@
     <string name="video_menu_save">Guardar en Galería</string>
     <string name="video_menu_save_copy_or_move_title">Guardar en Galería</string>
     <string name="video_menu_save_copy">Copiar a Galería</string>
-    <string name="video_menu_save_copy_desc">Crear una copia en Downloads/FadCam (archivo original conservado)</string>
+    <string name="video_menu_save_copy_desc">Crear una copia en Downloads/LensLock (archivo original conservado)</string>
     <string name="video_menu_save_move">Mover a Galería</string>
-    <string name="video_menu_save_move_desc">Mover archivo a Downloads/FadCam (ahorra espacio de almacenamiento)</string>
-    <string name="watch_video_saved_toast">Guardado en Downloads/FadCam</string>
+    <string name="video_menu_save_move_desc">Mover archivo a Downloads/LensLock (ahorra espacio de almacenamiento)</string>
+    <string name="watch_video_saved_toast">Guardado en Downloads/LensLock</string>
     <string name="watch_delete_confirm_title">¿Mover a la papelera?</string>
     <string name="watch_delete_confirm_msg">"%s" se moverá a la papelera.</string>
     <string name="watch_delete_confirm_action">Mover a la papelera</string>
@@ -717,7 +717,7 @@
     <string name="torch_recording_note">No se puede cambiar la linterna durante la grabación</string>
     <string name="torch_both">Ambas linternas</string>
     <string name="setting_debug_title">Registro de depuración</string>
-    <string name="note_debug_detailed">Cuando está habilitado, LensLock escribe un archivo HTML de registro de depuración (FADCAM_debug.html) en la carpeta pública Downloads/FadCam/. Comparte este archivo al reportar problemas. Desactívalo para detener escrituras futuras.\nNota: El registro de depuración puede agregar sobrecarga de rendimiento durante la grabación — mantenlo desactivado a menos que estés solucionando problemas.</string>
+    <string name="note_debug_detailed">Cuando está habilitado, LensLock escribe un archivo HTML de registro de depuración (FADCAM_debug.html) en la carpeta pública Downloads/LensLock/. Comparte este archivo al reportar problemas. Desactívalo para detener escrituras futuras.\nNota: El registro de depuración puede agregar sobrecarga de rendimiento durante la grabación — mantenlo desactivado a menos que estés solucionando problemas.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Vista previa</string>
     <string name="watermark_options_heading">Opciones</string>
@@ -1513,7 +1513,7 @@
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Elegir ubicación de restauración</string>
     <string name="restore_destination_downloads">Carpeta de Descargas</string>
-    <string name="restore_destination_downloads_desc">Carpeta pública Downloads/FadCam/</string>
+    <string name="restore_destination_downloads_desc">Carpeta pública Downloads/LensLock/</string>
     <string name="restore_destination_internal">Almacenamiento interno</string>
     <string name="restore_destination_internal_desc">Almacenamiento privado de la app</string>
     <string name="restore_destination_original">Ubicación original</string>

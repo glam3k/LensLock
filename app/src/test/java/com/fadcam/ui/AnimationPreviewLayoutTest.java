@@ -44,7 +44,7 @@ public class AnimationPreviewLayoutTest {
         // The layouts use theme attributes (colorHeading etc.), so inflate with the
         // real app theme rather than the bare Application theme.
         android.content.Context themed = new android.view.ContextThemeWrapper(
-                app, R.style.Base_Theme_FadCam);
+                app, R.style.Base_Theme_LensLock);
         View root = LayoutInflater.from(themed).inflate(layoutRes, null, false);
         assertNotNull("layout must inflate", root);
 

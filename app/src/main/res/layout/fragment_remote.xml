@@ -266,7 +266,7 @@
                             android:textSize="16sp"
                             android:textStyle="bold" />
 
-                        <com.fadcam.ui.AvatarToggleView
+                        <com.fadcam.ui.LensSwitch
                             android:id="@+id/streaming_toggle"
                             android:layout_width="52dp"
                             android:layout_height="32dp"
@@ -375,7 +375,7 @@
                         android:layout_marginTop="2dp" />
                 </LinearLayout>
 
-                <com.fadcam.ui.AvatarToggleView
+                <com.fadcam.ui.LensSwitch
                     android:id="@+id/cloud_streaming_toggle"
                     android:layout_width="52dp"
                     android:layout_height="32dp"
@@ -1259,7 +1259,7 @@
                             android:textColor="@android:color/darker_gray" />
                     </LinearLayout>
 
-                    <com.fadcam.ui.AvatarToggleView
+                    <com.fadcam.ui.LensSwitch
                         android:id="@+id/remote_auth_toggle"
                         android:layout_width="52dp"
                         android:layout_height="32dp"

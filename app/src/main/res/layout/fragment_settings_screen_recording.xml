@@ -304,7 +304,7 @@ app:layout_constraintTop_toTopOf="parent"
 
                 <View style="@style/SettingsDivider" />
 
-                <!-- Video Splitting Row (shared with FadCam) -->
+                <!-- Video Splitting Row (shared with LensLock) -->
                 <LinearLayout
                     android:id="@+id/row_video_splitting"
                     style="@style/SettingsGroupRow">

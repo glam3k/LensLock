@@ -23,7 +23,7 @@ import androidx.annotation.Nullable;
 
 import com.fadcam.Constants;
 import com.fadcam.R;
-import com.fadcam.ui.AvatarToggleView;
+import com.fadcam.ui.LensSwitch;
 import com.fadcam.fadrec.ScreenRecordingState;
 
 /**
@@ -46,8 +46,8 @@ public class FloatingControlsService extends Service {
     private View annotationsHeader;
     private TextView annotationsExpandIcon;
     private View annotationsContent;
-    private AvatarToggleView annotationSwitch;
-    private AvatarToggleView snapGuidesSwitch;
+    private LensSwitch annotationSwitch;
+    private LensSwitch snapGuidesSwitch;
     private View btnAddText, btnAddShape;
     
     private boolean isMenuExpanded = false;

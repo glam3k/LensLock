@@ -8,7 +8,7 @@ import androidx.lifecycle.LifecycleOwner;
 import android.content.Intent;
 import android.content.ComponentName;
 
-public class FadCamApplication extends Application implements DefaultLifecycleObserver {
+public class LensLockApplication extends Application implements DefaultLifecycleObserver {
     @Override
     public void onCreate() {
         super.onCreate();
@@ -89,13 +89,13 @@ public class FadCamApplication extends Application implements DefaultLifecycleOb
                     try {
                         com.fadcam.services.RecordingService.runSelfHealingScan(app, null);
                     } catch (Exception e) {
-                        com.fadcam.FLog.w("FadCamApplication", "Self-healing scan trigger failed", e);
+                        com.fadcam.FLog.w("LensLockApplication", "Self-healing scan trigger failed", e);
                     }
                 }
             });
-            com.fadcam.FLog.d("FadCamApplication", "Self-healing scan observer registered (video_index)");
+            com.fadcam.FLog.d("LensLockApplication", "Self-healing scan observer registered (video_index)");
         } catch (Exception e) {
-            com.fadcam.FLog.w("FadCamApplication", "Failed to register self-healing scan observer", e);
+            com.fadcam.FLog.w("LensLockApplication", "Failed to register self-healing scan observer", e);
         }
     }
 

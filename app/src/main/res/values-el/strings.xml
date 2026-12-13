@@ -201,10 +201,10 @@
     <string name="video_menu_save">Αποθήκευση στη Συλλογή</string>
     <string name="video_menu_save_copy_or_move_title">Αποθήκευση στη Συλλογή</string>
     <string name="video_menu_save_copy">Αντιγραφή στη Συλλογή</string>
-    <string name="video_menu_save_copy_desc">Δημιουργία αντιγράφου στο Downloads/FadCam (το αρχικό αρχείο διατηρείται)</string>
+    <string name="video_menu_save_copy_desc">Δημιουργία αντιγράφου στο Downloads/LensLock (το αρχικό αρχείο διατηρείται)</string>
     <string name="video_menu_save_move">Μετακίνηση στη Συλλογή</string>
-    <string name="video_menu_save_move_desc">Μετακίνηση αρχείου στο Downloads/FadCam (εξοικονομεί χώρο αποθήκευσης)</string>
-    <string name="watch_video_saved_toast">Αποθηκεύτηκε στο Downloads/FadCam</string>
+    <string name="video_menu_save_move_desc">Μετακίνηση αρχείου στο Downloads/LensLock (εξοικονομεί χώρο αποθήκευσης)</string>
+    <string name="watch_video_saved_toast">Αποθηκεύτηκε στο Downloads/LensLock</string>
     <string name="watch_delete_confirm_title">Μετακίνηση στον Κάδο;</string>
     <string name="watch_delete_confirm_msg">«%s» θα μετακινηθεί στον κάδο.</string>
     <string name="watch_delete_confirm_action">Μετακίνηση στον Κάδο</string>
@@ -681,7 +681,7 @@
     <string name="torch_recording_note">Δεν είναι δυνατή η αλλαγή φακού κατά την εγγραφή</string>
     <string name="torch_both">Και οι δύο Φακοί</string>
     <string name="setting_debug_title">Αποσφαλμάτωση</string>
-    <string name="note_debug_detailed">Όταν είναι ενεργοποιημένο, το LensLock γράφει ένα αρχείο καταγραφής αποσφαλμάτωσης HTML (FADCAM_debug.html) στον φάκελο Downloads/FadCam/. Μοιραστείτε αυτό το αρχείο όταν αναφέρετε προβλήματα. Απενεργοποιήστε το για να σταματήσετε μελλοντικές εγγραφές.
+    <string name="note_debug_detailed">Όταν είναι ενεργοποιημένο, το LensLock γράφει ένα αρχείο καταγραφής αποσφαλμάτωσης HTML (FADCAM_debug.html) στον φάκελο Downloads/LensLock/. Μοιραστείτε αυτό το αρχείο όταν αναφέρετε προβλήματα. Απενεργοποιήστε το για να σταματήσετε μελλοντικές εγγραφές.
 Σημείωση: Η καταγραφή αποσφαλμάτωσης μπορεί να επιβαρύνει την απόδοση κατά την εγγραφή — κρατήστε την απενεργοποιημένη εκτός αν αντιμετωπίζετε πρόβλημα.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Προεπισκόπηση</string>
@@ -1457,7 +1457,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Επιλογή Τοποθεσίας Επαναφοράς</string>
     <string name="restore_destination_downloads">Φάκελος Λήψεων</string>
-    <string name="restore_destination_downloads_desc">Δημόσιος φάκελος Downloads/FadCam/</string>
+    <string name="restore_destination_downloads_desc">Δημόσιος φάκελος Downloads/LensLock/</string>
     <string name="restore_destination_internal">Εσωτερική Αποθήκευση</string>
     <string name="restore_destination_internal_desc">Ιδιωτική αποθήκευση εφαρμογής</string>
     <string name="restore_destination_original">Αρχική Τοποθεσία</string>

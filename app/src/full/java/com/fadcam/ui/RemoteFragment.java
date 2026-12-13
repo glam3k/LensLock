@@ -22,7 +22,7 @@ import android.view.animation.AlphaAnimation;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
-import com.fadcam.ui.AvatarToggleView;
+import com.fadcam.ui.LensSwitch;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -60,7 +60,7 @@ import java.util.List;
 public class RemoteFragment extends BaseFragment {
     private static final String TAG = "RemoteFragment";
     
-    private AvatarToggleView streamingToggle;
+    private LensSwitch streamingToggle;
     private TextView statusText;
     private View serverStateGradient;
     private TextView rootUrlText;
@@ -90,7 +90,7 @@ public class RemoteFragment extends BaseFragment {
     private LinearLayout networkHealthRow;
     
     // Remote Security UI
-    private AvatarToggleView remoteAuthToggle;
+    private LensSwitch remoteAuthToggle;
     private LinearLayout remoteAuthPasswordRow;
     private TextView remoteAuthPasswordValue;
     private LinearLayout remoteAuthAutoLockRow;
@@ -109,7 +109,7 @@ public class RemoteFragment extends BaseFragment {
     
     // Cloud Streaming UI
     private LinearLayout cloudStreamingRow;
-    private AvatarToggleView cloudStreamingToggle;
+    private LensSwitch cloudStreamingToggle;
     private TextView cloudStreamingStatus;
 
     // E2E Stream Encryption UI

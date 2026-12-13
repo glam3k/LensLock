@@ -28,7 +28,7 @@ public class WatchRemoteFragment extends Fragment {
 
     private static final String TAG = "WatchRemoteFragment";
 
-    private AvatarToggleView remoteToggle;
+    private LensSwitch remoteToggle;
     private TextView tvStatus;
     private TextView tvUrl;
 

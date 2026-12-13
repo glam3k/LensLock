@@ -17,17 +17,17 @@ import androidx.appcompat.widget.SwitchCompat;
  * <p>The old fixed square sizes (52dp/44dp/…) are ignored: the switch measures at
  * its natural size and is centred by the surrounding layout.</p>
  */
-public class AvatarToggleView extends SwitchCompat {
+public class LensSwitch extends SwitchCompat {
 
-    public AvatarToggleView(Context context) {
+    public LensSwitch(Context context) {
         super(context);
     }
 
-    public AvatarToggleView(Context context, @Nullable AttributeSet attrs) {
+    public LensSwitch(Context context, @Nullable AttributeSet attrs) {
         super(context, attrs);
     }
 
-    public AvatarToggleView(Context context, @Nullable AttributeSet attrs, int defStyleAttr) {
+    public LensSwitch(Context context, @Nullable AttributeSet attrs, int defStyleAttr) {
         super(context, attrs, defStyleAttr);
     }
 

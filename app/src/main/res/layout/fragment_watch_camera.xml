@@ -94,7 +94,7 @@
     </LinearLayout>
 
     <!-- ── Central avatar toggle ── -->
-    <com.fadcam.ui.AvatarToggleView
+    <com.fadcam.ui.LensSwitch
         android:id="@+id/watch_avatar_toggle"
         android:layout_width="52dp"
         android:layout_height="32dp"

@@ -9,7 +9,7 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import com.fadcam.ui.AvatarToggleView;
+import com.fadcam.ui.LensSwitch;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -178,9 +178,9 @@ public class LayerManagementBottomSheet extends BottomSheetDialogFragment {
     private static class LayerViewHolder extends RecyclerView.ViewHolder {
         TextView txtLayerName;
         TextView txtLayerInfo;
-        AvatarToggleView switchVisible;
-        AvatarToggleView switchLocked;
-        AvatarToggleView switchPinned;
+        LensSwitch switchVisible;
+        LensSwitch switchLocked;
+        LensSwitch switchPinned;
         SeekBar seekOpacity;
         TextView txtOpacity;
         TextView btnDelete;

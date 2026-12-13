@@ -137,7 +137,7 @@
                     android:textSize="16sp"
                     android:textAlignment="viewStart" />
 
-                <com.fadcam.ui.AvatarToggleView
+                <com.fadcam.ui.LensSwitch
                     android:id="@+id/picker_switch"
                     android:layout_width="52dp"
                     android:layout_height="32dp"

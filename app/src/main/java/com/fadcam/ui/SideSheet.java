@@ -133,7 +133,7 @@ public final class SideSheet {
         window.setDimAmount(0.45f);
         // A no-op window animation. Setting 0 here falls back to the dialog theme's
         // default scale animation, which is what produced the diagonal motion.
-        window.setWindowAnimations(R.style.FadCamSideSheetAnimation);
+        window.setWindowAnimations(R.style.LensLockSideSheetAnimation);
 
         View sheet = dialog.findViewById(
                 com.google.android.material.R.id.design_bottom_sheet);

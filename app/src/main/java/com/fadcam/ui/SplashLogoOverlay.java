@@ -23,7 +23,7 @@ import android.widget.ImageView;
 import androidx.core.content.ContextCompat;
 
 import com.fadcam.R;
-import com.fadcam.ui.widgets.AvatarDrawables;
+import com.fadcam.ui.widgets.LogoDrawables;
 
 /**
  * The complete launch animation, played in one full-screen overlay:
@@ -48,7 +48,7 @@ import com.fadcam.ui.widgets.AvatarDrawables;
  * translations instead of layout params, and the target slot is measured once
  * instead of every frame.</p>
  */
-public final class SplashAvatarOverlay {
+public final class SplashLogoOverlay {
 
     // ── Timeline (milliseconds, every phase overlaps the next) ───────────────
     /**
@@ -157,7 +157,7 @@ public final class SplashAvatarOverlay {
     private boolean finished;
 
     /** Attached before the system splash is dismissed; it owns the only avatar. */
-    public SplashAvatarOverlay(Activity activity, HomeFragment homeFragment) {
+    public SplashLogoOverlay(Activity activity, HomeFragment homeFragment) {
         this.activity = activity;
         this.homeFragment = homeFragment;
     }
@@ -221,7 +221,7 @@ public final class SplashAvatarOverlay {
         if (avatarImage != null) {
             int idleRes = TEST_IDLE_DRAWABLE != 0
                     ? TEST_IDLE_DRAWABLE
-                    : AvatarDrawables.resolve(activity, AvatarDrawables.RES_IDLE);
+                    : LogoDrawables.resolve(activity, LogoDrawables.RES_IDLE);
             avatarImage.setImageDrawable(rasterise(idleRes));
         }
 
@@ -250,7 +250,7 @@ public final class SplashAvatarOverlay {
                         if (splashIconAdopted) {
                             beginMotion();
                         } else {
-                            handler.postDelayed(SplashAvatarOverlay.this::beginMotion, 260L);
+                            handler.postDelayed(SplashLogoOverlay.this::beginMotion, 260L);
                         }
                         return true;
                     }
@@ -514,7 +514,7 @@ public final class SplashAvatarOverlay {
         if (avatarImage == null) return;
         avatarImage.setImageResource(TEST_SLEEP_DRAWABLE != 0
                 ? TEST_SLEEP_DRAWABLE
-                : AvatarDrawables.resolve(activity, AvatarDrawables.RES_SLEEP));
+                : LogoDrawables.resolve(activity, LogoDrawables.RES_SLEEP));
         Drawable drawable = avatarImage.getDrawable();
         Runnable finishedRunnable = this::onSleepFinished;
         if (drawable instanceof Animatable2) {
@@ -543,7 +543,7 @@ public final class SplashAvatarOverlay {
         if (avatarImage != null) {
             // Swap the animated vector for a one-off raster so the glide never
             // re-draws vector paths on the GPU frame by frame.
-            avatarImage.setImageDrawable(rasterise(AvatarDrawables.SLEEPING_STATIC));
+            avatarImage.setImageDrawable(rasterise(LogoDrawables.SLEEPING_STATIC));
         }
         showZzz();
     }
@@ -679,7 +679,7 @@ public final class SplashAvatarOverlay {
         if (!sleepFinished) {
             sleepFinished = true;
             if (avatarImage != null) {
-                avatarImage.setImageDrawable(rasterise(AvatarDrawables.SLEEPING_STATIC));
+                avatarImage.setImageDrawable(rasterise(LogoDrawables.SLEEPING_STATIC));
             }
         }
         // Re-measure right before the swap: Home settles while the splash runs,

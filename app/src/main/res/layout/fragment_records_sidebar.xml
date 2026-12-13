@@ -231,7 +231,7 @@
                     android:textSize="12sp"
                     android:text="@string/universal_close"/>
             </LinearLayout>
-            <com.fadcam.ui.AvatarToggleView
+            <com.fadcam.ui.LensSwitch
                 android:id="@+id/row_hide_thumbnails_switch"
                 android:layout_width="52dp"
                 android:layout_height="32dp"
@@ -278,7 +278,7 @@
                     android:textSize="12sp"
                     android:text="@string/disabled"/>
             </LinearLayout>
-            <com.fadcam.ui.AvatarToggleView
+            <com.fadcam.ui.LensSwitch
                 android:id="@+id/row_hide_details_switch"
                 android:layout_width="52dp"
                 android:layout_height="32dp"

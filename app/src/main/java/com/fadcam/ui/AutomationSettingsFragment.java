@@ -21,7 +21,7 @@ import com.fadcam.SharedPreferencesManager;
 public class AutomationSettingsFragment extends BaseFragment {
 
     private SharedPreferencesManager prefs;
-    private AvatarToggleView toggleVolumeShutter;
+    private LensSwitch toggleVolumeShutter;
 
     @Nullable
     @Override

@@ -10044,7 +10044,7 @@ public class HomeFragment extends BaseFragment {
                                 : R.drawable.control_button_bg);
 
                         // ON/OFF label — same green/red + scale/fade/overshoot
-                        // animation as the custom AvatarToggleView status label.
+                        // animation as the custom LensSwitch status label.
                         if (torchStatusLabel != null) {
                             torchStatusLabel.setText(isOn ? "ON" : "OFF");
                             // Neutral palette matching the cam-switch button (white on / gray off).

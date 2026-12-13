@@ -323,7 +323,7 @@ public class PickerBottomSheetFragment extends BottomSheetDialogFragment {
     private boolean switchState;
     private ArrayList<String> switchDependentIds = new ArrayList<>();
     private LinearLayout containerLayoutRef;
-    private com.fadcam.ui.AvatarToggleView switchRef;
+    private com.fadcam.ui.LensSwitch switchRef;
     private boolean useGradientBg = true; // default enabled globally
     private boolean gridMode = false;
     private boolean hideCheck = false;
@@ -866,7 +866,7 @@ public class PickerBottomSheetFragment extends BottomSheetDialogFragment {
             View root = view;
             View switchRow = root.findViewById(R.id.picker_switch_row);
             View switchDivider = root.findViewById(R.id.picker_switch_divider);
-            com.fadcam.ui.AvatarToggleView swc = root.findViewById(
+            com.fadcam.ui.LensSwitch swc = root.findViewById(
                 R.id.picker_switch
             );
             TextView switchLabel = root.findViewById(R.id.picker_switch_label);
@@ -952,7 +952,7 @@ public class PickerBottomSheetFragment extends BottomSheetDialogFragment {
                 ImageView trailingIcon = row.findViewById(
                     R.id.picker_item_trailing_icon
                 );
-                com.fadcam.ui.AvatarToggleView itemSwitch =
+                com.fadcam.ui.LensSwitch itemSwitch =
                     row.findViewById(R.id.picker_item_switch);
                 row.setTag(item.id); // tag row with its id for dependency handling
                 tvTitle.setText(item.title);
@@ -1652,7 +1652,7 @@ public class PickerBottomSheetFragment extends BottomSheetDialogFragment {
             View child = containerLayoutRef.getChildAt(i);
             Object tag = child.getTag();
             if ("show_date".equals(tag)) {
-                com.fadcam.ui.AvatarToggleView dateSwitch =
+                com.fadcam.ui.LensSwitch dateSwitch =
                     child.findViewById(R.id.picker_item_switch);
                 if (dateSwitch != null) {
                     showDateEnabled = dateSwitch.isChecked();
@@ -1696,7 +1696,7 @@ public class PickerBottomSheetFragment extends BottomSheetDialogFragment {
             View child = containerLayoutRef.getChildAt(i);
             Object tag = child.getTag();
             if ("arabic_date".equals(tag)) {
-                com.fadcam.ui.AvatarToggleView arabicDateSwitch =
+                com.fadcam.ui.LensSwitch arabicDateSwitch =
                     child.findViewById(R.id.picker_item_switch);
                 if (arabicDateSwitch != null) {
                     arabicDateEnabled = arabicDateSwitch.isChecked();
@@ -1709,9 +1709,9 @@ public class PickerBottomSheetFragment extends BottomSheetDialogFragment {
         updateArabicDateFormatDependency(arabicDateEnabled);
     }
 
-    /** No-op: AvatarToggleView uses avatar drawable, no theme tinting needed. */
-    private void applyThemedSwitchColors(@Nullable com.fadcam.ui.AvatarToggleView swc) {
-        // AvatarToggleView uses the eye/avatar drawable; no color tinting required.
+    /** No-op: LensSwitch uses avatar drawable, no theme tinting needed. */
+    private void applyThemedSwitchColors(@Nullable com.fadcam.ui.LensSwitch swc) {
+        // LensSwitch uses the eye/avatar drawable; no color tinting required.
     }
 
     private int resolveThemeColor(int attr, int fallback) {

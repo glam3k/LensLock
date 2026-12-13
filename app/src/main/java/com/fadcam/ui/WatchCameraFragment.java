@@ -46,7 +46,7 @@ public class WatchCameraFragment extends Fragment {
 
     // ── Views ─────────────────────────────────────────────────────────────────
 
-    private AvatarToggleView watchAvatarToggle;
+    private LensSwitch watchAvatarToggle;
     private TextView         tvWatchStorage;
     private TextView         tvWatchTimer;
     private ImageView        ivWatchAudioToggle;

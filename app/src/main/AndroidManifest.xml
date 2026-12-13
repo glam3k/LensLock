@@ -82,7 +82,7 @@
 
     <application
         android:banner="@drawable/tv_banner"
-        android:name=".FadCamApplication"
+        android:name=".LensLockApplication"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -90,7 +90,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Base.Theme.FadCam"
+        android:theme="@style/Base.Theme.LensLock"
         android:requestLegacyExternalStorage="true"
         android:networkSecurityConfig="@xml/network_security_config"
         android:enableOnBackInvokedCallback="true"
@@ -111,7 +111,7 @@
         android:launchMode="singleTop"
         android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
         android:exported="true"
-        android:theme="@style/Theme.FadCam.Splash" />
+        android:theme="@style/Theme.LensLock.Splash" />
 
     <!-- App Icon Switcher (activity aliases for icon switching).
          The base MainActivity has NO launcher filter: only the enabled alias is
@@ -168,7 +168,7 @@
     </activity>
     <activity
         android:name=".ui.miniapps.QRScannerActivity"
-        android:theme="@style/Base.Theme.FadCam"
+        android:theme="@style/Base.Theme.LensLock"
         android:exported="false"
         android:configChanges="keyboardHidden|orientation|screenSize"
         android:screenOrientation="portrait" />
@@ -190,7 +190,7 @@
             <category android:name="android.intent.category.DEFAULT"/>
         </intent-filter>
     </activity>
-    <activity android:name=".ui.OnboardingActivity" android:theme="@style/Theme.FadCam.Onboarding" />
+    <activity android:name=".ui.OnboardingActivity" android:theme="@style/Theme.LensLock.Onboarding" />
 
     <!-- Services and receivers remain unchanged -->
     <service android:name=".services.RecordingService" android:enabled="true" android:exported="false" android:foregroundServiceType="camera|microphone|location" />
@@ -241,14 +241,14 @@
     <service android:name=".fadrec.ui.AnnotationService" android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" />
 
     <!-- Transparent dialog activity for color picker -->
-    <activity android:name=".fadrec.ui.ColorPickerDialogActivity" android:theme="@style/Theme.FadCam.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
+    <activity android:name=".fadrec.ui.ColorPickerDialogActivity" android:theme="@style/Theme.LensLock.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
     <activity android:name=".fadrec.ui.TransparentPermissionActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:excludeFromRecents="true" android:noHistory="true" android:exported="false" android:taskAffinity="" android:launchMode="singleInstance" />
 
     <!-- Transparent dialog activity for project naming -->
-    <activity android:name=".fadrec.ui.ProjectNamingDialogActivity" android:theme="@style/Theme.FadCam.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
+    <activity android:name=".fadrec.ui.ProjectNamingDialogActivity" android:theme="@style/Theme.LensLock.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
 
     <!-- Transparent dialog activity for project selection -->
-    <activity android:name=".fadrec.ui.ProjectSelectionDialogActivity" android:theme="@style/Theme.FadCam.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
+    <activity android:name=".fadrec.ui.ProjectSelectionDialogActivity" android:theme="@style/Theme.LensLock.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
 
     <!-- Privacy Black Screen Activity -->
     <activity android:name=".ui.PrivacyBlackActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen" android:screenOrientation="portrait" android:excludeFromRecents="true" android:exported="false" />

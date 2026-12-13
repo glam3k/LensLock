@@ -141,7 +141,7 @@ public class RecordsSidebarFragment extends DialogFragment {
 
         // Hide Thumbnails row and switch - update state label and keep toggle behavior
         View hideRow = view.findViewById(R.id.row_hide_thumbnails);
-        com.fadcam.ui.AvatarToggleView hideSwitch = view.findViewById(R.id.row_hide_thumbnails_switch);
+        com.fadcam.ui.LensSwitch hideSwitch = view.findViewById(R.id.row_hide_thumbnails_switch);
         TextView hideState = view.findViewById(R.id.row_hide_thumbnails_state);
         SharedPreferencesManager prefs = SharedPreferencesManager.getInstance(requireContext());
         boolean currentHide = prefs.isHideThumbnailsEnabled();
@@ -167,7 +167,7 @@ public class RecordsSidebarFragment extends DialogFragment {
 
         // Hide details row: collapses every card to its thumbnail.
         View detailsRow = view.findViewById(R.id.row_hide_details);
-        com.fadcam.ui.AvatarToggleView detailsSwitch = view.findViewById(R.id.row_hide_details_switch);
+        com.fadcam.ui.LensSwitch detailsSwitch = view.findViewById(R.id.row_hide_details_switch);
         TextView detailsState = view.findViewById(R.id.row_hide_details_state);
         boolean currentDetailsHidden = prefs.isRecordsHideMetadataEnabled();
         if (detailsSwitch != null) {

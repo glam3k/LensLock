@@ -200,7 +200,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
         tvAutoDeleteInfo = view.findViewById(R.id.tvAutoDeleteInfo);
 
         // "Show in Settings" toggle
-        com.fadcam.ui.AvatarToggleView showInSettingsToggle =
+        com.fadcam.ui.LensSwitch showInSettingsToggle =
             view.findViewById(R.id.switch_show_trash_in_settings);
         if (showInSettingsToggle != null) {
             showInSettingsToggle.setChecked(sharedPreferencesManager.isShowTrashInSettings(), false);
@@ -1337,17 +1337,17 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
 
     // Add a helper method for themedDialogBuilder similar to other fragments
     private MaterialAlertDialogBuilder themedDialogBuilder(Context context) {
-        int dialogTheme = R.style.ThemeOverlay_FadCam_Dialog;
+        int dialogTheme = R.style.ThemeOverlay_LensLock_Dialog;
 
         // Check the current theme
         String currentTheme = sharedPreferencesManager.sharedPreferences.getString(com.fadcam.Constants.PREF_APP_THEME,
                 com.fadcam.Constants.DEFAULT_APP_THEME);
         if ("Snow Veil".equals(currentTheme)) {
-            dialogTheme = R.style.ThemeOverlay_FadCam_SnowVeil_Dialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_SnowVeil_Dialog;
         } else if ("Crimson Bloom".equals(currentTheme)) {
-            dialogTheme = R.style.ThemeOverlay_FadCam_Red_Dialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_Red_Dialog;
         } else if ("Faded Night".equals(currentTheme)) {
-            dialogTheme = R.style.ThemeOverlay_FadCam_Amoled_MaterialAlertDialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_Amoled_MaterialAlertDialog;
         }
 
         return new MaterialAlertDialogBuilder(context, dialogTheme);

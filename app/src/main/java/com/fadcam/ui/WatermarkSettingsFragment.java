@@ -119,7 +119,7 @@ public class WatermarkSettingsFragment extends Fragment {
         }
 
         // Timezone toggle
-        com.fadcam.ui.AvatarToggleView switchTimezone = view.findViewById(R.id.switch_timezone);
+        com.fadcam.ui.LensSwitch switchTimezone = view.findViewById(R.id.switch_timezone);
         if (switchTimezone != null) {
             switchTimezone.setChecked(activeSettings.isTimezoneEnabled());
             switchTimezone.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -134,7 +134,7 @@ public class WatermarkSettingsFragment extends Fragment {
         });
 
         // Day name toggle (default ON) — shows e.g. "Wed, " before the timestamp.
-        com.fadcam.ui.AvatarToggleView switchDay = view.findViewById(R.id.switch_day);
+        com.fadcam.ui.LensSwitch switchDay = view.findViewById(R.id.switch_day);
         final android.widget.TextView valueDay = view.findViewById(R.id.value_day);
         dayLabelUpdater = () -> {
             if (valueDay != null) {
@@ -170,7 +170,7 @@ public class WatermarkSettingsFragment extends Fragment {
         updateTimezoneFormatRowState();
 
         // UTM toggle
-        com.fadcam.ui.AvatarToggleView switchUtm = view.findViewById(R.id.switch_utm);
+        com.fadcam.ui.LensSwitch switchUtm = view.findViewById(R.id.switch_utm);
         if (switchUtm != null) {
             switchUtm.setChecked(activeSettings.isUtmEnabled());
             switchUtm.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -187,12 +187,12 @@ public class WatermarkSettingsFragment extends Fragment {
 
         View rowAccuracy = view.findViewById(R.id.row_accuracy);
         if (rowAccuracy != null) rowAccuracy.setOnClickListener(v -> {
-            com.fadcam.ui.AvatarToggleView sw = view.findViewById(R.id.switch_accuracy);
+            com.fadcam.ui.LensSwitch sw = view.findViewById(R.id.switch_accuracy);
             if (sw != null) sw.performClick();
         });
 
         // Extended watermark feature toggles
-        com.fadcam.ui.AvatarToggleView switchSpeed = view.findViewById(R.id.switch_speed);
+        com.fadcam.ui.LensSwitch switchSpeed = view.findViewById(R.id.switch_speed);
         if (switchSpeed != null) {
             switchSpeed.setChecked(activeSettings.isSpeedEnabled());
             switchSpeed.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -200,7 +200,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 refreshExtendedRowValues();
             });
         }
-        com.fadcam.ui.AvatarToggleView switchAltitude = view.findViewById(R.id.switch_altitude);
+        com.fadcam.ui.LensSwitch switchAltitude = view.findViewById(R.id.switch_altitude);
         if (switchAltitude != null) {
             switchAltitude.setChecked(activeSettings.isAltitudeEnabled());
             switchAltitude.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -208,7 +208,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 refreshExtendedRowValues();
             });
         }
-        com.fadcam.ui.AvatarToggleView switchAccuracy = view.findViewById(R.id.switch_accuracy);
+        com.fadcam.ui.LensSwitch switchAccuracy = view.findViewById(R.id.switch_accuracy);
         if (switchAccuracy != null) {
             switchAccuracy.setChecked(activeSettings.isAccuracyEnabled());
             switchAccuracy.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -216,7 +216,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 refreshExtendedRowValues();
             });
         }
-        com.fadcam.ui.AvatarToggleView switchCompass = view.findViewById(R.id.switch_compass);
+        com.fadcam.ui.LensSwitch switchCompass = view.findViewById(R.id.switch_compass);
         if (switchCompass != null) {
             switchCompass.setChecked(activeSettings.isCompassEnabled());
             switchCompass.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -224,7 +224,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 refreshExtendedRowValues();
             });
         }
-        com.fadcam.ui.AvatarToggleView switchNoise = view.findViewById(R.id.switch_noise);
+        com.fadcam.ui.LensSwitch switchNoise = view.findViewById(R.id.switch_noise);
         if (switchNoise != null) {
             switchNoise.setChecked(activeSettings.isNoiseEnabled());
             switchNoise.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -239,7 +239,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 }
             });
         }
-        com.fadcam.ui.AvatarToggleView switchWeather = view.findViewById(R.id.switch_weather);
+        com.fadcam.ui.LensSwitch switchWeather = view.findViewById(R.id.switch_weather);
         if (switchWeather != null) {
             switchWeather.setChecked(activeSettings.isWeatherEnabled());
             switchWeather.setOnCheckedChangeListener((buttonView, isChecked) -> {
@@ -418,8 +418,8 @@ public class WatermarkSettingsFragment extends Fragment {
             // Just show toast - app can't work without mic anyway
             Toast.makeText(ctx, R.string.watermark_audio_permission_required, Toast.LENGTH_SHORT).show();
             View switchNoise = getView().findViewById(R.id.switch_noise);
-            if (switchNoise instanceof com.fadcam.ui.AvatarToggleView) {
-                ((com.fadcam.ui.AvatarToggleView) switchNoise).setChecked(false);
+            if (switchNoise instanceof com.fadcam.ui.LensSwitch) {
+                ((com.fadcam.ui.LensSwitch) switchNoise).setChecked(false);
             }
         }
     }
@@ -530,23 +530,23 @@ public class WatermarkSettingsFragment extends Fragment {
         View view = getView();
         if (view == null) return;
 
-        com.fadcam.ui.AvatarToggleView switchTimezone = view.findViewById(R.id.switch_timezone);
+        com.fadcam.ui.LensSwitch switchTimezone = view.findViewById(R.id.switch_timezone);
         if (switchTimezone != null) switchTimezone.setChecked(activeSettings.isTimezoneEnabled());
-        com.fadcam.ui.AvatarToggleView switchDay = view.findViewById(R.id.switch_day);
+        com.fadcam.ui.LensSwitch switchDay = view.findViewById(R.id.switch_day);
         if (switchDay != null) switchDay.setChecked(activeSettings.isDayEnabled());
-        com.fadcam.ui.AvatarToggleView switchUtm = view.findViewById(R.id.switch_utm);
+        com.fadcam.ui.LensSwitch switchUtm = view.findViewById(R.id.switch_utm);
         if (switchUtm != null) switchUtm.setChecked(activeSettings.isUtmEnabled());
-        com.fadcam.ui.AvatarToggleView switchSpeed = view.findViewById(R.id.switch_speed);
+        com.fadcam.ui.LensSwitch switchSpeed = view.findViewById(R.id.switch_speed);
         if (switchSpeed != null) switchSpeed.setChecked(activeSettings.isSpeedEnabled());
-        com.fadcam.ui.AvatarToggleView switchAltitude = view.findViewById(R.id.switch_altitude);
+        com.fadcam.ui.LensSwitch switchAltitude = view.findViewById(R.id.switch_altitude);
         if (switchAltitude != null) switchAltitude.setChecked(activeSettings.isAltitudeEnabled());
-        com.fadcam.ui.AvatarToggleView switchAccuracy = view.findViewById(R.id.switch_accuracy);
+        com.fadcam.ui.LensSwitch switchAccuracy = view.findViewById(R.id.switch_accuracy);
         if (switchAccuracy != null) switchAccuracy.setChecked(activeSettings.isAccuracyEnabled());
-        com.fadcam.ui.AvatarToggleView switchCompass = view.findViewById(R.id.switch_compass);
+        com.fadcam.ui.LensSwitch switchCompass = view.findViewById(R.id.switch_compass);
         if (switchCompass != null) switchCompass.setChecked(activeSettings.isCompassEnabled());
-        com.fadcam.ui.AvatarToggleView switchNoise = view.findViewById(R.id.switch_noise);
+        com.fadcam.ui.LensSwitch switchNoise = view.findViewById(R.id.switch_noise);
         if (switchNoise != null) switchNoise.setChecked(activeSettings.isNoiseEnabled());
-        com.fadcam.ui.AvatarToggleView switchWeather = view.findViewById(R.id.switch_weather);
+        com.fadcam.ui.LensSwitch switchWeather = view.findViewById(R.id.switch_weather);
         if (switchWeather != null) switchWeather.setChecked(activeSettings.isWeatherEnabled());
 
         refreshLocationValue();
@@ -843,7 +843,7 @@ public class WatermarkSettingsFragment extends Fragment {
 
         // Timezone subtitle
         TextView valueTimezone = view.findViewById(R.id.value_timezone);
-        AvatarToggleView switchTimezone = view.findViewById(R.id.switch_timezone);
+        LensSwitch switchTimezone = view.findViewById(R.id.switch_timezone);
         if (valueTimezone != null) {
             if (activeSettings.isTimezoneEnabled()) {
                 String tzLabel = com.fadcam.watermark.WatermarkText.timezoneLabel(
@@ -862,7 +862,7 @@ public class WatermarkSettingsFragment extends Fragment {
 
         // UTM subtitle
         TextView valueUtm = view.findViewById(R.id.value_utm);
-        AvatarToggleView switchUtm = view.findViewById(R.id.switch_utm);
+        LensSwitch switchUtm = view.findViewById(R.id.switch_utm);
         if (valueUtm != null) {
             if (activeSettings.isUtmEnabled()) {
                 valueUtm.setText(getString(R.string.watermark_utm_on));
@@ -892,7 +892,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 valueSpeed.setTextColor(grayColor);
             }
         }
-        AvatarToggleView switchSpeed = view.findViewById(R.id.switch_speed);
+        LensSwitch switchSpeed = view.findViewById(R.id.switch_speed);
         if (switchSpeed != null && switchSpeed.isChecked() != activeSettings.isSpeedEnabled()) {
             switchSpeed.setChecked(activeSettings.isSpeedEnabled());
         }
@@ -912,7 +912,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 valueAltitude.setTextColor(grayColor);
             }
         }
-        AvatarToggleView switchAltitude = view.findViewById(R.id.switch_altitude);
+        LensSwitch switchAltitude = view.findViewById(R.id.switch_altitude);
         if (switchAltitude != null && switchAltitude.isChecked() != activeSettings.isAltitudeEnabled()) {
             switchAltitude.setChecked(activeSettings.isAltitudeEnabled());
         }
@@ -932,7 +932,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 valueAccuracy.setTextColor(grayColor);
             }
         }
-        AvatarToggleView switchAccuracy = view.findViewById(R.id.switch_accuracy);
+        LensSwitch switchAccuracy = view.findViewById(R.id.switch_accuracy);
         if (switchAccuracy != null && switchAccuracy.isChecked() != activeSettings.isAccuracyEnabled()) {
             switchAccuracy.setChecked(activeSettings.isAccuracyEnabled());
         }
@@ -955,7 +955,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 valueCompass.setTextColor(grayColor);
             }
         }
-        AvatarToggleView switchCompass = view.findViewById(R.id.switch_compass);
+        LensSwitch switchCompass = view.findViewById(R.id.switch_compass);
         if (switchCompass != null && switchCompass.isChecked() != activeSettings.isCompassEnabled()) {
             switchCompass.setChecked(activeSettings.isCompassEnabled());
         }
@@ -970,7 +970,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 valueNoise.setTextColor(grayColor);
             }
         }
-        AvatarToggleView switchNoise = view.findViewById(R.id.switch_noise);
+        LensSwitch switchNoise = view.findViewById(R.id.switch_noise);
         if (switchNoise != null && switchNoise.isChecked() != activeSettings.isNoiseEnabled()) {
             switchNoise.setChecked(activeSettings.isNoiseEnabled());
         }
@@ -990,7 +990,7 @@ public class WatermarkSettingsFragment extends Fragment {
                 valueWeather.setTextColor(grayColor);
             }
         }
-        AvatarToggleView switchWeather = view.findViewById(R.id.switch_weather);
+        LensSwitch switchWeather = view.findViewById(R.id.switch_weather);
         if (switchWeather != null && switchWeather.isChecked() != activeSettings.isWeatherEnabled()) {
             switchWeather.setChecked(activeSettings.isWeatherEnabled());
         }
@@ -1008,8 +1008,8 @@ public class WatermarkSettingsFragment extends Fragment {
                 .setNegativeButton("Cancel", (d, w) -> {
                     // Reset the switch
                     View switchWeather = getView().findViewById(R.id.switch_weather);
-                    if (switchWeather instanceof com.fadcam.ui.AvatarToggleView) {
-                        ((com.fadcam.ui.AvatarToggleView) switchWeather).setChecked(false);
+                    if (switchWeather instanceof com.fadcam.ui.LensSwitch) {
+                        ((com.fadcam.ui.LensSwitch) switchWeather).setChecked(false);
                     }
                     activeSettings.setWeatherEnabled(false);
                 })
@@ -1103,7 +1103,7 @@ public class WatermarkSettingsFragment extends Fragment {
         void setContent(String fadcamText, String fadrecRaw,
                         @Nullable Drawable fadcamIconDrawable,
                         @Nullable Drawable fadrecIconDrawable) {
-            fadcamContent = buildSpannable(fadcamText, "[FADCAM_ICON]", fadcamIconDrawable, "FadCam");
+            fadcamContent = buildSpannable(fadcamText, "[FADCAM_ICON]", fadcamIconDrawable, "LensLock");
             fadrecContent = buildSpannable(fadrecRaw, "[ICON]", fadrecIconDrawable, "FadRec");
             applyToBoundViews();
             notifyItemChanged(0);

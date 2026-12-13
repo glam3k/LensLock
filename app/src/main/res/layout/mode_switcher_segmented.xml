@@ -23,7 +23,7 @@
         android:layout_height="wrap_content"
         android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
 
-        <!-- FadCam Segment -->
+        <!-- LensLock Segment -->
         <FrameLayout android:id="@+id/segment_fadcam" android:layout_width="0dp" android:layout_height="@dimen/home_switcher_height" android:layout_weight="1" android:clickable="true" android:focusable="true"
             android:nextFocusUp="@+id/btnGetPro"
             android:nextFocusDown="@+id/rowCamera" android:clipChildren="false" android:clipToPadding="false">

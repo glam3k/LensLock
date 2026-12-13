@@ -100,11 +100,11 @@ public class ImageViewerActivity extends AppCompatActivity {
                 Constants.DEFAULT_APP_THEME
         );
         if ("Crimson Bloom".equals(savedTheme)) {
-            setTheme(R.style.Theme_FadCam_Red);
+            setTheme(R.style.Theme_LensLock_Red);
         } else if ("Faded Night".equals(savedTheme)) {
-            setTheme(R.style.Theme_FadCam_Amoled);
+            setTheme(R.style.Theme_LensLock_Amoled);
         } else {
-            setTheme(R.style.Base_Theme_FadCam);
+            setTheme(R.style.Base_Theme_LensLock);
         }
         super.onCreate(savedInstanceState);
         enableEdgeToEdge();

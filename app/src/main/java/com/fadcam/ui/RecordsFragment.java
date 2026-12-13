@@ -2431,8 +2431,8 @@ public class RecordsFragment extends BaseFragment implements
         String currentTheme = sharedPreferencesManager.sharedPreferences.getString(com.fadcam.Constants.PREF_APP_THEME,
                 Constants.DEFAULT_APP_THEME);
         boolean isSnowVeilTheme = "Snow Veil".equals(currentTheme);
-        int dialogTheme = isSnowVeilTheme ? R.style.ThemeOverlay_FadCam_SnowVeil_Dialog
-                : R.style.ThemeOverlay_FadCam_Dialog;
+        int dialogTheme = isSnowVeilTheme ? R.style.ThemeOverlay_LensLock_SnowVeil_Dialog
+                : R.style.ThemeOverlay_LensLock_Dialog;
 
         // Create and show the progress dialog
         MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(getContext(), dialogTheme);

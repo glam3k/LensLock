@@ -92,7 +92,7 @@
                     android:background="@drawable/bg_torch_glow_ring"
                     android:visibility="gone" />
 
-                <com.fadcam.ui.AvatarToggleView
+                <com.fadcam.ui.LensSwitch
                     android:id="@+id/torch_toggle"
                     android:layout_width="52dp"
                     android:layout_height="32dp"

@@ -118,9 +118,9 @@
     <string name="video_menu_save">Сохранить в галерею</string>
     <string name="video_menu_save_copy_or_move_title">Сохранить в галерею</string>
     <string name="video_menu_save_copy">Копировать в галерею</string>
-    <string name="video_menu_save_copy_desc">Создать копию в Downloads/FadCam (оригинальный файл сохранён)</string>
+    <string name="video_menu_save_copy_desc">Создать копию в Downloads/LensLock (оригинальный файл сохранён)</string>
     <string name="video_menu_save_move">Переместить в галерею</string>
-    <string name="video_menu_save_move_desc">Переместить файл в Downloads/FadCam (экономит место)</string>
+    <string name="video_menu_save_move_desc">Переместить файл в Downloads/LensLock (экономит место)</string>
 
     <!-- File Operation Completion Messages -->
     <string name="file_operation_copied_to_gallery">%1$s скопировано в галерею</string>
@@ -392,7 +392,7 @@
     <string name="torch_recording_note">Невозможно изменить фонарик во время записи</string>
     <string name="torch_both">Оба фонарика</string>
     <string name="setting_debug_title">Отладочное логирование</string>
-    <string name="note_debug_detailed">При включении LensLock записывает файл отладочного журнала HTML (FADCAM_debug.html) в общедоступную папку Downloads/FadCam/. Поделитесь этим файлом при сообщении о проблемах. Выключите, чтобы остановить будущие записи.\nПримечание: Отладочное логирование может добавить накладные расходы на производительность во время записи — держите выключенным, если не устраняете неисправности.</string>
+    <string name="note_debug_detailed">При включении LensLock записывает файл отладочного журнала HTML (FADCAM_debug.html) в общедоступную папку Downloads/LensLock/. Поделитесь этим файлом при сообщении о проблемах. Выключите, чтобы остановить будущие записи.\nПримечание: Отладочное логирование может добавить накладные расходы на производительность во время записи — держите выключенным, если не устраняете неисправности.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Предпросмотр</string>
     <string name="watermark_options_heading">Параметры</string>
@@ -929,7 +929,7 @@
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Выбрать место восстановления</string>
     <string name="restore_destination_downloads">Папка Загрузки</string>
-    <string name="restore_destination_downloads_desc">Публичная папка Downloads/FadCam/</string>
+    <string name="restore_destination_downloads_desc">Публичная папка Downloads/LensLock/</string>
     <string name="restore_destination_internal">Внутреннее хранилище</string>
     <string name="restore_destination_internal_desc">Приватное хранилище приложения</string>
     <string name="restore_destination_original">Исходное место</string>
@@ -1248,7 +1248,7 @@
 
     <string name="home_cards_fold_toggle">Свернуть/развернуть карточки главной</string>
 
-    <string name="watch_video_saved_toast">Сохранено в Downloads/FadCam</string>
+    <string name="watch_video_saved_toast">Сохранено в Downloads/LensLock</string>
 
     <string name="watch_delete_confirm_title">Переместить в корзину?</string>
 

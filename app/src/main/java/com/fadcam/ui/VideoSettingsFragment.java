@@ -115,7 +115,7 @@ public class VideoSettingsFragment extends Fragment {
         bindRowHandlers(view);
         // Cache stabilization hardware support before the first value refresh.
         videoStabilizationSupported = isVideoStabilizationHardwareSupported();
-        FLog.i("FadCamEIS", "UI: stabilization supported on selected camera = " + videoStabilizationSupported);
+        FLog.i("LensLockEIS", "UI: stabilization supported on selected camera = " + videoStabilizationSupported);
         // Detect back cameras early
         detectAvailableBackCameras();
         // Preload codecs
@@ -145,7 +145,7 @@ public class VideoSettingsFragment extends Fragment {
     }
 
     /**
-     * Opens the Video Stabilization bottom sheet: an AvatarToggleView switch plus
+     * Opens the Video Stabilization bottom sheet: an LensSwitch switch plus
      * the explanation footer. On devices without EIS/OIS the switch is shown but
      * disabled with a clear "not supported" note — we never hide capability info.
      */
@@ -165,7 +165,7 @@ public class VideoSettingsFragment extends Fragment {
                     i.putExtra(Constants.EXTRA_VIDEO_STABILIZATION_ENABLED, state);
                     requireContext().startService(i);
                 } catch (Exception e) {
-                    FLog.w("FadCamEIS", "UI: failed to dispatch stabilization change: " + e.getMessage());
+                    FLog.w("LensLockEIS", "UI: failed to dispatch stabilization change: " + e.getMessage());
                 }
                 refreshAllValues();
             }
@@ -246,10 +246,10 @@ public class VideoSettingsFragment extends Fragment {
                     }
                 }
             }
-            FLog.i("FadCamEIS", "UI: camera=" + cameraId + " eis=" + eis + " ois=" + ois);
+            FLog.i("LensLockEIS", "UI: camera=" + cameraId + " eis=" + eis + " ois=" + ois);
             return eis || ois;
         } catch (Exception e) {
-            FLog.w("FadCamEIS", "UI: stabilization capability check failed, treated as unsupported: "
+            FLog.w("LensLockEIS", "UI: stabilization capability check failed, treated as unsupported: "
                     + e.getMessage());
             return false;
         }

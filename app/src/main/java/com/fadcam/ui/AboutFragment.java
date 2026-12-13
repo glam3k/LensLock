@@ -539,13 +539,13 @@ public class AboutFragment extends BaseFragment {
         // Select the appropriate dialog theme based on current app theme
         int dialogTheme;
         if ("Crimson Bloom".equals(currentTheme)) {
-            dialogTheme = R.style.ThemeOverlay_FadCam_Red_Dialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_Red_Dialog;
         } else if ("Faded Night".equals(currentTheme)) {
-            dialogTheme = R.style.ThemeOverlay_FadCam_Amoled_MaterialAlertDialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_Amoled_MaterialAlertDialog;
         } else if ("Snow Veil".equals(currentTheme)) {
-            dialogTheme = R.style.ThemeOverlay_FadCam_SnowVeil_Dialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_SnowVeil_Dialog;
         } else {
-            dialogTheme = R.style.ThemeOverlay_FadCam_Dialog;
+            dialogTheme = R.style.ThemeOverlay_LensLock_Dialog;
         }
         
         return new MaterialAlertDialogBuilder(context, dialogTheme);

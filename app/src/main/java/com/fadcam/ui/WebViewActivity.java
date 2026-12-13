@@ -228,28 +228,28 @@ public class WebViewActivity extends AppCompatActivity {
             case "AMOLED":
             case "Amoled":
             case "amoled":
-                setTheme(R.style.Theme_FadCam_Amoled);
+                setTheme(R.style.Theme_LensLock_Amoled);
                 break;
             case "Premium Gold":
-                setTheme(R.style.Theme_FadCam_Gold);
+                setTheme(R.style.Theme_LensLock_Gold);
                 break;
             case "Silent Forest":
-                setTheme(R.style.Theme_FadCam_SilentForest);
+                setTheme(R.style.Theme_LensLock_SilentForest);
                 break;
             case "Shadow Alloy":
-                setTheme(R.style.Theme_FadCam_ShadowAlloy);
+                setTheme(R.style.Theme_LensLock_ShadowAlloy);
                 break;
             case "Pookie Pink":
-                setTheme(R.style.Theme_FadCam_PookiePink);
+                setTheme(R.style.Theme_LensLock_PookiePink);
                 break;
             case "Snow Veil":
-                setTheme(R.style.Theme_FadCam_SnowVeil);
+                setTheme(R.style.Theme_LensLock_SnowVeil);
                 break;
             case "Midnight Dusk":
-                setTheme(R.style.Theme_FadCam_MidnightDusk);
+                setTheme(R.style.Theme_LensLock_MidnightDusk);
                 break;
             default:
-                setTheme(R.style.Theme_FadCam_Red);
+                setTheme(R.style.Theme_LensLock_Red);
                 break;
         }
     }

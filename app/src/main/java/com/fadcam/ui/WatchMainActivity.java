@@ -46,7 +46,7 @@ public class WatchMainActivity extends AppCompatActivity {
         // Material3 has rendering issues on small round Wear OS screens
         // MaterialComponents (Material 2) works better on all screen sizes including watch
         FLog.d("WatchMainActivity", "Overriding theme to MaterialComponents for Wear OS");
-        setTheme(R.style.Theme_FadCam_WatchCompat);
+        setTheme(R.style.Theme_LensLock_WatchCompat);
         
         super.onCreate(savedInstanceState);
 

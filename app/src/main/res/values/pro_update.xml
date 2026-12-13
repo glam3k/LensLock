@@ -52,8 +52,8 @@
         <item name="rippleColor">#26E8C77B</item>
     </style>
 
-    <string name="pro_update_product_full">FadCam Pro</string>
-    <string name="pro_update_product_lite">FadCam Lite Pro</string>
+    <string name="pro_update_product_full">LensLock Pro</string>
+    <string name="pro_update_product_lite">LensLock Lite Pro</string>
     <string name="pro_update_eyebrow">PRO RELEASE</string>
     <string name="pro_update_title">New in %1$s</string>
     <string name="pro_update_free_description">A newer Pro release is available. View the release details and access options for %1$s, a separate app.</string>

@@ -334,7 +334,7 @@ public class DebugLogBottomSheetFragment extends BottomSheetDialogFragment {
         label.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 15);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
         row.addView(label, lp);
-        AvatarToggleView sw = new AvatarToggleView(requireContext());
+        LensSwitch sw = new LensSwitch(requireContext());
         SharedPreferencesManager prefs = SharedPreferencesManager.getInstance(requireContext());
         sw.setChecked(prefs.isDebugLoggingEnabled());
         sw.setOnCheckedChangeListener((buttonView, isChecked) -> {

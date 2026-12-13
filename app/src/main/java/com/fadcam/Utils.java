@@ -771,14 +771,14 @@ public class Utils {
         }
     }
 
-    /** True if the group contains a compound widget or the custom AvatarToggleView. */
+    /** True if the group contains a compound widget or the custom LensSwitch. */
     private static boolean containsToggleDescendant(android.view.ViewGroup group) {
         for (int i = 0; i < group.getChildCount(); i++) {
             android.view.View child = group.getChildAt(i);
             if (child instanceof android.widget.CompoundButton
                     || child instanceof android.widget.SeekBar
                     || child instanceof android.widget.RatingBar
-                    || child.getClass().getSimpleName().contains("AvatarToggleView")) {
+                    || child.getClass().getSimpleName().contains("LensSwitch")) {
                 return true;
             }
             if (child instanceof android.view.ViewGroup
