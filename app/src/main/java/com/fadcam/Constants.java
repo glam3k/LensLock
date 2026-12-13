@@ -108,7 +108,7 @@ public abstract class Constants {
      * NOTE: Some files may still reference "Midnight Dusk" directly and should be
      * updated to use this constant.
      */
-    public static final String DEFAULT_APP_THEME = "Crimson Bloom"; // Default theme changed from Midnight Dusk to
+    public static final String DEFAULT_APP_THEME = "Faded Night";
     // Crimson Bloom
     public static final String PREF_IS_RECORDING_IN_PROGRESS =
         "is_recording_in_progress";
