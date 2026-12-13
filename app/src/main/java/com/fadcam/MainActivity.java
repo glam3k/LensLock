@@ -1049,12 +1049,11 @@ public class MainActivity extends AppCompatActivity {
         while (current != null) {
             if (current.getId() == R.id.nav_container) return true;
             // Interactive surfaces only exist on the HOME tab (quick-actions reorder,
-            // mode pill, tutorial, preview, fast-scroll). On other tabs (Records body)
+            // mode pill, preview, fast-scroll). On other tabs (Records body)
             // horizontal swipes must switch tabs, not be swallowed by the list.
             if (current instanceof androidx.viewpager2.widget.ViewPager2) return true;
             if (current instanceof androidx.viewpager.widget.ViewPager) return true;
             if (current instanceof HorizontalScrollView) return true;
-            if (current.getId() == R.id.tutorial_scroll) return true;
             if (current.getId() == R.id.mode_switcher || current.getId() == R.id.mode_switcher_root) return true;
             if (current instanceof com.fadcam.ui.GalleryFastScroller) return true;
             if (current instanceof com.google.android.material.chip.Chip) return true;

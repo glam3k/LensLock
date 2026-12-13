@@ -57,7 +57,6 @@ public class SettingsHomeFragment extends BaseFragment {
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
         View root = inflater.inflate(R.layout.fragment_settings_home, container, false);
         configureLiteHides(root);
-        bindCrossPromo(root);
 
         setupModeSelector(root);
         setupRowHandlers(root);
@@ -70,10 +69,8 @@ public class SettingsHomeFragment extends BaseFragment {
 
         // Request focus on first settings row for D-pad navigation (TV support)
         root.post(() -> {
-            View firstFocusable = findFirstFocusableView(root.findViewById(R.id.group_readme));
-            if (firstFocusable != null) {
-                firstFocusable.requestFocus();
-            }
+            View firstFocusable = findFirstFocusableView(root.findViewById(R.id.group_video_quick));
+            if (firstFocusable != null) firstFocusable.requestFocus();
         });
 
         return root;
@@ -460,12 +457,6 @@ public class SettingsHomeFragment extends BaseFragment {
 
     /** Wire click handlers for all settings rows. */
     private void setupRowHandlers(View root) {
-        View searchBtn = root.findViewById(R.id.settings_search_btn);
-        if (searchBtn != null) {
-            searchBtn.setOnClickListener(v ->
-                    android.widget.Toast.makeText(requireContext(),
-                            R.string.settings_search_coming_soon, android.widget.Toast.LENGTH_SHORT).show());
-        }
         bindRow(root, R.id.row_haptics_settings,
                 () -> openSubFragment(new HapticsSettingsFragment()));
 
@@ -534,9 +525,6 @@ public class SettingsHomeFragment extends BaseFragment {
         bindRow(root, R.id.group_scheduled_recording, () -> {
             android.widget.Toast.makeText(requireContext(), R.string.mini_app_coming_soon_desc, android.widget.Toast.LENGTH_SHORT).show();
         });
-        bindRow(root, R.id.group_profiles, () -> {
-            android.widget.Toast.makeText(requireContext(), R.string.mini_app_coming_soon_desc, android.widget.Toast.LENGTH_SHORT).show();
-        });
         bindRow(root, R.id.group_automation, () -> openSubFragment(new AutomationSettingsFragment()));
         bindRow(root, R.id.group_widgets, () -> openSubFragment(new ShortcutsSettingsFragment()));
         bindRow(root, R.id.group_notifications, () -> openSubFragment(new NotificationSettingsFragment()));
@@ -549,24 +537,6 @@ public class SettingsHomeFragment extends BaseFragment {
         equalizeMiniCardRows(root);
         bindRow(root, R.id.group_watermark_quick, () -> openSubFragment(new WatermarkSettingsFragment()));
         bindRow(root, R.id.group_about, () -> openSubFragment(new AboutFragment()));
-        bindRow(root, R.id.group_review, () -> launchReview());
-        bindRow(root, R.id.group_report_issue, () -> openIssueTracker());
-        bindRow(root, R.id.group_follow_x, () -> openUrl("https://x.com/anon_faded"));
-        bindRow(root, R.id.group_discord, () -> openUrl("https://discord.gg/kvAZvdkuuN"));
-        bindRow(root, R.id.group_readme, () -> openReadmeDialog());
-
-        // Tutorial YouTube CTA
-        View tutorialYt = root.findViewById(R.id.group_tutorials_youtube);
-        if (tutorialYt != null) {
-            tutorialYt.setOnClickListener(v -> {
-                try {
-                    startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW,
-                        android.net.Uri.parse("https://www.youtube.com/@fadseclab")));
-                } catch (Exception e) {
-                    FLog.w("SettingsHome", "Could not open YouTube", e);
-                }
-            });
-        }
 
         // Trash section
         com.fadcam.SharedPreferencesManager prefs = com.fadcam.SharedPreferencesManager.getInstance(requireContext());
@@ -601,7 +571,6 @@ public class SettingsHomeFragment extends BaseFragment {
         }
 
         // Promo card — whole card opens App Store
-        bindRow(root, R.id.group_ios_promo, () -> openUrl("https://apps.apple.com/app/id6778121848"));
     }
 
     private void openUrl(String url) {
@@ -621,50 +590,6 @@ public class SettingsHomeFragment extends BaseFragment {
      * inherited that same copy and the full app's icon. Each edition now advertises the other:
      * the full build points at FadCam Lite, and Lite points at the full app.</p>
      */
-    private void bindCrossPromo(View root) {
-        final boolean lite = com.fadcam.BuildConfig.LITE_EDITION;
-
-        View card = root.findViewById(R.id.group_full_promo);
-        if (card != null) {
-            final String url = lite
-                    ? "https://github.com/anonfaded/FadCam"
-                    : "https://github.com/anonfaded/FadCam-Lite";
-            card.setOnClickListener(v -> {
-                try {
-                    android.content.Intent i = new android.content.Intent(
-                            android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url));
-                    startActivity(i);
-                } catch (Exception e) {
-                    FLog.w("SettingsHome", "Failed to open cross-promo link", e);
-                }
-            });
-        }
-
-        android.widget.TextView header = root.findViewById(R.id.tv_full_promo_header);
-        if (header != null) {
-            header.setText(lite ? R.string.fadcam_full_title : R.string.lite_promo_header);
-        }
-        android.widget.TextView title = root.findViewById(R.id.tv_full_promo_title);
-        if (title != null) {
-            title.setText(lite ? R.string.fadcam_card_title : R.string.lite_promo_title);
-        }
-        android.widget.TextView subtitle = root.findViewById(R.id.tv_full_promo_subtitle);
-        if (subtitle != null) {
-            subtitle.setText(lite ? R.string.fadcam_full_subtitle : R.string.lite_promo_subtitle);
-        }
-
-        // Each edition advertises the OTHER app, using that app's launcher icon.
-        android.widget.ImageView icon = root.findViewById(R.id.iv_full_promo_icon);
-        if (icon != null) {
-            // Lite build -> advertise Full (mipmap/ic_launcher is flavour-overridden, so it is
-            // already the Full artwork there). Full build -> advertise Lite, using the Lite
-            // app icon from design-assets (the only Lite launcher art visible to a Full build).
-            icon.setImageResource(lite
-                    ? com.fadcam.R.mipmap.ic_launcher
-                    : R.drawable.ic_lite_app_icon);
-        }
-    }
-
     private void configureLiteHides(View root) {
         if (!com.fadcam.BuildConfig.LITE_EDITION) return;
         // The screen-recording row can be re-shown by the settings-mode animation later
@@ -829,46 +754,6 @@ public class SettingsHomeFragment extends BaseFragment {
 
     private void openSubFragment(Fragment fragment) {
         OverlayNavUtil.show(requireActivity(), fragment, fragment.getClass().getSimpleName());
-    }
-
-    /**
-     * FadCam is not distributed on Google Play, so there is no store listing to rate. The
-     * review row opens the project's Google Form inside the app, in {@link WebViewActivity},
-     * so the user never leaves FadCam unless they choose to via the overflow menu.
-     */
-    private void launchReview() {
-        openInAppBrowser(getString(R.string.review_dialog_title), "https://forms.gle/DvUoc1v9kB2bkFiS6");
-    }
-
-    /**
-     * Issues live in the repo that matches this build: Lite reports to the Lite repo so its
-     * board stays about Lite, everything else reports to the main FadCam repo.
-     */
-    private void openIssueTracker() {
-        String url = com.fadcam.BuildConfig.LITE_EDITION
-                ? "https://github.com/anonfaded/FadCam-Lite/issues"
-                : "https://github.com/anonfaded/FadCam/issues";
-        openInAppBrowser(getString(R.string.report_dialog_title), url);
-    }
-
-    /**
-     * Opens a FadCam-owned link inside the app. These pages are part of the product
-     * (feedback form, issue tracker), so an in-app browser is less jarring than handing
-     * the user off to whichever browser is installed. {@link WebViewActivity} exposes an
-     * overflow action for the user who does want the real browser.
-     */
-    private void openInAppBrowser(String title, String url) {
-        android.content.Intent intent =
-                new android.content.Intent(requireContext(), WebViewActivity.class);
-        intent.putExtra(WebViewActivity.EXTRA_URL, url);
-        intent.putExtra(WebViewActivity.EXTRA_TITLE, title);
-        startActivity(intent);
-    }
-
-
-    /** Open the README dialog. */
-    private void openReadmeDialog() {
-        new ReadmeBottomSheetFragment().show(getChildFragmentManager(), "readme");
     }
 
     /** Refresh inline value TextViews in settings rows (e.g. resolution subtitle). */
