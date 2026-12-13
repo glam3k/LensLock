@@ -21,7 +21,7 @@
     <string name="website_title">Situs web</string>
     <string name="readme_website_subtitle">Situs resmi</string>
     <string name="privacy_information">Informasi Privasi</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nDilisensikan di bawah GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nDilisensikan di bawah GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -719,7 +719,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="torch_recording_note">Tidak dapat mengubah senter saat merekam</string>
     <string name="torch_both">Kedua Senter</string>
     <string name="setting_debug_title">Pencatatan Debug</string>
-    <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (FADCAM_debug.html) ke folder Downloads/FadCam/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
+    <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (LensLock_debug.html) ke folder Downloads/FadCam/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Pratinjau</string>
     <string name="watermark_options_heading">Opsi</string>
@@ -877,9 +877,9 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="shortcut_purpose_stop">Pintasan ini menghentikan perekaman saat ini.</string>
     <string name="shortcut_purpose_toggle">Satu pintasan dinamis yang memulai atau menghentikan perekaman dengan kamera default — gunakan pintasan Mulai dan Hentikan terpisah untuk kontrol manual.</string>
     <string name="shortcut_purpose_torch">Pintasan ini mengaktifkan/menonaktifkan senter.</string>
-    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi FadCam/FadShot.</string>
-    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi FadCam/FadShot.</string>
-    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi FadCam/FadShot (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
+    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi FadShot.</string>
+    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi FadShot (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
     <!-- Widget sheet action labels (avoid hardcoded) -->
     <string name="widget_customize_action_label">Kustomisasi</string>
     <string name="widget_customize_action_subtitle">Opsi waktu, tanggal, tema</string>
@@ -899,7 +899,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="screenshot_capture_failed">Tidak dapat mengambil tangkapan layar</string>
     <string name="screenshot_capture_system_saved">Tangkapan layar diambil oleh sistem. Disimpan di folder tangkapan layar sistem.</string>
     <string name="screenshot_accessibility_enable_needed">Aktifkan "FadRec Screenshot" di Aksesibilitas untuk memakai pintasan ini tanpa dialog perekaman.</string>
-    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan FadRec dan menyimpannya di FadCam/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan FadRec dan menyimpannya di FadShot.</string>
     <string name="shortcuts_video_category">Perekaman Video</string>
     <string name="shortcuts_picture_category">Foto</string>
     <string name="preview_quick_actions_title">Aksi cepat pratinjau</string>
@@ -1272,7 +1272,6 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
 
     <!-- Fix Start: Add auto update check toggle strings -->
     <string name="setting_auto_update_check_title">Periksa Pembaruan Otomatis saat Startup</string>
-    <string name="note_auto_update_check">Saat aktif, LensLock memeriksa GitHub untuk rilis yang lebih baru. Ini hanya berjalan saat Anda membuka aplikasi, paling sering sekali per jam — tidak pernah di latar belakang.\n\nPemeriksaan ini adalah permintaan GET biasa ke feed rilis publik aplikasi ini. Tidak ada data tentang Anda yang dikirim: tanpa akun, tanpa pengenal, tanpa analitik. Ketuk untuk melihat feed yang sama dengan yang dibaca aplikasi:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nPermintaan itu ditujukan ke GitHub, jadi kebijakan privasi GitHub yang berlaku — bukan kebijakan LensLock.\n(Default: Aktif)</string>
     <!-- Fix End: Add auto update check toggle strings -->
 
     <!-- Storage Location Settings -->
@@ -1531,7 +1530,7 @@ Untuk item yang tertaut video, gunakan detail bukti di dalam penampil foto untuk
 
     <!-- Debug Log Tools -->
     <string name="debug_log_tools_title">Log Debug</string>
-    <string name="debug_log_tools_helper">Menampilkan file log debug (FADCAM_debug.html). Mengaktifkan pencatatan debug dapat menambah beban kinerja — jangan aktifkan kecuali Anda menghadapi bug dan perlu berbagi log. Gunakan kotak pencarian untuk memfilter.</string>
+    <string name="debug_log_tools_helper">Menampilkan file log debug (LensLock_debug.html). Mengaktifkan pencatatan debug dapat menambah beban kinerja — jangan aktifkan kecuali Anda menghadapi bug dan perlu berbagi log. Gunakan kotak pencarian untuk memfilter.</string>
     <string name="debug_log_share_title">Bagikan Log Debug</string>
     <string name="debug_log_share_subtitle">Buka lembar berbagi sistem</string>
     <string name="debug_log_delete_title">Hapus Log Debug</string>
@@ -2866,7 +2865,7 @@ Milikmu selamanya.</string>
     <string name="asset_download_summary_body">Buka LensLock untuk mengelola unduhan ini</string>
     <string name="settings_section_downloads">Pengelola unduhan</string>
     <string name="assets_subtitle">Mesin dan model yang dapat Anda tambahkan atau hapus</string>
-    <string name="assets_intro">Beberapa fitur LensLock tetap nonaktif sampai Anda menambahkan komponen di sini. Tidak ada yang diunduh sampai Anda mengetuk Unduh. Semuanya sumber terbuka, diterbitkan di [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) beserta resep build-nya.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">Sumber dan lisensi</string>
     <string name="assets_source_row_subtitle">terbuka di GitHub</string>
     <string name="assets_resume_hint">Melanjutkan dari tempat berhenti. Tidak ada yang diunduh dua kali.</string>

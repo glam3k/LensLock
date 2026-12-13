@@ -90,7 +90,6 @@ public class AboutFragment extends BaseFragment {
         TextView appName = view.findViewById(R.id.app_name);
         TextView appVersion = view.findViewById(R.id.app_version);
         TextView appDescription = view.findViewById(R.id.app_description);
-        MaterialButton sourceCodeButton = view.findViewById(R.id.source_code_button);
         MaterialCardView privacyInfoCard = view.findViewById(R.id.privacy_info_card);
         ScrollView scrollView = view.findViewById(R.id.scroll_view);
 
@@ -182,7 +181,7 @@ public class AboutFragment extends BaseFragment {
             }
             
             // Format: "Version Name (versionCode)\npackage.name"
-            String versionText = getString(R.string.version_format, versionName) + " (" + versionCode + ")\n" + packageName;
+            String versionText = getString(R.string.version_format, versionName) + " (" + versionCode + ")";
             appVersion.setText(versionText);
             appVersion.setTextColor(Color.WHITE);
         } catch (Exception e) {
@@ -219,10 +218,6 @@ public class AboutFragment extends BaseFragment {
         
         appDescription.setText(Html.fromHtml(appDesc, Html.FROM_HTML_MODE_LEGACY));
         appDescription.setTextColor(Color.WHITE);
-        sourceCodeButton.setBackgroundTintList(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray_button_filled)));
-        sourceCodeButton.setStrokeColor(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray)));
-        sourceCodeButton.setTextColor(Color.WHITE);
-        sourceCodeButton.setIconTint(ColorStateList.valueOf(Color.WHITE));
         privacyInfoCard.setCardBackgroundColor(colorDialog);
         privacyInfoCard.setStrokeColor(colorButton);
         LinearLayout privacyHeader = privacyInfoCard.findViewById(R.id.privacy_info_header);
@@ -268,7 +263,6 @@ public class AboutFragment extends BaseFragment {
         privacyInfoContent.setText(Html.fromHtml(qnaContent.toString(), Html.FROM_HTML_MODE_LEGACY));
         // The source code lives in the main FadCam repository for every flavor (Lite is a
         // build flavor of it), so this must point at the repo, not the org landing page.
-        sourceCodeButton.setOnClickListener(v -> openUrl("https://github.com/glam3k/LensLock"));
         setupPrivacyInfo(privacyInfoCard, scrollView);
 
         View licensesRow = view.findViewById(R.id.open_source_licenses_card);
@@ -407,124 +401,6 @@ public class AboutFragment extends BaseFragment {
         });
     }
 
-    private String getAppVersionForUpdates() {
-        try {
-            PackageManager pm = requireActivity().getPackageManager();
-            PackageInfo pInfo = pm.getPackageInfo(requireActivity().getPackageName(), 0);
-            return pInfo.versionName;
-        } catch (PackageManager.NameNotFoundException e) {
-            e.printStackTrace();
-            return "N/A";
-        }
-    }
-
-    private void openUrl(String url) {
-        Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
-        startActivity(intent);
-    }
-
-    private void sendEmail() {
-        Intent intent = new Intent(Intent.ACTION_SENDTO);
-        intent.setData(Uri.parse("mailto:fadedhood@proton.me"));
-        intent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.about_fadcam_feedback));
-        startActivity(intent);
-    }
-
-
-    private void showLoadingDialog(String message) {
-        requireActivity().runOnUiThread(() -> {
-            TextView messageView = new TextView(requireContext());
-            messageView.setText(message);
-            
-            // Check if we're using Snow Veil theme
-            String currentTheme = SharedPreferencesManager.getInstance(requireContext()).sharedPreferences.getString(com.fadcam.Constants.PREF_APP_THEME, Constants.DEFAULT_APP_THEME);
-            boolean isSnowVeilTheme = "Snow Veil".equals(currentTheme);
-            
-            // Set text color based on theme
-            messageView.setTextColor(isSnowVeilTheme ? Color.BLACK : Color.WHITE);
-            
-            messageView.setPadding(48, 32, 48, 32);
-            messageView.setTextSize(16);
-            MaterialAlertDialogBuilder builder = themedDialogBuilder(requireContext());
-            builder.setView(messageView);
-            builder.setCancelable(false);
-            loadingDialog = builder.create();
-            loadingDialog.show();
-        });
-    }
-
-    private void dismissLoadingDialog() {
-        if (loadingDialog != null && loadingDialog.isShowing()) {
-            loadingDialog.dismiss();
-        }
-    }
-
-
-
-
-
-    private void showUpToDateDialog() {
-        showUpToDateDialog("", null);
-    }
-
-    private void showUpToDateDialog(String extraMessage, String betaUrl) {
-        TextView messageView = new TextView(requireContext());
-        String msg = getString(R.string.up_to_date_description);
-        if (extraMessage != null && !extraMessage.isEmpty()) {
-            msg += extraMessage;
-        }
-        messageView.setText(msg);
-        
-        // Check if we're using Snow Veil theme
-        String currentTheme = SharedPreferencesManager.getInstance(requireContext()).sharedPreferences.getString(com.fadcam.Constants.PREF_APP_THEME, Constants.DEFAULT_APP_THEME);
-        boolean isSnowVeilTheme = "Snow Veil".equals(currentTheme);
-        
-        // Set text color based on theme
-        messageView.setTextColor(isSnowVeilTheme ? Color.BLACK : Color.WHITE);
-        
-        messageView.setPadding(48, 32, 48, 32);
-        messageView.setTextSize(16);
-        
-        MaterialAlertDialogBuilder builder = themedDialogBuilder(requireContext())
-                .setTitle(getString(R.string.up_to_date))
-                .setView(messageView)
-                .setPositiveButton(getString(R.string.about_dialog_ok), null);
-
-        if (betaUrl != null && !betaUrl.isEmpty()) {
-            builder.setNeutralButton(getString(R.string.about_get_beta), (dialog, which) -> openUrl(betaUrl));
-        }
-        
-        AlertDialog dialog = builder.create();
-        dialog.setOnShowListener(dialogInterface -> setDialogButtonColors(dialog));
-        dialog.show();
-    }
-
-    private void showErrorDialog(String message) {
-        // Check if we're using Snow Veil theme
-        String currentTheme = SharedPreferencesManager.getInstance(requireContext()).sharedPreferences.getString(com.fadcam.Constants.PREF_APP_THEME, Constants.DEFAULT_APP_THEME);
-        boolean isSnowVeilTheme = "Snow Veil".equals(currentTheme);
-        
-        MaterialAlertDialogBuilder builder = themedDialogBuilder(requireContext())
-                .setTitle(getString(R.string.about_dialog_error))
-                .setMessage(message)
-                .setPositiveButton(getString(R.string.about_dialog_ok), null);
-        
-        AlertDialog dialog = builder.create();
-        dialog.setOnShowListener(dialogInterface -> setDialogButtonColors(dialog));
-        dialog.show();
-        
-        // If using Snow Veil theme, make sure the message text is black
-        if (isSnowVeilTheme && dialog.findViewById(android.R.id.message) instanceof TextView) {
-            ((TextView) dialog.findViewById(android.R.id.message)).setTextColor(Color.BLACK);
-        }
-    }
-
-    private void openUpdateUrl(String url) {
-        Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
-        startActivity(intent);
-    }
-
-
     private int resolveThemeColor(int attr) {
         android.util.TypedValue typedValue = new android.util.TypedValue();
         requireContext().getTheme().resolveAttribute(attr, typedValue, true);
@@ -607,15 +483,6 @@ public class AboutFragment extends BaseFragment {
             }
             
             // Apply to other UI elements
-            MaterialButton sourceCodeButton = rootView.findViewById(R.id.source_code_button);
-            
-            if (sourceCodeButton != null) {
-                sourceCodeButton.setTextColor(Color.WHITE);
-                sourceCodeButton.setIconTint(ColorStateList.valueOf(Color.WHITE));
-                sourceCodeButton.setStrokeColor(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray)));
-                sourceCodeButton.setBackgroundTintList(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray_button_filled)));
-            }
-            
             
         } catch (Exception e) {
             FLog.e("AboutFragment", "Error applying Snow Veil theme to cards: " + e.getMessage());

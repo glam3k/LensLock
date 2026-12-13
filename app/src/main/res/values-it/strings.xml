@@ -23,7 +23,7 @@
     <string name="website_title">Sito web</string>
     <string name="readme_website_subtitle">Sito ufficiale</string>
     <string name="privacy_information">Informazioni sulla privacy</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nSotto licenza GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nSotto licenza GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -716,7 +716,7 @@
     <string name="torch_recording_note">Impossibile cambiare torcia durante la registrazione</string>
     <string name="torch_both">Entrambe le torce</string>
     <string name="setting_debug_title">Logging debug</string>
-    <string name="note_debug_detailed">Quando abilitato, LensLock scrive un file log debug HTML (FADCAM_debug.html) nella cartella pubblica Downloads/FadCam/. Condividi questo file per aiutare a diagnosticare i bug. La registrazione dettagliata aggiunge overhead quindi tienilo spento se non stai affrontando un problema.</string>
+    <string name="note_debug_detailed">Quando abilitato, LensLock scrive un file log debug HTML (LensLock_debug.html) nella cartella pubblica Downloads/FadCam/. Condividi questo file per aiutare a diagnosticare i bug. La registrazione dettagliata aggiunge overhead quindi tienilo spento se non stai affrontando un problema.</string>
     <string name="watermark_preview_heading">Anteprima</string>
     <string name="watermark_options_heading">Opzioni</string>
     <string name="watermark_style_row_title">Stile filigrana</string>
@@ -1179,7 +1179,6 @@
     <string name="app_icon_preview">Anteprima icona app</string>
     <string name="changelog_label">Novità</string>
     <string name="setting_auto_update_check_title">Controllo aggiornamenti automatico</string>
-    <string name="note_auto_update_check">Se attivo, LensLock controlla su GitHub se esiste una versione più recente. Viene eseguito solo all\'apertura dell\'app, al massimo una volta all\'ora — mai in background.\n\nIl controllo è una semplice richiesta GET al feed pubblico delle release di questa app. Non viene inviato nulla su di te: nessun account, nessun identificatore, nessuna analitica. Tocca per vedere lo stesso feed che legge l\'app:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nQuella richiesta va a GitHub, quindi vale l\'informativa sulla privacy di GitHub, non quella di LensLock.\n(Predefinito: Attivo)</string>
     <string name="storage_location_title">Posizione archiviazione</string>
     <string name="storage_location_description">Scegli dove vengono salvate le registrazioni.</string>
     <string name="general">Generale</string>
@@ -2635,7 +2634,7 @@ Tue per sempre.</string>
     <string name="asset_download_summary_body">Apri LensLock per gestire questi download</string>
     <string name="settings_section_downloads">Gestore download</string>
     <string name="assets_subtitle">Motori e modelli che puoi aggiungere o rimuovere</string>
-    <string name="assets_intro">Alcune funzioni di LensLock restano disattivate finché non aggiungi un componente qui. Nulla viene scaricato finché non tocchi Scarica. Tutto è open source, pubblicato su [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) con la sua ricetta di build.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">Fonti e licenze</string>
     <string name="assets_source_row_subtitle">si apre su GitHub</string>
     <string name="assets_resume_hint">Riprende da dove si era fermato. Nulla viene scaricato due volte.</string>

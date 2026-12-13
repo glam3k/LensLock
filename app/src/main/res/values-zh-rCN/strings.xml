@@ -14,7 +14,7 @@
     <string name="send_email">发送邮件</string>
     <string name="join_community">加入社区获得帮助，分享点子以及获得软件更新</string>
     <string name="privacy_information">隐私须知</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\n根据 GPL-3.0 许可授权</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\n根据 GPL-3.0 许可授权</string>
     <string-array name="tips_widget">
         <item>1/11 | 长按画面预览区可以关掉它</item>
         <item>2/11 | 长按时间小组件选择其显示方式</item>
@@ -196,7 +196,6 @@
     <string name="note_onboarding">启用后，下次打开LensLock时将看到应用介绍和权限指南。</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">启动时自动检查更新</string>
-    <string name="note_auto_update_check">启用后，LensLock 会向 GitHub 检查是否有更新的版本。它只在你打开应用时运行，最多每小时一次——绝不在后台运行。\n\n该检查是向本应用的公开发布订阅源发送的普通 GET 请求。不会发送任何关于你的信息：没有账号、没有标识符、没有统计分析。点按可查看应用读取的同一个订阅源：\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\n该请求发往 GitHub，因此适用 GitHub 的隐私政策，而不是 LensLock 的。\n（默认：开启）</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">存储位置</string>
     <string name="storage_location_description">选择保存录像的位置。</string>
@@ -458,7 +457,7 @@
     <string name="torch_front">前置手电筒</string>
     <string name="torch_recording_note">录制过程中无法切换手电筒</string>
     <string name="torch_both">前后手电筒同时开启</string>
-    <string name="note_debug_detailed">启用后，我们会在您的“Downloads/FadCam/”目录中生成调试日志文件 (FADCAM_debug.html)。当您需要报告问题时，请分享此文件以协助我们排查。关闭本选项将不再记录。\n请注意：开启调试日志可能会在录制时拖慢应用。如非必要，请保持关闭。</string>
+    <string name="note_debug_detailed">启用后，我们会在您的“Downloads/FadCam/”目录中生成调试日志文件 (LensLock_debug.html)。当您需要报告问题时，请分享此文件以协助我们排查。关闭本选项将不再记录。\n请注意：开启调试日志可能会在录制时拖慢应用。如非必要，请保持关闭。</string>
     <string name="watermark_preview_heading">预览</string>
     <string name="watermark_options_heading">选项</string>
     <string name="watermark_style_row_title">水印样式</string>
@@ -677,7 +676,7 @@
     <string name="camera_error_service">相机服务错误</string>
     <string name="camera_error_unknown">未知相机错误</string>
     <string name="debug_log_tools_title">调试日志</string>
-    <string name="debug_log_tools_helper">显示调试日志文件 (FADCAM_debug.html)。启用调试日志记录可能会增加性能开销——除非您正面临程序错误且需要共享日志，否则请勿启用。请使用搜索框进行过滤。</string>
+    <string name="debug_log_tools_helper">显示调试日志文件 (LensLock_debug.html)。启用调试日志记录可能会增加性能开销——除非您正面临程序错误且需要共享日志，否则请勿启用。请使用搜索框进行过滤。</string>
     <string name="debug_log_share_title">共享调试日志</string>
     <string name="debug_log_share_subtitle">打开系统分享界面</string>
     <string name="debug_log_delete_title">删除调试日志</string>
@@ -3217,7 +3216,7 @@
 <string name="screenshot_accessibility_enable_needed">在无障碍中启用"FadRec截图"以在无录制提示的情况下使用此快捷方式。</string>
 
 <!-- screenshot_accessibility_service_desc -->
-<string name="screenshot_accessibility_service_desc">为FadRec快捷方式捕获截图并保存到FadCam/FadShot。</string>
+<string name="screenshot_accessibility_service_desc">为FadRec快捷方式捕获截图并保存到FadShot。</string>
 
 <!-- screenshot_capture_failed -->
 <string name="screenshot_capture_failed">无法捕获截图</string>
@@ -3243,13 +3242,13 @@
 <string name="fadcrypt_row_subtitle">加密并保护您的录制内容</string>
 
 <!-- shortcut_purpose_photo -->
-<string name="shortcut_purpose_photo">此快捷方式捕获后置摄像头照片并保存到FadCam/FadShot位置。</string>
+<string name="shortcut_purpose_photo">此快捷方式捕获后置摄像头照片并保存到FadShot位置。</string>
 
 <!-- shortcut_purpose_photo_front -->
-<string name="shortcut_purpose_photo_front">此快捷方式捕获前置摄像头照片并保存到FadCam/FadShot位置。</string>
+<string name="shortcut_purpose_photo_front">此快捷方式捕获前置摄像头照片并保存到FadShot位置。</string>
 
 <!-- shortcut_purpose_screenshot -->
-<string name="shortcut_purpose_screenshot">此快捷方式捕获屏幕截图并保存到FadCam/FadShot位置（请在设置 > 隐私 > 无障碍中启用无障碍权限）。</string>
+<string name="shortcut_purpose_screenshot">此快捷方式捕获屏幕截图并保存到FadShot位置（请在设置 > 隐私 > 无障碍中启用无障碍权限）。</string>
 
 <!-- shortcut_purpose_start_current -->
 <string name="shortcut_purpose_start_current">此快捷方式使用当前选择的摄像头模式开始录制。</string>
@@ -4454,7 +4453,7 @@
     <string name="asset_download_summary_body">打开 LensLock 管理这些下载</string>
     <string name="settings_section_downloads">下载管理器</string>
     <string name="assets_subtitle">可添加或移除的引擎与模型</string>
-    <string name="assets_intro">在你于此添加组件之前，部分 LensLock 功能将保持关闭。未点击“下载”前不会下载任何内容。全部为开源，已连同构建方法发布在 [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets)。</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">来源与许可</string>
     <string name="assets_source_row_subtitle">在 GitHub 中打开</string>
     <string name="assets_resume_hint">从上次中断处继续。不会重复下载任何内容。</string>

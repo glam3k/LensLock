@@ -1912,25 +1912,16 @@ import fi.iki.elonen.NanoHTTPD;
      */
     private Response fetchGitHubNotification() {
         try {
-            String githubUrl = "https://raw.githubusercontent.com/anonfaded/FadCam/master/app/src/main/assets/web/fadex/pushnotification.jsonc";
-            
-            // Create URL connection
-            java.net.URL url = new java.net.URL(githubUrl);
-            java.net.URLConnection conn = url.openConnection();
-            conn.setConnectTimeout(5000);
-            conn.setReadTimeout(5000);
-            conn.setRequestProperty("User-Agent", "FadCam-NotificationManager");
-            
-            // Read response
-            java.io.BufferedReader reader = new java.io.BufferedReader(
-                new java.io.InputStreamReader(conn.getInputStream(), "UTF-8"));
+            // Served from the bundled web assets; no upstream network dependency.
             StringBuilder response = new StringBuilder();
-            String line;
-            while ((line = reader.readLine()) != null) {
-                response.append(line).append("\n");
+            try (java.io.BufferedReader reader = new java.io.BufferedReader(
+                    new java.io.InputStreamReader(
+                            context.getAssets().open("web/fadex/pushnotification.jsonc"), "UTF-8"))) {
+                String line;
+                while ((line = reader.readLine()) != null) {
+                    response.append(line).append("\n");
+                }
             }
-            reader.close();
-            
             String jsonc = response.toString();
             
             // Parse JSONC (strip comments) to JSON
@@ -1938,7 +1929,7 @@ import fi.iki.elonen.NanoHTTPD;
             
             return jsonResponse(Response.Status.OK, json);
         } catch (Exception e) {
-            FLog.e(TAG, "❌ Error fetching GitHub notification", e);
+            FLog.e(TAG, "❌ Error reading notification asset", e);
             return jsonResponse(Response.Status.INTERNAL_ERROR, 
                 "{\"status\": \"error\", \"message\": \"" + e.getMessage() + "\"}");
         }

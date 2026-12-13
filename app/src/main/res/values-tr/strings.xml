@@ -15,7 +15,7 @@
     <string name="send_email">E-posta gönder</string>
     <string name="join_community">Yardım, fikir paylaşımı ve gelecek uygulama güncellemeleri için topluluğa katıl</string>
     <string name="privacy_information">Gizlilik Bilgileri</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nGPL-3.0 lisansı altında</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nGPL-3.0 lisansı altında</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>
         <item>3840x2160</item>
@@ -254,7 +254,6 @@
     <string name="note_onboarding">LensLock\'i bir sonraki açışınızda uygulama tanıtımını ve izin kılavuzunu görmek için etkinleştirin.</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">Başlangıçta Otomatik Güncelleme Kontrolü</string>
-    <string name="note_auto_update_check">Açıkken LensLock, GitHub\'da daha yeni bir sürüm olup olmadığını kontrol eder. Yalnızca uygulamayı açtığınızda çalışır, en fazla saatte bir — asla arka planda çalışmaz.\n\nKontrol, bu uygulamanın genel sürüm akışına yapılan basit bir GET isteğidir. Hakkınızda hiçbir şey gönderilmez: hesap yok, tanımlayıcı yok, analitik yok. Uygulamanın okuduğu akışın aynısını görmek için dokunun:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nBu istek GitHub\'a gider, dolayısıyla LensLock\'in değil GitHub\'ın gizlilik politikası geçerlidir.\n(Varsayılan: Açık)</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">Depolama Konumu</string>
     <string name="storage_location_description">Kayıtların nereye kaydedileceğini seçin.</string>
@@ -508,8 +507,8 @@
     <string name="shortcut_purpose_stop">Bu kısayol, mevcut kaydı durdurur.</string>
     <string name="shortcut_purpose_toggle">Kaydı varsayılan kamerayla başlatan veya durduran tek bir dinamik kısayol — manuel kontrol için ayrı Başlat ve Durdur kısayollarını kullanın.</string>
     <string name="shortcut_purpose_torch">Bu kısayol, feneri açar/kapatır.</string>
-    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve FadCam/FadShot konumuna kaydeder.</string>
-    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve FadCam/FadShot konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
+    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve FadShot konumuna kaydeder.</string>
+    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve FadShot konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
     <string name="widget_customize_action_label">Özelleştir</string>
     <string name="widget_customize_action_subtitle">Saat, tarih, tema seçenekleri</string>
     <string name="shortcut_start_current">Mevcut ile Başlat</string>
@@ -520,7 +519,7 @@
     <string name="screenshot_capture_failed">Ekran görüntüsü alınamadı</string>
     <string name="screenshot_capture_system_saved">Ekran görüntüsü sistem tarafından alındı. Sistem ekran görüntülerine kaydedildi.</string>
     <string name="screenshot_accessibility_enable_needed">Kayıt istemi olmadan bu kısayolu kullanmak için Erişilebilirlik\'te &quot;FadRec Ekran Görüntüsü&quot;nü etkinleştirin.</string>
-    <string name="screenshot_accessibility_service_desc">FadRec kısayolu için ekran görüntüsü alır ve FadCam/FadShot\'a kaydeder.</string>
+    <string name="screenshot_accessibility_service_desc">FadRec kısayolu için ekran görüntüsü alır ve FadShot\'a kaydeder.</string>
     <string name="shortcuts_video_category">Video Kaydı</string>
     <string name="shortcuts_picture_category">Resim</string>
     <string name="stream_view_all_endpoints_desc">Tüm API uç noktalarını görüntüle (GET/POST)</string>
@@ -1304,7 +1303,7 @@
 <string name="row_raw_audio_title">Ham ses</string>
 <string name="raw_audio_banner">Tamamen ham ses bu cihazda mevcut değil</string>
 <string name="delete_single_video_subtitle">Bu kaydı kaldır</string>
-<string name="note_debug_detailed">Etkinleştirildiğinde, LensLock hata ayıklama günlüğü HTML dosyasını (FADCAM_debug.html) herkese açık İndirilenler/LensLock/ klasörüne yazar. Sorun bildirirken bu dosyayı paylaşın. Gelecekteki yazmaları durdurmak için kapatın.\nNot: Hata ayıklama günlüğü kayıt sırasında performans yükü ekleyebilir — sorun gidermiyorsanız kapalı tutun.</string>
+<string name="note_debug_detailed">Etkinleştirildiğinde, LensLock hata ayıklama günlüğü HTML dosyasını (LensLock_debug.html) herkese açık İndirilenler/LensLock/ klasörüne yazar. Sorun bildirirken bu dosyayı paylaşın. Gelecekteki yazmaları durdurmak için kapatın.\nNot: Hata ayıklama günlüğü kayıt sırasında performans yükü ekleyebilir — sorun gidermiyorsanız kapalı tutun.</string>
 <string name="location_format_title">Konum Biçimi</string>
 <string name="location_format_coordinates">Yalnızca Koordinatlar</string>
 <string name="location_format_address">Tam Adres</string>
@@ -1363,7 +1362,7 @@
 <string name="shortcuts_choose_from_app_icons">Uygulama simgelerinden seç</string>
 <string name="shortcuts_choose_from_gallery">Galeriden seç</string>
 <string name="shortcut_purpose_start_front">Bu kısayol, ön kamera ile kaydı başlatır.</string>
-<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve FadCam/FadShot konumuna kaydeder.</string>
+<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve FadShot konumuna kaydeder.</string>
 <string name="shortcut_start_back">Arkadan Başlat</string>
 <string name="shortcut_start_front">Önden Başlat</string>
 <string name="preview_quick_actions_title">Önizleme hızlı işlemleri</string>
@@ -1674,7 +1673,7 @@
     <string name="camera_error_service">Kamera servis hatası</string>
     <string name="camera_error_unknown">Bilinmeyen kamera hatası</string>
     <string name="debug_log_tools_title">Hata Ayıklama Günlüğü</string>
-    <string name="debug_log_tools_helper">Hata ayıklama günlük dosyasını (FADCAM_debug.html) gösterir. Hata ayıklama günlüğünü etkinleştirmek performans yükü ekleyebilir—bir hatayla karşılaşıp günlüğü paylaşmanız gerekmedikçe etkinleştirmeyin. Filtrelemek için arama kutusunu kullanın.</string>
+    <string name="debug_log_tools_helper">Hata ayıklama günlük dosyasını (LensLock_debug.html) gösterir. Hata ayıklama günlüğünü etkinleştirmek performans yükü ekleyebilir—bir hatayla karşılaşıp günlüğü paylaşmanız gerekmedikçe etkinleştirmeyin. Filtrelemek için arama kutusunu kullanın.</string>
     <string name="debug_log_share_title">Hata Ayıklama Günlüğünü Paylaş</string>
     <string name="debug_log_share_subtitle">Sistem paylaşım sayfasını aç</string>
     <string name="debug_log_delete_title">Hata Ayıklama Günlüğünü Sil</string>
@@ -2518,7 +2517,7 @@ Sonsuza dek senin.</string>
     <string name="asset_download_summary_body">Bu indirmeleri yönetmek için LensLock\'i açın</string>
     <string name="settings_section_downloads">İndirme yöneticisi</string>
     <string name="assets_subtitle">Ekleyebileceğiniz veya kaldırabileceğiniz motorlar ve modeller</string>
-    <string name="assets_intro">Bazı LensLock özellikleri buraya bir bileşen ekleyene kadar kapalı kalır. İndir\'e dokunmadan hiçbir şey indirilmez. Her şey açık kaynak olup derleme tarifiyle birlikte [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) adresinde yayımlanmıştır.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">Kaynak ve lisanslar</string>
     <string name="assets_source_row_subtitle">GitHub\'da açılır</string>
     <string name="assets_resume_hint">Kaldığı yerden devam eder. Hiçbir şey iki kez indirilmez.</string>

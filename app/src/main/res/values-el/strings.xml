@@ -13,7 +13,7 @@
     <string name="website_title">Ιστοσελίδα</string>
     <string name="readme_website_subtitle">Επίσημη ιστοσελίδα</string>
     <string name="privacy_information">Πληροφορίες Ιδιωτικότητας</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nΜε άδεια χρήσης GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nΜε άδεια χρήσης GPL-3.0</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->        <item>3840x2160</item>        <!-- 4K -->        <item>2560x1440</item>        <!-- 2K -->        <item>1920x1080</item>        <!-- FHD -->        <item>1280x720</item>        <!-- HD -->        <item>640x480</item>        <!-- SD -->        <item>720x480</item>        <!-- SD -->        <item>480x360</item>        <!-- SD -->    </string-array>
     <string-array name="video_resolutions_values">
@@ -681,7 +681,7 @@
     <string name="torch_recording_note">Δεν είναι δυνατή η αλλαγή φακού κατά την εγγραφή</string>
     <string name="torch_both">Και οι δύο Φακοί</string>
     <string name="setting_debug_title">Αποσφαλμάτωση</string>
-    <string name="note_debug_detailed">Όταν είναι ενεργοποιημένο, το LensLock γράφει ένα αρχείο καταγραφής αποσφαλμάτωσης HTML (FADCAM_debug.html) στον φάκελο Downloads/FadCam/. Μοιραστείτε αυτό το αρχείο όταν αναφέρετε προβλήματα. Απενεργοποιήστε το για να σταματήσετε μελλοντικές εγγραφές.
+    <string name="note_debug_detailed">Όταν είναι ενεργοποιημένο, το LensLock γράφει ένα αρχείο καταγραφής αποσφαλμάτωσης HTML (LensLock_debug.html) στον φάκελο Downloads/FadCam/. Μοιραστείτε αυτό το αρχείο όταν αναφέρετε προβλήματα. Απενεργοποιήστε το για να σταματήσετε μελλοντικές εγγραφές.
 Σημείωση: Η καταγραφή αποσφαλμάτωσης μπορεί να επιβαρύνει την απόδοση κατά την εγγραφή — κρατήστε την απενεργοποιημένη εκτός αν αντιμετωπίζετε πρόβλημα.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Προεπισκόπηση</string>
@@ -1198,7 +1198,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="changelog_label">Τι Νέο</string>
     <!-- Fix Start: Add auto update check toggle strings -->
     <string name="setting_auto_update_check_title">Αυτόματος Έλεγχος Ενημερώσεων</string>
-    <string name="note_auto_update_check">Όταν είναι ενεργό, το LensLock ελέγχει το GitHub για νεότερη έκδοση. Εκτελείται μόνο όταν ανοίγεις την εφαρμογή, το πολύ μία φορά την ώρα — ποτέ στο παρασκήνιο.\n\nΟ έλεγχος είναι ένα απλό αίτημα GET στη δημόσια ροή εκδόσεων αυτής της εφαρμογής. Δεν αποστέλλεται τίποτα για εσένα: κανένας λογαριασμός, κανένα αναγνωριστικό, κανένα analytics. Πάτησε για να δεις την ίδια ροή που διαβάζει η εφαρμογή:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nΑυτό το αίτημα πηγαίνει στο GitHub, οπότε ισχύει η πολιτική απορρήτου του GitHub — όχι του LensLock.\n(Προεπιλογή: Ενεργό)</string>
     <!-- Fix End: Add auto update check toggle strings -->
 
     <!-- Storage Location Settings -->
@@ -2712,7 +2711,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="asset_download_summary_body">Ανοίξτε το LensLock για να διαχειριστείτε αυτές τις λήψεις</string>
     <string name="settings_section_downloads">Διαχείριση λήψεων</string>
     <string name="assets_subtitle">Μηχανές και μοντέλα που μπορείτε να προσθέσετε ή να καταργήσετε</string>
-    <string name="assets_intro">Κάποιες λειτουργίες του LensLock παραμένουν ανενεργές μέχρι να προσθέσετε ένα στοιχείο εδώ. Τίποτα δεν κατεβαίνει μέχρι να πατήσετε Λήψη. Όλα είναι ανοιχτού κώδικα, δημοσιευμένα στο [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) μαζί με τη συνταγή κατασκευής τους.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">Πηγή και άδειες</string>
     <string name="assets_source_row_subtitle">ανοίγει στο GitHub</string>
     <string name="assets_resume_hint">Συνεχίζει από εκεί που σταμάτησε. Τίποτα δεν κατεβαίνει δύο φορές.</string>

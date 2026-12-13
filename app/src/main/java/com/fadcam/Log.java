@@ -23,7 +23,7 @@ public class Log {
     private static File logFile;
 
     private static final String TAG = "Log";
-    private static final String DEBUG_FILE_NAME = "FADCAM_debug.html";
+    private static final String DEBUG_FILE_NAME = "LensLock_debug.html";
     /** Stable URI of the rolling raw log, so each process does not insert a new MediaStore row. */
     private static final String PREFS_LOG_STATE = "fadcam_debug_log_state";
     private static final String KEY_LOG_URI = "log_uri";
@@ -302,7 +302,7 @@ public class Log {
             }
 
             // Reuse the URI from a previous process. MediaStore auto-renames a second insert
-            // ("FADCAM_debug (1).html"), so without this every launch created a new raw log and
+            // ("LensLock_debug (1).html"), so without this every launch created a new raw log and
             // the 5000-line trim never applied across them.
             Uri saved = loadSavedLogUri(context);
             if (saved != null && uriUsable(context, saved)) {
@@ -580,7 +580,7 @@ public class Log {
         }
 
         // A previous version inserted a new row whenever it could not see the old one, producing
-        // FADCAM_debug (1).html ... (15).html. Reuse the newest matching file instead of adding
+        // LensLock_debug (1).html ... (15).html. Reuse the newest matching file instead of adding
         // another. The URI cache in createHtmlFile() handles the normal case; this handles a
         // fresh install / cleared prefs.
         Uri collection = MediaStore.Downloads.EXTERNAL_CONTENT_URI;
@@ -591,7 +591,7 @@ public class Log {
             String selection = MediaStore.MediaColumns.DISPLAY_NAME + " LIKE ? AND "
                     + MediaStore.MediaColumns.RELATIVE_PATH + "=?";
             String[] selectionArgs = new String[]{
-                    "FADCAM_debug%",
+                    "LensLock_debug%",
                     Environment.DIRECTORY_DOWNLOADS + "/FadCam"
             };
             String sortOrder = MediaStore.MediaColumns.DATE_MODIFIED + " DESC";

@@ -11,7 +11,7 @@
     <string name="send_email">إرسال بريد إلكتروني</string>
     <string name="join_community">انضم إلى المجتمع للحصول على المساعدة، ومشاركة الأفكار، والحصول على تحديثات البرنامج</string>
     <string name="privacy_information">معلومات الخصوصية</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nمرخص بموجب GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nمرخص بموجب GPL-3.0</string>
     <string-array name="tips_widget">
         <item>1/11 | اضغط طويلاً على منطقة العرض لإيقاف تشغيلها</item>
         <item>2/11 | اضغط مطولاً على أداة التاريخ لتحديد عرض الساعة</item>
@@ -193,7 +193,6 @@
     <string name="note_onboarding">قم بالتفعيل لرؤية مقدمة التطبيق ودليل الأذونات في المرة القادمة التي تفتح فيها LensLock.</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">فحص التحديثات التلقائي عند بدء التشغيل</string>
-    <string name="note_auto_update_check">عند التفعيل، يتحقق LensLock من GitHub بحثًا عن إصدار أحدث. يعمل فقط عند فتح التطبيق، بحد أقصى مرة واحدة في الساعة — ولا يعمل أبدًا في الخلفية.\n\nالفحص هو طلب GET عادي إلى تغذية الإصدارات العامة لهذا التطبيق. لا يتم إرسال أي شيء عنك: لا حساب، ولا معرّف، ولا تحليلات. اضغط لرؤية التغذية نفسها التي يقرأها التطبيق:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nيذهب هذا الطلب إلى GitHub، لذا تنطبق عليه سياسة خصوصية GitHub — لا سياسة LensLock.\n(الافتراضي: مفعل)</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">موقع التخزين</string>
     <string name="storage_location_description">اختر مكان حفظ التسجيلات.</string>
@@ -1415,7 +1414,7 @@
 
     <string name="torch_both">كلا الفلاشين</string>
 
-    <string name="note_debug_detailed">عند التمكين، يكتب LensLock ملف سجل تصحيح HTML (FADCAM_debug.html) في مجلد التنزيلات العام/LensLock/. شارك هذا الملف عند الإبلاغ عن مشاكل. أوقف لإيقاف الكتابات المستقبلية.\nملاحظة: قد يضيف تسجيل التصحيح عبئًا على الأداء أثناء التسجيل — أبقه معطلًا إلا إذا كنت تستكشف مشكلة.</string>
+    <string name="note_debug_detailed">عند التمكين، يكتب LensLock ملف سجل تصحيح HTML (LensLock_debug.html) في مجلد التنزيلات العام/LensLock/. شارك هذا الملف عند الإبلاغ عن مشاكل. أوقف لإيقاف الكتابات المستقبلية.\nملاحظة: قد يضيف تسجيل التصحيح عبئًا على الأداء أثناء التسجيل — أبقه معطلًا إلا إذا كنت تستكشف مشكلة.</string>
 
     <string name="watermark_preview_heading">معاينة</string>
 
@@ -1724,11 +1723,11 @@
 
     <string name="shortcut_purpose_torch">يبدّل هذا الاختصار الفلاش.</string>
 
-    <string name="shortcut_purpose_photo">يلتقط هذا الاختصار صورة بالكاميرا الخلفية ويحفظها في موقع FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo">يلتقط هذا الاختصار صورة بالكاميرا الخلفية ويحفظها في موقع FadShot.</string>
 
-    <string name="shortcut_purpose_photo_front">يلتقط هذا الاختصار صورة بالكاميرا الأمامية ويحفظها في موقع FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">يلتقط هذا الاختصار صورة بالكاميرا الأمامية ويحفظها في موقع FadShot.</string>
 
-    <string name="shortcut_purpose_screenshot">يلتقط هذا الاختصار لقطة شاشة ويحفظها في موقع FadCam/FadShot (فعّل إذن إمكانية الوصول من الإعدادات &gt; الخصوصية &gt; إمكانية الوصول).</string>
+    <string name="shortcut_purpose_screenshot">يلتقط هذا الاختصار لقطة شاشة ويحفظها في موقع FadShot (فعّل إذن إمكانية الوصول من الإعدادات &gt; الخصوصية &gt; إمكانية الوصول).</string>
 
     <string name="widget_customize_action_label">تخصيص</string>
 
@@ -1761,7 +1760,7 @@
 
     <string name="screenshot_accessibility_enable_needed">فعّل \"لقطة شاشة FadRec\" في إمكانية الوصول لاستخدام هذا الاختصار بدون مطالبة التسجيل.</string>
 
-    <string name="screenshot_accessibility_service_desc">يلتقط لقطة شاشة لاختصار FadRec ويحفظها في FadCam/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">يلتقط لقطة شاشة لاختصار FadRec ويحفظها في FadShot.</string>
 
     <string name="shortcuts_video_category">تسجيل الفيديو</string>
 
@@ -2647,7 +2646,7 @@
     <string name="debug_log_tools_title">سجل التصحيح</string>
 
 
-    <string name="debug_log_tools_helper">يعرض ملف سجل التصحيح (FADCAM_debug.html). تمكين تسجيل التصحيح قد يضيف عبئًا على الأداء — لا تمكّنه إلا إذا كنت تواجه خطأ وتحتاج لمشاركة السجل. استخدم مربع البحث للتصفية.</string>
+    <string name="debug_log_tools_helper">يعرض ملف سجل التصحيح (LensLock_debug.html). تمكين تسجيل التصحيح قد يضيف عبئًا على الأداء — لا تمكّنه إلا إذا كنت تواجه خطأ وتحتاج لمشاركة السجل. استخدم مربع البحث للتصفية.</string>
 
     <string name="debug_log_share_title">مشاركة سجل التصحيح</string>
 
@@ -4367,7 +4366,7 @@
     <string name="asset_download_summary_body">افتح LensLock لإدارة هذه التنزيلات</string>
     <string name="settings_section_downloads">مدير التنزيلات</string>
     <string name="assets_subtitle">محرّكات ونماذج يمكنك إضافتها أو إزالتها</string>
-    <string name="assets_intro">تبقى بعض ميزات LensLock متوقفة حتى تضيف مكوّنًا هنا. لا يُنزَّل أي شيء حتى تنقر على تنزيل. كل ذلك مفتوح المصدر، منشور على [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) مع وصفة بنائه.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">المصدر والتراخيص</string>
     <string name="assets_source_row_subtitle">يُفتح على GitHub</string>
     <string name="assets_resume_hint">يكمل من حيث توقف. لا يُنزَّل أي شيء مرتين.</string>

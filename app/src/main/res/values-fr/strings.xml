@@ -14,7 +14,7 @@ LensLock a été présenté dans les chaînes YouTube populaires comme <font col
     <string name="send_email">Envoyer email</string>
     <string name="join_community">Rejoignez la communauté pour obtenir de l\'aide, partager des idées et les mises à jour futur de l\'application</string>
     <string name="privacy_information">Information Confidentialité</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nSous licence GPL-3.0</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nSous licence GPL-3.0</string>
     <string-array name="tips_widget">
         <item>1/11 | Pressez la zone de prévisualisation pour la désactiver.</item>
         <item>2/11 | Pressez le widget date pour sélectionner l\'affichage de l\'horloge.</item>
@@ -214,7 +214,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="note_onboarding">Activez pour voir la présentation de l\'application et le guide des permissions la prochaine fois que vous ouvrirez LensLock.</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">Mise à jour auto</string>
-    <string name="note_auto_update_check">Si activé, LensLock vérifie sur GitHub si une version plus récente existe. Cela ne s\'exécute qu\'à l\'ouverture de l\'application, au maximum une fois par heure — jamais en arrière-plan.\n\nLa vérification est une simple requête GET vers le flux public des versions de cette application. Rien sur vous n\'est envoyé : aucun compte, aucun identifiant, aucune analyse. Touchez pour voir le flux exact que lit l\'application :\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nCette requête va vers GitHub : c\'est donc la politique de confidentialité de GitHub qui s\'applique, pas celle de LensLock.\n(Par défaut : Activé)</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">Emplacement de Stockage</string>
     <string name="storage_location_description">Choisissez où enregistrer les vidéos.</string>
@@ -1366,7 +1365,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="delete_single_video_subtitle">Supprimer cet enregistrement</string>
 
-    <string name="note_debug_detailed">Lorsque cette option est activée, LensLock écrit un fichier journal HTML (FADCAM_debug.html) dans le dossier public Downloads.</string>
+    <string name="note_debug_detailed">Lorsque cette option est activée, LensLock écrit un fichier journal HTML (LensLock_debug.html) dans le dossier public Downloads.</string>
 
     <string name="watermark_preview_heading">Aperçu</string>
 
@@ -1671,11 +1670,11 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="shortcut_purpose_torch">Ce raccourci active ou désactive la lampe.</string>
 
-    <string name="shortcut_purpose_photo">Ce raccourci prend une photo avec la caméra arrière et l\'enregistre dans le dossier FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo">Ce raccourci prend une photo avec la caméra arrière et l\'enregistre dans le dossier FadShot.</string>
 
-    <string name="shortcut_purpose_photo_front">Ce raccourci prend une photo avec la caméra avant et l\'enregistre dans le dossier FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Ce raccourci prend une photo avec la caméra avant et l\'enregistre dans le dossier FadShot.</string>
 
-    <string name="shortcut_purpose_screenshot">Ce raccourci capture l\'écran et l\'enregistre dans le dossier FadCam/FadShot (activez l\'autorisation d\'accessibilité dans Paramètres > Confidentialité > Accessibilité).</string>
+    <string name="shortcut_purpose_screenshot">Ce raccourci capture l\'écran et l\'enregistre dans le dossier FadShot (activez l\'autorisation d\'accessibilité dans Paramètres > Confidentialité > Accessibilité).</string>
 
     <string name="widget_customize_action_label">Personnaliser</string>
 
@@ -1708,7 +1707,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="screenshot_accessibility_enable_needed">Activez « FadRec Screenshot » dans Accessibilité pour utiliser ce raccourci sans invite d\'enregistrement.</string>
 
-    <string name="screenshot_accessibility_service_desc">Capture l\'écran pour le raccourci FadRec et l\'enregistre dans FadCam/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Capture l\'écran pour le raccourci FadRec et l\'enregistre dans FadShot.</string>
 
     <string name="shortcuts_video_category">Enregistrement vidéo</string>
 
@@ -2586,7 +2585,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="debug_log_tools_title">Journal de débogage</string>
 
 
-    <string name="debug_log_tools_helper">Affiche le fichier journal de débogage (FADCAM_debug.html). Activer la journalisation peut réduire les performances.</string>
+    <string name="debug_log_tools_helper">Affiche le fichier journal de débogage (LensLock_debug.html). Activer la journalisation peut réduire les performances.</string>
 
     <string name="debug_log_share_title">Partager le journal de débogage</string>
 
@@ -4288,7 +4287,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="asset_download_summary_body">Ouvrez LensLock pour gérer ces téléchargements</string>
     <string name="settings_section_downloads">Gestionnaire de téléchargements</string>
     <string name="assets_subtitle">Moteurs et modèles que vous pouvez ajouter ou retirer</string>
-    <string name="assets_intro">Certaines fonctions de LensLock restent désactivées tant que vous n\'ajoutez pas un composant ici. Rien ne se télécharge avant que vous touchiez Télécharger. Tout est open source, publié sur [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) avec sa recette de compilation.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">Sources et licences</string>
     <string name="assets_source_row_subtitle">s\'ouvre sur GitHub</string>
     <string name="assets_resume_hint">Reprend là où il s\'est arrêté. Rien n\'est téléchargé deux fois.</string>

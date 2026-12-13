@@ -207,7 +207,6 @@ Yadona: da H.265 (HEVC) sara, taso kawalai shai da H.264 pa nisbatan neema bitra
     <string name="note_onboarding">Faal ka che pa raatluky karazan ke da LensLock da app pezhandana aw ejazat larshowuna wuwiny.</string>
     <!-- Auto Update Settings -->
     <string name="setting_auto_update_check_title">Pa Sho Ke Automatic Update Check</string>
-    <string name="note_auto_update_check">Kala aktifada, LensLock pa GitHub katala che nawi release razi. Haga yawaz kala che tase app pranazhe, pa yaw sa\'a ke zyada na kawi — pa background ke hich kala na kawi.\n\nDa katal da da app da awmiz releases feed ta yaw sada GET request da. Sta pa hage hich na legegi: na account, na identifier, na analytics. Tap kawa che aw feed winay che app lwali:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nHagha request GitHub ta zi, no pa haghwe GitHub privacy policy apply kegi — da LensLock na.\n(Default: On)</string>
     <!-- Storage Location Settings -->
     <string name="storage_location_title">Da Zakhira Zai</string>
     <string name="storage_location_description">Ka zakhira kawal chi videos cherta sakli.</string>
@@ -419,7 +418,7 @@ Would you like to switch to H.264 and start recording?</string>
     <string name="debug_log_share_fail">Share Ka failed</string>
     <string name="debug_log_share_subtitle">Khola the system share sheet</string>
     <string name="debug_log_share_title">Debug Log Share Ka</string>
-    <string name="debug_log_tools_helper">Da debug log file woyai (FADCAM_debug.html). Debug logging faal kol performance bandi asar achi shi - faal ya kri kala che ta da bug sara makh wi aw log share kol gware. Search box istemal ka che filter kae.</string>
+    <string name="debug_log_tools_helper">Da debug log file woyai (LensLock_debug.html). Debug logging faal kol performance bandi asar achi shi - faal ya kri kala che ta da bug sara makh wi aw log share kol gware. Search box istemal ka che filter kae.</string>
     <string name="debug_log_tools_title">Debug log</string>
     <string name="delete">Delete Ka</string>
     <string name="delete_all">Aawri delete kri</string>
@@ -957,7 +956,7 @@ Intent-based automation support (Tasker, MacroDroid, etc.) da Mini Apps programm
     <string name="new_project">Nawai Project</string>
     <string name="next">Bela</string>
     <string name="note_cam_dual_unsupported">Sta device dual camera recording support nadi kai.</string>
-    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (FADCAM_debug.html) into the public Downloads/FadCam/ folder. Share Ka da file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
+    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (LensLock_debug.html) into the public Downloads/FadCam/ folder. Share Ka da file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
     <string name="note_from_developer_subtitle">README, links aw updates</string>
     <string name="note_from_developer_title">Da Developer Note</string>
     <string name="notification_custom_editor_helper">Da lapa title aw description liap kri. Badal automatically save ki.</string>
@@ -1250,7 +1249,7 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="screen_rec_settings_subtitle">Quality, audio aw output settings</string>
     <string name="screen_rec_settings_title">Screen Sabt</string>
     <string name="screenshot_accessibility_enable_needed">Faal Ka "FadRec Screenshot" in Accessibility to use da shortcut without recording prompt.</string>
-    <string name="screenshot_accessibility_service_desc">Da FadRec shortcut dapara screenshot akhesti kai aw FadCam/FadShot ki save kai.</string>
+    <string name="screenshot_accessibility_service_desc">Da FadRec shortcut dapara screenshot akhesti kai aw FadShot ki save kai.</string>
     <string name="screenshot_capture_failed">Screenshot akhestel na shwa</string>
     <string name="screenshot_capture_saved">Screenshot save sho</string>
     <string name="scroll_to_bottom">Landey ta scroll ka</string>
@@ -1315,9 +1314,9 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="settings_watermark_subtitle">Branding overlay mode</string>
     <string name="settings_watermark_title">Obo Nishan</string>
     <string name="share_feedback">Feedback share kri</string>
-    <string name="shortcut_purpose_photo">Da shortcut da shata camera photo akhli aw FadCam/FadShot folder ke zakhira kwi.</string>
-    <string name="shortcut_purpose_photo_front">Da shortcut da mukhi camera photo akhli aw FadCam/FadShot folder ke zakhira kwi.</string>
-    <string name="shortcut_purpose_screenshot">Da shortcut screen capture kwi aw FadCam/FadShot folder ke zakhira kwi.</string>
+    <string name="shortcut_purpose_photo">Da shortcut da shata camera photo akhli aw FadShot folder ke zakhira kwi.</string>
+    <string name="shortcut_purpose_photo_front">Da shortcut da mukhi camera photo akhli aw FadShot folder ke zakhira kwi.</string>
+    <string name="shortcut_purpose_screenshot">Da shortcut screen capture kwi aw FadShot folder ke zakhira kwi.</string>
     <string name="shortcut_purpose_start">Da shortcut da shata camera sara recording pail kwi.</string>
     <string name="shortcut_purpose_start_current">Da shortcut da currently selected camera mode sara recording pail kwi.</string>
     <string name="shortcut_purpose_start_dual">Da shortcut da dual camera (PiP) recording pail kwi.</string>
@@ -2492,7 +2491,7 @@ Da tase da hamisha paara.</string>
     <string name="asset_download_summary_body">Da dagho downloaduno manager lapara LensLock pranzi</string>
     <string name="settings_section_downloads">Download Manager</string>
     <string name="assets_subtitle">Hagh engines aw models che taso ye warzyat ya lari kawalai shi</string>
-    <string name="assets_intro">Dzinay LensLock khasiyati tar hagh pore bandi pati kegi che dalta yawa hissa warzyatu. Hich na download kegi tar hagh che Download ta tap kri. Tol open-source di, pa [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) ke da jorolo larkhawono sara khpara shwi.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">Sarchina aw Licenseuna</string>
     <string name="assets_source_row_subtitle">Pa GitHub ke pranistal kegi</string>
     <string name="assets_resume_hint">La hagh zay na dwam kawi che wadred. Hich dwa wara na download kegi.</string>
@@ -2734,7 +2733,7 @@ Da tase da hamisha paara.</string>
     <string name="shape_picker_triangle">Sulas</string>
     <string name="remote_excellent">Der Kha</string>
     <string name="home_elapsed_font_ubuntu">Ubuntu (Default)</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nDa GPL-3.0 laisans landi de</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nDa GPL-3.0 laisans landi de</string>
     <string name="arabic_date_month_arabic_numbers_english">Arabi miwasht, English shmere</string>
     <string name="arabic_date_description_full_arabic">Pura Arabi (7 Safar 1447)</string>
     <string name="arabic_date_description_mixed">Arabi miwasht, English shmere</string>

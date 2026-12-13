@@ -259,7 +259,7 @@ public class HomeSidebarFragment extends DialogFragment {
             } catch (Exception e) {
                 FLog.w("HomeSidebar", "Failed to read app info", e);
             }
-            final String infoText = pkg + "\nv" + ver + " (" + code + ")";
+            final String infoText = "v" + ver + " (" + code + ")";
             tvAppInfo.setText(infoText);
             rowAppInfo.setOnLongClickListener(v -> {
                 try {
@@ -267,7 +267,7 @@ public class HomeSidebarFragment extends DialogFragment {
                             (android.content.ClipboardManager) requireContext()
                                     .getSystemService(android.content.Context.CLIPBOARD_SERVICE);
                     if (cm != null) {
-                        cm.setPrimaryClip(android.content.ClipData.newPlainText("FadCam app info", infoText));
+                        cm.setPrimaryClip(android.content.ClipData.newPlainText("LensLock app info", infoText));
                     }
                     android.widget.Toast.makeText(requireContext(), getString(R.string.copied_to_clipboard), android.widget.Toast.LENGTH_SHORT).show();
                 } catch (Exception e) {

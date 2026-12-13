@@ -23,7 +23,7 @@
     <string name="website_title">Veebisait</string>
     <string name="readme_website_subtitle">Ametlik sait</string>
     <string name="privacy_information">Privaatsusteave</string>
-    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.fadseclab.com\nLitsentsitud GPL-3.0 alusel</string>
+    <string name="copyright_info">© LensLock  2024-2026\nhttps://fadcam.lenslock\nLitsentsitud GPL-3.0 alusel</string>
     <string-array name="video_resolutions_keys">
         <item>7680x4320</item>        <!-- 8K -->
         <item>3840x2160</item>        <!-- 4K -->
@@ -715,7 +715,7 @@
     <string name="torch_recording_note">Salvestamise ajal ei saa taskulampi muuta</string>
     <string name="torch_both">Mõlemad taskulambid</string>
     <string name="setting_debug_title">Silumislogi</string>
-    <string name="note_debug_detailed">Kui lubatud, kirjutab LensLock silumislogi HTML-faili (FADCAM_debug.html) avalikku Allalaadimised/LensLock/ kausta. Jaga seda faili probleemidest teatamisel. Lülita välja, et lõpetada tulevased kirjutamised.\nMärkus: Silumislogi võib salvestamise ajal lisada jõudluskulu — hoia see välja, kui sa ei tõrkeotsi.</string>
+    <string name="note_debug_detailed">Kui lubatud, kirjutab LensLock silumislogi HTML-faili (LensLock_debug.html) avalikku Allalaadimised/LensLock/ kausta. Jaga seda faili probleemidest teatamisel. Lülita välja, et lõpetada tulevased kirjutamised.\nMärkus: Silumislogi võib salvestamise ajal lisada jõudluskulu — hoia see välja, kui sa ei tõrkeotsi.</string>
     <string name="watermark_preview_heading">Eelvaade</string>
     <string name="watermark_options_heading">Valikud</string>
     <string name="watermark_style_row_title">Vesimärgi stiil</string>
@@ -856,9 +856,9 @@
     <string name="shortcut_purpose_stop">See otsetee peatab praeguse salvestamise.</string>
     <string name="shortcut_purpose_toggle">Üks dünaamiline otsetee, mis alustab või peatab salvestuse vaikekaameraga — käsitsi juhtimiseks kasuta eraldi Salvesta ja Peata otseteid.</string>
     <string name="shortcut_purpose_torch">See otsetee lülitab taskulampi.</string>
-    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle FadCam/FadShot asukohta.</string>
-    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle FadCam/FadShot asukohta.</string>
-    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle FadCam/FadShot asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
+    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle FadShot asukohta.</string>
+    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle FadShot asukohta.</string>
+    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle FadShot asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
     <string name="widget_customize_action_label">Kohanda</string>
     <string name="widget_customize_action_subtitle">Aeg, kuupäev, teema valikud</string>
     <string name="more_options">Rohkem valikuid</string>
@@ -876,7 +876,7 @@
     <string name="screenshot_capture_failed">Ekraanipildi jäädvustamine nurjus</string>
     <string name="screenshot_capture_system_saved">Süsteem jäädvustas ekraanipildi. Salvestatud süsteemi ekraanipiltidesse.</string>
     <string name="screenshot_accessibility_enable_needed">Luba \"FadRec ekraanipilt\" juurdepääsetavuses, et kasutada seda otseteed ilma salvestusviipata.</string>
-    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi FadRec otsetee jaoks ja salvestab selle FadCam/FadShot kausta.</string>
+    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi FadRec otsetee jaoks ja salvestab selle FadShot kausta.</string>
     <string name="shortcuts_video_category">Video salvestamine</string>
     <string name="shortcuts_picture_category">Pilt</string>
     <string name="preview_quick_actions_title">Eelvaate kiirtoimingud</string>
@@ -1173,7 +1173,6 @@
     <string name="app_icon_preview">Rakenduse ikooni eelvaade</string>
     <string name="changelog_label">Mis on uut</string>
     <string name="setting_auto_update_check_title">Automaatne uuenduste kontroll</string>
-    <string name="note_auto_update_check">Kui see on lubatud, kontrollib LensLock GitHubist uuemat versiooni. See töötab ainult rakenduse avamisel, kõige rohkem kord tunnis — mitte kunagi taustal.\n\nKontroll on lihtne GET-päring selle rakenduse avalikku väljaannete voogu. Sinu kohta ei saadeta midagi: ei kontot, ei identifikaatorit, ei analüütikat. Puuduta, et näha sama voogu, mida rakendus loeb:\n[github.com/anonfaded/%1$s/releases.atom](https://github.com/anonfaded/%1$s/releases.atom)\n\nSee päring läheb GitHubile, seega kehtib selle kohta GitHubi privaatsuspoliitika, mitte LensLocki oma.\n(Vaikeväärtus: Sees)</string>
     <string name="storage_location_title">Salvestusasukoht</string>
     <string name="storage_location_description">Vali, kuhu salvestised salvestatakse.</string>
     <string name="general">Üldine</string>
@@ -1402,7 +1401,7 @@
     <string name="camera_resources_cooldown">Palun oota hetk enne uue salvestamise alustamist</string>
     <string name="raw_audio_unprocessed_note">Täielikult töötlemata heli pole sellel seadmel saadaval. Selle asemel kasutatakse hääletuvastuse mikrofonirežiimi (VOICE_RECOGNITION), mis keelab suurema osa töötlusest — erinevus tavasalvestusest võib olla väike.</string>
     <string name="debug_log_tools_title">Silumislogi</string>
-    <string name="debug_log_tools_helper">Kuvab silumislogifaili (FADCAM_debug.html). Silumislogi lubamine võib lisada jõudluskulu — ära luba seda, kui ei kohta viga ja vaja logi jagada. Kasuta otsingukasti filtreerimiseks.</string>
+    <string name="debug_log_tools_helper">Kuvab silumislogifaili (LensLock_debug.html). Silumislogi lubamine võib lisada jõudluskulu — ära luba seda, kui ei kohta viga ja vaja logi jagada. Kasuta otsingukasti filtreerimiseks.</string>
     <string name="debug_log_share_title">Jaga silumislogi</string>
     <string name="debug_log_share_subtitle">Ava süsteemi jagamisleht</string>
     <string name="debug_log_delete_title">Kustuta silumislogi</string>
@@ -2630,7 +2629,7 @@ Igavesti sinu.</string>
     <string name="asset_download_summary_body">Ava LensLock, et neid allalaadimisi hallata</string>
     <string name="settings_section_downloads">Allalaadimiste haldur</string>
     <string name="assets_subtitle">Mootorid ja mudelid, mida saad lisada või eemaldada</string>
-    <string name="assets_intro">Osa LensLocki funktsioone on väljas, kuni lisad siin komponendi. Midagi ei laadita alla enne, kui vajutad Laadi alla. Kõik on avatud lähtekoodiga, avaldatud aadressil [github.com/fadsec-lab/fadcam-assets](https://github.com/fadsec-lab/fadcam-assets) koos koostamisretseptiga.</string>
+    <string name="assets_intro">Some LensLock features stay off until you add a component here. Nothing downloads until you tap Download.</string>
     <string name="assets_source_row_title">Allikas ja litsentsid</string>
     <string name="assets_source_row_subtitle">avaneb GitHubis</string>
     <string name="assets_resume_hint">Jätkab sealt, kus pooleli jäi. Midagi ei laadita kaks korda alla.</string>
