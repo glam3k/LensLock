@@ -621,7 +621,7 @@ Licensed under GPL-3.0</string>
     <string name="tab_lock_screen_title">已锁定</string>
     <string name="tab_lock_screen_message">解锁以继续</string>
     <string name="tab_lock_unlock">解锁</string>
-    <string name="edit_with_faditorx">使用 Faditor X 编辑</string>
+    <string name="edit_with_faditorx">使用 Editor X 编辑</string>
     <string name="remote_coming_soon_badge">即将推出</string>
     <string name="changelog_label">更新日志</string>
     <string name="general">通用设置</string>
@@ -798,7 +798,7 @@ Licensed under GPL-3.0</string>
     <string name="tap_to_add_description">点击添加描述</string>
     <string name="name_your_project">为您的项目命名</string>
     <string name="project_naming_message">为您的项目起一个容易记住的名字和描述，以便整理您的录制内容</string>
-    <string name="fadrec_projects">FadRec 项目</string>
+    <string name="fadrec_projects">Screen 项目</string>
     <string name="fadrec_projects_location">项目保存在应用的私有存储空间中</string>
     <string name="delete_project">删除项目</string>
     <string name="delete_all">删除全部</string>
@@ -1387,7 +1387,7 @@ Licensed under GPL-3.0</string>
 <string name="faditor_export_info">%1$s • %2$d 个片段%3$s • H.264 + AAC</string>
 
 <!-- faditor_export_notif_channel -->
-<string name="faditor_export_notif_channel">Faditor导出</string>
+<string name="faditor_export_notif_channel">Editor导出</string>
 
 <!-- faditor_export_notif_channel_desc -->
 <string name="faditor_export_notif_channel_desc">正在进行的视频导出的通知</string>
@@ -1435,13 +1435,13 @@ Licensed under GPL-3.0</string>
 
 如果您计划将视频存储在LensLock之外（Google Drive、计算机或任何其他位置），必须先进行转换。否则文件将无法正常播放。
 
-转换方法：只需在此处（Faditor Mini）打开视频并点击导出。转换后的标准MP4将出现在您的记录选项卡中，即可保存到相册或分享到任何地方。该过程即时且无损 — 无需重新编码或降低质量。</string>
+转换方法：只需在此处（Editor）打开视频并点击导出。转换后的标准MP4将出现在您的记录选项卡中，即可保存到相册或分享到任何地方。该过程即时且无损 — 无需重新编码或降低质量。</string>
 
 <!-- faditor_info_convert_title -->
 <string name="faditor_info_convert_title">智能转换</string>
 
 <!-- faditor_info_export_desc -->
-<string name="faditor_info_export_desc">导出的视频将保存到您的活跃存储位置（与设置中配置的相同），前缀为"Faditor_"后跟时间戳。它们会出现在记录选项卡中，与原始录制文件并列。</string>
+<string name="faditor_info_export_desc">导出的视频将保存到您的活跃存储位置（与设置中配置的相同），前缀为"Editor_"后跟时间戳。它们会出现在记录选项卡中，与原始录制文件并列。</string>
 
 <!-- faditor_info_export_title -->
 <string name="faditor_info_export_title">导出的文件</string>
@@ -1466,7 +1466,7 @@ Licensed under GPL-3.0</string>
 <string name="faditor_info_subtitle">关于内置编辑器您需要了解的一切</string>
 
 <!-- faditor_info_temp_desc -->
-<string name="faditor_info_temp_desc">当您加载fMP4视频进行编辑时，Faditor会检测文件是否需要"重新封装" — 一种无需重新编码即可添加拖放标记的快速转换。重新封装的文件会缓存在您的设备上，以便在您再次编辑同一视频时复用，节省时间和处理资源。
+<string name="faditor_info_temp_desc">当您加载fMP4视频进行编辑时，Editor会检测文件是否需要"重新封装" — 一种无需重新编码即可添加拖放标记的快速转换。重新封装的文件会缓存在您的设备上，以便在您再次编辑同一视频时复用，节省时间和处理资源。
 
 您可以在每个项目旁看到其缓存大小（列在修改日期旁）。如果设备存储空间不足，您可以删除未使用的项目以清除其缓存的重新封装文件。
 
@@ -1476,7 +1476,7 @@ Licensed under GPL-3.0</string>
 <string name="faditor_info_temp_title">临时文件和缓存</string>
 
 <!-- faditor_info_title -->
-<string name="faditor_info_title">关于Faditor Mini</string>
+<string name="faditor_info_title">关于Editor</string>
 
 
 
@@ -1623,7 +1623,7 @@ Licensed under GPL-3.0</string>
 <string name="fadrec_audio_source_title">音频源</string>
 
 <!-- fadrec_mic_permission_needed_message -->
-<string name="fadrec_mic_permission_needed_message">FadRec无法访问您的麦克风。您可以静音录制 — 不会保存音频。</string>
+<string name="fadrec_mic_permission_needed_message">Screen无法访问您的麦克风。您可以静音录制 — 不会保存音频。</string>
 
 <!-- fadrec_mic_permission_needed_title -->
 <string name="fadrec_mic_permission_needed_title">需要麦克风权限</string>
@@ -2672,7 +2672,7 @@ Licensed under GPL-3.0</string>
 <string name="preview_quick_actions_state_recording_only">仅在录制时可见</string>
 
 <!-- preview_quick_actions_sub -->
-<string name="preview_quick_actions_sub">即使在录制空闲时也显示FadShot和全屏图标。</string>
+<string name="preview_quick_actions_sub">即使在录制空闲时也显示Photos和全屏图标。</string>
     <string name="grid_lines_title">网格线</string>
     <string name="home_icon_picker_title">主屏幕图标</string>
     <string name="home_icon_home">主屏幕</string>
@@ -2775,10 +2775,10 @@ Licensed under GPL-3.0</string>
 <string name="records_batch_fab_label">批处理</string>
 
 <!-- records_batch_faditor -->
-<string name="records_batch_faditor">Faditor自动化</string>
+<string name="records_batch_faditor">Editor自动化</string>
 
 <!-- records_batch_faditor_desc -->
-<string name="records_batch_faditor_desc">在不打开Faditor标签的情况下运行后台自动化。</string>
+<string name="records_batch_faditor_desc">在不打开Editor标签的情况下运行后台自动化。</string>
 
 <!-- records_batch_faditor_export_standard -->
 <string name="records_batch_faditor_export_standard">导出为标准MP4</string>
@@ -2797,13 +2797,13 @@ Licensed under GPL-3.0</string>
 <string name="records_batch_faditor_queued">%1$d 个批量项目已在后台排队。</string>
 
 <!-- records_batch_faditor_sheet_title -->
-<string name="records_batch_faditor_sheet_title">批处理Faditor操作</string>
+<string name="records_batch_faditor_sheet_title">批处理Editor操作</string>
 
 <!-- records_batch_merge_done_title -->
 <string name="records_batch_merge_done_title">批量合并已完成</string>
 
 <!-- records_batch_notif_channel_desc -->
-<string name="records_batch_notif_channel_desc">记录批量保存和Faditor自动化任务的进度和结果。</string>
+<string name="records_batch_notif_channel_desc">记录批量保存和Editor自动化任务的进度和结果。</string>
 
 <!-- records_batch_notif_channel_name -->
 <string name="records_batch_notif_channel_name">批量媒体操作</string>
@@ -2998,7 +2998,7 @@ Licensed under GPL-3.0</string>
 
 
 <!-- records_filter_helper_faditor_all -->
-<string name="records_filter_helper_faditor_all">所有Faditor输出及相关文件。</string>
+<string name="records_filter_helper_faditor_all">所有Editor输出及相关文件。</string>
 
 <!-- records_filter_helper_faditor_converted -->
 <string name="records_filter_helper_faditor_converted">将分片MP4转换为标准可拖动MP4，适用于外部播放器。</string>
@@ -3007,7 +3007,7 @@ Licensed under GPL-3.0</string>
 <string name="records_filter_helper_faditor_merge">将多个片段合并为一个输出视频。</string>
 
 <!-- records_filter_helper_screen -->
-<string name="records_filter_helper_screen">屏幕录制（FadRec）</string>
+<string name="records_filter_helper_screen">屏幕录制（Screen）</string>
 
 <!-- records_filter_helper_shot_all -->
 <string name="records_filter_helper_shot_all">拍摄的照片和截图</string>
@@ -3016,7 +3016,7 @@ Licensed under GPL-3.0</string>
 <string name="records_filter_helper_shot_back">使用后置摄像头拍摄的照片</string>
 
 <!-- records_filter_helper_shot_fadrec -->
-<string name="records_filter_helper_shot_fadrec">拍摄的截图（FadRec）</string>
+<string name="records_filter_helper_shot_fadrec">拍摄的截图（Screen）</string>
 
 <!-- records_filter_helper_shot_selfie -->
 <string name="records_filter_helper_shot_selfie">使用前置摄像头拍摄的照片（自拍）</string>
@@ -3214,10 +3214,10 @@ Licensed under GPL-3.0</string>
 <string name="screen_rec_settings_title">屏幕录制</string>
 
 <!-- screenshot_accessibility_enable_needed -->
-<string name="screenshot_accessibility_enable_needed">在无障碍中启用"FadRec截图"以在无录制提示的情况下使用此快捷方式。</string>
+<string name="screenshot_accessibility_enable_needed">在无障碍中启用"Screen截图"以在无录制提示的情况下使用此快捷方式。</string>
 
 <!-- screenshot_accessibility_service_desc -->
-<string name="screenshot_accessibility_service_desc">为FadRec快捷方式捕获截图并保存到FadShot。</string>
+<string name="screenshot_accessibility_service_desc">为Screen快捷方式捕获截图并保存到Photos。</string>
 
 <!-- screenshot_capture_failed -->
 <string name="screenshot_capture_failed">无法捕获截图</string>
@@ -3243,13 +3243,13 @@ Licensed under GPL-3.0</string>
 <string name="fadcrypt_row_subtitle">加密并保护您的录制内容</string>
 
 <!-- shortcut_purpose_photo -->
-<string name="shortcut_purpose_photo">此快捷方式捕获后置摄像头照片并保存到FadShot位置。</string>
+<string name="shortcut_purpose_photo">此快捷方式捕获后置摄像头照片并保存到Photos位置。</string>
 
 <!-- shortcut_purpose_photo_front -->
-<string name="shortcut_purpose_photo_front">此快捷方式捕获前置摄像头照片并保存到FadShot位置。</string>
+<string name="shortcut_purpose_photo_front">此快捷方式捕获前置摄像头照片并保存到Photos位置。</string>
 
 <!-- shortcut_purpose_screenshot -->
-<string name="shortcut_purpose_screenshot">此快捷方式捕获屏幕截图并保存到FadShot位置（请在设置 > 隐私 > 无障碍中启用无障碍权限）。</string>
+<string name="shortcut_purpose_screenshot">此快捷方式捕获屏幕截图并保存到Photos位置（请在设置 > 隐私 > 无障碍中启用无障碍权限）。</string>
 
 <!-- shortcut_purpose_start_current -->
 <string name="shortcut_purpose_start_current">此快捷方式使用当前选择的摄像头模式开始录制。</string>
@@ -3816,11 +3816,11 @@ Licensed under GPL-3.0</string>
     <string name="qs_tile_fadrec_subtitle">录制屏幕</string>
     <string name="qs_tile_fadrec_recording">录制中</string>
     <string name="qs_tile_fadrec_paused">已暂停</string>
-    <string name="screen_recording_notif_title">FadRec - 屏幕录制</string>
+    <string name="screen_recording_notif_title">Screen - 屏幕录制</string>
     <string name="screen_recording_saved">屏幕录制已保存</string>
     <string name="screen_recording_tap_to_view">点击查看您的录制内容</string>
     <string name="notification_action_stop">停止</string>
-    <string name="fadmic_coming_soon">FadMic（麦克风录制）即将推出！</string>
+    <string name="fadmic_coming_soon">Mic（麦克风录制）即将推出！</string>
     <!-- Remote Recording Mode -->
     <string name="remote_recording_mode">录制模式</string>
     <string name="remote_mode_stream_only">仅流式传输</string>
@@ -3984,7 +3984,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">删除文本</string>
     <string name="desc_done">完成</string>
     <string name="desc_exposure_compensation">曝光补偿</string>
-    <string name="desc_fadrec_logo">FadRec 标志</string>
+    <string name="desc_fadrec_logo">Screen 标志</string>
     <string name="desc_fast_forward">快进 5 秒</string>
     <string name="desc_increase">增加</string>
     <string name="desc_italic">斜体</string>
@@ -4325,7 +4325,7 @@ Licensed under GPL-3.0</string>
     <string name="zoom_lens_unavailable_banner">此手机未向应用开放超广角摄像头。低于 1.0x 的变焦将保持在 1.0x。</string>
     <string name="records_display_group_title">显示</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">未命名</string>
     <string name="faditor_rename_project">项目名称</string>
     <string name="faditor_rename_hint">项目名称</string>
@@ -4461,7 +4461,7 @@ Licensed under GPL-3.0</string>
     <string name="assets_import_hint">已经有文件？在此选择。无需联网。如果此组件包含多个文件，请一次性全选。</string>
     <string name="assets_detail_used_by">用于 %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">Faditor 编辑器需要下载 ffmpeg-kit。请在“设置”>“下载管理器”中添加。</string>
+    <string name="assets_feature_needs_download_ffmpeg">Editor 编辑器需要下载 ffmpeg-kit。请在“设置”>“下载管理器”中添加。</string>
     <string name="assets_detail_installed_size">此设备占用 %1$s MB</string>
     <string name="assets_download_hint">%1$s MB。需要网络连接。</string>
     <string name="assets_remove_hint">释放 %1$s MB。</string>

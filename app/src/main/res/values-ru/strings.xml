@@ -67,7 +67,7 @@ Licensed under GPL-3.0</string>
     <string name="button_stop">Стоп</string>
     <string name="button_resume">Возобновить</string>
 
-    <!-- FadRec Screen Recording Strings -->
+    <!-- Screen Screen Recording Strings -->
     <string name="fadrec_start_screen_recording">Начать запись экрана</string>
     <string name="fadrec_stop_screen_recording">Остановить запись экрана</string>
     <string name="fadrec_screen_recording_started">Запись экрана начата</string>
@@ -758,7 +758,7 @@ Licensed under GPL-3.0</string>
     <string name="applock_verification_canceled">Подтверждение отменено</string>
 
 
-    <string name="edit_with_faditorx">Edit with FaditorX</string>
+    <string name="edit_with_faditorx">Edit with EditorX</string>
     <string name="remote_coming_soon_badge">NEW</string>
 
     <!-- Update Bottom Sheet Strings -->
@@ -956,7 +956,7 @@ Licensed under GPL-3.0</string>
     <string name="tap_to_add_description">Нажмите, чтобы добавить описание</string>
     <string name="name_your_project">Назовите свой проект</string>
     <string name="project_naming_message">Дайте своему проекту запоминающееся имя и описание, чтобы организовать свои записи</string>
-    <string name="fadrec_projects">Проекты FadRec</string>
+    <string name="fadrec_projects">Проекты Screen</string>
     <string name="fadrec_projects_location">Проекты хранятся во внутреннем хранилище приложения</string>
     <string name="delete_project">Удалить проект</string>
     <string name="delete_all">Удалить все</string>
@@ -1040,7 +1040,7 @@ Licensed under GPL-3.0</string>
 
     <string name="fadrec_mic_permission_needed_title">Требуется разрешение на микрофон</string>
 
-    <string name="fadrec_mic_permission_needed_message">FadRec не может получить доступ к микрофону. Вы можете записывать без звука — аудио не будет сохранено.</string>
+    <string name="fadrec_mic_permission_needed_message">Screen не может получить доступ к микрофону. Вы можете записывать без звука — аудио не будет сохранено.</string>
 
     <string name="fadrec_record_muted">Запись без звука</string>
 
@@ -1465,10 +1465,10 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_dual">Снято в режиме двойной камеры</string>
 
 
-    <string name="records_filter_helper_screen">Записи экрана (FadRec)</string>
+    <string name="records_filter_helper_screen">Записи экрана (Screen)</string>
 
 
-    <string name="records_filter_helper_faditor_all">Все выходные файлы Faditor и связанные файлы.</string>
+    <string name="records_filter_helper_faditor_all">Все выходные файлы Editor и связанные файлы.</string>
 
     <string name="records_filter_helper_faditor_converted">Конвертация фрагментированного MP4 в стандартный MP4 с поиском для внешних плееров.</string>
 
@@ -1482,7 +1482,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_filter_helper_shot_selfie">Снятые фото фронтальной камерой (селфи)</string>
 
-    <string name="records_filter_helper_shot_fadrec">Скриншоты (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Скриншоты (Screen)</string>
 
     <string name="records_location_format">Местоположение: %1$s/%2$s</string>
 
@@ -1492,7 +1492,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_save">Сохранить в галерею</string>
 
-    <string name="records_batch_faditor">Автоматизация Faditor</string>
+    <string name="records_batch_faditor">Автоматизация Editor</string>
 
     <string name="records_batch_delete">Удалить</string>
 
@@ -1508,7 +1508,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_save_desc">Копировать, переместить или экспортировать выбранные видео в другую папку.</string>
 
-    <string name="records_batch_faditor_desc">Запуск фоновой автоматизации без открытия вкладки Faditor.</string>
+    <string name="records_batch_faditor_desc">Запуск фоновой автоматизации без открытия вкладки Editor.</string>
 
     <string name="records_batch_delete_desc">Переместить выбранные видео в корзину.</string>
 
@@ -1529,7 +1529,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_custom_export_done">Экспорт завершён. Успешно: %1$d • Ошибки: %2$d</string>
 
-    <string name="records_batch_faditor_sheet_title">Групповые действия Faditor</string>
+    <string name="records_batch_faditor_sheet_title">Групповые действия Editor</string>
 
     <string name="records_batch_faditor_export_standard">Экспорт в стандартный MP4</string>
 
@@ -1545,7 +1545,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_notif_channel_name">Групповые действия с медиа</string>
 
-    <string name="records_batch_notif_channel_desc">Прогресс и результаты группового сохранения в Записях и задач автоматизации Faditor.</string>
+    <string name="records_batch_notif_channel_desc">Прогресс и результаты группового сохранения в Записях и задач автоматизации Editor.</string>
 
     <string name="records_batch_starting">Подготовка групповой операции…</string>
 
@@ -1680,11 +1680,11 @@ Licensed under GPL-3.0</string>
 
     <string name="shortcut_purpose_start_dual">Этот ярлык начинает запись с двойной камеры (PiP).</string>
 
-    <string name="shortcut_purpose_photo">Этот ярлык делает фото задней камерой и сохраняет в FadShot.</string>
+    <string name="shortcut_purpose_photo">Этот ярлык делает фото задней камерой и сохраняет в Photos.</string>
 
-    <string name="shortcut_purpose_photo_front">Этот ярлык делает фото фронтальной камерой и сохраняет в FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Этот ярлык делает фото фронтальной камерой и сохраняет в Photos.</string>
 
-    <string name="shortcut_purpose_screenshot">Этот ярлык делает скриншот и сохраняет в FadShot (включите разрешение специальных возможностей в Настройки > Конфиденциальность > Специальные возможности).</string>
+    <string name="shortcut_purpose_screenshot">Этот ярлык делает скриншот и сохраняет в Photos (включите разрешение специальных возможностей в Настройки > Конфиденциальность > Специальные возможности).</string>
 
     <string name="shortcut_start_back">Старт задняя</string>
 
@@ -1707,9 +1707,9 @@ Licensed under GPL-3.0</string>
 
     <string name="screenshot_capture_system_saved">Скриншот сделан системой. Сохранён в системных скриншотах.</string>
 
-    <string name="screenshot_accessibility_enable_needed">Включите «FadRec Screenshot» в специальных возможностях для использования этого ярлыка без запроса записи.</string>
+    <string name="screenshot_accessibility_enable_needed">Включите «Screen Screenshot» в специальных возможностях для использования этого ярлыка без запроса записи.</string>
 
-    <string name="screenshot_accessibility_service_desc">Делает скриншот для ярлыка FadRec и сохраняет в FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Делает скриншот для ярлыка Screen и сохраняет в Photos.</string>
 
     <string name="shortcuts_video_category">Запись видео</string>
 
@@ -1717,7 +1717,7 @@ Licensed under GPL-3.0</string>
 
     <string name="preview_quick_actions_title">Быстрые действия предпросмотра</string>
 
-    <string name="preview_quick_actions_sub">Показывать иконки FadShot и полноэкранного режима даже в режиме ожидания записи.</string>
+    <string name="preview_quick_actions_sub">Показывать иконки Photos и полноэкранного режима даже в режиме ожидания записи.</string>
     <string name="grid_lines_title">Линии сетки</string>
     <string name="home_icon_picker_title">Иконка главного экрана</string>
     <string name="home_icon_home">Главная</string>
@@ -1882,7 +1882,7 @@ Licensed under GPL-3.0</string>
     <string name="faditor_export_confirm_subtitle">Экспорт продолжится в фоне</string>
 
 
-    <string name="faditor_export_notif_channel">Экспорт Faditor</string>
+    <string name="faditor_export_notif_channel">Экспорт Editor</string>
 
     <string name="faditor_export_notif_channel_desc">Уведомления о текущем экспорте видео</string>
 
@@ -1947,7 +1947,7 @@ Licensed under GPL-3.0</string>
 
     <string name="faditor_empty_desc">Нажмите «Начать новый проект» для выбора видео и начала редактирования</string>
 
-    <string name="faditor_info_title">О Faditor Mini</string>
+    <string name="faditor_info_title">О Editor</string>
 
     <string name="faditor_info_subtitle">Всё, что нужно знать о встроенном редакторе</string>
 
@@ -1957,15 +1957,15 @@ Licensed under GPL-3.0</string>
 
     <string name="faditor_info_convert_title">Умная конвертация</string>
 
-    <string name="faditor_info_convert_desc">LensLock записывает в формате фрагментированного MP4 (fMP4) с защитой от сбоев. В отличие от стандартного MP4 с одним финализированным контейнером, fMP4 записывает видео небольшими независимыми фрагментами. Это означает, что ваши записи остаются целыми даже при сбое приложения или внезапной остановке записи.\n\nОднако внешние видеоплееры, приложения галереи и файловые менеджеры не смогут выполнять поиск, перемотку или отображать правильную длительность этих файлов. Это не баг — это преднамеренная жертва надёжности.\n\nЕсли вы планируете хранить видео за пределами LensLock — на Google Drive, компьютере или в другом месте — вы должны сначала конвертировать их. Иначе файлы будут непригодны для обычного воспроизведения.\n\nДля конвертации: просто откройте видео здесь в Faditor Mini и нажмите Экспорт. Конвертированный стандартный MP4 появится во вкладке Записи, готовый к сохранению в галерею или отправке куда угодно. Процесс мгновенный и без потерь — без перекодирования или потери качества.</string>
+    <string name="faditor_info_convert_desc">LensLock записывает в формате фрагментированного MP4 (fMP4) с защитой от сбоев. В отличие от стандартного MP4 с одним финализированным контейнером, fMP4 записывает видео небольшими независимыми фрагментами. Это означает, что ваши записи остаются целыми даже при сбое приложения или внезапной остановке записи.\n\nОднако внешние видеоплееры, приложения галереи и файловые менеджеры не смогут выполнять поиск, перемотку или отображать правильную длительность этих файлов. Это не баг — это преднамеренная жертва надёжности.\n\nЕсли вы планируете хранить видео за пределами LensLock — на Google Drive, компьютере или в другом месте — вы должны сначала конвертировать их. Иначе файлы будут непригодны для обычного воспроизведения.\n\nДля конвертации: просто откройте видео здесь в Editor и нажмите Экспорт. Конвертированный стандартный MP4 появится во вкладке Записи, готовый к сохранению в галерею или отправке куда угодно. Процесс мгновенный и без потерь — без перекодирования или потери качества.</string>
 
     <string name="faditor_info_export_title">Экспортированные файлы</string>
 
-    <string name="faditor_info_export_desc">Экспортированные видео сохраняются в активное место хранения (то же, что настроено в Настройках) с префиксом «Faditor_» и меткой времени. Они появляются во вкладке Записи рядом с оригинальными записями.</string>
+    <string name="faditor_info_export_desc">Экспортированные видео сохраняются в активное место хранения (то же, что настроено в Настройках) с префиксом «Editor_» и меткой времени. Они появляются во вкладке Записи рядом с оригинальными записями.</string>
 
     <string name="faditor_info_temp_title">Временные файлы и кэш</string>
 
-    <string name="faditor_info_temp_desc">При загрузке видео fMP4 для редактирования Faditor определяет, нужен ли файлу «ремультиплексинг» — быстрая конвертация, добавляющая маркеры поиска без перекодирования. Ремультиплексированные файлы кэшируются на устройстве, чтобы их можно было повторно использовать при редактировании того же видео, экономя время и обработку.\n\nВы можете увидеть размер кэша для каждого проекта рядом с датой изменения. Если место на устройстве заканчивается, вы можете удалить неиспользуемые проекты для очистки их кэшированных ремультиплексированных файлов.\n\nЭти временные файлы кэша автоматически очищаются при удалении проекта из этой вкладки.</string>
+    <string name="faditor_info_temp_desc">При загрузке видео fMP4 для редактирования Editor определяет, нужен ли файлу «ремультиплексинг» — быстрая конвертация, добавляющая маркеры поиска без перекодирования. Ремультиплексированные файлы кэшируются на устройстве, чтобы их можно было повторно использовать при редактировании того же видео, экономя время и обработку.\n\nВы можете увидеть размер кэша для каждого проекта рядом с датой изменения. Если место на устройстве заканчивается, вы можете удалить неиспользуемые проекты для очистки их кэшированных ремультиплексированных файлов.\n\nЭти временные файлы кэша автоматически очищаются при удалении проекта из этой вкладки.</string>
 
     <string name="faditor_info_projects_title">Недавние проекты</string>
 
@@ -2179,7 +2179,7 @@ Licensed under GPL-3.0</string>
     <string name="e2e_encryption_setup_title">Установить пароль E2E-шифрования</string>
     <string name="e2e_encryption_title">E2E-шифрование трансляции</string>
 
-    <!-- FadRec Preview -->
+    <!-- Screen Preview -->
     <string name="fadrec_preview_enable_hint">Удерживайте для показа предпросмотра</string>
 
     <!-- Forensics Appearance -->
@@ -2644,11 +2644,11 @@ Licensed under GPL-3.0</string>
     <string name="qs_tile_fadrec_subtitle">Записать экран</string>
     <string name="qs_tile_fadrec_recording">Запись</string>
     <string name="qs_tile_fadrec_paused">Приостановлено</string>
-    <string name="screen_recording_notif_title">FadRec - Запись экрана</string>
+    <string name="screen_recording_notif_title">Screen - Запись экрана</string>
     <string name="screen_recording_saved">Запись экрана сохранена</string>
     <string name="screen_recording_tap_to_view">Нажмите, чтобы просмотреть запись</string>
     <string name="notification_action_stop">Стоп</string>
-    <string name="fadmic_coming_soon">FadMic (Запись с микрофона) скоро!</string>
+    <string name="fadmic_coming_soon">Mic (Запись с микрофона) скоро!</string>
 
     <!-- Remote Recording Mode -->
     <string name="remote_recording_mode">Режим записи</string>
@@ -2813,7 +2813,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Удалить текст</string>
     <string name="desc_done">Готово</string>
     <string name="desc_exposure_compensation">Компенсация экспозиции</string>
-    <string name="desc_fadrec_logo">Логотип FadRec</string>
+    <string name="desc_fadrec_logo">Логотип Screen</string>
     <string name="desc_fast_forward">Перемотка вперёд на 5 секунд</string>
     <string name="desc_increase">Увеличить</string>
     <string name="desc_italic">Курсив</string>
@@ -3157,7 +3157,7 @@ Licensed under GPL-3.0</string>
     <string name="zoom_lens_unavailable_banner">Этот телефон не предоставляет сверхширокоугольную камеру приложениям. Зум ниже 1.0x останется на 1.0x.</string>
     <string name="records_display_group_title">Отображение</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Без названия</string>
     <string name="faditor_rename_project">Имя проекта</string>
     <string name="faditor_rename_hint">Имя проекта</string>
@@ -3305,7 +3305,7 @@ Licensed under GPL-3.0</string>
     <string name="assets_import_hint">Файл уже есть? Выберите его здесь. Интернет не нужен. Если компонент состоит из нескольких файлов, выберите их все сразу.</string>
     <string name="assets_detail_used_by">Требуется для %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">Редактору Faditor нужна загрузка ffmpeg-kit. Добавьте её в разделе «Настройки» > «Диспетчер загрузок».</string>
+    <string name="assets_feature_needs_download_ffmpeg">Редактору Editor нужна загрузка ffmpeg-kit. Добавьте её в разделе «Настройки» > «Диспетчер загрузок».</string>
     <string name="assets_detail_installed_size">%1$s МБ на этом устройстве</string>
     <string name="assets_download_hint">%1$s МБ. Требуется подключение к интернету.</string>
     <string name="assets_remove_hint">Освобождает %1$s МБ.</string>

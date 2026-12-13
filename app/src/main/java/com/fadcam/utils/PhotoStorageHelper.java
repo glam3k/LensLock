@@ -199,7 +199,7 @@ public final class PhotoStorageHelper {
             case SELFIE:
                 return "Selfie";
             case FADREC:
-                return "FadRec";
+                return "Screen";
             case BACK:
             default:
                 return "Back";

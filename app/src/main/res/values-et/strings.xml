@@ -70,7 +70,7 @@ Licensed under GPL-3.0</string>
     <string name="button_stop">Peata</string>
     <string name="button_resume">Jätka</string>
 
-    <!-- FadRec Screen Recording Strings -->
+    <!-- Screen Screen Recording Strings -->
     <string name="fadrec_start_screen_recording">Alusta ekraani salvestamist</string>
     <string name="fadrec_stop_screen_recording">Peata ekraani salvestamine</string>
     <string name="fadrec_screen_recording_started">Ekraani salvestamine alustatud</string>
@@ -98,10 +98,10 @@ Licensed under GPL-3.0</string>
     <string name="fadrec_ready_to_record_subtitle">Puuduta alustamiseks</string>
     <string name="fadrec_permission_denied">Ekraani salvestamise luba keelatud</string>
     <string name="fadrec_mic_permission_needed_title">Mikrofoni luba on vajalik</string>
-    <string name="fadrec_mic_permission_needed_message">FadRec ei pääse mikrofonile ligi. Saad salvestada vaigistatult – heli ei salvestata.</string>
+    <string name="fadrec_mic_permission_needed_message">Screen ei pääse mikrofonile ligi. Saad salvestada vaigistatult – heli ei salvestata.</string>
     <string name="fadrec_record_muted">Salvesta vaigistatult</string>
 
-    <!-- FadRec audio source picker -->
+    <!-- Screen audio source picker -->
     <string name="fadrec_audio_source_title">Heliallikas</string>
 
 	<string name="fadrec_audio_source_helper">Vali, millist heli ekraanisalvestused jäädvustavad. \"Vaikimisi (süsteemi marsruutimine)\" on soovitatav USB- ja juhtmega mikrofonide puhul — või vali konkreetne seade selgesõnaliseks marsruutimiseks.</string>
@@ -375,20 +375,20 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_back">Jäädvustatud tagakaameraga</string>
     <string name="records_filter_helper_camera_front">Jäädvustatud esikaameraga (selfie)</string>
     <string name="records_filter_helper_camera_dual">Jäädvustatud duaalkaamera režiimis</string>
-    <string name="records_filter_helper_screen">Ekraani salvestised (FadRec)</string>
-    <string name="records_filter_helper_faditor_all">Kõik Faditori väljundid ja seotud failid.</string>
+    <string name="records_filter_helper_screen">Ekraani salvestised (Screen)</string>
+    <string name="records_filter_helper_faditor_all">Kõik Editori väljundid ja seotud failid.</string>
     <string name="records_filter_helper_faditor_converted">Teisendatud killustatud MP4 standardseks otsitavaks MP4-ks välistele mängijatele.</string>
     <string name="records_filter_helper_faditor_merge">Ühendatud mitu klippi üheks väljundvideoks.</string>
     <string name="records_filter_helper_stream">Salvestatud voogedastuse salvestised</string>
     <string name="records_filter_helper_shot_all">Jäädvustatud fotod ja ekraanipildid</string>
     <string name="records_filter_helper_shot_back">Jäädvustatud fotod tagakaameraga</string>
     <string name="records_filter_helper_shot_selfie">Jäädvustatud fotod esikaameraga (selfie)</string>
-    <string name="records_filter_helper_shot_fadrec">Jäädvustatud ekraanipildid (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Jäädvustatud ekraanipildid (Screen)</string>
     <string name="records_location_format">Asukoht: %1$s/%2$s</string>
     <string name="records_batch_select_all">Vali kõik</string>
     <string name="records_batch_deselect_all">Tühista kõik valikud</string>
     <string name="records_batch_save">Salvesta galeriisse</string>
-    <string name="records_batch_faditor">Faditori automatiseerimised</string>
+    <string name="records_batch_faditor">Editori automatiseerimised</string>
     <string name="records_batch_delete">Kustuta</string>
     <string name="records_batch_coming_soon">See hulgi tegevus lisatakse järgmisena.</string>
     <string name="records_batch_select_items_first">Vali esmalt üks või enam videot.</string>
@@ -396,7 +396,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_fab_label">Hulk</string>
     <string name="records_batch_select_all_desc">Vali või tühista kõik videod praeguses filtris.</string>
     <string name="records_batch_save_desc">Kopeeri, teisalda või ekspordi valitud videod teise kausta.</string>
-    <string name="records_batch_faditor_desc">Käivita tausta automatiseerimised ilma Faditori vahekaarti avamata.</string>
+    <string name="records_batch_faditor_desc">Käivita tausta automatiseerimised ilma Editori vahekaarti avamata.</string>
     <string name="records_batch_delete_desc">Teisalda valitud videod prügikasti.</string>
     <string name="records_batch_save_queued">%1$d salvestustöö(d) lisatud järjekorda.</string>
     <string name="records_batch_save_copy_helper">Säilitab originaalid; salvestab koopiad kausta %1$s.</string>
@@ -406,7 +406,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_custom_export_started">Ekspordin %1$d videot valitud kausta…</string>
     <string name="records_batch_custom_export_invalid_folder">Valitud kausta ei saa kirjutada.</string>
     <string name="records_batch_custom_export_done">Eksport lõpetatud. Õnnestus: %1$d • Nurjus: %2$d</string>
-    <string name="records_batch_faditor_sheet_title">Hulgi Faditori tegevused</string>
+    <string name="records_batch_faditor_sheet_title">Hulgi Editori tegevused</string>
     <string name="records_batch_faditor_export_standard">Ekspordi standardseks MP4-ks</string>
     <string name="records_batch_faditor_export_standard_desc">Teisendab killustatud MP4 otsitavaks standardseks MP4-ks välistele mängijatele.</string>
     <string name="records_batch_faditor_merge">Ühenda valitud videod</string>
@@ -414,7 +414,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_faditor_queued">%1$d hulgi elementi järjekorda pandud taustal.</string>
     <string name="records_batch_completed">Hulgitegevus lõpetatud.</string>
     <string name="records_batch_notif_channel_name">Hulgi meedia tegevused</string>
-    <string name="records_batch_notif_channel_desc">Edenemine ja tulemused salvestiste hulgi salvestamise ja Faditori automatiseerimise tööde jaoks.</string>
+    <string name="records_batch_notif_channel_desc">Edenemine ja tulemused salvestiste hulgi salvestamise ja Editori automatiseerimise tööde jaoks.</string>
     <string name="records_batch_starting">Hulgitegevuse ettevalmistamine…</string>
     <string name="records_batch_progress_item">Töötlen %1$d / %2$d</string>
     <string name="records_batch_progress_counts">Valmis %1$d • Vahele jäetud %2$d • Nurjus %3$d</string>
@@ -857,9 +857,9 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_purpose_stop">See otsetee peatab praeguse salvestamise.</string>
     <string name="shortcut_purpose_toggle">Üks dünaamiline otsetee, mis alustab või peatab salvestuse vaikekaameraga — käsitsi juhtimiseks kasuta eraldi Salvesta ja Peata otseteid.</string>
     <string name="shortcut_purpose_torch">See otsetee lülitab taskulampi.</string>
-    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle FadShot asukohta.</string>
-    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle FadShot asukohta.</string>
-    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle FadShot asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
+    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle Photos asukohta.</string>
+    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle Photos asukohta.</string>
+    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle Photos asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
     <string name="widget_customize_action_label">Kohanda</string>
     <string name="widget_customize_action_subtitle">Aeg, kuupäev, teema valikud</string>
     <string name="more_options">Rohkem valikuid</string>
@@ -876,12 +876,12 @@ Licensed under GPL-3.0</string>
     <string name="screenshot_capture_saved">Ekraanipilt salvestatud</string>
     <string name="screenshot_capture_failed">Ekraanipildi jäädvustamine nurjus</string>
     <string name="screenshot_capture_system_saved">Süsteem jäädvustas ekraanipildi. Salvestatud süsteemi ekraanipiltidesse.</string>
-    <string name="screenshot_accessibility_enable_needed">Luba \"FadRec ekraanipilt\" juurdepääsetavuses, et kasutada seda otseteed ilma salvestusviipata.</string>
-    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi FadRec otsetee jaoks ja salvestab selle FadShot kausta.</string>
+    <string name="screenshot_accessibility_enable_needed">Luba \"Screen ekraanipilt\" juurdepääsetavuses, et kasutada seda otseteed ilma salvestusviipata.</string>
+    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi Screen otsetee jaoks ja salvestab selle Photos kausta.</string>
     <string name="shortcuts_video_category">Video salvestamine</string>
     <string name="shortcuts_picture_category">Pilt</string>
     <string name="preview_quick_actions_title">Eelvaate kiirtoimingud</string>
-    <string name="preview_quick_actions_sub">Kuva FadShot ja täisekraani ikoonid isegi siis, kui salvestamine on ootel.</string>
+    <string name="preview_quick_actions_sub">Kuva Photos ja täisekraani ikoonid isegi siis, kui salvestamine on ootel.</string>
     <string name="grid_lines_title">Ruudustiku jooned</string>
     <string name="home_icon_picker_title">Avakuva ikoon</string>
     <string name="home_icon_home">Avakuva</string>
@@ -976,7 +976,7 @@ Licensed under GPL-3.0</string>
     <string name="faditor_export_complete_summary">Sinu video on salvestatud Salvestiste vahekaarti.</string>
     <string name="faditor_export_confirm_action">Ekspordi nüüd</string>
     <string name="faditor_export_confirm_subtitle">Eksportimine jätkub taustal</string>
-    <string name="faditor_export_notif_channel">Faditori eksport</string>
+    <string name="faditor_export_notif_channel">Editori eksport</string>
     <string name="faditor_export_notif_channel_desc">Teavitused käimasolevate video eksportimiste kohta</string>
     <string name="faditor_export_notif_title">Video eksportimine…</string>
     <string name="faditor_export_notif_error_title">Eksportimine nurjus</string>
@@ -1001,16 +1001,16 @@ Licensed under GPL-3.0</string>
     <string name="faditor_delete_confirm">Kustuta</string>
     <string name="faditor_empty_title">Projekte pole veel</string>
     <string name="faditor_empty_desc">Puuduta \"Alusta uut projekti\", et valida video ja alustada redigeerimist</string>
-    <string name="faditor_info_title">Faditor Mini teave</string>
+    <string name="faditor_info_title">Editor teave</string>
     <string name="faditor_info_subtitle">Kõik, mida pead teadma sisseehitatud redaktori kohta</string>
     <string name="faditor_info_how_title">Kuidas see töötab</string>
     <string name="faditor_info_how_desc">Vali mis tahes video oma seadmest või LensLock\'i salvestistest. Lõika seda kaadrihaaval ajajoonelise abil, seejärel ekspordi. Kogu töötlemine toimub kohapeal sinu seadmes — midagi ei laadata üles.\n\nSinu redigeerimise edenemine salvestatakse automaatselt iga paari sekundi tagant ja iga kord, kui redaktorist lahkud, nii et töö ei kaoks, kui rakendus ootamatult sulgub.</string>
     <string name="faditor_info_convert_title">Tark teisendamine</string>
-    <string name="faditor_info_convert_desc">LensLock salvestab kokkujooksmiskindlas vormingus, mida kutsutakse killustatud MP4-ks (fMP4). Erinevalt standardsest MP4-st, millel on üks lõplik konteiner, kirjutab fMP4 video väikestesse sõltumatutesse tükkidesse. See tähendab, et sinu salvestised jäävad puutumata ka siis, kui rakendus jookseb kokku või salvestamine järsult peatub.\n\nKuid välised videomängijad, galeriirakendused ja failihaldurid ei saa neid faile kerida, liikuda ega kuvada õiget kestust. See ei ole viga — see on tahtlik disainikompromiss töökindluse nimel.\n\nKui plaanid salvestada oma videoid väljapoole LensLock\'i — Google Drive\'i, arvutisse või mujale — pead need esmalt teisendama. Vastasel juhul on failid tavapäraseks esitamiseks kasutamatud.\n\nTeisendamiseks: ava video siin Faditor Mini-s ja puuduta Ekspordi. Teisendatud standardne MP4 ilmub sinu Salvestiste vahekaarti, valmis galeriisse salvestamiseks või jagamiseks. Protsess on kohene ja kadudeta — ümberkodeerimist ega kvaliteedikadu pole.</string>
+    <string name="faditor_info_convert_desc">LensLock salvestab kokkujooksmiskindlas vormingus, mida kutsutakse killustatud MP4-ks (fMP4). Erinevalt standardsest MP4-st, millel on üks lõplik konteiner, kirjutab fMP4 video väikestesse sõltumatutesse tükkidesse. See tähendab, et sinu salvestised jäävad puutumata ka siis, kui rakendus jookseb kokku või salvestamine järsult peatub.\n\nKuid välised videomängijad, galeriirakendused ja failihaldurid ei saa neid faile kerida, liikuda ega kuvada õiget kestust. See ei ole viga — see on tahtlik disainikompromiss töökindluse nimel.\n\nKui plaanid salvestada oma videoid väljapoole LensLock\'i — Google Drive\'i, arvutisse või mujale — pead need esmalt teisendama. Vastasel juhul on failid tavapäraseks esitamiseks kasutamatud.\n\nTeisendamiseks: ava video siin Editor-s ja puuduta Ekspordi. Teisendatud standardne MP4 ilmub sinu Salvestiste vahekaarti, valmis galeriisse salvestamiseks või jagamiseks. Protsess on kohene ja kadudeta — ümberkodeerimist ega kvaliteedikadu pole.</string>
     <string name="faditor_info_export_title">Eksporditud failid</string>
-    <string name="faditor_info_export_desc">Eksporditud videod salvestatakse sinu aktiivsesse salvestusasukohta (sama, mis seadetes konfigureeritud) eesliitega \"Faditor_\" ja ajatempliga. Need ilmuvad Salvestiste vahekaarti koos algsete salvestistega.</string>
+    <string name="faditor_info_export_desc">Eksporditud videod salvestatakse sinu aktiivsesse salvestusasukohta (sama, mis seadetes konfigureeritud) eesliitega \"Editor_\" ja ajatempliga. Need ilmuvad Salvestiste vahekaarti koos algsete salvestistega.</string>
     <string name="faditor_info_temp_title">Ajutised failid ja vahemälu</string>
-    <string name="faditor_info_temp_desc">Kui laadid fMP4 video redigeerimiseks, tuvastab Faditor, kas fail vajab \"remuximist\" — kiiret teisendamist, mis lisab kerimismarkerid ilma ümberkodeerimata. Remuxitud failid vahemälusse salvestatakse sinu seadmesse, et neid saaks uuesti kasutada, kui redigeerid sama videot, säästes aega ja töötlemist.\n\nSaad näha iga projekti vahemälu suurust, mis on loetletud muutmiskuupäeva kõrval. Kui sinu seadme mäluruum on otsas, saad kustutada kasutamata projekte, et tühjendada nende vahemälusse salvestatud remuxitud failid.\n\nNeed ajutised vahemälu failid puhastatakse automaatselt, kui kustutad projekti sellelt vahekaardilt.</string>
+    <string name="faditor_info_temp_desc">Kui laadid fMP4 video redigeerimiseks, tuvastab Editor, kas fail vajab \"remuximist\" — kiiret teisendamist, mis lisab kerimismarkerid ilma ümberkodeerimata. Remuxitud failid vahemälusse salvestatakse sinu seadmesse, et neid saaks uuesti kasutada, kui redigeerid sama videot, säästes aega ja töötlemist.\n\nSaad näha iga projekti vahemälu suurust, mis on loetletud muutmiskuupäeva kõrval. Kui sinu seadme mäluruum on otsas, saad kustutada kasutamata projekte, et tühjendada nende vahemälusse salvestatud remuxitud failid.\n\nNeed ajutised vahemälu failid puhastatakse automaatselt, kui kustutad projekti sellelt vahekaardilt.</string>
     <string name="faditor_info_projects_title">Hiljutised projektid</string>
     <string name="faditor_info_projects_desc">Kõik sinu redigeerimissessioonid on kuvatud kiireks juurdepääsuks. Iga projekt salvestatakse väikese JSON-failina sinu seadmesse, mis sisaldab video URI-d, lõikepunkte ja ajatempleid — videote koopiaid ei tehta. Projektid salvestatakse automaatselt iga paari sekundi tagant, nii et sinu edenemine ei kaotu kunagi.\n\nSaad kustutada projekte, mida enam ei vaja, kasutades mitmevaliku märkeruutu. Projekti kustutamine eemaldab ainult redigeerimissessiooni andmed; sinu originaalsed videofailid jäävad puutumata.</string>
     <string name="faditor_your_recordings">Sinu salvestised</string>
@@ -1156,7 +1156,7 @@ Licensed under GPL-3.0</string>
     <string name="applock_verify_to_change">Kinnita praegune PIN</string>
     <string name="applock_verify_to_remove">Kinnita PIN eemaldamiseks</string>
     <string name="applock_verification_canceled">Kinnitamine tühistatud</string>
-    <string name="edit_with_faditorx">Redigeeri Faditor Mini-ga</string>
+    <string name="edit_with_faditorx">Redigeeri Editor-ga</string>
     <string name="remote_coming_soon_badge">Tulekul</string>
     <string name="update_sarcastic_heading">📦 Oh vaata, järjekordne uuendus...</string>
     <string name="update_visit_github">Külasta GitHubi</string>
@@ -1443,7 +1443,7 @@ Licensed under GPL-3.0</string>
     <string name="tap_to_add_description">Puuduta kirjelduse lisamiseks</string>
     <string name="name_your_project">Nimeta oma projekt</string>
     <string name="project_naming_message">Anna oma projektile meeldejääv nimi ja kirjeldus, et salvestisi korraldada</string>
-    <string name="fadrec_projects">FadRec projektid</string>
+    <string name="fadrec_projects">Screen projektid</string>
     <string name="fadrec_projects_location">Projektid salvestatakse rakenduse privaatsesse mällu</string>
     <string name="delete_project">Kustuta projekt</string>
     <string name="delete_all">Kustuta kõik</string>
@@ -1976,7 +1976,7 @@ Licensed under GPL-3.0</string>
     <string name="qs_tile_fadrec_recording">Salvestamine</string>
     <string name="qs_tile_fadrec_paused">Peatatud</string>
 
-    <string name="screen_recording_notif_title">FadRec - Ekraanisalvestus</string>
+    <string name="screen_recording_notif_title">Screen - Ekraanisalvestus</string>
 
     <string name="screen_recording_saved">Ekraanisalvestus salvestatud</string>
 
@@ -1984,7 +1984,7 @@ Licensed under GPL-3.0</string>
 
     <string name="notification_action_stop">Peata</string>
 
-    <string name="fadmic_coming_soon">FadMic (Mikrofoni salvestus) on peagi tulemas!</string>
+    <string name="fadmic_coming_soon">Mic (Mikrofoni salvestus) on peagi tulemas!</string>
 
 
 
@@ -2159,7 +2159,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Kustuta tekst</string>
     <string name="desc_done">Valmis</string>
     <string name="desc_exposure_compensation">Särikompensatsioon</string>
-    <string name="desc_fadrec_logo">FadRec logo</string>
+    <string name="desc_fadrec_logo">Screen logo</string>
     <string name="desc_fast_forward">Kiire edasi 5 sekundit</string>
     <string name="desc_increase">Suurenda</string>
     <string name="desc_italic">Kaldkiri</string>
@@ -2501,7 +2501,7 @@ Igavesti sinu.</string>
     <string name="zoom_lens_unavailable_banner">See telefon ei ava rakendustele oma ülilainurkkaamerat. Alla 1.0x suumimine jääb 1.0x peale.</string>
     <string name="records_display_group_title">Kuva</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Nimetu</string>
     <string name="faditor_rename_project">Projekti nimi</string>
     <string name="faditor_rename_hint">Projekti nimi</string>
@@ -2637,7 +2637,7 @@ Igavesti sinu.</string>
     <string name="assets_import_hint">Kas fail on juba olemas? Vali see siin. Internetti pole vaja. Kui see komponent koosneb mitmest failist, vali need kõik korraga.</string>
     <string name="assets_detail_used_by">Vajalik: %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">Faditori redaktor vajab ffmpeg-kiti allalaadimist. Lisa see jaotisest Seaded > Allalaadimiste haldur.</string>
+    <string name="assets_feature_needs_download_ffmpeg">Editori redaktor vajab ffmpeg-kiti allalaadimist. Lisa see jaotisest Seaded > Allalaadimiste haldur.</string>
     <string name="assets_detail_installed_size">%1$s MB selles seadmes</string>
     <string name="assets_download_hint">%1$s MB. Vajab internetiühendust.</string>
     <string name="assets_remove_hint">Vabastab %1$s MB.</string>
@@ -2672,7 +2672,7 @@ Igavesti sinu.</string>
     <string name="duration_unit_minutes">min</string>
     <string name="duration_unit_seconds">s</string>
 
-    <!-- Faditor export settings -->
+    <!-- Editor export settings -->
     <string name="faditor_error_read_video">Seda videot ei saanud lugeda</string>
     <string name="faditor_delete_last_segment">Ainsat segmenti ei saa kustutada</string>
     <string name="faditor_export_settings_title">Ekspordi seaded</string>

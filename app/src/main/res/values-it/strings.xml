@@ -70,7 +70,7 @@ Licensed under GPL-3.0</string>
     <string name="button_stop">Ferma</string>
     <string name="button_resume">Riprendi</string>
 
-    <!-- FadRec Screen Recording Strings -->
+    <!-- Screen Screen Recording Strings -->
     <string name="fadrec_start_screen_recording">Avvia registrazione schermo</string>
     <string name="fadrec_stop_screen_recording">Ferma registrazione schermo</string>
     <string name="fadrec_screen_recording_started">Registrazione schermo avviata</string>
@@ -98,10 +98,10 @@ Licensed under GPL-3.0</string>
     <string name="fadrec_ready_to_record_subtitle">Tocca per iniziare</string>
     <string name="fadrec_permission_denied">Permesso registrazione schermo negato</string>
     <string name="fadrec_mic_permission_needed_title">Permesso microfono richiesto</string>
-    <string name="fadrec_mic_permission_needed_message">FadRec non può accedere al microfono. Puoi registrare in silenzio: nessun audio verrà salvato.</string>
+    <string name="fadrec_mic_permission_needed_message">Screen non può accedere al microfono. Puoi registrare in silenzio: nessun audio verrà salvato.</string>
     <string name="fadrec_record_muted">Registra silenziato</string>
 
-    <!-- FadRec audio source picker -->
+    <!-- Screen audio source picker -->
     <string name="fadrec_audio_source_title">Fonte audio</string>
 
 	<string name="fadrec_audio_source_helper">Scegli quale audio catturano le registrazioni dello schermo. \"Predefinito (routing di sistema)\" è consigliato per microfoni USB e cablati — oppure scegli un dispositivo specifico per un routing esplicito.</string>
@@ -375,20 +375,20 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_back">Catturate con fotocamera posteriore</string>
     <string name="records_filter_helper_camera_front">Catturate con fotocamera frontale (selfie)</string>
     <string name="records_filter_helper_camera_dual">Catturate con modalità fotocamera doppia</string>
-    <string name="records_filter_helper_screen">Registrazioni schermo (FadRec)</string>
-    <string name="records_filter_helper_faditor_all">Tutti gli output Faditor e file correlati.</string>
+    <string name="records_filter_helper_screen">Registrazioni schermo (Screen)</string>
+    <string name="records_filter_helper_faditor_all">Tutti gli output Editor e file correlati.</string>
     <string name="records_filter_helper_faditor_converted">Conversione MP4 frammentato in MP4 standard seekable per lettori esterni.</string>
     <string name="records_filter_helper_faditor_merge">Unione di più clip in un video di output.</string>
     <string name="records_filter_helper_stream">Registrazioni stream salvate</string>
     <string name="records_filter_helper_shot_all">Foto e screenshot catturati</string>
     <string name="records_filter_helper_shot_back">Foto catturate con fotocamera posteriore</string>
     <string name="records_filter_helper_shot_selfie">Foto catturate con fotocamera frontale (selfie)</string>
-    <string name="records_filter_helper_shot_fadrec">Screenshot catturati (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Screenshot catturati (Screen)</string>
     <string name="records_location_format">Posizione: %1$s/%2$s</string>
     <string name="records_batch_select_all">Seleziona tutto</string>
     <string name="records_batch_deselect_all">Deseleziona tutto</string>
     <string name="records_batch_save">Salva nella galleria</string>
-    <string name="records_batch_faditor">Automazioni Faditor</string>
+    <string name="records_batch_faditor">Automazioni Editor</string>
     <string name="records_batch_delete">Elimina</string>
     <string name="records_batch_coming_soon">Questa azione batch verrà aggiunta prossimamente.</string>
     <string name="records_batch_select_items_first">Seleziona prima uno o più video.</string>
@@ -396,7 +396,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_fab_label">In blocco</string>
     <string name="records_batch_select_all_desc">Seleziona o deseleziona tutti i video nel filtro corrente.</string>
     <string name="records_batch_save_desc">Copia, sposta o esporta i video selezionati in un\'altra cartella.</string>
-    <string name="records_batch_faditor_desc">Esegui automazioni in background senza aprire la scheda Faditor.</string>
+    <string name="records_batch_faditor_desc">Esegui automazioni in background senza aprire la scheda Editor.</string>
     <string name="records_batch_delete_desc">Sposta i video selezionati nel cestino.</string>
     <string name="records_batch_save_queued">%1$d attività di salvataggio aggiunte alla coda.</string>
     <string name="records_batch_save_copy_helper">Mantiene gli originali; salva copie in %1$s.</string>
@@ -406,7 +406,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_custom_export_started">Esportazione di %1$d video nella cartella selezionata…</string>
     <string name="records_batch_custom_export_invalid_folder">La cartella selezionata non è scrivibile.</string>
     <string name="records_batch_custom_export_done">Esportazione completata. Successo: %1$d • Falliti: %2$d</string>
-    <string name="records_batch_faditor_sheet_title">Azioni batch Faditor</string>
+    <string name="records_batch_faditor_sheet_title">Azioni batch Editor</string>
     <string name="records_batch_faditor_export_standard">Esporta in MP4 standard</string>
     <string name="records_batch_faditor_export_standard_desc">Converte MP4 frammentato in MP4 standard seekable per lettori esterni.</string>
     <string name="records_batch_faditor_merge">Unisci video selezionati</string>
@@ -414,7 +414,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_faditor_queued">%1$d elemento(i) batch in coda in background.</string>
     <string name="records_batch_completed">Operazione batch completata.</string>
     <string name="records_batch_notif_channel_name">Azioni batch media</string>
-    <string name="records_batch_notif_channel_desc">Progresso e risultati per salvataggio batch Registrazioni e automazioni Faditor.</string>
+    <string name="records_batch_notif_channel_desc">Progresso e risultati per salvataggio batch Registrazioni e automazioni Editor.</string>
     <string name="records_batch_starting">Preparazione operazione batch…</string>
     <string name="records_batch_progress_item">Elaborazione %1$d di %2$d</string>
     <string name="records_batch_progress_counts">Completati %1$d • Saltati %2$d • Falliti %3$d</string>
@@ -983,7 +983,7 @@ Licensed under GPL-3.0</string>
     <string name="faditor_export_confirm_action">Esporta</string>
     <string name="faditor_export_confirm_subtitle">Questa operazione potrebbe richiedere del tempo.</string>
     <string name="faditor_export_notif_channel">Progresso esportazione</string>
-    <string name="faditor_export_notif_channel_desc">Notifiche di progresso per le esportazioni video Faditor.</string>
+    <string name="faditor_export_notif_channel_desc">Notifiche di progresso per le esportazioni video Editor.</string>
     <string name="faditor_export_notif_title">Esportazione video</string>
     <string name="faditor_export_notif_error_title">Esportazione fallita</string>
     <string name="faditor_export_progress">Esportazione in corso…</string>
@@ -1007,12 +1007,12 @@ Licensed under GPL-3.0</string>
     <string name="faditor_delete_confirm">Elimina</string>
     <string name="faditor_empty_title">Nessun progetto</string>
     <string name="faditor_empty_desc">Crea un nuovo progetto per iniziare a modificare</string>
-    <string name="faditor_info_title">Informazioni Faditor</string>
+    <string name="faditor_info_title">Informazioni Editor</string>
     <string name="faditor_info_subtitle">Tutto quello che devi sapere</string>
     <string name="faditor_info_how_title">Come funziona</string>
-    <string name="faditor_info_how_desc">Faditor elabora i video localmente sul tuo dispositivo. I tuoi file non vengono mai caricati su alcun server.</string>
+    <string name="faditor_info_how_desc">Editor elabora i video localmente sul tuo dispositivo. I tuoi file non vengono mai caricati su alcun server.</string>
     <string name="faditor_info_convert_title">Perché convertire?</string>
-    <string name="faditor_info_convert_desc">I video frammentati (fMP4) non sono riproducibili su tutti i lettori. Faditor li converte in MP4 standard seekable.</string>
+    <string name="faditor_info_convert_desc">I video frammentati (fMP4) non sono riproducibili su tutti i lettori. Editor li converte in MP4 standard seekable.</string>
     <string name="faditor_info_export_title">Opzioni esportazione</string>
     <string name="faditor_info_export_desc">Scegli tra salvataggio in archivio interno o cartella Download/ condivisibile.</string>
     <string name="faditor_info_temp_title">File temporanei</string>
@@ -1162,7 +1162,7 @@ Licensed under GPL-3.0</string>
     <string name="applock_verify_to_change">Verifica identità per cambiare il PIN</string>
     <string name="applock_verify_to_remove">Verifica identità per rimuovere il PIN</string>
     <string name="applock_verification_canceled">Verifica annullata</string>
-    <string name="edit_with_faditorx">Modifica con Faditor</string>
+    <string name="edit_with_faditorx">Modifica con Editor</string>
     <string name="remote_coming_soon_badge">Prossimamente</string>
     <string name="update_sarcastic_heading">Chiunque altro salta gli aggiornamenti?</string>
     <string name="update_visit_github">Visita GitHub per l\'ultima versione e changelog se preferisci fare le cose da solo.</string>
@@ -1449,7 +1449,7 @@ Licensed under GPL-3.0</string>
     <string name="tap_to_add_description">Tocca per descrizione</string>
     <string name="name_your_project">Nome progetto</string>
     <string name="project_naming_message">Dai un nome al progetto.</string>
-    <string name="fadrec_projects">Progetti FadRec</string>
+    <string name="fadrec_projects">Progetti Screen</string>
     <string name="fadrec_projects_location">I progetti vengono salvati nello spazio privato dell\'app</string>
     <string name="delete_project">Elimina progetto</string>
     <string name="delete_all">Elimina tutto</string>
@@ -1652,7 +1652,7 @@ Licensed under GPL-3.0</string>
     <string name="watch_pause_desc">Metti in pausa</string>
     <string name="watch_fullscreen_label">Schermo intero</string>
     <string name="watch_fullscreen_desc">A tutto schermo</string>
-    <string name="watch_fadshot_label">FadShot</string>
+    <string name="watch_fadshot_label">Photos</string>
     <string name="watch_fadshot_desc">Scatta foto</string>
     <string name="watch_trash_title">Cestino</string>
     <string name="watch_trash_empty">Vuoto</string>
@@ -1981,7 +1981,7 @@ Licensed under GPL-3.0</string>
     <string name="qs_tile_fadrec_recording">Registrazione</string>
     <string name="qs_tile_fadrec_paused">In pausa</string>
 
-    <string name="screen_recording_notif_title">FadRec - Registrazione schermo</string>
+    <string name="screen_recording_notif_title">Screen - Registrazione schermo</string>
 
     <string name="screen_recording_saved">Registrazione schermo salvata</string>
 
@@ -1989,7 +1989,7 @@ Licensed under GPL-3.0</string>
 
     <string name="notification_action_stop">Ferma</string>
 
-    <string name="fadmic_coming_soon">FadMic (Registrazione microfono) in arrivo!</string>
+    <string name="fadmic_coming_soon">Mic (Registrazione microfono) in arrivo!</string>
 
 
 
@@ -2164,7 +2164,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Elimina testo</string>
     <string name="desc_done">Fatto</string>
     <string name="desc_exposure_compensation">Compensazione esposizione</string>
-    <string name="desc_fadrec_logo">Logo FadRec</string>
+    <string name="desc_fadrec_logo">Logo Screen</string>
     <string name="desc_fast_forward">Avanti veloce 5 secondi</string>
     <string name="desc_increase">Aumenta</string>
     <string name="desc_italic">Corsivo</string>
@@ -2506,7 +2506,7 @@ Tue per sempre.</string>
     <string name="zoom_lens_unavailable_banner">Questo telefono non espone la fotocamera ultra-grandangolare alle app. Lo zoom sotto 1.0x resterà a 1.0x.</string>
     <string name="records_display_group_title">Visualizzazione</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Senza titolo</string>
     <string name="faditor_rename_project">Nome progetto</string>
     <string name="faditor_rename_hint">Nome progetto</string>
@@ -2642,7 +2642,7 @@ Tue per sempre.</string>
     <string name="assets_import_hint">Hai già il file? Sceglilo qui. Non serve internet. Se questo componente è composto da più file, selezionali tutti insieme.</string>
     <string name="assets_detail_used_by">Necessario per %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">L\'editor Faditor richiede il download di ffmpeg-kit. Aggiungilo da Impostazioni > Gestore download.</string>
+    <string name="assets_feature_needs_download_ffmpeg">L\'editor Editor richiede il download di ffmpeg-kit. Aggiungilo da Impostazioni > Gestore download.</string>
     <string name="assets_detail_installed_size">%1$s MB su questo dispositivo</string>
     <string name="assets_download_hint">%1$s MB. Richiede una connessione internet.</string>
     <string name="assets_remove_hint">Libera %1$s MB.</string>

@@ -46,7 +46,7 @@ public final class WatermarkText {
      */
     @NonNull
     public static String brandedByPlain(boolean screenRecording) {
-        return screenRecording ? "Recorded by FadRec" : "Captured by FadCam";
+        return screenRecording ? "Recorded by " + com.fadcam.BuildConfig.BRAND_NAME : "Captured by " + com.fadcam.BuildConfig.BRAND_NAME;
     }
 
     /**

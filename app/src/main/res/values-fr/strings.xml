@@ -440,7 +440,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="fadrec_mic_permission_needed_title">Autorisation du microphone requise</string>
 
-    <string name="fadrec_mic_permission_needed_message">FadRec ne peut pas accéder à votre microphone. Vous pouvez enregistrer en muet — aucun audio ne sera sauvegardé.</string>
+    <string name="fadrec_mic_permission_needed_message">Screen ne peut pas accéder à votre microphone. Vous pouvez enregistrer en muet — aucun audio ne sera sauvegardé.</string>
 
     <string name="fadrec_record_muted">Enregistrer en muet</string>
 
@@ -956,10 +956,10 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="records_filter_helper_camera_dual">Capturé en mode caméra duo</string>
 
 
-    <string name="records_filter_helper_screen">Enregistrements d\'écran (FadRec)</string>
+    <string name="records_filter_helper_screen">Enregistrements d\'écran (Screen)</string>
 
 
-    <string name="records_filter_helper_faditor_all">Toutes les sorties Faditor et fichiers associés.</string>
+    <string name="records_filter_helper_faditor_all">Toutes les sorties Editor et fichiers associés.</string>
 
     <string name="records_filter_helper_faditor_converted">MP4 fragmenté converti en MP4 standard à lecture réversible pour les lecteurs externes.</string>
 
@@ -973,7 +973,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="records_filter_helper_shot_selfie">Photos capturées avec la caméra avant (selfie)</string>
 
-    <string name="records_filter_helper_shot_fadrec">Captures d\'écran capturées (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Captures d\'écran capturées (Screen)</string>
 
     <string name="records_location_format">Lieu : %1$s/%2$s</string>
 
@@ -983,7 +983,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="records_batch_save">Enregistrer dans la galerie</string>
 
-    <string name="records_batch_faditor">Automatisations Faditor</string>
+    <string name="records_batch_faditor">Automatisations Editor</string>
 
     <string name="records_batch_delete">Supprimer</string>
 
@@ -999,7 +999,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="records_batch_save_desc">Copier, déplacer ou exporter les vidéos sélectionnées vers un autre dossier.</string>
 
-    <string name="records_batch_faditor_desc">Lancer des automatisations en arrière-plan sans ouvrir l\'onglet Faditor.</string>
+    <string name="records_batch_faditor_desc">Lancer des automatisations en arrière-plan sans ouvrir l\'onglet Editor.</string>
 
     <string name="records_batch_delete_desc">Déplacer les vidéos sélectionnées vers la corbeille.</string>
 
@@ -1020,7 +1020,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="records_batch_custom_export_done">Exportation terminée. Réussies : %1$d • Échouées : %2$d</string>
 
-    <string name="records_batch_faditor_sheet_title">Actions Faditor groupées</string>
+    <string name="records_batch_faditor_sheet_title">Actions Editor groupées</string>
 
     <string name="records_batch_faditor_export_standard">Exporter en MP4 standard</string>
 
@@ -1036,7 +1036,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="records_batch_notif_channel_name">Actions groupées sur les médias</string>
 
-    <string name="records_batch_notif_channel_desc">Progression et résultats des enregistrements groupés et des automatisations Faditor.</string>
+    <string name="records_batch_notif_channel_desc">Progression et résultats des enregistrements groupés et des automatisations Editor.</string>
 
     <string name="records_batch_starting">Préparation de l\'opération groupée…</string>
 
@@ -1671,11 +1671,11 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="shortcut_purpose_torch">Ce raccourci active ou désactive la lampe.</string>
 
-    <string name="shortcut_purpose_photo">Ce raccourci prend une photo avec la caméra arrière et l\'enregistre dans le dossier FadShot.</string>
+    <string name="shortcut_purpose_photo">Ce raccourci prend une photo avec la caméra arrière et l\'enregistre dans le dossier Photos.</string>
 
-    <string name="shortcut_purpose_photo_front">Ce raccourci prend une photo avec la caméra avant et l\'enregistre dans le dossier FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Ce raccourci prend une photo avec la caméra avant et l\'enregistre dans le dossier Photos.</string>
 
-    <string name="shortcut_purpose_screenshot">Ce raccourci capture l\'écran et l\'enregistre dans le dossier FadShot (activez l\'autorisation d\'accessibilité dans Paramètres > Confidentialité > Accessibilité).</string>
+    <string name="shortcut_purpose_screenshot">Ce raccourci capture l\'écran et l\'enregistre dans le dossier Photos (activez l\'autorisation d\'accessibilité dans Paramètres > Confidentialité > Accessibilité).</string>
 
     <string name="widget_customize_action_label">Personnaliser</string>
 
@@ -1706,9 +1706,9 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="screenshot_capture_system_saved">Capture d\'écran effectuée par le système. Enregistrée dans les captures système.</string>
 
-    <string name="screenshot_accessibility_enable_needed">Activez « FadRec Screenshot » dans Accessibilité pour utiliser ce raccourci sans invite d\'enregistrement.</string>
+    <string name="screenshot_accessibility_enable_needed">Activez « Screen Screenshot » dans Accessibilité pour utiliser ce raccourci sans invite d\'enregistrement.</string>
 
-    <string name="screenshot_accessibility_service_desc">Capture l\'écran pour le raccourci FadRec et l\'enregistre dans FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Capture l\'écran pour le raccourci Screen et l\'enregistre dans Photos.</string>
 
     <string name="shortcuts_video_category">Enregistrement vidéo</string>
 
@@ -1716,7 +1716,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="preview_quick_actions_title">Actions rapides de l\'aperçu</string>
 
-    <string name="preview_quick_actions_sub">Afficher les icônes FadShot et plein écran même lorsque l\'enregistrement est inactif.</string>
+    <string name="preview_quick_actions_sub">Afficher les icônes Photos et plein écran même lorsque l\'enregistrement est inactif.</string>
 <string name="grid_lines_title">Grille</string>
 <string name="home_icon_picker_title">Icône d\'accueil</string>
 <string name="home_icon_home">Accueil</string>
@@ -1916,7 +1916,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="faditor_export_confirm_subtitle">L\'exportation continuera en arrière-plan</string>
 
 
-    <string name="faditor_export_notif_channel">Exportation Faditor</string>
+    <string name="faditor_export_notif_channel">Exportation Editor</string>
 
     <string name="faditor_export_notif_channel_desc">Notifications pour les exportations vidéo en cours</string>
 
@@ -1981,7 +1981,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="faditor_empty_desc">Touchez « Démarrer un nouveau projet » pour choisir une vidéo et commencer le montage</string>
 
-    <string name="faditor_info_title">À propos de Faditor Mini</string>
+    <string name="faditor_info_title">À propos de Editor</string>
 
     <string name="faditor_info_subtitle">Tout ce qu\'il faut savoir sur l\'éditeur intégré</string>
 
@@ -1999,7 +1999,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="faditor_info_temp_title">Fichiers temporaires et cache</string>
 
-    <string name="faditor_info_temp_desc">Lorsque vous chargez une vidéo fMP4 pour le montage, Faditor détecte si le fichier doit être « remuxé » — une conversion sans perte qui rend la lecture réversible.</string>
+    <string name="faditor_info_temp_desc">Lorsque vous chargez une vidéo fMP4 pour le montage, Editor détecte si le fichier doit être « remuxé » — une conversion sans perte qui rend la lecture réversible.</string>
 
     <string name="faditor_info_projects_title">Projets récents</string>
 
@@ -2121,7 +2121,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="tab_lock_screen_message">Déverrouillez pour continuer</string>
     <string name="tab_lock_unlock">Déverrouiller</string>
 
-    <string name="edit_with_faditorx">Modifier avec Faditor Mini</string>
+    <string name="edit_with_faditorx">Modifier avec Editor</string>
 
     <string name="remote_coming_soon_badge">Bientôt</string>
 
@@ -2659,7 +2659,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="project_naming_message">Donnez à votre projet un nom et une description mémorables pour organiser vos enregistrements</string>
 
-    <string name="fadrec_projects">Projets FadRec</string>
+    <string name="fadrec_projects">Projets Screen</string>
     <string name="fadrec_projects_location">Les projets sont stockés dans le stockage privé de l\'application</string>
 
     <string name="delete_project">Supprimer le projet</string>
@@ -3635,7 +3635,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 <string name="qs_tile_fadrec_recording">Enregistrement</string>
 <string name="qs_tile_fadrec_paused">En pause</string>
 
-<string name="screen_recording_notif_title">FadRec - Enregistrement d\'écran</string>
+<string name="screen_recording_notif_title">Screen - Enregistrement d\'écran</string>
 
 <string name="screen_recording_saved">Enregistrement d\'écran sauvegardé</string>
 
@@ -3643,7 +3643,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
 <string name="notification_action_stop">Arrêter</string>
 
-<string name="fadmic_coming_soon">FadMic (Enregistrement micro) arrive bientôt !</string>
+<string name="fadmic_coming_soon">Mic (Enregistrement micro) arrive bientôt !</string>
 
 
 
@@ -3816,7 +3816,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="desc_delete_text">Supprimer le texte</string>
     <string name="desc_done">Terminé</string>
     <string name="desc_exposure_compensation">Compensation d\'exposition</string>
-    <string name="desc_fadrec_logo">Logo FadRec</string>
+    <string name="desc_fadrec_logo">Logo Screen</string>
     <string name="desc_fast_forward">Avance rapide de 5 secondes</string>
     <string name="desc_increase">Augmenter</string>
     <string name="desc_italic">Italique</string>
@@ -4159,7 +4159,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="zoom_lens_unavailable_banner">Ce téléphone n\'expose pas son appareil ultra grand-angle aux applications. Un zoom inférieur à 1.0x restera à 1.0x.</string>
     <string name="records_display_group_title">Affichage</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Sans titre</string>
     <string name="faditor_rename_project">Nom du projet</string>
     <string name="faditor_rename_hint">Nom du projet</string>
@@ -4295,7 +4295,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="assets_import_hint">Vous avez déjà le fichier ? Choisissez-le ici. Pas besoin d\'internet. Si ce composant se présente en plusieurs fichiers, sélectionnez-les tous en même temps.</string>
     <string name="assets_detail_used_by">Nécessaire pour %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">L\'éditeur Faditor a besoin du téléchargement ffmpeg-kit. Ajoutez-le depuis Options > Gestionnaire de téléchargements.</string>
+    <string name="assets_feature_needs_download_ffmpeg">L\'éditeur Editor a besoin du téléchargement ffmpeg-kit. Ajoutez-le depuis Options > Gestionnaire de téléchargements.</string>
     <string name="assets_detail_installed_size">%1$s Mo sur cet appareil</string>
     <string name="assets_download_hint">%1$s Mo. Nécessite une connexion internet.</string>
     <string name="assets_remove_hint">Libère %1$s Mo.</string>

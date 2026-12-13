@@ -440,7 +440,7 @@ Licensed under GPL-3.0</string>
 
     <string name="fadrec_mic_permission_needed_title">مطلوب إذن الميكروفون</string>
 
-    <string name="fadrec_mic_permission_needed_message">لا يمكن لـ FadRec الوصول إلى الميكروفون. يمكنك التسجيل بدون صوت - لن يتم حفظ الصوت.</string>
+    <string name="fadrec_mic_permission_needed_message">لا يمكن لـ Screen الوصول إلى الميكروفون. يمكنك التسجيل بدون صوت - لن يتم حفظ الصوت.</string>
 
     <string name="fadrec_record_muted">تسجيل بدون صوت</string>
 
@@ -988,10 +988,10 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_dual">التقطت بوضع الكاميرا المزدوجة</string>
 
 
-    <string name="records_filter_helper_screen">تسجيلات الشاشة (FadRec)</string>
+    <string name="records_filter_helper_screen">تسجيلات الشاشة (Screen)</string>
 
 
-    <string name="records_filter_helper_faditor_all">جميع مخرجات Faditor والملفات ذات الصلة.</string>
+    <string name="records_filter_helper_faditor_all">جميع مخرجات Editor والملفات ذات الصلة.</string>
 
     <string name="records_filter_helper_faditor_converted">تحويل MP4 المجزأ إلى MP4 قياسي قابل للبحث لمشغلات خارجية.</string>
 
@@ -1005,7 +1005,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_filter_helper_shot_selfie">صور ملتقطة بالكاميرا الأمامية (سيلفي)</string>
 
-    <string name="records_filter_helper_shot_fadrec">لقطات شاشة ملتقطة (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">لقطات شاشة ملتقطة (Screen)</string>
 
     <string name="records_location_format">الموقع: %1$s/%2$s</string>
 
@@ -1015,7 +1015,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_save">حفظ في المعرض</string>
 
-    <string name="records_batch_faditor">أتمتة Faditor</string>
+    <string name="records_batch_faditor">أتمتة Editor</string>
 
     <string name="records_batch_delete">حذف</string>
 
@@ -1031,7 +1031,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_save_desc">نسخ أو نقل أو تصدير الفيديوهات المحددة إلى مجلد آخر.</string>
 
-    <string name="records_batch_faditor_desc">تشغيل أتمتة الخلفية بدون فتح تبويب Faditor.</string>
+    <string name="records_batch_faditor_desc">تشغيل أتمتة الخلفية بدون فتح تبويب Editor.</string>
 
     <string name="records_batch_delete_desc">نقل الفيديوهات المحددة إلى سلة المهملات.</string>
 
@@ -1052,7 +1052,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_custom_export_done">انتهى التصدير. نجح: %1$d • فشل: %2$d</string>
 
-    <string name="records_batch_faditor_sheet_title">إجراءات Faditor للدفعة</string>
+    <string name="records_batch_faditor_sheet_title">إجراءات Editor للدفعة</string>
 
     <string name="records_batch_faditor_export_standard">تصدير إلى MP4 قياسي</string>
 
@@ -1068,7 +1068,7 @@ Licensed under GPL-3.0</string>
 
     <string name="records_batch_notif_channel_name">إجراءات وسائط الدفعة</string>
 
-    <string name="records_batch_notif_channel_desc">التقدم والنتائج لمهام حفظ الدفعة وأتمتة Faditor.</string>
+    <string name="records_batch_notif_channel_desc">التقدم والنتائج لمهام حفظ الدفعة وأتمتة Editor.</string>
 
     <string name="records_batch_starting">جارٍ تحضير عملية الدفعة…</string>
 
@@ -1724,11 +1724,11 @@ Licensed under GPL-3.0</string>
 
     <string name="shortcut_purpose_torch">يبدّل هذا الاختصار الفلاش.</string>
 
-    <string name="shortcut_purpose_photo">يلتقط هذا الاختصار صورة بالكاميرا الخلفية ويحفظها في موقع FadShot.</string>
+    <string name="shortcut_purpose_photo">يلتقط هذا الاختصار صورة بالكاميرا الخلفية ويحفظها في موقع Photos.</string>
 
-    <string name="shortcut_purpose_photo_front">يلتقط هذا الاختصار صورة بالكاميرا الأمامية ويحفظها في موقع FadShot.</string>
+    <string name="shortcut_purpose_photo_front">يلتقط هذا الاختصار صورة بالكاميرا الأمامية ويحفظها في موقع Photos.</string>
 
-    <string name="shortcut_purpose_screenshot">يلتقط هذا الاختصار لقطة شاشة ويحفظها في موقع FadShot (فعّل إذن إمكانية الوصول من الإعدادات &gt; الخصوصية &gt; إمكانية الوصول).</string>
+    <string name="shortcut_purpose_screenshot">يلتقط هذا الاختصار لقطة شاشة ويحفظها في موقع Photos (فعّل إذن إمكانية الوصول من الإعدادات &gt; الخصوصية &gt; إمكانية الوصول).</string>
 
     <string name="widget_customize_action_label">تخصيص</string>
 
@@ -1759,9 +1759,9 @@ Licensed under GPL-3.0</string>
 
     <string name="screenshot_capture_system_saved">تم التقاط لقطة الشاشة بواسطة النظام. محفوظة في لقطات النظام.</string>
 
-    <string name="screenshot_accessibility_enable_needed">فعّل \"لقطة شاشة FadRec\" في إمكانية الوصول لاستخدام هذا الاختصار بدون مطالبة التسجيل.</string>
+    <string name="screenshot_accessibility_enable_needed">فعّل \"لقطة شاشة Screen\" في إمكانية الوصول لاستخدام هذا الاختصار بدون مطالبة التسجيل.</string>
 
-    <string name="screenshot_accessibility_service_desc">يلتقط لقطة شاشة لاختصار FadRec ويحفظها في FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">يلتقط لقطة شاشة لاختصار Screen ويحفظها في Photos.</string>
 
     <string name="shortcuts_video_category">تسجيل الفيديو</string>
 
@@ -1769,7 +1769,7 @@ Licensed under GPL-3.0</string>
 
     <string name="preview_quick_actions_title">إجراءات المعاينة السريعة</string>
 
-    <string name="preview_quick_actions_sub">إظهار أيقونات FadShot والشاشة الكاملة حتى عندما يكون التسجيل خاملاً.</string>
+    <string name="preview_quick_actions_sub">إظهار أيقونات Photos والشاشة الكاملة حتى عندما يكون التسجيل خاملاً.</string>
     <string name="grid_lines_title">خطوط الشبكة</string>
     <string name="home_icon_picker_title">أيقونة الرئيسية</string>
     <string name="home_icon_home">الرئيسية</string>
@@ -1969,7 +1969,7 @@ Licensed under GPL-3.0</string>
     <string name="faditor_export_confirm_subtitle">سيستمر التصدير في الخلفية</string>
 
 
-    <string name="faditor_export_notif_channel">تصدير Faditor</string>
+    <string name="faditor_export_notif_channel">تصدير Editor</string>
 
     <string name="faditor_export_notif_channel_desc">إشعارات لتصديرات الفيديو الجارية</string>
 
@@ -2034,7 +2034,7 @@ Licensed under GPL-3.0</string>
 
     <string name="faditor_empty_desc">اضغط \"بدء مشروع جديد\" لاختيار فيديو وبدء التحرير</string>
 
-    <string name="faditor_info_title">حول Faditor Mini</string>
+    <string name="faditor_info_title">حول Editor</string>
 
     <string name="faditor_info_subtitle">كل ما تحتاج معرفته حول المحرر المدمج</string>
 
@@ -2044,15 +2044,15 @@ Licensed under GPL-3.0</string>
 
     <string name="faditor_info_convert_title">التحويل الذكي</string>
 
-    <string name="faditor_info_convert_desc">يسجل LensLock بتنسيق آمن من الأعطال يسمى MP4 المجزأ (fMP4). على عكس MP4 القياسي الذي يحتوي على حاوية واحدة نهائية، يكتب fMP4 الفيديو في قطع صغيرة مستقلة. هذا يعني أن لقطاتك تبقى سليمة حتى لو تعطل التطبيق أو توقف التسجيل فجأة.\n\nومع ذلك، لن تتمكن مشغلات الفيديو الخارجية وتطبيقات المعرض ومديري الملفات من البحث أو التقديم أو عرض المدة الصحيحة لهذه الملفات. هذا ليس خطأ — إنه مقايضة تصميم متعمدة للموثوقية.\n\nإذا كنت تخطط لتخزين فيديوهاتك خارج LensLock — على Google Drive أو جهاز كمبيوتر أو أي موقع آخر — يجب تحويلها أولاً. وإلا ستكون الملفات غير قابلة للاستخدام للتشغيل العادي.\n\nللتحويل: افتح الفيديو هنا في Faditor Mini واضغط تصدير ببساطة. سيظهر MP4 القياسي المحول في تبويب التسجيلات، جاهزًا للحفظ في المعرض أو المشاركة في أي مكان. العملية فورية وبدون فقدان — بدون إعادة ترميز أو فقدان جودة.</string>
+    <string name="faditor_info_convert_desc">يسجل LensLock بتنسيق آمن من الأعطال يسمى MP4 المجزأ (fMP4). على عكس MP4 القياسي الذي يحتوي على حاوية واحدة نهائية، يكتب fMP4 الفيديو في قطع صغيرة مستقلة. هذا يعني أن لقطاتك تبقى سليمة حتى لو تعطل التطبيق أو توقف التسجيل فجأة.\n\nومع ذلك، لن تتمكن مشغلات الفيديو الخارجية وتطبيقات المعرض ومديري الملفات من البحث أو التقديم أو عرض المدة الصحيحة لهذه الملفات. هذا ليس خطأ — إنه مقايضة تصميم متعمدة للموثوقية.\n\nإذا كنت تخطط لتخزين فيديوهاتك خارج LensLock — على Google Drive أو جهاز كمبيوتر أو أي موقع آخر — يجب تحويلها أولاً. وإلا ستكون الملفات غير قابلة للاستخدام للتشغيل العادي.\n\nللتحويل: افتح الفيديو هنا في Editor واضغط تصدير ببساطة. سيظهر MP4 القياسي المحول في تبويب التسجيلات، جاهزًا للحفظ في المعرض أو المشاركة في أي مكان. العملية فورية وبدون فقدان — بدون إعادة ترميز أو فقدان جودة.</string>
 
     <string name="faditor_info_export_title">الملفات المصدرة</string>
 
-    <string name="faditor_info_export_desc">يتم حفظ الفيديوهات المصدرة في موقع التخزين النشط (نفس الموقع المُعد في الإعدادات) بالبادئة \"Faditor_\" متبوعة بطابع زمني. تظهر في تبويب التسجيلات بجانب تسجيلاتك الأصلية.</string>
+    <string name="faditor_info_export_desc">يتم حفظ الفيديوهات المصدرة في موقع التخزين النشط (نفس الموقع المُعد في الإعدادات) بالبادئة \"Editor_\" متبوعة بطابع زمني. تظهر في تبويب التسجيلات بجانب تسجيلاتك الأصلية.</string>
 
     <string name="faditor_info_temp_title">الملفات المؤقتة وذاكرة التخزين المؤقت</string>
 
-    <string name="faditor_info_temp_desc">عند تحميل فيديو fMP4 للتحرير، يكتشف Faditor إذا كان الملف يحتاج \"إعادة تحويل\" — تحويل سريع يضيف علامات بحث بدون إعادة ترميز. يتم تخزين الملفات المحولة مؤقتًا على جهازك لإعادة استخدامها إذا حررت نفس الفيديو مرة أخرى، مما يوفر الوقت والمعالجة.\n\nيمكنك رؤية حجم ذاكرة التخزين المؤقت لكل مشروع مدرج بجانب تاريخ التعديل. إذا كانت مساحة تخزين جهازك منخفضة، يمكنك حذف المشاريع غير المستخدمة لمسح ملفات إعادة التحويل المخزنة مؤقتًا.\n\nيتم تنظيف هذه الملفات المؤقتة تلقائيًا عند حذف مشروع من هذا التبويب.</string>
+    <string name="faditor_info_temp_desc">عند تحميل فيديو fMP4 للتحرير، يكتشف Editor إذا كان الملف يحتاج \"إعادة تحويل\" — تحويل سريع يضيف علامات بحث بدون إعادة ترميز. يتم تخزين الملفات المحولة مؤقتًا على جهازك لإعادة استخدامها إذا حررت نفس الفيديو مرة أخرى، مما يوفر الوقت والمعالجة.\n\nيمكنك رؤية حجم ذاكرة التخزين المؤقت لكل مشروع مدرج بجانب تاريخ التعديل. إذا كانت مساحة تخزين جهازك منخفضة، يمكنك حذف المشاريع غير المستخدمة لمسح ملفات إعادة التحويل المخزنة مؤقتًا.\n\nيتم تنظيف هذه الملفات المؤقتة تلقائيًا عند حذف مشروع من هذا التبويب.</string>
 
     <string name="faditor_info_projects_title">المشاريع الحديثة</string>
 
@@ -2178,7 +2178,7 @@ Licensed under GPL-3.0</string>
     <string name="tab_lock_screen_message">افتح القفل للمتابعة</string>
     <string name="tab_lock_unlock">فتح القفل</string>
 
-    <string name="edit_with_faditorx">تحرير بـ Faditor Mini</string>
+    <string name="edit_with_faditorx">تحرير بـ Editor</string>
 
     <string name="remote_coming_soon_badge">قريباً</string>
 
@@ -2728,7 +2728,7 @@ Licensed under GPL-3.0</string>
 
     <string name="project_naming_message">أعطِ مشروعك اسمًا ووصفًا لا يُنسى لتنظيم تسجيلاتك</string>
 
-    <string name="fadrec_projects">مشاريع FadRec</string>
+    <string name="fadrec_projects">مشاريع Screen</string>
     <string name="fadrec_projects_location">يتم تخزين المشاريع في مساحة التخزين الخاصة بالتطبيق</string>
 
     <string name="delete_project">حذف المشروع</string>
@@ -3684,7 +3684,7 @@ Licensed under GPL-3.0</string>
     <string name="qs_tile_fadrec_recording">جارٍ التسجيل</string>
     <string name="qs_tile_fadrec_paused">متوقف مؤقتًا</string>
 
-    <string name="screen_recording_notif_title">FadRec - تسجيل الشاشة</string>
+    <string name="screen_recording_notif_title">Screen - تسجيل الشاشة</string>
 
     <string name="screen_recording_saved">تم حفظ تسجيل الشاشة</string>
 
@@ -3692,7 +3692,7 @@ Licensed under GPL-3.0</string>
 
     <string name="notification_action_stop">إيقاف</string>
 
-    <string name="fadmic_coming_soon">FadMic (تسجيل الميكروفون) قريبًا!</string>
+    <string name="fadmic_coming_soon">Mic (تسجيل الميكروفون) قريبًا!</string>
 
 
 
@@ -3867,7 +3867,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">حذف النص</string>
     <string name="desc_done">تم</string>
     <string name="desc_exposure_compensation">تعويض التعريض</string>
-    <string name="desc_fadrec_logo">شعار FadRec</string>
+    <string name="desc_fadrec_logo">شعار Screen</string>
     <string name="desc_fast_forward">تقديم 5 ثوانٍ</string>
     <string name="desc_increase">زيادة</string>
     <string name="desc_italic">مائل</string>
@@ -4214,7 +4214,7 @@ Licensed under GPL-3.0</string>
     <string name="zoom_lens_unavailable_banner">هذا الهاتف لا يتيح كاميرا واسعة الزاوية للتطبيقات. التقريب أقل من 1.0x سيبقى عند 1.0x.</string>
     <string name="records_display_group_title">العرض</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">بدون عنوان</string>
     <string name="faditor_rename_project">اسم المشروع</string>
     <string name="faditor_rename_hint">اسم المشروع</string>
@@ -4374,7 +4374,7 @@ Licensed under GPL-3.0</string>
     <string name="assets_import_hint">هل لديك الملف بالفعل؟ اختره هنا. لا حاجة للإنترنت. إذا كان هذا المكوّن عدة ملفات، فحدّدها كلها دفعة واحدة.</string>
     <string name="assets_detail_used_by">يلزم لـ %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">محرّر Faditor يحتاج إلى تنزيل ffmpeg-kit. أضفه من الإعدادات > مدير التنزيلات.</string>
+    <string name="assets_feature_needs_download_ffmpeg">محرّر Editor يحتاج إلى تنزيل ffmpeg-kit. أضفه من الإعدادات > مدير التنزيلات.</string>
     <string name="assets_detail_installed_size">%1$s MB على هذا الجهاز</string>
     <string name="assets_download_hint">%1$s MB. يتطلب اتصالًا بالإنترنت.</string>
     <string name="assets_remove_hint">يحرّر %1$s MB.</string>

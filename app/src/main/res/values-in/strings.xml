@@ -68,7 +68,7 @@ Licensed under GPL-3.0</string>
     <string name="button_stop">Hentikan</string>
     <string name="button_resume">Lanjutkan</string>
 
-    <!-- FadRec Screen Recording Strings -->
+    <!-- Screen Screen Recording Strings -->
     <string name="fadrec_start_screen_recording">Mulai Perekaman Layar</string>
     <string name="fadrec_stop_screen_recording">Hentikan Perekaman Layar</string>
     <string name="fadrec_screen_recording_started">Perekaman layar dimulai</string>
@@ -96,10 +96,10 @@ Licensed under GPL-3.0</string>
     <string name="fadrec_ready_to_record_subtitle">Ketuk untuk memulai</string>
     <string name="fadrec_permission_denied">Izin perekaman layar ditolak</string>
     <string name="fadrec_mic_permission_needed_title">Izin Mikrofon Diperlukan</string>
-    <string name="fadrec_mic_permission_needed_message">FadRec tidak dapat mengakses mikrofon Anda. Anda bisa merekam tanpa audio - tidak ada audio yang akan disimpan.</string>
+    <string name="fadrec_mic_permission_needed_message">Screen tidak dapat mengakses mikrofon Anda. Anda bisa merekam tanpa audio - tidak ada audio yang akan disimpan.</string>
     <string name="fadrec_record_muted">Rekam Tanpa Audio</string>
 
-    <!-- FadRec audio source picker -->
+    <!-- Screen audio source picker -->
     <string name="fadrec_audio_source_title">Sumber Audio</string>
 
 	<string name="fadrec_audio_source_helper">Pilih audio yang direkam oleh rekaman layar. \"Default (rute sistem)\" disarankan untuk mikrofon USB dan berkabel — atau pilih perangkat tertentu untuk rute eksplisit.</string>
@@ -373,20 +373,20 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_back">Direkam dengan kamera belakang</string>
     <string name="records_filter_helper_camera_front">Direkam dengan kamera depan (selfie)</string>
     <string name="records_filter_helper_camera_dual">Direkam dengan mode kamera dual</string>
-    <string name="records_filter_helper_screen">Rekaman layar (FadRec)</string>
-    <string name="records_filter_helper_faditor_all">Semua output Faditor dan file terkait.</string>
+    <string name="records_filter_helper_screen">Rekaman layar (Screen)</string>
+    <string name="records_filter_helper_faditor_all">Semua output Editor dan file terkait.</string>
     <string name="records_filter_helper_faditor_converted">Mengonversi MP4 terfragmentasi menjadi MP4 standar yang dapat dicari untuk pemutar eksternal.</string>
     <string name="records_filter_helper_faditor_merge">Menggabungkan beberapa klip menjadi satu video output.</string>
     <string name="records_filter_helper_stream">Rekaman stream yang disimpan</string>
     <string name="records_filter_helper_shot_all">Foto dan tangkapan layar yang diambil</string>
     <string name="records_filter_helper_shot_back">Foto yang diambil dengan kamera belakang</string>
     <string name="records_filter_helper_shot_selfie">Foto yang diambil dengan kamera depan (selfie)</string>
-    <string name="records_filter_helper_shot_fadrec">Tangkapan layar yang diambil (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Tangkapan layar yang diambil (Screen)</string>
     <string name="records_location_format">Lokasi: %1$s/%2$s</string>
     <string name="records_batch_select_all">Pilih semua</string>
     <string name="records_batch_deselect_all">Batal pilih semua</string>
     <string name="records_batch_save">Simpan ke Galeri</string>
-    <string name="records_batch_faditor">Otomasi Faditor</string>
+    <string name="records_batch_faditor">Otomasi Editor</string>
     <string name="records_batch_delete">Hapus</string>
     <string name="records_batch_coming_soon">Aksi batch ini akan ditambahkan berikutnya.</string>
     <string name="records_batch_select_items_first">Pilih satu atau lebih video terlebih dahulu.</string>
@@ -394,7 +394,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_fab_label">Massal</string>
     <string name="records_batch_select_all_desc">Pilih atau hapus semua video di filter saat ini.</string>
     <string name="records_batch_save_desc">Salin, pindahkan, atau ekspor video yang dipilih ke folder lain.</string>
-    <string name="records_batch_faditor_desc">Jalankan otomasi latar belakang tanpa membuka tab Faditor.</string>
+    <string name="records_batch_faditor_desc">Jalankan otomasi latar belakang tanpa membuka tab Editor.</string>
     <string name="records_batch_delete_desc">Pindahkan video yang dipilih ke Sampah.</string>
     <string name="records_batch_save_queued">%1$d tugas penyimpanan ditambahkan ke antrian.</string>
     <string name="records_batch_save_copy_helper">Menyimpan asli; menyimpan salinan ke %1$s.</string>
@@ -404,7 +404,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_custom_export_started">Mengekspor %1$d video ke folder yang dipilih…</string>
     <string name="records_batch_custom_export_invalid_folder">Folder yang dipilih tidak dapat ditulis.</string>
     <string name="records_batch_custom_export_done">Ekspor selesai. Berhasil: %1$d • Gagal: %2$d</string>
-    <string name="records_batch_faditor_sheet_title">Aksi Batch Faditor</string>
+    <string name="records_batch_faditor_sheet_title">Aksi Batch Editor</string>
     <string name="records_batch_faditor_export_standard">Ekspor ke MP4 Standar</string>
     <string name="records_batch_faditor_export_standard_desc">Mengonversi MP4 terfragmentasi menjadi MP4 standar yang dapat dicari untuk pemutar eksternal.</string>
     <string name="records_batch_faditor_merge">Gabungkan Video yang Dipilih</string>
@@ -412,7 +412,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_faditor_queued">%1$d item batch diantrikan di latar belakang.</string>
     <string name="records_batch_completed">Operasi batch selesai.</string>
     <string name="records_batch_notif_channel_name">Aksi Media Batch</string>
-    <string name="records_batch_notif_channel_desc">Progres dan hasil untuk penyimpanan batch Rekaman dan tugas otomasi Faditor.</string>
+    <string name="records_batch_notif_channel_desc">Progres dan hasil untuk penyimpanan batch Rekaman dan tugas otomasi Editor.</string>
     <string name="records_batch_starting">Menyiapkan operasi batch…</string>
     <string name="records_batch_progress_item">Memproses %1$d dari %2$d</string>
     <string name="records_batch_progress_counts">Selesai %1$d • Dilewati %2$d • Gagal %3$d</string>
@@ -878,9 +878,9 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="shortcut_purpose_stop">Pintasan ini menghentikan perekaman saat ini.</string>
     <string name="shortcut_purpose_toggle">Satu pintasan dinamis yang memulai atau menghentikan perekaman dengan kamera default — gunakan pintasan Mulai dan Hentikan terpisah untuk kontrol manual.</string>
     <string name="shortcut_purpose_torch">Pintasan ini mengaktifkan/menonaktifkan senter.</string>
-    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi FadShot.</string>
-    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi FadShot.</string>
-    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi FadShot (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
+    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi Photos.</string>
+    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi Photos.</string>
+    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi Photos (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
     <!-- Widget sheet action labels (avoid hardcoded) -->
     <string name="widget_customize_action_label">Kustomisasi</string>
     <string name="widget_customize_action_subtitle">Opsi waktu, tanggal, tema</string>
@@ -899,12 +899,12 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="screenshot_capture_saved">Tangkapan layar disimpan</string>
     <string name="screenshot_capture_failed">Tidak dapat mengambil tangkapan layar</string>
     <string name="screenshot_capture_system_saved">Tangkapan layar diambil oleh sistem. Disimpan di folder tangkapan layar sistem.</string>
-    <string name="screenshot_accessibility_enable_needed">Aktifkan "FadRec Screenshot" di Aksesibilitas untuk memakai pintasan ini tanpa dialog perekaman.</string>
-    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan FadRec dan menyimpannya di FadShot.</string>
+    <string name="screenshot_accessibility_enable_needed">Aktifkan "Screen Screenshot" di Aksesibilitas untuk memakai pintasan ini tanpa dialog perekaman.</string>
+    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan Screen dan menyimpannya di Photos.</string>
     <string name="shortcuts_video_category">Perekaman Video</string>
     <string name="shortcuts_picture_category">Foto</string>
     <string name="preview_quick_actions_title">Aksi cepat pratinjau</string>
-    <string name="preview_quick_actions_sub">Tampilkan ikon FadShot dan Layar Penuh bahkan saat perekaman menganggur.</string>
+    <string name="preview_quick_actions_sub">Tampilkan ikon Photos dan Layar Penuh bahkan saat perekaman menganggur.</string>
     <string name="grid_lines_title">Garis kisi</string>
     <string name="home_icon_picker_title">Ikon beranda</string>
     <string name="home_icon_home">Beranda</string>
@@ -1005,12 +1005,12 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="faditor_export_confirm_subtitle">Ekspor akan berlanjut di latar belakang</string>
 
     <!-- Export notification -->
-    <string name="faditor_export_notif_channel">Ekspor Faditor</string>
+    <string name="faditor_export_notif_channel">Ekspor Editor</string>
     <string name="faditor_export_notif_channel_desc">Notifikasi untuk ekspor video yang sedang berlangsung</string>
     <string name="faditor_export_notif_title">Mengekspor video…</string>
     <string name="faditor_export_notif_error_title">Ekspor Gagal</string>
 
-    <!-- Export dock (Faditor Mini tab) -->
+    <!-- Export dock (Editor tab) -->
     <string name="faditor_export_progress">Mengekspor…</string>
     <string name="faditor_export_completed">Ekspor Selesai</string>
     <string name="faditor_export_cancelled">Ekspor Dibatalkan</string>
@@ -1033,19 +1033,19 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="faditor_delete_projects_message">Hapus %1$d proyek? Tindakan ini tidak dapat dibatalkan.</string>
     <string name="faditor_delete_confirm">Hapus</string>
 
-    <!-- Faditor Info Bottom Sheet -->
+    <!-- Editor Info Bottom Sheet -->
     <string name="faditor_empty_title">Belum ada proyek</string>
     <string name="faditor_empty_desc">Ketuk \"Mulai Proyek Baru\" untuk memilih video dan mulai mengedit</string>
-    <string name="faditor_info_title">Tentang Faditor Mini</string>
+    <string name="faditor_info_title">Tentang Editor</string>
     <string name="faditor_info_subtitle">Semua yang perlu Anda ketahui tentang editor bawaan</string>
     <string name="faditor_info_how_title">Cara kerjanya</string>
     <string name="faditor_info_how_desc">Pilih video mana pun dari perangkat Anda atau dari rekaman LensLock Anda. Pangkas per bingkai menggunakan linimasa, lalu ekspor. Semua pemrosesan terjadi secara lokal di perangkat Anda — tidak ada yang diunggah.\n\nProgres pengeditan Anda disimpan otomatis setiap beberapa detik dan setiap kali Anda meninggalkan editor, jadi tidak ada pekerjaan yang hilang jika aplikasi tertutup tanpa diduga.</string>
     <string name="faditor_info_convert_title">Konversi pintar</string>
-    <string name="faditor_info_convert_desc">LensLock merekam dalam format tahan gangguan bernama MP4 terfragmentasi (fMP4). Berbeda dari MP4 standar yang memiliki satu wadah final, fMP4 menulis video dalam potongan kecil yang mandiri. Artinya rekaman Anda tetap utuh meskipun aplikasi berhenti mendadak atau perekaman terhenti tiba-tiba.\n\nNamun, pemutar video eksternal, aplikasi galeri, dan pengelola file tidak akan dapat mencari, menggeser, atau menampilkan durasi yang benar dari file ini. Ini bukan bug — ini kompromi desain yang disengaja demi keandalan.\n\nJika Anda berencana menyimpan video di luar LensLock — di Google Drive, komputer, atau lokasi lain — Anda harus mengonversinya terlebih dahulu. Jika tidak, file tidak akan dapat digunakan untuk pemutaran normal.\n\nUntuk mengonversi: cukup buka video di Faditor Mini dan ketuk Ekspor. MP4 standar hasil konversi muncul di tab Rekaman, siap disimpan ke galeri atau dibagikan ke mana saja. Prosesnya instan dan tanpa kehilangan kualitas — tanpa pengodean ulang.</string>
+    <string name="faditor_info_convert_desc">LensLock merekam dalam format tahan gangguan bernama MP4 terfragmentasi (fMP4). Berbeda dari MP4 standar yang memiliki satu wadah final, fMP4 menulis video dalam potongan kecil yang mandiri. Artinya rekaman Anda tetap utuh meskipun aplikasi berhenti mendadak atau perekaman terhenti tiba-tiba.\n\nNamun, pemutar video eksternal, aplikasi galeri, dan pengelola file tidak akan dapat mencari, menggeser, atau menampilkan durasi yang benar dari file ini. Ini bukan bug — ini kompromi desain yang disengaja demi keandalan.\n\nJika Anda berencana menyimpan video di luar LensLock — di Google Drive, komputer, atau lokasi lain — Anda harus mengonversinya terlebih dahulu. Jika tidak, file tidak akan dapat digunakan untuk pemutaran normal.\n\nUntuk mengonversi: cukup buka video di Editor dan ketuk Ekspor. MP4 standar hasil konversi muncul di tab Rekaman, siap disimpan ke galeri atau dibagikan ke mana saja. Prosesnya instan dan tanpa kehilangan kualitas — tanpa pengodean ulang.</string>
     <string name="faditor_info_export_title">File yang Diekspor</string>
-    <string name="faditor_info_export_desc">Video hasil ekspor disimpan ke lokasi penyimpanan aktif Anda (yang sama dengan yang diatur di Pengaturan) dengan awalan \"Faditor_\" diikuti stempel waktu. File muncul di tab Rekaman bersama rekaman asli Anda.</string>
+    <string name="faditor_info_export_desc">Video hasil ekspor disimpan ke lokasi penyimpanan aktif Anda (yang sama dengan yang diatur di Pengaturan) dengan awalan \"Editor_\" diikuti stempel waktu. File muncul di tab Rekaman bersama rekaman asli Anda.</string>
     <string name="faditor_info_temp_title">File sementara dan tembolok</string>
-    <string name="faditor_info_temp_desc">Saat Anda memuat video fMP4 untuk diedit, Faditor mendeteksi apakah file perlu \"remux\" — konversi cepat yang menambahkan penanda pencarian tanpa pengodean ulang. File hasil remux disimpan di tembolok perangkat Anda agar dapat dipakai lagi jika Anda mengedit video yang sama, sehingga menghemat waktu dan pemrosesan.\n\nAnda dapat melihat ukuran tembolok setiap proyek di samping tanggal modifikasinya. Jika penyimpanan perangkat menipis, Anda dapat menghapus proyek yang tidak digunakan untuk membersihkan file remux di tembolok.\n\nFile tembolok sementara ini dibersihkan otomatis saat Anda menghapus proyek dari tab ini.</string>
+    <string name="faditor_info_temp_desc">Saat Anda memuat video fMP4 untuk diedit, Editor mendeteksi apakah file perlu \"remux\" — konversi cepat yang menambahkan penanda pencarian tanpa pengodean ulang. File hasil remux disimpan di tembolok perangkat Anda agar dapat dipakai lagi jika Anda mengedit video yang sama, sehingga menghemat waktu dan pemrosesan.\n\nAnda dapat melihat ukuran tembolok setiap proyek di samping tanggal modifikasinya. Jika penyimpanan perangkat menipis, Anda dapat menghapus proyek yang tidak digunakan untuk membersihkan file remux di tembolok.\n\nFile tembolok sementara ini dibersihkan otomatis saat Anda menghapus proyek dari tab ini.</string>
     <string name="faditor_info_projects_title">Proyek terbaru</string>
     <string name="faditor_info_projects_desc">Semua sesi pengeditan Anda ditampilkan untuk akses cepat. Setiap proyek disimpan sebagai file JSON kecil di perangkat Anda yang berisi URI video, titik pangkas, dan stempel waktu — tidak ada salinan video yang dibuat. Proyek disimpan otomatis setiap beberapa detik, jadi progres Anda tidak pernah hilang.\n\nAnda dapat menghapus proyek yang tidak lagi diperlukan menggunakan ikon daftar centang multi-pilih. Menghapus proyek hanya membuang data sesi pengeditan; file video asli Anda tetap tidak tersentuh.</string>
     <string name="faditor_your_recordings">Rekaman Anda</string>
@@ -1239,7 +1239,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="applock_verification_canceled">Verifikasi dibatalkan</string>
 
 
-    <string name="edit_with_faditorx">Edit dengan FaditorX</string>
+    <string name="edit_with_faditorx">Edit dengan EditorX</string>
     <string name="remote_coming_soon_badge">BARU</string>
 
     <!-- Update Bottom Sheet Strings -->
@@ -1580,7 +1580,7 @@ Untuk item yang tertaut video, gunakan detail bukti di dalam penampil foto untuk
     <string name="tap_to_add_description">Ketuk untuk menambahkan deskripsi</string>
     <string name="name_your_project">Beri Nama Proyek Anda</string>
     <string name="project_naming_message">Beri proyek Anda nama dan deskripsi yang mudah diingat untuk mengatur rekaman Anda</string>
-    <string name="fadrec_projects">Proyek FadRec</string>
+    <string name="fadrec_projects">Proyek Screen</string>
     <string name="fadrec_projects_location">Proyek disimpan di penyimpanan privat aplikasi</string>
     <string name="delete_project">Hapus Proyek</string>
     <string name="delete_all">Hapus Semua</string>
@@ -1865,7 +1865,7 @@ Catatan: Setidaknya satu metode keluar harus tetap diaktifkan untuk mencegah ter
     <string name="video_moved_to_trash">Video dipindahkan ke sampah</string>
     <string name="watch_fullscreen_not_recording">Tidak merekam</string>
 
-    <!-- Screen Recording Settings (FadRec) -->
+    <!-- Screen Recording Settings (Screen) -->
     <string name="screen_rec_settings_title">Perekaman Layar</string>
     <string name="screen_rec_settings_subtitle">Pengaturan kualitas, audio &amp; output</string>
     <string name="screen_rec_resolution">Resolusi</string>
@@ -2213,7 +2213,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="qs_tile_fadrec_recording">Merekam</string>
     <string name="qs_tile_fadrec_paused">Dijeda</string>
 
-    <string name="screen_recording_notif_title">FadRec - Rekaman Layar</string>
+    <string name="screen_recording_notif_title">Screen - Rekaman Layar</string>
 
     <string name="screen_recording_saved">Rekaman Layar Disimpan</string>
 
@@ -2221,7 +2221,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
 
     <string name="notification_action_stop">Berhenti</string>
 
-    <string name="fadmic_coming_soon">FadMic (Rekam Mic) segera hadir!</string>
+    <string name="fadmic_coming_soon">Mic (Rekam Mic) segera hadir!</string>
 
 
 
@@ -2396,7 +2396,7 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="desc_delete_text">Hapus teks</string>
     <string name="desc_done">Selesai</string>
     <string name="desc_exposure_compensation">Kompensasi eksposur</string>
-    <string name="desc_fadrec_logo">Logo FadRec</string>
+    <string name="desc_fadrec_logo">Logo Screen</string>
     <string name="desc_fast_forward">Maju cepat 5 detik</string>
     <string name="desc_increase">Tambah</string>
     <string name="desc_italic">Miring</string>
@@ -2737,7 +2737,7 @@ Milikmu selamanya.</string>
     <string name="zoom_lens_unavailable_banner">Ponsel ini tidak mengekspos kamera ultra-wide ke aplikasi. Zoom di bawah 1.0x akan tetap di 1.0x.</string>
     <string name="records_display_group_title">Tampilan</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Tanpa judul</string>
     <string name="faditor_rename_project">Nama proyek</string>
     <string name="faditor_rename_hint">Nama proyek</string>
@@ -2873,7 +2873,7 @@ Milikmu selamanya.</string>
     <string name="assets_import_hint">Sudah punya filenya? Pilih di sini. Tidak perlu internet. Jika komponen ini terdiri dari beberapa file, pilih semuanya sekaligus.</string>
     <string name="assets_detail_used_by">Diperlukan untuk %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">Editor Faditor memerlukan unduhan ffmpeg-kit. Tambahkan dari Pengaturan > Pengelola unduhan.</string>
+    <string name="assets_feature_needs_download_ffmpeg">Editor Editor memerlukan unduhan ffmpeg-kit. Tambahkan dari Pengaturan > Pengelola unduhan.</string>
     <string name="assets_detail_installed_size">%1$s MB di perangkat ini</string>
     <string name="assets_download_hint">%1$s MB. Memerlukan koneksi internet.</string>
     <string name="assets_remove_hint">Membebaskan %1$s MB.</string>

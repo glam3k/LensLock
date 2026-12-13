@@ -328,7 +328,7 @@ Licensed under GPL-3.0</string>
     <string name="applock_verify_to_change">Aktuelle PIN bestätigen</string>
     <string name="applock_verify_to_remove">PIN zum Entfernen bestätigen</string>
     <string name="applock_verification_canceled">Bestätigung abgebrochen</string>
-    <string name="edit_with_faditorx">Mit FaditorX bearbeiten</string>
+    <string name="edit_with_faditorx">Mit EditorX bearbeiten</string>
     <!-- Update Bottom Sheet Strings -->
     <string name="update_sarcastic_heading">📦 Oh schau, noch ein Update...</string>
     <string name="update_visit_github">GitHub besuchen</string>
@@ -442,7 +442,7 @@ Licensed under GPL-3.0</string>
     <string name="fadrec_ready_to_record_subtitle">Tippen zum Starten</string>
     <string name="fadrec_permission_denied">Bildschirmaufnahme-Berechtigung verweigert</string>
     <string name="fadrec_mic_permission_needed_title">Mikrofon-Berechtigung erforderlich</string>
-    <string name="fadrec_mic_permission_needed_message">FadRec kann nicht auf dein Mikrofon zugreifen. Du kannst stumm aufnehmen – kein Audio wird gespeichert.</string>
+    <string name="fadrec_mic_permission_needed_message">Screen kann nicht auf dein Mikrofon zugreifen. Du kannst stumm aufnehmen – kein Audio wird gespeichert.</string>
     <string name="fadrec_record_muted">Stumm aufnehmen</string>
     <string name="fadrec_audio_source_title">Audioquelle</string>
 
@@ -698,20 +698,20 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_back">Mit Rückkamera aufgenommen</string>
     <string name="records_filter_helper_camera_front">Mit Frontkamera aufgenommen (Selfie)</string>
     <string name="records_filter_helper_camera_dual">Im Dual-Kamera-Modus aufgenommen</string>
-    <string name="records_filter_helper_screen">Bildschirmaufnahmen (FadRec)</string>
-    <string name="records_filter_helper_faditor_all">Alle Faditor-Ausgaben und zugehörigen Dateien.</string>
+    <string name="records_filter_helper_screen">Bildschirmaufnahmen (Screen)</string>
+    <string name="records_filter_helper_faditor_all">Alle Editor-Ausgaben und zugehörigen Dateien.</string>
     <string name="records_filter_helper_faditor_converted">Fragmentiertes MP4 in standardkonformes suchbares MP4 für externe Player konvertiert.</string>
     <string name="records_filter_helper_faditor_merge">Mehrere Clips zu einem Ausgabevideo zusammengeführt.</string>
     <string name="records_filter_helper_stream">Gespeicherte Stream-Aufnahmen</string>
     <string name="records_filter_helper_shot_all">Aufgenommene Fotos und Screenshots</string>
     <string name="records_filter_helper_shot_back">Fotos mit Rückkamera aufgenommen</string>
     <string name="records_filter_helper_shot_selfie">Fotos mit Frontkamera aufgenommen (Selfie)</string>
-    <string name="records_filter_helper_shot_fadrec">Screenshots aufgenommen (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Screenshots aufgenommen (Screen)</string>
     <string name="records_location_format">Standort: %1$s/%2$s</string>
     <string name="records_batch_select_all">Alle auswählen</string>
     <string name="records_batch_deselect_all">Alle abwählen</string>
     <string name="records_batch_save">In Galerie speichern</string>
-    <string name="records_batch_faditor">Faditor-Automatisierungen</string>
+    <string name="records_batch_faditor">Editor-Automatisierungen</string>
     <string name="records_batch_delete">Löschen</string>
     <string name="records_batch_coming_soon">Diese Batch-Aktion wird als Nächstes hinzugefügt.</string>
     <string name="records_batch_select_items_first">Wähle zuerst ein oder mehrere Videos aus.</string>
@@ -719,7 +719,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_fab_label">Batch</string>
     <string name="records_batch_select_all_desc">Alle Videos im aktuellen Filter auswählen oder abwählen.</string>
     <string name="records_batch_save_desc">Ausgewählte Videos in einen anderen Ordner kopieren, verschieben oder exportieren.</string>
-    <string name="records_batch_faditor_desc">Hintergrund-Automatisierungen ausführen, ohne den Faditor-Tab zu öffnen.</string>
+    <string name="records_batch_faditor_desc">Hintergrund-Automatisierungen ausführen, ohne den Editor-Tab zu öffnen.</string>
     <string name="records_batch_delete_desc">Ausgewählte Videos in den Papierkorb verschieben.</string>
     <string name="records_batch_save_queued">%1$d Speicher-Aufgabe(n) zur Warteschlange hinzugefügt.</string>
     <string name="records_batch_save_copy_helper">Originale behalten; Kopien unter %1$s speichern.</string>
@@ -729,7 +729,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_custom_export_started">Exportiere %1$d Videos in den ausgewählten Ordner…</string>
     <string name="records_batch_custom_export_invalid_folder">Ausgewählter Ordner ist nicht beschreibbar.</string>
     <string name="records_batch_custom_export_done">Export abgeschlossen. Erfolg: %1$d • Fehlgeschlagen: %2$d</string>
-    <string name="records_batch_faditor_sheet_title">Batch-Faditor-Aktionen</string>
+    <string name="records_batch_faditor_sheet_title">Batch-Editor-Aktionen</string>
     <string name="records_batch_faditor_export_standard">Als Standard-MP4 exportieren</string>
     <string name="records_batch_faditor_export_standard_desc">Konvertiert fragmentiertes MP4 zu suchbarem Standard-MP4 für externe Player.</string>
     <string name="records_batch_faditor_merge">Ausgewählte Videos zusammenführen</string>
@@ -737,7 +737,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_faditor_queued">%1$d Batch-Element(e) im Hintergrund in die Warteschlange gestellt.</string>
     <string name="records_batch_completed">Batch-Vorgang abgeschlossen.</string>
     <string name="records_batch_notif_channel_name">Batch-Medienaktionen</string>
-    <string name="records_batch_notif_channel_desc">Fortschritt und Ergebnisse für Batch-Speicher- und Faditor-Automatisierungsaufgaben.</string>
+    <string name="records_batch_notif_channel_desc">Fortschritt und Ergebnisse für Batch-Speicher- und Editor-Automatisierungsaufgaben.</string>
     <string name="records_batch_starting">Batch-Vorgang wird vorbereitet…</string>
     <string name="records_batch_progress_item">Verarbeite %1$d von %2$d</string>
     <string name="records_batch_progress_counts">Abgeschlossen %1$d • Übersprungen %2$d • Fehlgeschlagen %3$d</string>
@@ -1190,7 +1190,7 @@ Licensed under GPL-3.0</string>
     <string name="faditor_export_failed">Export fehlgeschlagen</string>
     <string name="faditor_export_in_progress">Export läuft bereits</string>
     <string name="faditor_export_info">%1$s • %2$d Clip(s)%3$s • H.264 + AAC</string>
-    <string name="faditor_export_notif_channel">Faditor-Export</string>
+    <string name="faditor_export_notif_channel">Editor-Export</string>
     <string name="faditor_export_notif_channel_desc">Benachrichtigungen für laufende Video-Exporte</string>
     <string name="faditor_export_notif_error_title">Export fehlgeschlagen</string>
     <string name="faditor_export_notif_title">Exportiere Video…</string>
@@ -1199,18 +1199,18 @@ Licensed under GPL-3.0</string>
     <string name="faditor_exporting_percent">Exportiere… %1$d%%</string>
     <string name="faditor_flip_title">Spiegeln</string>
     <string name="faditor_home_tagline">Leichter Video-Editor</string>
-    <string name="faditor_info_convert_desc">LensLock zeichnet in einem absturzsicheren Format namens fragmentiertes MP4 (fMP4) auf. Im Gegensatz zu einem standard MP4 mit einem finalisierten Container schreibt fMP4 Video in kleinen unabhängigen Blöcken. Das bedeutet, dass dein Filmmaterial intakt bleibt, selbst wenn die App abstürzt oder die Aufnahme plötzlich stoppt.\n\nExterne Videoplayer, Galerie-Apps und Dateimanager können jedoch nicht in diesen Dateien suchen, durchspulen oder die korrekte Dauer anzeigen. Dies ist kein Fehler – es ist ein bewusster Design-Kompromiss für Zuverlässigkeit.\n\nWenn du deine Videos außerhalb von LensLock speichern möchtest – auf Google Drive, einem Computer oder einem anderen Ort – musst du sie zuerst konvertieren. Andernfalls sind die Dateien für die normale Wiedergabe unbrauchbar.\n\nSo konvertierst du: öffne das Video einfach hier im Faditor Mini und tippe auf Exportieren. Das konvertierte Standard-MP4 erscheint in deinem Aufnahmen-Tab und kann in deiner Galerie gespeichert oder überall geteilt werden. Der Vorgang ist sofort und verlustfrei – keine Neucodierung oder Qualitätsverlust.</string>
+    <string name="faditor_info_convert_desc">LensLock zeichnet in einem absturzsicheren Format namens fragmentiertes MP4 (fMP4) auf. Im Gegensatz zu einem standard MP4 mit einem finalisierten Container schreibt fMP4 Video in kleinen unabhängigen Blöcken. Das bedeutet, dass dein Filmmaterial intakt bleibt, selbst wenn die App abstürzt oder die Aufnahme plötzlich stoppt.\n\nExterne Videoplayer, Galerie-Apps und Dateimanager können jedoch nicht in diesen Dateien suchen, durchspulen oder die korrekte Dauer anzeigen. Dies ist kein Fehler – es ist ein bewusster Design-Kompromiss für Zuverlässigkeit.\n\nWenn du deine Videos außerhalb von LensLock speichern möchtest – auf Google Drive, einem Computer oder einem anderen Ort – musst du sie zuerst konvertieren. Andernfalls sind die Dateien für die normale Wiedergabe unbrauchbar.\n\nSo konvertierst du: öffne das Video einfach hier im Editor und tippe auf Exportieren. Das konvertierte Standard-MP4 erscheint in deinem Aufnahmen-Tab und kann in deiner Galerie gespeichert oder überall geteilt werden. Der Vorgang ist sofort und verlustfrei – keine Neucodierung oder Qualitätsverlust.</string>
     <string name="faditor_info_convert_title">Intelligente Konvertierung</string>
-    <string name="faditor_info_export_desc">Exportierte Videos werden an deinem aktiven Speicherort gespeichert (dem gleichen, der in den Einstellungen konfiguriert ist) mit dem Präfix „Faditor_", gefolgt von einem Zeitstempel. Sie erscheinen im Aufnahmen-Tab neben deinen Originalaufnahmen.</string>
+    <string name="faditor_info_export_desc">Exportierte Videos werden an deinem aktiven Speicherort gespeichert (dem gleichen, der in den Einstellungen konfiguriert ist) mit dem Präfix „Editor_", gefolgt von einem Zeitstempel. Sie erscheinen im Aufnahmen-Tab neben deinen Originalaufnahmen.</string>
     <string name="faditor_info_export_title">Exportierte Dateien</string>
     <string name="faditor_info_how_desc">Wähle ein beliebiges Video von deinem Gerät oder deinen LensLock-Aufnahmen aus. Schneide es Frame für Frame mit der Zeitleiste zu und exportiere es dann. Die gesamte Verarbeitung erfolgt lokal auf deinem Gerät – es wird nichts hochgeladen.\n\nDein Bearbeitungsfortschritt wird alle paar Sekunden automatisch gespeichert, auch wenn du den Editor verlässt, damit keine Arbeit verloren geht, falls die App unerwartet geschlossen wird.</string>
     <string name="faditor_info_how_title">So funktioniert es</string>
     <string name="faditor_info_projects_desc">Alle deine Bearbeitungssitzungen werden für den schnellen Zugriff angezeigt. Jedes Projekt wird als kleine JSON-Datei auf deinem Gerät gespeichert, die die Video-URI, Schnittpunkte und Zeitstempel enthält – es werden keine Kopien deiner Videos erstellt. Projekte werden alle paar Sekunden automatisch gespeichert, sodass dein Fortschritt nie verloren geht.\n\nDu kannst Projekte, die du nicht mehr benötigst, über das Multi-Auswahl-Checklisten-Symbol löschen. Das Löschen eines Projekts entfernt nur die Bearbeitungssitzungsdaten; deine Originalvideodateien bleiben unberührt.</string>
     <string name="faditor_info_projects_title">Letzte Projekte</string>
     <string name="faditor_info_subtitle">Alles, was du über den integrierten Editor wissen musst</string>
-    <string name="faditor_info_temp_desc">Wenn du ein fMP4-Video zum Bearbeiten lädst, erkennt Faditor, ob die Datei „geremuxt" werden muss – eine schnelle Konvertierung, die Suchmarkierungen ohne Neucodierung hinzufügt. Remuxte Dateien werden auf deinem Gerät zwischengespeichert, sodass sie wiederverwendet werden können, wenn du dasselbe Video erneut bearbeitest, was Zeit und Verarbeitung spart.\n\nDu kannst die Cache-Größe für jedes Projekt neben dem Änderungsdatum sehen. Wenn dein Gerätespeicher knapp wird, kannst du nicht verwendete Projekte löschen, um ihre zwischengespeicherten Remux-Dateien zu entfernen.\n\nDiese temporären Cache-Dateien werden automatisch bereinigt, wenn du ein Projekt aus diesem Tab löschst.</string>
+    <string name="faditor_info_temp_desc">Wenn du ein fMP4-Video zum Bearbeiten lädst, erkennt Editor, ob die Datei „geremuxt" werden muss – eine schnelle Konvertierung, die Suchmarkierungen ohne Neucodierung hinzufügt. Remuxte Dateien werden auf deinem Gerät zwischengespeichert, sodass sie wiederverwendet werden können, wenn du dasselbe Video erneut bearbeitest, was Zeit und Verarbeitung spart.\n\nDu kannst die Cache-Größe für jedes Projekt neben dem Änderungsdatum sehen. Wenn dein Gerätespeicher knapp wird, kannst du nicht verwendete Projekte löschen, um ihre zwischengespeicherten Remux-Dateien zu entfernen.\n\nDiese temporären Cache-Dateien werden automatisch bereinigt, wenn du ein Projekt aus diesem Tab löschst.</string>
     <string name="faditor_info_temp_title">Temporäre Dateien und Cache</string>
-    <string name="faditor_info_title">Über Faditor Mini</string>
+    <string name="faditor_info_title">Über Editor</string>
     <string name="faditor_no_recordings">Noch keine Aufnahmen gefunden. Starte eine Aufnahme mit LensLock, um deine Videos hier zu sehen.</string>
     <string name="faditor_play_pause">Abspielen oder pausieren</string>
     <string name="faditor_recent_projects">Letzte Projekte</string>
@@ -1247,7 +1247,7 @@ Licensed under GPL-3.0</string>
     <string name="faditor_volume_warning">Über 100%% kann die Audioqualität beeinträchtigen</string>
     <string name="faditor_your_recordings">Deine Aufnahmen</string>
     <string name="fadrec_preview_enable_hint">Halten, um Vorschau anzuzeigen</string>
-    <string name="fadrec_projects">FadRec-Projekte</string>
+    <string name="fadrec_projects">Screen-Projekte</string>
     <string name="fadrec_projects_location">Projekte werden im privaten Speicher der App gespeichert</string>
     <string name="forensic_intelligence_title">Forensische Intelligenz</string>
     <string name="forensics_clip_black">Schwarze Klammer</string>
@@ -1502,7 +1502,7 @@ Licensed under GPL-3.0</string>
     <string name="preview_enable_hint">Halten, um die Kamera zu aktivieren</string>
     <string name="preview_quick_actions_state_always">Immer sichtbar (Bereitschaft + Aufnahme)</string>
     <string name="preview_quick_actions_state_recording_only">Nur während der Aufnahme sichtbar</string>
-    <string name="preview_quick_actions_sub">FadShot- und Vollbildsymbole auch im Leerlauf anzeigen.</string>
+    <string name="preview_quick_actions_sub">Photos- und Vollbildsymbole auch im Leerlauf anzeigen.</string>
     <string name="grid_lines_title">Rasterlinien</string>
     <string name="home_icon_picker_title">Home-Symbol</string>
     <string name="home_icon_home">Startseite</string>
@@ -1586,8 +1586,8 @@ Licensed under GPL-3.0</string>
     <string name="screen_rec_resolution">Auflösung</string>
     <string name="screen_rec_settings_subtitle">Qualität, Audio &amp; Ausgabeeinstellungen</string>
     <string name="screen_rec_settings_title">Bildschirmaufnahme</string>
-    <string name="screenshot_accessibility_enable_needed">Aktiviere „FadRec-Screenshot" in den Bedienungshilfen, um diesen Shortcut ohne Aufnahmeaufforderung zu verwenden.</string>
-    <string name="screenshot_accessibility_service_desc">Erfasst einen Screenshot für den FadRec-Shortcut und speichert ihn in FadShot.</string>
+    <string name="screenshot_accessibility_enable_needed">Aktiviere „Screen-Screenshot" in den Bedienungshilfen, um diesen Shortcut ohne Aufnahmeaufforderung zu verwenden.</string>
+    <string name="screenshot_accessibility_service_desc">Erfasst einen Screenshot für den Screen-Shortcut und speichert ihn in Photos.</string>
     <string name="screenshot_capture_failed">Screenshot konnte nicht erfasst werden</string>
     <string name="screenshot_capture_saved">Screenshot gespeichert</string>
     <string name="screenshot_capture_system_saved">Screenshot vom System erfasst. In System-Screenshots gespeichert.</string>
@@ -1608,9 +1608,9 @@ Licensed under GPL-3.0</string>
     <string name="settings_security_title">Sicherheit</string>
     <string name="settings_watermark_subtitle">Overlay-Branding-Modus</string>
     <string name="share_feedback">Feedback teilen</string>
-    <string name="shortcut_purpose_photo">Dieser Shortcut erfasst ein Foto mit der Rückkamera und speichert es unter FadShot.</string>
-    <string name="shortcut_purpose_photo_front">Dieser Shortcut erfasst ein Foto mit der Frontkamera und speichert es unter FadShot.</string>
-    <string name="shortcut_purpose_screenshot">Dieser Shortcut erfasst einen Screenshot und speichert ihn unter FadShot (aktiviere die Bedienungshilfen-Berechtigung unter Einstellungen > Datenschutz > Bedienungshilfen).</string>
+    <string name="shortcut_purpose_photo">Dieser Shortcut erfasst ein Foto mit der Rückkamera und speichert es unter Photos.</string>
+    <string name="shortcut_purpose_photo_front">Dieser Shortcut erfasst ein Foto mit der Frontkamera und speichert es unter Photos.</string>
+    <string name="shortcut_purpose_screenshot">Dieser Shortcut erfasst einen Screenshot und speichert ihn unter Photos (aktiviere die Bedienungshilfen-Berechtigung unter Einstellungen > Datenschutz > Bedienungshilfen).</string>
     <string name="shortcut_purpose_start">Dieser Shortcut startet die Aufnahme mit der Rückkamera.</string>
     <string name="shortcut_purpose_start_current">Dieser Shortcut startet die Aufnahme mit dem aktuell ausgewählten Kameramodus.</string>
     <string name="shortcut_purpose_start_dual">Dieser Shortcut startet die Dual-Kamera-Aufnahme (PiP).</string>
@@ -1915,11 +1915,11 @@ Licensed under GPL-3.0</string>
     <string name="qs_tile_fadrec_subtitle">Bildschirm aufnehmen</string>
     <string name="qs_tile_fadrec_recording">Aufnahme</string>
     <string name="qs_tile_fadrec_paused">Pausiert</string>
-    <string name="screen_recording_notif_title">FadRec - Bildschirmaufnahme</string>
+    <string name="screen_recording_notif_title">Screen - Bildschirmaufnahme</string>
     <string name="screen_recording_saved">Bildschirmaufnahme gespeichert</string>
     <string name="screen_recording_tap_to_view">Tippe, um deine Aufnahme anzusehen</string>
     <string name="notification_action_stop">Stopp</string>
-    <string name="fadmic_coming_soon">FadMic (Mikrofonaufnahme) kommt bald!</string>
+    <string name="fadmic_coming_soon">Mic (Mikrofonaufnahme) kommt bald!</string>
     <!-- Remote Recording Mode -->
     <string name="remote_recording_mode">Aufnahmemodus</string>
     <string name="remote_mode_stream_only">Nur Streamen</string>
@@ -2083,7 +2083,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Text löschen</string>
     <string name="desc_done">Fertig</string>
     <string name="desc_exposure_compensation">Belichtungskorrektur</string>
-    <string name="desc_fadrec_logo">FadRec-Logo</string>
+    <string name="desc_fadrec_logo">Screen-Logo</string>
     <string name="desc_fast_forward">5 Sekunden vorspulen</string>
     <string name="desc_increase">Erhöhen</string>
     <string name="desc_italic">Kursiv</string>
@@ -2425,7 +2425,7 @@ Für immer dein.</string>
     <string name="zoom_lens_unavailable_banner">Dieses Telefon stellt seine Ultraweitwinkelkamera Apps nicht zur Verfügung. Zoom unter 1.0x bleibt bei 1.0x.</string>
     <string name="records_display_group_title">Anzeige</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Unbenannt</string>
     <string name="faditor_rename_project">Projektname</string>
     <string name="faditor_rename_hint">Projektname</string>
@@ -2561,7 +2561,7 @@ Für immer dein.</string>
     <string name="assets_import_hint">Hast du die Datei schon? Wähle sie hier aus. Kein Internet nötig. Besteht diese Komponente aus mehreren Dateien, wähle sie alle auf einmal aus.</string>
     <string name="assets_detail_used_by">Benötigt für %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">Der Faditor-Editor benötigt den ffmpeg-kit-Download. Füge ihn unter Einstellungen > Download-Manager hinzu.</string>
+    <string name="assets_feature_needs_download_ffmpeg">Der Editor-Editor benötigt den ffmpeg-kit-Download. Füge ihn unter Einstellungen > Download-Manager hinzu.</string>
     <string name="assets_detail_installed_size">%1$s MB auf diesem Gerät</string>
     <string name="assets_download_hint">%1$s MB. Benötigt eine Internetverbindung.</string>
     <string name="assets_remove_hint">Gibt %1$s MB frei.</string>

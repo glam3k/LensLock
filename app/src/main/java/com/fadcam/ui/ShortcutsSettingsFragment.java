@@ -432,9 +432,9 @@ public class ShortcutsSettingsFragment extends Fragment {
         } else if (ShortcutsManager.ID_TORCH.equals(shortcutId)) {
             return "Torch";
         } else if (ShortcutsManager.ID_SHOT.equals(shortcutId)) {
-            return "FadShot Back";
+            return "Photo Back";
         } else if (ShortcutsManager.ID_SHOT_FRONT.equals(shortcutId)) {
-            return "FadShot Front";
+            return "Photo Front";
         } else if (ShortcutsManager.ID_SCREENSHOT.equals(shortcutId)) {
             return "Screen Rec";
         } else if (ShortcutsManager.ID_CAMERA_SWITCH.equals(shortcutId)) {

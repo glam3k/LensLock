@@ -41,7 +41,7 @@ Licensed under GPL-3.0</string>
     <string name="button_start">Έναρξη</string>
     <string name="button_stop">Διακοπή</string>
     <string name="button_resume">Συνέχιση</string>
-    <!-- FadRec Screen Recording Strings -->
+    <!-- Screen Screen Recording Strings -->
     <string name="fadrec_start_screen_recording">Έναρξη Εγγραφής Οθόνης</string>
     <string name="fadrec_stop_screen_recording">Διακοπή Εγγραφής Οθόνης</string>
     <string name="fadrec_screen_recording_started">Η εγγραφή οθόνης ξεκίνησε</string>
@@ -69,9 +69,9 @@ Licensed under GPL-3.0</string>
     <string name="fadrec_ready_to_record_subtitle">Πατήστε για έναρξη</string>
     <string name="fadrec_permission_denied">Άρνηση άδειας εγγραφής οθόνης</string>
     <string name="fadrec_mic_permission_needed_title">Απαιτείται Άδεια Μικροφώνου</string>
-    <string name="fadrec_mic_permission_needed_message">Το FadRec δεν μπορεί να έχει πρόσβαση στο μικρόφωνό σας. Μπορείτε να κάνετε εγγραφή χωρίς ήχο - δεν θα αποθηκευτεί ήχος.</string>
+    <string name="fadrec_mic_permission_needed_message">Το Screen δεν μπορεί να έχει πρόσβαση στο μικρόφωνό σας. Μπορείτε να κάνετε εγγραφή χωρίς ήχο - δεν θα αποθηκευτεί ήχος.</string>
     <string name="fadrec_record_muted">Εγγραφή χωρίς ήχο</string>
-    <!-- FadRec audio source picker -->
+    <!-- Screen audio source picker -->
     <string name="fadrec_audio_source_title">Πηγή Ήχου</string>
 
 	<string name="fadrec_audio_source_helper">Επιλέξτε τι ήχο καταγράφουν οι εγγραφές οθόνης. Η \"Προεπιλογή (δρομολόγηση συστήματος)\" συνιστάται για μικρόφωνα USB και ενσύρματα — ή επιλέξτε μια συγκεκριμένη συσκευή για ρητή δρομολόγηση.</string>
@@ -341,20 +341,20 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_back">Καταγράφηκε με πίσω κάμερα</string>
     <string name="records_filter_helper_camera_front">Καταγράφηκε με μπροστινή κάμερα (selfie)</string>
     <string name="records_filter_helper_camera_dual">Καταγράφηκε με λειτουργία dual κάμερας</string>
-    <string name="records_filter_helper_screen">Εγγραφές οθόνης (FadRec)</string>
-    <string name="records_filter_helper_faditor_all">Όλα τα αρχεία εξόδου Faditor και σχετικά αρχεία.</string>
+    <string name="records_filter_helper_screen">Εγγραφές οθόνης (Screen)</string>
+    <string name="records_filter_helper_faditor_all">Όλα τα αρχεία εξόδου Editor και σχετικά αρχεία.</string>
     <string name="records_filter_helper_faditor_converted">Μετατροπή κατακερματισμένου MP4 σε τυπικό MP4 με δυνατότητα αναζήτησης για εξωτερικούς players.</string>
     <string name="records_filter_helper_faditor_merge">Συγχώνευση πολλαπλών κλιπ σε ένα βίντεο εξόδου.</string>
     <string name="records_filter_helper_stream">Αποθηκευμένες εγγραφές stream</string>
     <string name="records_filter_helper_shot_all">Καταγεγραμμένες φωτογραφίες και στιγμιότυπα οθόνης</string>
     <string name="records_filter_helper_shot_back">Καταγεγραμμένες φωτογραφίες με πίσω κάμερα</string>
     <string name="records_filter_helper_shot_selfie">Καταγεγραμμένες φωτογραφίες με μπροστινή κάμερα (selfie)</string>
-    <string name="records_filter_helper_shot_fadrec">Καταγεγραμμένα στιγμιότυπα οθόνης (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Καταγεγραμμένα στιγμιότυπα οθόνης (Screen)</string>
     <string name="records_location_format">Τοποθεσία: %1$s/%2$s</string>
     <string name="records_batch_select_all">Επιλογή όλων</string>
     <string name="records_batch_deselect_all">Αποεπιλογή όλων</string>
     <string name="records_batch_save">Αποθήκευση στη Συλλογή</string>
-    <string name="records_batch_faditor">Αυτοματισμοί Faditor</string>
+    <string name="records_batch_faditor">Αυτοματισμοί Editor</string>
     <string name="records_batch_delete">Διαγραφή</string>
     <string name="records_batch_coming_soon">Αυτή η ενέργεια δέσμης θα προστεθεί στη συνέχεια.</string>
     <string name="records_batch_select_items_first">Επιλέξτε πρώτα ένα ή περισσότερα βίντεο.</string>
@@ -362,7 +362,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_fab_label">Δέσμη</string>
     <string name="records_batch_select_all_desc">Επιλογή ή εκκαθάριση όλων των βίντεο στο τρέχον φίλτρο.</string>
     <string name="records_batch_save_desc">Αντιγραφή, μετακίνηση ή εξαγωγή επιλεγμένων βίντεο σε άλλο φάκελο.</string>
-    <string name="records_batch_faditor_desc">Εκτέλεση αυτοματισμών στο παρασκήνιο χωρίς άνοιγμα της καρτέλας Faditor.</string>
+    <string name="records_batch_faditor_desc">Εκτέλεση αυτοματισμών στο παρασκήνιο χωρίς άνοιγμα της καρτέλας Editor.</string>
     <string name="records_batch_delete_desc">Μετακίνηση επιλεγμένων βίντεο στον Κάδο.</string>
     <string name="records_batch_save_queued">%1$d εργασία(ες) αποθήκευσης προστέθηκαν στην ουρά.</string>
     <string name="records_batch_save_copy_helper">Διατηρεί τα πρωτότυπα· αποθηκεύει αντίγραφα στο %1$s.</string>
@@ -372,7 +372,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_custom_export_started">Εξαγωγή %1$d βίντεο στον επιλεγμένο φάκελο…</string>
     <string name="records_batch_custom_export_invalid_folder">Ο επιλεγμένος φάκελος δεν είναι εγγράψιμος.</string>
     <string name="records_batch_custom_export_done">Η εξαγωγή ολοκληρώθηκε. Επιτυχία: %1$d • Αποτυχία: %2$d</string>
-    <string name="records_batch_faditor_sheet_title">Ενέργειες Faditor Δέσμης</string>
+    <string name="records_batch_faditor_sheet_title">Ενέργειες Editor Δέσμης</string>
     <string name="records_batch_faditor_export_standard">Εξαγωγή σε Τυπικό MP4</string>
     <string name="records_batch_faditor_export_standard_desc">Μετατροπή κατακερματισμένου MP4 σε τυπικό MP4 με δυνατότητα αναζήτησης για εξωτερικούς players.</string>
     <string name="records_batch_faditor_merge">Συγχώνευση Επιλεγμένων Βίντεο</string>
@@ -380,7 +380,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_faditor_queued">%1$d στοιχεί(α) δέσμης σε ουρά στο παρασκήνιο.</string>
     <string name="records_batch_completed">Η λειτουργία δέσμης ολοκληρώθηκε.</string>
     <string name="records_batch_notif_channel_name">Ενέργειες Δέσμης Πολυμέσων</string>
-    <string name="records_batch_notif_channel_desc">Πρόοδος και αποτελέσματα για εργασίες αποθήκευσης δέσμης Εγγραφών και αυτοματισμού Faditor.</string>
+    <string name="records_batch_notif_channel_desc">Πρόοδος και αποτελέσματα για εργασίες αποθήκευσης δέσμης Εγγραφών και αυτοματισμού Editor.</string>
     <string name="records_batch_starting">Προετοιμασία λειτουργίας δέσμης…</string>
     <string name="records_batch_progress_item">Επεξεργασία %1$d από %2$d</string>
     <string name="records_batch_progress_counts">Ολοκληρώθηκαν %1$d • Παραλείφθηκαν %2$d • Απέτυχαν %3$d</string>
@@ -860,12 +860,12 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="screenshot_capture_saved">Το στιγμιότυπο οθόνης αποθηκεύτηκε</string>
     <string name="screenshot_capture_failed">Δεν ήταν δυνατή η λήψη στιγμιότυπου οθόνης</string>
     <string name="screenshot_capture_system_saved">Το στιγμιότυπο οθόνης λήφθηκε από το σύστημα.</string>
-    <string name="screenshot_accessibility_enable_needed">Ενεργοποιήστε το «FadRec Στιγμιότυπο Οθόνης» στην Προσβασιμότητα.</string>
-    <string name="screenshot_accessibility_service_desc">Λαμβάνει στιγμιότυπο οθόνης για τη συντόμευση FadRec.</string>
+    <string name="screenshot_accessibility_enable_needed">Ενεργοποιήστε το «Screen Στιγμιότυπο Οθόνης» στην Προσβασιμότητα.</string>
+    <string name="screenshot_accessibility_service_desc">Λαμβάνει στιγμιότυπο οθόνης για τη συντόμευση Screen.</string>
     <string name="shortcuts_video_category">Εγγραφή Βίντεο</string>
     <string name="shortcuts_picture_category">Φωτογραφία</string>
     <string name="preview_quick_actions_title">Γρήγορες ενέργειες προεπισκόπησης</string>
-    <string name="preview_quick_actions_sub">Εμφάνιση εικονιδίων FadShot και Πλήρους οθόνης.</string>
+    <string name="preview_quick_actions_sub">Εμφάνιση εικονιδίων Photos και Πλήρους οθόνης.</string>
     <string name="grid_lines_title">Γραμμές πλέγματος</string>
     <string name="home_icon_picker_title">Εικονίδιο αρχικής</string>
     <string name="home_icon_home">Αρχική</string>
@@ -962,11 +962,11 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="faditor_export_confirm_action">Εξαγωγή Τώρα</string>
     <string name="faditor_export_confirm_subtitle">Η εξαγωγή θα συνεχιστεί στο παρασκήνιο</string>
     <!-- Export notification -->
-    <string name="faditor_export_notif_channel">Faditor Εξαγωγή</string>
+    <string name="faditor_export_notif_channel">Editor Εξαγωγή</string>
     <string name="faditor_export_notif_channel_desc">Ειδοποιήσεις για εξαγωγές βίντεο σε εξέλιξη</string>
     <string name="faditor_export_notif_title">Εξαγωγή βίντεο…</string>
     <string name="faditor_export_notif_error_title">Η Εξαγωγή Απέτυχε</string>
-    <!-- Export dock (Faditor Mini tab) -->
+    <!-- Export dock (Editor tab) -->
     <string name="faditor_export_progress">Εξαγωγή…</string>
     <string name="faditor_export_completed">Η Εξαγωγή Ολοκληρώθηκε</string>
     <string name="faditor_export_cancelled">Η Εξαγωγή Ακυρώθηκε</string>
@@ -987,17 +987,17 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="faditor_delete_projects_title">Διαγραφή έργων;</string>
     <string name="faditor_delete_projects_message">Διαγραφή %1$d έργων; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</string>
     <string name="faditor_delete_confirm">Διαγραφή</string>
-    <!-- Faditor Info Bottom Sheet -->
+    <!-- Editor Info Bottom Sheet -->
     <string name="faditor_empty_title">Κανένα έργο ακόμα</string>
     <string name="faditor_empty_desc">Πατήστε «Έναρξη Νέου Έργου» για να ξεκινήσετε</string>
-    <string name="faditor_info_title">Σχετικά με το Faditor Mini</string>
+    <string name="faditor_info_title">Σχετικά με το Editor</string>
     <string name="faditor_info_subtitle">Όλα όσα πρέπει να γνωρίζετε</string>
     <string name="faditor_info_how_title">Πώς λειτουργεί</string>
     <string name="faditor_info_how_desc">Επιλέξτε οποιοδήποτε βίντεο από τη συσκευή σας ή τις εγγραφές LensLock. Κόψτε το καρέ-καρέ και εξάγετε. Όλη η επεξεργασία γίνεται τοπικά.</string>
     <string name="faditor_info_convert_title">Έξυπνη μετατροπή</string>
     <string name="faditor_info_convert_desc">Το LensLock καταγράφει σε κατακερματισμένο MP4 (fMP4). Για χρήση εκτός LensLock, πρέπει πρώτα να μετατρέψετε τα αρχεία.</string>
     <string name="faditor_info_export_title">Εξαγόμενα αρχεία</string>
-    <string name="faditor_info_export_desc">Τα εξαγόμενα βίντεο αποθηκεύονται στην ενεργή τοποθεσία αποθήκευσης με το πρόθεμα «Faditor_».</string>
+    <string name="faditor_info_export_desc">Τα εξαγόμενα βίντεο αποθηκεύονται στην ενεργή τοποθεσία αποθήκευσης με το πρόθεμα «Editor_».</string>
     <string name="faditor_info_temp_title">Προσωρινά αρχεία και cache</string>
     <string name="faditor_info_temp_desc">Τα προσωρινά αρχεία cache καθαρίζονται αυτόματα όταν διαγράφετε ένα έργο.</string>
     <string name="faditor_info_projects_title">Πρόσφατα έργα</string>
@@ -1174,7 +1174,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="applock_verify_to_change">Επαλήθευση Τρέχοντος PIN</string>
     <string name="applock_verify_to_remove">Επαλήθευση PIN για Αφαίρεση</string>
     <string name="applock_verification_canceled">Η επαλήθευση ακυρώθηκε</string>
-    <string name="edit_with_faditorx">Επεξεργασία με Faditor Mini</string>
+    <string name="edit_with_faditorx">Επεξεργασία με Editor</string>
     <string name="remote_coming_soon_badge">Σύντομα</string>
     <!-- Update Bottom Sheet Strings -->
     <string name="update_sarcastic_heading">📦 Ω, κοίτα, άλλη μια ενημέρωση…</string>
@@ -1482,7 +1482,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="tap_to_add_description">Πατήστε για προσθήκη περιγραφής</string>
     <string name="name_your_project">Ονομάστε το Έργο σας</string>
     <string name="project_naming_message">Δώστε ένα όνομα στο έργο σας.</string>
-    <string name="fadrec_projects">Έργα FadRec</string>
+    <string name="fadrec_projects">Έργα Screen</string>
     <string name="fadrec_projects_location">Τα έργα αποθηκεύονται στον ιδιωτικό χώρο αποθήκευσης της εφαρμογής</string>
     <string name="delete_project">Διαγραφή Έργου</string>
     <string name="delete_all">Διαγραφή Όλων</string>
@@ -1723,7 +1723,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="watch_trash_delete_one">Οριστική διαγραφή</string>
     <string name="video_moved_to_trash">Το βίντεο μετακινήθηκε στον κάδο</string>
     <string name="watch_fullscreen_not_recording">Δεν γίνεται εγγραφή</string>
-    <!-- Screen Recording Settings (FadRec) -->
+    <!-- Screen Recording Settings (Screen) -->
     <string name="screen_rec_settings_title">Εγγραφή Οθόνης</string>
     <string name="screen_rec_settings_subtitle">Ποιότητα, ήχος &amp; ρυθμίσεις εξόδου</string>
     <string name="screen_rec_resolution">Ανάλυση</string>
@@ -2057,7 +2057,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="qs_tile_fadrec_recording">Εγγραφή</string>
     <string name="qs_tile_fadrec_paused">Σε παύση</string>
 
-    <string name="screen_recording_notif_title">FadRec - Εγγραφή Οθόνης</string>
+    <string name="screen_recording_notif_title">Screen - Εγγραφή Οθόνης</string>
 
     <string name="screen_recording_saved">Η Εγγραφή Οθόνης Αποθηκεύτηκε</string>
 
@@ -2065,7 +2065,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
 
     <string name="notification_action_stop">Διακοπή</string>
 
-    <string name="fadmic_coming_soon">FadMic (Εγγραφή Μικροφώνου) σύντομα!</string>
+    <string name="fadmic_coming_soon">Mic (Εγγραφή Μικροφώνου) σύντομα!</string>
 
 
 
@@ -2240,7 +2240,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="desc_delete_text">Διαγραφή κειμένου</string>
     <string name="desc_done">Ολοκληρώθηκε</string>
     <string name="desc_exposure_compensation">Αντιστάθμιση έκθεσης</string>
-    <string name="desc_fadrec_logo">Λογότυπο FadRec</string>
+    <string name="desc_fadrec_logo">Λογότυπο Screen</string>
     <string name="desc_fast_forward">Γρήγορη προώθηση 5 δευτερολέπτων</string>
     <string name="desc_increase">Αύξηση</string>
     <string name="desc_italic">Πλάγια</string>
@@ -2582,7 +2582,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="zoom_lens_unavailable_banner">Αυτό το τηλέφωνο δεν εκθέτει την υπερευρυγώνια κάμερα στις εφαρμογές. Το zoom κάτω από 1.0x θα παραμένει στο 1.0x.</string>
     <string name="records_display_group_title">Εμφάνιση</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Χωρίς τίτλο</string>
     <string name="faditor_rename_project">Όνομα έργου</string>
     <string name="faditor_rename_hint">Όνομα έργου</string>
@@ -2719,7 +2719,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="assets_import_hint">Έχετε ήδη το αρχείο; Διαλέξτε το εδώ. Δεν χρειάζεται διαδίκτυο. Αν αυτό το στοιχείο αποτελείται από πολλά αρχεία, επιλέξτε τα όλα μαζί.</string>
     <string name="assets_detail_used_by">Απαιτείται για %1$s</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">Ο επεξεργαστής Faditor χρειάζεται τη λήψη ffmpeg-kit. Προσθέστε την από Ρυθμίσεις > Διαχείριση λήψεων.</string>
+    <string name="assets_feature_needs_download_ffmpeg">Ο επεξεργαστής Editor χρειάζεται τη λήψη ffmpeg-kit. Προσθέστε την από Ρυθμίσεις > Διαχείριση λήψεων.</string>
     <string name="assets_detail_installed_size">%1$s MB σε αυτή τη συσκευή</string>
     <string name="assets_download_hint">%1$s MB. Απαιτεί σύνδεση στο διαδίκτυο.</string>
     <string name="assets_remove_hint">Ελευθερώνει %1$s MB.</string>

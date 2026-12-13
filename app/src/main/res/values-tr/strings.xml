@@ -508,8 +508,8 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_purpose_stop">Bu kısayol, mevcut kaydı durdurur.</string>
     <string name="shortcut_purpose_toggle">Kaydı varsayılan kamerayla başlatan veya durduran tek bir dinamik kısayol — manuel kontrol için ayrı Başlat ve Durdur kısayollarını kullanın.</string>
     <string name="shortcut_purpose_torch">Bu kısayol, feneri açar/kapatır.</string>
-    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve FadShot konumuna kaydeder.</string>
-    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve FadShot konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
+    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve Photos konumuna kaydeder.</string>
+    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve Photos konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
     <string name="widget_customize_action_label">Özelleştir</string>
     <string name="widget_customize_action_subtitle">Saat, tarih, tema seçenekleri</string>
     <string name="shortcut_start_current">Mevcut ile Başlat</string>
@@ -519,8 +519,8 @@ Licensed under GPL-3.0</string>
     <string name="screenshot_capture_saved">Ekran görüntüsü kaydedildi</string>
     <string name="screenshot_capture_failed">Ekran görüntüsü alınamadı</string>
     <string name="screenshot_capture_system_saved">Ekran görüntüsü sistem tarafından alındı. Sistem ekran görüntülerine kaydedildi.</string>
-    <string name="screenshot_accessibility_enable_needed">Kayıt istemi olmadan bu kısayolu kullanmak için Erişilebilirlik\'te &quot;FadRec Ekran Görüntüsü&quot;nü etkinleştirin.</string>
-    <string name="screenshot_accessibility_service_desc">FadRec kısayolu için ekran görüntüsü alır ve FadShot\'a kaydeder.</string>
+    <string name="screenshot_accessibility_enable_needed">Kayıt istemi olmadan bu kısayolu kullanmak için Erişilebilirlik\'te &quot;Screen Ekran Görüntüsü&quot;nü etkinleştirin.</string>
+    <string name="screenshot_accessibility_service_desc">Screen kısayolu için ekran görüntüsü alır ve Photos\'a kaydeder.</string>
     <string name="shortcuts_video_category">Video Kaydı</string>
     <string name="shortcuts_picture_category">Resim</string>
     <string name="stream_view_all_endpoints_desc">Tüm API uç noktalarını görüntüle (GET/POST)</string>
@@ -893,7 +893,7 @@ Licensed under GPL-3.0</string>
     <string name="fadrec_ready_to_record_subtitle">Başlamak için dokun</string>
     <string name="fadrec_permission_denied">Ekran kaydı izni reddedildi</string>
     <string name="fadrec_mic_permission_needed_title">Mikrofon İzni Gerekli</string>
-    <string name="fadrec_mic_permission_needed_message">FadRec mikrofona erişemiyor. Sessiz kaydedebilirsiniz - hiçbir ses kaydedilmez.</string>
+    <string name="fadrec_mic_permission_needed_message">Screen mikrofona erişemiyor. Sessiz kaydedebilirsiniz - hiçbir ses kaydedilmez.</string>
     <string name="fadrec_record_muted">Sessiz Kaydet</string>
     <string name="fadrec_audio_source_title">Ses Kaynağı</string>
 
@@ -1126,20 +1126,20 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_helper_camera_back">Arka kamera ile çekildi</string>
     <string name="records_filter_helper_camera_front">Ön kamera ile çekildi (selfie)</string>
     <string name="records_filter_helper_camera_dual">Çift kamera modu ile çekildi</string>
-    <string name="records_filter_helper_screen">Ekran kayıtları (FadRec)</string>
-    <string name="records_filter_helper_faditor_all">Tüm Faditor çıktıları ve ilgili dosyalar.</string>
+    <string name="records_filter_helper_screen">Ekran kayıtları (Screen)</string>
+    <string name="records_filter_helper_faditor_all">Tüm Editor çıktıları ve ilgili dosyalar.</string>
     <string name="records_filter_helper_faditor_converted">Parçalanmış MP4\'ü harici oynatıcılar için standart aranabilir MP4\'e dönüştürür.</string>
     <string name="records_filter_helper_faditor_merge">Birden çok klibi tek bir çıktı videosunda birleştirir.</string>
     <string name="records_filter_helper_stream">Kaydedilmiş yayın kayıtları</string>
     <string name="records_filter_helper_shot_all">Çekilen fotoğraflar ve ekran görüntüleri</string>
     <string name="records_filter_helper_shot_back">Arka kamera ile çekilen fotoğraflar</string>
     <string name="records_filter_helper_shot_selfie">Ön kamera ile çekilen fotoğraflar (selfie)</string>
-    <string name="records_filter_helper_shot_fadrec">Çekilen ekran görüntüleri (FadRec)</string>
+    <string name="records_filter_helper_shot_fadrec">Çekilen ekran görüntüleri (Screen)</string>
     <string name="records_location_format">Konum: %1$s/%2$s</string>
     <string name="records_batch_select_all">Tümünü seç</string>
     <string name="records_batch_deselect_all">Tümünün seçimini kaldır</string>
     <string name="records_batch_save">Galeriye Kaydet</string>
-    <string name="records_batch_faditor">Faditor Otomasyonları</string>
+    <string name="records_batch_faditor">Editor Otomasyonları</string>
     <string name="records_batch_delete">Sil</string>
     <string name="records_batch_coming_soon">Bu toplu işlem bir sonraki sürümde eklenecek.</string>
     <string name="records_batch_select_items_first">Önce bir veya daha fazla video seçin.</string>
@@ -1147,7 +1147,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_fab_label">Toplu</string>
     <string name="records_batch_select_all_desc">Geçerli filtredeki tüm videoları seçin veya temizleyin.</string>
     <string name="records_batch_save_desc">Seçilen videoları başka bir klasöre kopyalayın, taşıyın veya dışa aktarın.</string>
-    <string name="records_batch_faditor_desc">Faditor sekmesini açmadan arka plan otomasyonlarını çalıştırın.</string>
+    <string name="records_batch_faditor_desc">Editor sekmesini açmadan arka plan otomasyonlarını çalıştırın.</string>
     <string name="records_batch_delete_desc">Seçilen videoları Çöp Kutusu\'na taşıyın.</string>
     <string name="records_batch_save_queued">%1$d kaydetme görevi kuyruğa eklendi.</string>
     <string name="records_batch_save_copy_helper">Orijinalleri korur; kopyaları %1$s konumuna kaydeder.</string>
@@ -1157,7 +1157,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_custom_export_started">%1$d video seçilen klasöre aktarılıyor…</string>
     <string name="records_batch_custom_export_invalid_folder">Seçilen klasör yazılabilir değil.</string>
     <string name="records_batch_custom_export_done">Dışa aktarma tamamlandı. Başarılı: %1$d • Başarısız: %2$d</string>
-    <string name="records_batch_faditor_sheet_title">Toplu Faditor İşlemleri</string>
+    <string name="records_batch_faditor_sheet_title">Toplu Editor İşlemleri</string>
     <string name="records_batch_faditor_export_standard">Standart MP4\'e Dışa Aktar</string>
     <string name="records_batch_faditor_export_standard_desc">Parçalanmış MP4\'ü harici oynatıcılar için aranabilir standart MP4\'e dönüştürür.</string>
     <string name="records_batch_faditor_merge">Seçilen Videoları Birleştir</string>
@@ -1165,7 +1165,7 @@ Licensed under GPL-3.0</string>
     <string name="records_batch_faditor_queued">%1$d toplu öğe arka planda kuyruğa alındı.</string>
     <string name="records_batch_completed">Toplu işlem tamamlandı.</string>
     <string name="records_batch_notif_channel_name">Toplu Medya İşlemleri</string>
-    <string name="records_batch_notif_channel_desc">Kayıtlar toplu kaydetme ve Faditor otomasyon görevlerinin ilerlemesi ve sonuçları.</string>
+    <string name="records_batch_notif_channel_desc">Kayıtlar toplu kaydetme ve Editor otomasyon görevlerinin ilerlemesi ve sonuçları.</string>
     <string name="records_batch_starting">Toplu işlem hazırlanıyor…</string>
     <string name="records_batch_progress_item">%1$d / %2$d işleniyor</string>
     <string name="records_batch_progress_counts">Tamamlanan %1$d • Atlanan %2$d • Başarısız %3$d</string>
@@ -1363,11 +1363,11 @@ Licensed under GPL-3.0</string>
 <string name="shortcuts_choose_from_app_icons">Uygulama simgelerinden seç</string>
 <string name="shortcuts_choose_from_gallery">Galeriden seç</string>
 <string name="shortcut_purpose_start_front">Bu kısayol, ön kamera ile kaydı başlatır.</string>
-<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve FadShot konumuna kaydeder.</string>
+<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve Photos konumuna kaydeder.</string>
 <string name="shortcut_start_back">Arkadan Başlat</string>
 <string name="shortcut_start_front">Önden Başlat</string>
 <string name="preview_quick_actions_title">Önizleme hızlı işlemleri</string>
-<string name="preview_quick_actions_sub">Kayıt boştayken bile FadShot ve Tam Ekran simgelerini göster.</string>
+<string name="preview_quick_actions_sub">Kayıt boştayken bile Photos ve Tam Ekran simgelerini göster.</string>
 <string name="grid_lines_title">Izgara çizgileri</string>
 <string name="home_icon_picker_title">Ana simge</string>
 <string name="home_icon_home">Ana</string>
@@ -1441,7 +1441,7 @@ Licensed under GPL-3.0</string>
 <string name="faditor_export_complete_summary">Videonuz Kayıtlar Sekmesine kaydedildi.</string>
 <string name="faditor_export_confirm_action">Şimdi Dışa Aktar</string>
 <string name="faditor_export_confirm_subtitle">Dışa aktarma arka planda devam edecek</string>
-<string name="faditor_export_notif_channel">Faditor Dışa Aktarma</string>
+<string name="faditor_export_notif_channel">Editor Dışa Aktarma</string>
 <string name="faditor_export_notif_channel_desc">Devam eden video dışa aktarımları için bildirimler</string>
 <string name="faditor_export_notif_title">Video dışa aktarılıyor…</string>
 <string name="faditor_export_notif_error_title">Dışa Aktarma Başarısız</string>
@@ -1466,16 +1466,16 @@ Licensed under GPL-3.0</string>
 <string name="faditor_delete_confirm">Sil</string>
 <string name="faditor_empty_title">Henüz proje yok</string>
 <string name="faditor_empty_desc">Bir video seçip düzenlemeye başlamak için "Yeni Proje Başlat"a dokunun</string>
-<string name="faditor_info_title">Faditor Mini Hakkında</string>
+<string name="faditor_info_title">Editor Hakkında</string>
 <string name="faditor_info_subtitle">Yerleşik düzenleyici hakkında bilmeniz gereken her şey</string>
 <string name="faditor_info_how_title">Nasıl çalışır</string>
 <string name="faditor_info_how_desc">Cihazınızdan veya LensLock kayıtlarınızdan herhangi bir video seçin. Zaman çizelgesini kullanarak kare kare kırpın, ardından dışa aktarın. Tüm işlemler cihazınızda yerel olarak gerçekleşir — hiçbir şey yüklenmez.\n\nDüzenleme ilerlemeniz her birkaç saniyede bir ve düzenleyiciden her ayrıldığınızda otomatik olarak kaydedilir, böylece uygulama beklenmedik şekilde kapanırsa hiçbir çalışma kaybolmaz.</string>
 <string name="faditor_info_convert_title">Akıllı dönüştürme</string>
-<string name="faditor_info_convert_desc">LensLock, çökmeye dayanıklı bir biçim olan parçalanmış MP4 (fMP4) formatında kayıt yapar. Standart bir MP4\'ün tek bir sonlandırılmış kapsayıcısı varken, fMP4 videoyu küçük bağımsız parçalar halinde yazar. Bu, uygulama çökse veya kayıt aniden dursa bile görüntülerinizin bozulmadan kalması anlamına gelir.\n\nAncak, harici video oynatıcılar, galeri uygulamaları ve dosya yöneticileri bu dosyalarda arama, ilerletme veya doğru süreyi görüntüleme yapamaz. Bu bir hata değil — güvenilirlik için kasıtlı bir tasarım ödünleşimidir.\n\nVideolarınızı LensLock dışında — Google Drive, bir bilgisayar veya başka bir konumda — saklamayı planlıyorsanız, önce dönüştürmelisiniz. Aksi takdirde dosyalar normal oynatma için kullanılamaz.\n\nDönüştürmek için: videoyu burada Faditor Mini\'de açın ve Dışa Aktar\'a dokunun. Dönüştürülen standart MP4, Kayıtlar sekmenizde görünecek, galerinize kaydetmeye veya herhangi bir yerde paylaşmaya hazır olacaktır. İşlem anlık ve kayıpsızdır — yeniden kodlama veya kalite kaybı yoktur.</string>
+<string name="faditor_info_convert_desc">LensLock, çökmeye dayanıklı bir biçim olan parçalanmış MP4 (fMP4) formatında kayıt yapar. Standart bir MP4\'ün tek bir sonlandırılmış kapsayıcısı varken, fMP4 videoyu küçük bağımsız parçalar halinde yazar. Bu, uygulama çökse veya kayıt aniden dursa bile görüntülerinizin bozulmadan kalması anlamına gelir.\n\nAncak, harici video oynatıcılar, galeri uygulamaları ve dosya yöneticileri bu dosyalarda arama, ilerletme veya doğru süreyi görüntüleme yapamaz. Bu bir hata değil — güvenilirlik için kasıtlı bir tasarım ödünleşimidir.\n\nVideolarınızı LensLock dışında — Google Drive, bir bilgisayar veya başka bir konumda — saklamayı planlıyorsanız, önce dönüştürmelisiniz. Aksi takdirde dosyalar normal oynatma için kullanılamaz.\n\nDönüştürmek için: videoyu burada Editor\'de açın ve Dışa Aktar\'a dokunun. Dönüştürülen standart MP4, Kayıtlar sekmenizde görünecek, galerinize kaydetmeye veya herhangi bir yerde paylaşmaya hazır olacaktır. İşlem anlık ve kayıpsızdır — yeniden kodlama veya kalite kaybı yoktur.</string>
 <string name="faditor_info_export_title">Dışa aktarılan dosyalar</string>
-<string name="faditor_info_export_desc">Dışa aktarılan videolar, "Faditor_" öneki ve ardından bir zaman damgası ile aktif depolama konumunuza (Ayarlar\'da yapılandırılanla aynı) kaydedilir. Orijinal kayıtlarınızla birlikte Kayıtlar sekmesinde görünürler.</string>
+<string name="faditor_info_export_desc">Dışa aktarılan videolar, "Editor_" öneki ve ardından bir zaman damgası ile aktif depolama konumunuza (Ayarlar\'da yapılandırılanla aynı) kaydedilir. Orijinal kayıtlarınızla birlikte Kayıtlar sekmesinde görünürler.</string>
 <string name="faditor_info_temp_title">Geçici dosyalar ve önbellek</string>
-<string name="faditor_info_temp_desc">Düzenleme için bir fMP4 videosu yüklediğinizde, Faditor dosyanın "remuxing" gerektirip gerektirmediğini algılar — yeniden kodlama olmadan arama işaretçileri ekleyen hızlı bir dönüştürme. Remuxlanmış dosyalar cihazınızda önbelleğe alınır, böylece aynı videoyu tekrar düzenlerseniz yeniden kullanılabilir, zamandan ve işlemden tasarruf edilir.\n\nHer proje için önbellek boyutunu, değiştirilme tarihinin yanında görebilirsiniz. Cihaz depolama alanınız azalıyorsa, kullanılmayan projeleri silerek önbelleğe alınmış remuxlanmış dosyalarını temizleyebilirsiniz.\n\nBu geçici önbellek dosyaları, bu sekmeden bir proje sildiğinizde otomatik olarak temizlenir.</string>
+<string name="faditor_info_temp_desc">Düzenleme için bir fMP4 videosu yüklediğinizde, Editor dosyanın "remuxing" gerektirip gerektirmediğini algılar — yeniden kodlama olmadan arama işaretçileri ekleyen hızlı bir dönüştürme. Remuxlanmış dosyalar cihazınızda önbelleğe alınır, böylece aynı videoyu tekrar düzenlerseniz yeniden kullanılabilir, zamandan ve işlemden tasarruf edilir.\n\nHer proje için önbellek boyutunu, değiştirilme tarihinin yanında görebilirsiniz. Cihaz depolama alanınız azalıyorsa, kullanılmayan projeleri silerek önbelleğe alınmış remuxlanmış dosyalarını temizleyebilirsiniz.\n\nBu geçici önbellek dosyaları, bu sekmeden bir proje sildiğinizde otomatik olarak temizlenir.</string>
 <string name="faditor_info_projects_title">Son projeler</string>
 <string name="faditor_info_projects_desc">Tüm düzenleme oturumlarınız hızlı erişim için gösterilir. Her proje, video URI\'si, kırpma noktaları ve zaman damgalarını içeren küçük bir JSON dosyası olarak cihazınızda saklanır — videolarınızın hiçbir kopyası oluşturulmaz. Projeler her birkaç saniyede bir otomatik kaydedilir, böylece ilerlemeniz asla kaybolmaz.\n\nArtık ihtiyacınız olmayan projeleri çoklu seçim kontrol listesi simgesini kullanarak silebilirsiniz. Bir projeyi silmek yalnızca düzenleme oturumu verilerini kaldırır; orijinal video dosyalarınız dokunulmadan kalır.</string>
 <string name="faditor_your_recordings">Kayıtlarınız</string>
@@ -1511,7 +1511,7 @@ Licensed under GPL-3.0</string>
     <string name="tab_lock_screen_title">Kilitli</string>
     <string name="tab_lock_screen_message">Devam etmek için kilidi açın</string>
     <string name="tab_lock_unlock">Kilidi aç</string>
-<string name="edit_with_faditorx">Faditor Mini ile Düzenle</string>
+<string name="edit_with_faditorx">Editor ile Düzenle</string>
 <string name="remote_coming_soon_badge">Çok Yakında</string>
 <string name="update_visit_github">GitHub\'ı Ziyaret Et</string>
     <string name="changelog_label">Yenilikler</string>
@@ -1711,7 +1711,7 @@ Licensed under GPL-3.0</string>
     <string name="project_desc_hint">Bu proje ne hakkında?</string>
     <string name="name_your_project">Projenizi Adlandırın</string>
     <string name="project_naming_message">Kayıtlarınızı düzenlemek için projenize akılda kalıcı bir ad ve açıklama verin</string>
-    <string name="fadrec_projects">FadRec Projeleri</string>
+    <string name="fadrec_projects">Screen Projeleri</string>
     <string name="fadrec_projects_location">Projeler uygulamanın özel depolama alanında saklanır</string>
     <string name="delete_project">Projeyi Sil</string>
     <string name="delete_all">Tümünü Sil</string>
@@ -1878,11 +1878,11 @@ Licensed under GPL-3.0</string>
     <string name="qs_tile_fadrec_subtitle">Ekranı kaydet</string>
     <string name="qs_tile_fadrec_recording">Kaydediliyor</string>
     <string name="qs_tile_fadrec_paused">Duraklatıldı</string>
-    <string name="screen_recording_notif_title">FadRec - Ekran Kaydı</string>
+    <string name="screen_recording_notif_title">Screen - Ekran Kaydı</string>
     <string name="screen_recording_saved">Ekran Kaydı Kaydedildi</string>
     <string name="screen_recording_tap_to_view">Kaydınızı görüntülemek için dokunun</string>
     <string name="notification_action_stop">Durdur</string>
-    <string name="fadmic_coming_soon">FadMic (Mikrofon Kaydı) çok yakında!</string>
+    <string name="fadmic_coming_soon">Mic (Mikrofon Kaydı) çok yakında!</string>
 
     <!-- Remote Recording Mode -->
     <string name="remote_recording_mode">Kayıt Modu</string>
@@ -2047,7 +2047,7 @@ Licensed under GPL-3.0</string>
     <string name="desc_delete_text">Metni sil</string>
     <string name="desc_done">Tamam</string>
     <string name="desc_exposure_compensation">Poz telafisi</string>
-    <string name="desc_fadrec_logo">FadRec Logosu</string>
+    <string name="desc_fadrec_logo">Screen Recording Logosu</string>
     <string name="desc_fast_forward">5 saniye ileri sar</string>
     <string name="desc_increase">Artır</string>
     <string name="desc_italic">İtalik</string>
@@ -2389,7 +2389,7 @@ Sonsuza dek senin.</string>
     <string name="zoom_lens_unavailable_banner">Bu telefon ultra geniş açılı kamerasını uygulamalara açmıyor. 1.0x altındaki yakınlaştırma 1.0x\'te kalır.</string>
     <string name="records_display_group_title">Görünüm</string>
 
-    <!-- Faditor project naming / export preview -->
+    <!-- Editor project naming / export preview -->
     <string name="faditor_project_untitled">Adsız</string>
     <string name="faditor_rename_project">Proje adı</string>
     <string name="faditor_rename_hint">Proje adı</string>
@@ -2525,7 +2525,7 @@ Sonsuza dek senin.</string>
     <string name="assets_import_hint">Dosya zaten sizde mi? Buradan seçin. İnternet gerekmez. Bu bileşen birkaç dosyadan oluşuyorsa hepsini birden seçin.</string>
     <string name="assets_detail_used_by">%1$s için gerekli</string>
     <string name="assets_detail_meta">%1$s · %2$s · %3$s</string>
-    <string name="assets_feature_needs_download_ffmpeg">Faditor düzenleyicisi ffmpeg-kit indirmesine ihtiyaç duyar. Ayarlar > İndirme yöneticisi bölümünden ekleyin.</string>
+    <string name="assets_feature_needs_download_ffmpeg">Editor düzenleyicisi ffmpeg-kit indirmesine ihtiyaç duyar. Ayarlar > İndirme yöneticisi bölümünden ekleyin.</string>
     <string name="assets_detail_installed_size">Bu cihazda %1$s MB</string>
     <string name="assets_download_hint">%1$s MB. İnternet bağlantısı gerektirir.</string>
     <string name="assets_remove_hint">%1$s MB boşaltır.</string>
@@ -2567,7 +2567,7 @@ Sonsuza dek senin.</string>
     <string name="duration_unit_seconds">sn</string>
 
 
-    <!-- Faditor Mini errors and export -->
+    <!-- Editor errors and export -->
     <string name="faditor_error_read_video">Bu video okunamadı</string>
     <string name="faditor_export_settings_title">Dışa aktarma ayarları</string>
     <string name="faditor_export_resolution">Çözünürlük</string>

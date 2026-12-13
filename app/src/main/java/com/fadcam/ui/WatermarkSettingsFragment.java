@@ -1104,7 +1104,7 @@ public class WatermarkSettingsFragment extends Fragment {
                         @Nullable Drawable fadcamIconDrawable,
                         @Nullable Drawable fadrecIconDrawable) {
             fadcamContent = buildSpannable(fadcamText, "[FADCAM_ICON]", fadcamIconDrawable, com.fadcam.BuildConfig.BRAND_NAME);
-            fadrecContent = buildSpannable(fadrecRaw, "[ICON]", fadrecIconDrawable, "FadRec");
+            fadrecContent = buildSpannable(fadrecRaw, "[ICON]", fadrecIconDrawable, "Screen Recording");
             applyToBoundViews();
             notifyItemChanged(0);
             notifyItemChanged(1);
