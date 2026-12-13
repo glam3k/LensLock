@@ -93,6 +93,9 @@ android {
         create("default") {
             dimension = "pro"
         }
+        create("full") {
+            dimension = "pro"
+        }
     }
 
     compileOptions {
@@ -122,7 +125,11 @@ android {
             res.srcDir("libs/AppLockLibrary/src/main/res")
         }
         
-        // Remove flavor-specific source sets - only use main
+        // Full flavor source set for FadRec screen recording, dual-cam, Faditor, etc.
+        getByName("full") {
+            java.srcDir("src/full/java")
+            res.srcDir("src/full/res")
+        }
     }
 
     configurations.configureEach {
@@ -233,6 +240,15 @@ dependencies {
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
 
+    // Full flavor dependencies (for screen recording, dual-cam, Faditor, etc.)
+    val fullFlavors = listOf("default", "full")
+    fullFlavors.forEach { flavor ->
+        add("${flavor}Implementation", libs.litert)
+        add("${flavor}Implementation", libs.litert.api)
+        add("${flavor}Implementation", libs.litert.gpu)
+        add("${flavor}Implementation", libs.opencv.android)
+    }
+
     // Media3 for fragmented MP4 muxing
     implementation(libs.media3.muxer)
     implementation(libs.media3.common)
@@ -254,6 +270,7 @@ dependencies {
     // ffmpeg-kit
     val ffmpegAar = mapOf("name" to "ffmpeg-kit-full-6.0-2.LTS", "ext" to "aar")
     add("defaultImplementation", ffmpegAar)
+    add("fullImplementation", ffmpegAar)
 
     implementation(libs.smart.exception.java)
     implementation(fileTree(mapOf("dir" to "libs/aar", "include" to listOf("*.aar"))))
