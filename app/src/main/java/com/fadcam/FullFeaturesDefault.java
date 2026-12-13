@@ -77,16 +77,6 @@ public final class FullFeaturesDefault implements FullFeatures {
     }
 
     @Override
-    public boolean openTorchTool(androidx.fragment.app.FragmentActivity activity) {
-        return false;
-    }
-
-    @Override
-    public boolean openQrScanner(android.content.Context ctx) {
-        return false;
-    }
-
-    @Override
     public com.fadcam.service.ForensicsRecorder createForensicsRecorder(android.content.Context ctx) {
         return null;
     }

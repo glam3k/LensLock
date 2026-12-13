@@ -740,32 +740,6 @@ app:layout_constraintTop_toTopOf="parent"
 
         </LinearLayout>
 
-        <!-- Mini Apps Section Header -->
-        <TextView
-            android:id="@+id/header_mini_apps"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:layout_marginTop="20dp"
-            android:layout_marginBottom="8dp"
-            android:text="@string/mini_apps_title"
-            android:textColor="?attr/sectionHeaderColor"
-            android:textStyle="bold" />
-
-        <!-- Mini Apps Grid (3 columns, wrap_content height) -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:paddingStart="2dp"
-            android:paddingEnd="2dp"
-            android:layout_marginTop="4dp"
-            android:layout_marginBottom="3dp">
-
-            <include android:id="@+id/group_mini_torch" layout="@layout/item_mini_app_card" />
-            <include android:id="@+id/group_mini_qr_scanner" layout="@layout/item_mini_app_card" />
-        </LinearLayout>
-
                 <!-- Downloads Section: its own section, not an item under Advanced, because it is a
              manager with its own screen rather than a preference. -->
         <TextView

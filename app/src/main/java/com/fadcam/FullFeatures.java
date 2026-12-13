@@ -80,12 +80,6 @@ public interface FullFeatures {
     @Nullable
     Fragment createLabFragment();
 
-    /** Opens the torch tool (Full-only mini app); false in Lite. */
-    boolean openTorchTool(FragmentActivity activity);
-
-    /** Opens the QR scanner (Full-only mini app); false in Lite. */
-    boolean openQrScanner(Context ctx);
-
     /** Forensics settings fragment — Full-only; null in Lite. */
     @Nullable
     Fragment createForensicsSettingsFragment();

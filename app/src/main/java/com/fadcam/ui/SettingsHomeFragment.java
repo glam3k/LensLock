@@ -32,9 +32,6 @@ import com.fadcam.FLog;
  */
 public class SettingsHomeFragment extends BaseFragment {
 
-    /** Set by the home sidebar "See all mini apps" row; consumed on next show to scroll to the Mini Apps section. */
-    public static volatile boolean sScrollToMiniApps = false;
-
     public enum SettingsMode { ALL, FADCAM, FADREC }
 
     private SettingsMode currentMode = SettingsMode.ALL;
@@ -106,7 +103,6 @@ public class SettingsHomeFragment extends BaseFragment {
             }
         }
         if (!hidden) {
-            maybeScrollToMiniApps();
         }
     }
 
@@ -122,7 +118,6 @@ public class SettingsHomeFragment extends BaseFragment {
                 sectionTrash.setVisibility(shouldShowTrashSection() ? View.VISIBLE : View.GONE);
             }
         }
-        maybeScrollToMiniApps();
     }
 
     /**
@@ -139,26 +134,6 @@ public class SettingsHomeFragment extends BaseFragment {
         }
         return !com.fadcam.security.TabLock.isLocked(
                 requireContext(), com.fadcam.security.TabLock.TAB_RECORDS);
-    }
-
-    /** Scrolls the settings content to the Mini Apps section when requested by the home sidebar. */
-    private void maybeScrollToMiniApps() {
-        if (!sScrollToMiniApps) return;
-        sScrollToMiniApps = false;
-        View view = getView();
-        if (view == null) return;
-        androidx.core.widget.NestedScrollView scroll = view.findViewById(R.id.content_scroll);
-        View header = view.findViewById(R.id.header_mini_apps);
-        if (scroll == null || header == null) return;
-        // Post so the layout is measured before scrolling (fresh fragment attach case)
-        view.post(() -> {
-            if (getView() == null) return;
-            androidx.core.widget.NestedScrollView s = getView().findViewById(R.id.content_scroll);
-            View h = getView().findViewById(R.id.header_mini_apps);
-            if (s != null && h != null) {
-                s.smoothScrollTo(0, h.getTop());
-            }
-        });
     }
 
     @Override
@@ -529,8 +504,6 @@ public class SettingsHomeFragment extends BaseFragment {
                 getParentFragmentManager(), "prefs_backup");
         });
         // App section rows (onboarding/auto-update/debug) are wired in wireAppInlineRows()
-        setupMiniAppCards(root);
-        equalizeMiniCardRows(root);
         bindRow(root, R.id.group_watermark_quick, () -> openSubFragment(new WatermarkSettingsFragment()));
         bindRow(root, R.id.group_about, () -> openSubFragment(new AboutFragment()));
 
@@ -593,107 +566,18 @@ public class SettingsHomeFragment extends BaseFragment {
             android.view.View screenRec = root.findViewById(R.id.group_screen_recording);
             if (screenRec != null) screenRec.setVisibility(android.view.View.GONE);
         });
-        int[] ids = {R.id.mode_selector_btn, R.id.group_screen_recording, R.id.group_digital_forensics,
-                R.id.header_advanced, R.id.group_card_advanced_nav, R.id.header_mini_apps,
-                R.id.group_mini_torch, R.id.group_mini_qr_scanner};
-        int[] miniIds = {R.id.group_mini_torch, R.id.group_mini_qr_scanner};
-        java.util.Set<android.view.View> miniParents = new java.util.HashSet<>();
+        int[] ids = {R.id.mode_selector_btn, R.id.group_screen_recording,
+                R.id.group_digital_forensics, R.id.header_advanced,
+                R.id.group_card_advanced_nav};
         for (int id : ids) {
             android.view.View v = root.findViewById(id);
-            if (v == null) continue;
-            v.setVisibility(android.view.View.GONE);
+            if (v != null) v.setVisibility(android.view.View.GONE);
         }
-        // Only mini-app CARD includes hide their row container (so no empty boxes remain);
-        // regular rows just hide themselves to avoid collapsing larger sections.
-        for (int id : miniIds) {
-            android.view.View v = root.findViewById(id);
-            if (v == null) continue;
-            android.view.ViewParent p = v.getParent();
-            if (p instanceof android.view.ViewGroup) {
-                miniParents.add((android.view.View) p);
-            }
-        }
-        for (android.view.View p : miniParents) {
-            p.setVisibility(android.view.View.GONE);
-        }
-    }
-
-    private void setupMiniAppCards(View root) {
-        // Mini apps are Full-only in Lite
-        if (com.fadcam.BuildConfig.LITE_EDITION) {
-            android.view.View header = root.findViewById(R.id.header_mini_apps);
-            if (header != null) header.setVisibility(android.view.View.GONE);
-            int[] miniCardIds = {R.id.group_mini_torch, R.id.group_mini_qr_scanner};
-            for (int id : miniCardIds) {
-                android.view.View card = root.findViewById(id);
-                if (card != null) card.setVisibility(android.view.View.GONE);
-            }
-            return;
-        }
-        setupMiniCard(root, R.id.group_mini_torch, R.string.mini_app_torch_title,
-                R.string.mini_app_torch_desc, "flashlight_on", 0, () -> {
-            try {
-                com.fadcam.FeatureRegistry.features().openTorchTool(requireActivity());
-            } catch (Exception e) {
-                FLog.w("SettingsHome", "Failed to open torch", e);
-            }
-        });
-        setupMiniCard(root, R.id.group_mini_qr_scanner, R.string.mini_app_qr_scanner_title,
-                R.string.mini_app_qr_scanner_desc, "qr_code_scanner", 0, () -> {
-                    com.fadcam.FeatureRegistry.features().openQrScanner(requireContext());
-                });
     }
 
     private void bindRow(View root, int id, Runnable action) {
         View v = root.findViewById(id);
         if (v != null) v.setOnClickListener(x -> action.run());
-    }
-
-    private void setupMiniCard(View root, int cardId, int titleRes, int descRes, String icon, int badgeRes, Runnable action) {
-        View card = root.findViewById(cardId);
-        if (card == null) return;
-        TextView iconTv = card.findViewById(R.id.mini_card_icon);
-        if (iconTv != null) iconTv.setText(icon);
-        TextView titleTv = card.findViewById(R.id.mini_card_title);
-        if (titleTv != null) titleTv.setText(titleRes);
-        TextView descTv = card.findViewById(R.id.mini_card_desc);
-        if (descTv != null) descTv.setText(descRes);
-        TextView badgeTv = card.findViewById(R.id.mini_card_badge);
-        if (badgeTv != null) {
-            if (badgeRes != 0) {
-                badgeTv.setText(badgeRes);
-                badgeTv.setVisibility(View.VISIBLE);
-            } else {
-                badgeTv.setVisibility(View.GONE);
-            }
-        }
-        card.setOnClickListener(v -> action.run());
-    }
-
-    private void equalizeMiniCardRows(View root) {
-        root.post(() -> {
-            int[][] rows = {
-                {R.id.group_mini_torch, R.id.group_mini_qr_scanner}
-            };
-            for (int[] row : rows) {
-                int maxHeight = 0;
-                View[] cards = new View[row.length];
-                for (int i = 0; i < row.length; i++) {
-                    cards[i] = root.findViewById(row[i]);
-                    if (cards[i] != null) {
-                        maxHeight = Math.max(maxHeight, cards[i].getMeasuredHeight());
-                    }
-                }
-                if (maxHeight == 0) continue;
-                for (View card : cards) {
-                    if (card != null) {
-                        ViewGroup.LayoutParams lp = card.getLayoutParams();
-                        lp.height = maxHeight;
-                        card.setLayoutParams(lp);
-                    }
-                }
-            }
-        });
     }
 
     /**

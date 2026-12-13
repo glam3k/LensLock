@@ -128,29 +128,6 @@ public final class FullFeaturesImpl implements FullFeatures {
     }
 
     @Override
-    public boolean openTorchTool(FragmentActivity activity) {
-        try {
-            com.fadcam.ui.OverlayNavUtil.show(
-                    activity,
-                    com.fadcam.ui.miniapps.TorchToolFragment.newInstance(),
-                    "torch_tool");
-            return true;
-        } catch (Throwable t) {
-            return false;
-        }
-    }
-
-    @Override
-    public boolean openQrScanner(Context ctx) {
-        try {
-            ctx.startActivity(new android.content.Intent(ctx, com.fadcam.ui.miniapps.QRScannerActivity.class));
-            return true;
-        } catch (Throwable t) {
-            return false;
-        }
-    }
-
-    @Override
     public com.fadcam.service.ForensicsRecorder createForensicsRecorder(Context ctx) {
         try {
             return new com.fadcam.forensics.service.DigitalForensicsEventRecorder(ctx);

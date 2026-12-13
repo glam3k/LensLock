@@ -3968,16 +3968,9 @@ public class RecordsFragment extends BaseFragment implements
     }
 
     private void updateMiniAppsFilterRowVisibility() {
-        if (miniappsFilterRow == null) return;
-        boolean shouldShow = activeFilter == VideoItem.Category.MINIAPPS;
-        if (shouldShow) {
-            miniappsFilterRow.setVisibility(View.VISIBLE);
-            miniappsFilterRow.setAlpha(0f); miniappsFilterRow.setScaleY(0.3f); miniappsFilterRow.setTranslationY(-20f);
-            miniappsFilterRow.animate().alpha(1f).scaleY(1f).translationY(0f).setDuration(400)
-                .setInterpolator(new android.view.animation.OvershootInterpolator(1.5f)).start();
-        } else {
-            miniappsFilterRow.setVisibility(View.GONE);
-        }
+        // Mini Apps were removed; keep legacy QR-scan files visible only under All.
+        if (chipFilterMiniApps != null) chipFilterMiniApps.setVisibility(View.GONE);
+        if (miniappsFilterRow != null) miniappsFilterRow.setVisibility(View.GONE);
     }
 
     private void updateMiniAppsFilterChipUi() {

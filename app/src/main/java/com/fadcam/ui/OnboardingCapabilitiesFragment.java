@@ -51,7 +51,6 @@ public class OnboardingCapabilitiesFragment extends Fragment implements SlidePol
     private Host host;
     private ScrollView scrollView;
     private boolean lastAtBottom;
-    private MiniAppsMarqueeView miniAppsMarquee;
     private PayoffFlowView payoffFlow;
 
     @Override
@@ -84,17 +83,6 @@ public class OnboardingCapabilitiesFragment extends Fragment implements SlidePol
         TextView liteNote = view.findViewById(R.id.onboarding_lite_note);
         if (liteNote != null && lite) liteNote.setVisibility(View.VISIBLE);
 
-        miniAppsMarquee = view.findViewById(R.id.onboarding_mini_marquee);
-        if (miniAppsMarquee != null) {
-            List<String> comingSoon = MiniAppsCatalog.comingSoonTitles(requireContext());
-            if (comingSoon.isEmpty()) {
-                miniAppsMarquee.setVisibility(View.GONE);
-                View comingLabel = view.findViewById(R.id.onboarding_mini_coming_label);
-                if (comingLabel != null) comingLabel.setVisibility(View.GONE);
-            } else {
-                miniAppsMarquee.setItems(comingSoon);
-            }
-        }
         // The cards already frame the preview; the stage corner ticks repeated the
         // screen chrome four times and ate space the illustration needs.
         // The preview stage now paints the shared grid-and-light surface behind the
@@ -161,9 +149,6 @@ public class OnboardingCapabilitiesFragment extends Fragment implements SlidePol
             reportScrollState();
             playShowcase();
             if (payoffFlow != null) payoffFlow.setActive(true);
-            if (miniAppsMarquee != null && miniAppsMarquee.isShown()) {
-                miniAppsMarquee.startMarquee();
-            }
         });
     }
 
@@ -171,7 +156,6 @@ public class OnboardingCapabilitiesFragment extends Fragment implements SlidePol
     public void onPageHidden() {
         if (payoffFlow != null) payoffFlow.setActive(false);
         stopShowcase();
-        if (miniAppsMarquee != null) miniAppsMarquee.stopMarquee();
         started = false;
     }
 
@@ -226,9 +210,6 @@ public class OnboardingCapabilitiesFragment extends Fragment implements SlidePol
             View card = root.findViewById(id);
             if (card != null) card.setVisibility(View.GONE);
         }
-
-        View mini = root.findViewById(R.id.onboarding_mini_section);
-        if (mini != null) mini.setVisibility(View.GONE);
 
         // Lite counts its jobs separately: background, bodycam, dashcam.
 
@@ -313,8 +294,6 @@ public class OnboardingCapabilitiesFragment extends Fragment implements SlidePol
 
     @Override
     public void onDestroyView() {
-        if (miniAppsMarquee != null) miniAppsMarquee.stopMarquee();
-        miniAppsMarquee = null;
         payoffFlow = null;
         super.onDestroyView();
     }
@@ -329,8 +308,6 @@ public class OnboardingCapabilitiesFragment extends Fragment implements SlidePol
                 || view.getId() == R.id.onboarding_feature_remote
                 || view.getId() == R.id.onboarding_feature_bodycam_solo
                 || view.getId() == R.id.onboarding_feature_dashcam
-                || view.getId() == R.id.onboarding_mini_flashlight
-                || view.getId() == R.id.onboarding_mini_qr
                 || view.getId() == R.id.onboarding_payoff) {
             out.add(view);
             return;

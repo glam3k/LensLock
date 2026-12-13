@@ -242,7 +242,6 @@ dependencies {
     implementation(libs.material)
     implementation(libs.navigation.fragment.ktx)
     implementation(libs.navigation.ui.ktx)
-    implementation(libs.okhttp)
     implementation(libs.swiperefreshlayout)
     
     // SplashScreen for splash theme
@@ -266,6 +265,7 @@ dependencies {
         add("${flavor}Implementation", libs.litert.api)
         add("${flavor}Implementation", libs.litert.gpu)
         add("${flavor}Implementation", libs.opencv.android)
+        add("${flavor}Implementation", libs.okhttp)
     }
 
     // Media3 for fragmented MP4 muxing
@@ -295,6 +295,7 @@ dependencies {
     testImplementation("org.mockito.kotlin:mockito-kotlin:5.1.0")
     testImplementation("org.json:json:20240303")
 
+    androidTestImplementation(libs.okhttp)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
 }

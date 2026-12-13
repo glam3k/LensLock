@@ -293,9 +293,6 @@ public class HomeSidebarFragment extends DialogFragment {
             }
         }
 
-        // Mini Apps Section
-        setupMiniAppRows(view);
-
     }
 
     @Override
@@ -303,38 +300,6 @@ public class HomeSidebarFragment extends DialogFragment {
         super.onDestroyView();
         if (sActiveInstance == this) sActiveInstance = null;
         // LensSwitch handles its own animation cleanup via onDetachedFromWindow().
-    }
-
-    private void setupMiniAppRows(View view) {
-        // Mini apps are Full-only in Lite — hide the whole section (title + container)
-        if (com.fadcam.BuildConfig.LITE_EDITION) {
-            int[] miniAppViews = {R.id.mini_apps_group_title, R.id.mini_apps_list_container};
-            for (int id : miniAppViews) {
-                View v = view.findViewById(id);
-                if (v != null) v.setVisibility(android.view.View.GONE);
-            }
-            return;
-        }
-        View torchRow = view.findViewById(R.id.row_mini_app_torch);
-        if (torchRow != null) {
-            torchRow.setOnClickListener(v -> {
-                try {
-                    if (com.fadcam.FeatureRegistry.features().openTorchTool(requireActivity())) {
-                        dismiss();
-                    }
-                } catch (Exception e) {
-                    FLog.w("HomeSidebar", "Failed to open torch tool", e);
-                }
-            });
-        }
-        View qrScannerRow = view.findViewById(R.id.row_mini_app_qr_scanner);
-        if (qrScannerRow != null) {
-            qrScannerRow.setOnClickListener(v -> {
-                if (com.fadcam.FeatureRegistry.features().openQrScanner(getContext())) {
-                    dismiss();
-                }
-            });
-        }
     }
 
     private void openTipsPicker() {
