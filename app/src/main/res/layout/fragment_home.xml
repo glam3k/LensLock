@@ -626,7 +626,7 @@
                         android:layout_width="@dimen/home_zoom_viewport"
                         android:layout_height="@dimen/home_zoom_viewport"
                         android:layout_gravity="top|start"
-                        android:background="@drawable/fadcam_zoom_viewport_indicator" />
+                        android:background="@drawable/remote_zoom_viewport_indicator" />
                 </FrameLayout>
 
                 <com.google.android.material.button.MaterialButton

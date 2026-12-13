@@ -28,48 +28,8 @@ class HlsService {
      * @returns {Object} HLS.js configuration object
      */
     _getHlsConfig() {
-        // Use config from CONFIG.HLS_CONFIG directly - it's already optimized for stability
-        const baseConfig = { ...CONFIG.HLS_CONFIG };
-        
-        // Check if we're in cloud mode and have a stream token
-        const isCloudMode = typeof FadCamRemote !== 'undefined' && 
-                           typeof FadCamRemote.isCloudMode === 'function' && 
-                           FadCamRemote.isCloudMode();
-        
-        if (isCloudMode) {
-            const streamToken = FadCamRemote.getStreamToken();
-            if (streamToken) {
-                console.log('[HlsService] ☁️ Cloud mode detected, using URL token auth');
-                
-                // Standard xhrSetup approach - modify URL before request is sent
-                // This is the recommended way per hls.js documentation
-                baseConfig.xhrSetup = function(xhr, url) {
-                    // Only modify cloud stream URLs that don't already have a token
-                    if ((url.includes('/stream/') || url.includes('LensLock')) && !url.includes('token=')) {
-                        const separator = url.includes('?') ? '&' : '?';
-                        // Add cache-busting timestamp for playlist files to prevent stale segments
-                        const cacheBust = url.includes('.m3u8') ? `&_t=${Date.now()}` : '';
-                        const authUrl = `${url}${separator}token=${encodeURIComponent(streamToken)}${cacheBust}`;
-                        // Re-open with the new URL (must call open before setRequestHeader)
-                        xhr.open('GET', authUrl, true);
-                    }
-                };
-
-                // Use the E2E-decrypting fragment loader if available
-                if (typeof FadCamFragLoader !== 'undefined') {
-                    baseConfig.fLoader = FadCamFragLoader;
-                    console.log('[HlsService] 🔐 E2E fragment loader attached');
-                } else {
-                    console.warn('[HlsService] FadCamFragLoader not loaded — segments will NOT be decrypted');
-                }
-            } else {
-                console.warn('[HlsService] ☁️ Cloud mode but no stream token available!');
-            }
-        } else {
-            console.log('[HlsService] 📱 Local mode, no auth needed');
-        }
-        
-        return baseConfig;
+        // Local-only dashboard: default HLS loader, no cloud auth or E2E decryption.
+        return { ...CONFIG.HLS_CONFIG };
     }
     
     /**

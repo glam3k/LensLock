@@ -1,11 +1,11 @@
 /**
- * ApiService - Unified HTTP API wrapper for FadCam Dashboard
+ * ApiService - Unified HTTP API wrapper for LensLock Dashboard
  * 
  * Supports two modes (single source of truth):
  * - Local Mode: Calls phone's HTTP server directly (192.168.x.x)
  * - Cloud Mode: Calls relay server for status, commands go through relay queue
  * 
- * The mode is automatically detected based on FadCamRemote.isCloudMode()
+ * The mode is automatically detected based on LensLockRemote.isCloudMode()
  * 
  * Architecture:
  * ┌─────────────────────────────────────────────────────────────────┐
@@ -26,7 +26,7 @@ class ApiService {
         this.relayBaseUrl = '''';
         this.statusCache = null;
         this.lastFetchTime = 0;
-        this.streamContext = null; // Set from FadCamRemote
+        this.streamContext = null; // Set from LensLockRemote
     }
     
     // =========================================================================
@@ -38,9 +38,9 @@ class ApiService {
      * Cloud mode = accessed via web (LensLock) with valid stream context
      */
     isCloudMode() {
-        return typeof FadCamRemote !== 'undefined' && 
-               typeof FadCamRemote.isCloudMode === 'function' && 
-               FadCamRemote.isCloudMode();
+        return typeof LensLockRemote !== 'undefined' && 
+               typeof LensLockRemote.isCloudMode === 'function' && 
+               LensLockRemote.isCloudMode();
     }
     
     /**
@@ -51,7 +51,7 @@ class ApiService {
     }
     
     /**
-     * Set stream context (called from FadCamRemote after auth)
+     * Set stream context (called from LensLockRemote after auth)
      * Commands in cloud mode are sent via HTTP relay (phone polls every 1.5s).
      */
     setStreamContext(ctx) {
@@ -102,11 +102,11 @@ class ApiService {
     }
     
     /**
-     * Get stream access token from FadCamRemote
+     * Get stream access token from LensLockRemote
      */
     _getStreamToken() {
-        if (typeof FadCamRemote !== 'undefined' && typeof FadCamRemote.getStreamToken === 'function') {
-            return FadCamRemote.getStreamToken();
+        if (typeof LensLockRemote !== 'undefined' && typeof LensLockRemote.getStreamToken === 'function') {
+            return LensLockRemote.getStreamToken();
         }
         return null;
     }
@@ -244,8 +244,8 @@ class ApiService {
                     // ServerStatus model handles snake_case → camelCase transformation
                     this.statusCache = await response.json();
                     this.statusCache.cloudMode = true;
-                    const viewerStats = typeof FadCamRemote !== 'undefined' && FadCamRemote.getViewerStats
-                        ? FadCamRemote.getViewerStats()
+                    const viewerStats = typeof LensLockRemote !== 'undefined' && LensLockRemote.getViewerStats
+                        ? LensLockRemote.getViewerStats()
                         : null;
                     if (viewerStats) {
                         this.statusCache.activeConnections = viewerStats.device_viewers;
@@ -647,7 +647,7 @@ const apiService = new ApiService();
 
 /**
  * Initialize ApiService stream context
- * Called from FadCamRemote after successful auth
+ * Called from LensLockRemote after successful auth
  */
 function initCloudApiService(streamContext) {
     apiService.setStreamContext(streamContext);

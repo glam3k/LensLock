@@ -1,5 +1,5 @@
 /**
- * FadCam Remote - Web Dashboard
+ * LensLock Remote - Web Dashboard
  */
 :root {
     /* Colors matching phone app */
@@ -3654,13 +3654,11 @@ input[type="range"].zoom-slider:focus {
     background-position: center;
     opacity: 1;
     z-index: 1;
-    /* WebP format - modern browsers */
-    background-image: url('../assets/images/fadcam_server_room_bg_rounded.webp');
+    background: radial-gradient(circle at 30% 20%, #241419 0%, #12121a 55%, #0b0b10 100%);
 }
 
-/* Fallback for browsers without WebP support */
 .server-hero-bg.no-webp {
-    background-image: url('../assets/images/fadcam_server_room_bg_rounded.png');
+    background: radial-gradient(circle at 30% 20%, #241419 0%, #12121a 55%, #0b0b10 100%);
 }
 
 .server-hero-content {

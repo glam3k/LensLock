@@ -4,7 +4,7 @@
  * The upstream cloud/relay integration has been removed. These stubs keep the
  * existing dashboard scripts working while forcing every caller into local mode.
  */
-window.FadCamRemote = {
+window.LensLockRemote = {
   streamContext: null,
   isCloudMode: function () { return false; },
   isWebAccess: function () { return false; },
