@@ -100,7 +100,7 @@ app:layout_constraintTop_toTopOf="parent"
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/toggle_volume_shutter"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical"/>
                 </LinearLayout>
             </LinearLayout>

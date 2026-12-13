@@ -239,8 +239,8 @@
 
                 <com.fadcam.ui.AvatarToggleView
                     android:id="@+id/annotationSwitch"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
                     android:layout_gravity="center_vertical"
                     android:layout_marginStart="12dp" />
             </LinearLayout>
@@ -274,8 +274,8 @@
 
                 <com.fadcam.ui.AvatarToggleView
                     android:id="@+id/snapGuidesSwitch"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
                     android:layout_gravity="center_vertical" />
             </LinearLayout>
 

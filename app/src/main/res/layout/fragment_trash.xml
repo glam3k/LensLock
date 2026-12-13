@@ -302,7 +302,7 @@
             <com.fadcam.ui.AvatarToggleView
                 android:id="@+id/switch_show_trash_in_settings"
                 android:layout_width="52dp"
-                android:layout_height="52dp"
+                android:layout_height="32dp"
                 android:layout_gravity="center_vertical"
                 android:clickable="true"
                 android:focusable="true"/>

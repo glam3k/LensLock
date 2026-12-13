@@ -131,7 +131,7 @@
                 <com.fadcam.ui.AvatarToggleView
                     android:id="@+id/iv_preview_toggle"
                     android:layout_width="52dp"
-                    android:layout_height="52dp"
+                    android:layout_height="32dp"
                     android:layout_marginStart="0dp"
                     android:layout_gravity="center_vertical" />
 
@@ -193,7 +193,7 @@
                 <com.fadcam.ui.AvatarToggleView
                     android:id="@+id/switch_preview_quick_actions_toggle"
                     android:layout_width="52dp"
-                    android:layout_height="52dp"
+                    android:layout_height="32dp"
                     android:layout_marginStart="0dp"
                     android:layout_gravity="center_vertical" />
 
@@ -256,7 +256,7 @@
                 <com.fadcam.ui.AvatarToggleView
                     android:id="@+id/switch_grid_lines"
                     android:layout_width="52dp"
-                    android:layout_height="52dp"
+                    android:layout_height="32dp"
                     android:layout_marginStart="0dp"
                     android:layout_gravity="center_vertical" />
 

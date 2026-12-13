@@ -94,8 +94,8 @@
 
                 <com.fadcam.ui.AvatarToggleView
                     android:id="@+id/torch_toggle"
-                    android:layout_width="120dp"
-                    android:layout_height="120dp"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
                     android:layout_gravity="center"
                     android:clickable="false"
                     android:focusable="false" />

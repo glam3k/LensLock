@@ -234,7 +234,7 @@
             <com.fadcam.ui.AvatarToggleView
                 android:id="@+id/row_hide_thumbnails_switch"
                 android:layout_width="52dp"
-                android:layout_height="52dp"
+                android:layout_height="32dp"
                 android:layout_gravity="center_vertical"
                 android:layout_marginEnd="8dp" />
         </LinearLayout>
@@ -281,7 +281,7 @@
             <com.fadcam.ui.AvatarToggleView
                 android:id="@+id/row_hide_details_switch"
                 android:layout_width="52dp"
-                android:layout_height="52dp"
+                android:layout_height="32dp"
                 android:layout_gravity="center_vertical"
                 android:layout_marginEnd="8dp" />
         </LinearLayout>

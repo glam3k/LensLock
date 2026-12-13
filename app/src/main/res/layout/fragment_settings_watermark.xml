@@ -413,7 +413,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_timezone"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
@@ -452,7 +452,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_day"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
@@ -530,7 +530,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_utm"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <LinearLayout
@@ -585,7 +585,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_speed"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
@@ -624,7 +624,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_altitude"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
@@ -663,7 +663,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_accuracy"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
@@ -702,7 +702,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_compass"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
@@ -741,7 +741,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_noise"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
@@ -780,7 +780,7 @@
                     <com.fadcam.ui.AvatarToggleView
                         android:id="@+id/switch_weather"
                         android:layout_width="52dp"
-                        android:layout_height="52dp"
+                        android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
             </LinearLayout>
