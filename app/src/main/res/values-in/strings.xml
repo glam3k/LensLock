@@ -230,10 +230,10 @@
     <string name="video_menu_save">Simpan ke Galeri</string>
     <string name="video_menu_save_copy_or_move_title">Simpan ke Galeri</string>
     <string name="video_menu_save_copy">Salin ke Galeri</string>
-    <string name="video_menu_save_copy_desc">Buat salinan di Downloads/LensLock (file asli tetap ada)</string>
+    <string name="video_menu_save_copy_desc">Buat salinan di Downloads/FadCam (file asli tetap ada)</string>
     <string name="video_menu_save_move">Pindahkan ke Galeri</string>
-    <string name="video_menu_save_move_desc">Pindahkan file ke Downloads/LensLock (menghemat ruang penyimpanan)</string>
-    <string name="watch_video_saved_toast">Disimpan ke Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Pindahkan file ke Downloads/FadCam (menghemat ruang penyimpanan)</string>
+    <string name="watch_video_saved_toast">Disimpan ke Downloads/FadCam</string>
     <string name="watch_delete_confirm_title">Pindahkan ke Sampah?</string>
     <string name="watch_delete_confirm_msg">"%s" akan dipindahkan ke sampah.</string>
     <string name="watch_delete_confirm_action">Pindahkan ke Sampah</string>
@@ -719,7 +719,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="torch_recording_note">Tidak dapat mengubah senter saat merekam</string>
     <string name="torch_both">Kedua Senter</string>
     <string name="setting_debug_title">Pencatatan Debug</string>
-    <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (FADCAM_debug.html) ke folder Downloads/LensLock/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
+    <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (FADCAM_debug.html) ke folder Downloads/FadCam/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Pratinjau</string>
     <string name="watermark_options_heading">Opsi</string>
@@ -877,9 +877,9 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="shortcut_purpose_stop">Pintasan ini menghentikan perekaman saat ini.</string>
     <string name="shortcut_purpose_toggle">Satu pintasan dinamis yang memulai atau menghentikan perekaman dengan kamera default — gunakan pintasan Mulai dan Hentikan terpisah untuk kontrol manual.</string>
     <string name="shortcut_purpose_torch">Pintasan ini mengaktifkan/menonaktifkan senter.</string>
-    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi LensLock/FadShot.</string>
-    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi LensLock/FadShot.</string>
-    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi LensLock/FadShot (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
+    <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi FadCam/FadShot.</string>
+    <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi FadCam/FadShot (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
     <!-- Widget sheet action labels (avoid hardcoded) -->
     <string name="widget_customize_action_label">Kustomisasi</string>
     <string name="widget_customize_action_subtitle">Opsi waktu, tanggal, tema</string>
@@ -899,7 +899,7 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="screenshot_capture_failed">Tidak dapat mengambil tangkapan layar</string>
     <string name="screenshot_capture_system_saved">Tangkapan layar diambil oleh sistem. Disimpan di folder tangkapan layar sistem.</string>
     <string name="screenshot_accessibility_enable_needed">Aktifkan "FadRec Screenshot" di Aksesibilitas untuk memakai pintasan ini tanpa dialog perekaman.</string>
-    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan FadRec dan menyimpannya di LensLock/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Mengambil tangkapan layar untuk pintasan FadRec dan menyimpannya di FadCam/FadShot.</string>
     <string name="shortcuts_video_category">Perekaman Video</string>
     <string name="shortcuts_picture_category">Foto</string>
     <string name="preview_quick_actions_title">Aksi cepat pratinjau</string>
@@ -1553,7 +1553,7 @@ Untuk item yang tertaut video, gunakan detail bukti di dalam penampil foto untuk
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Pilih Lokasi Pemulihan</string>
     <string name="restore_destination_downloads">Folder Unduhan</string>
-    <string name="restore_destination_downloads_desc">Folder Downloads/LensLock/ publik</string>
+    <string name="restore_destination_downloads_desc">Folder Downloads/FadCam/ publik</string>
     <string name="restore_destination_internal">Penyimpanan Internal</string>
     <string name="restore_destination_internal_desc">Penyimpanan privat aplikasi</string>
     <string name="restore_destination_original">Lokasi Asli</string>

@@ -367,7 +367,7 @@
     <string name="whats_new_title">Yenilikler</string>
     <string name="whats_new_no_browser">Bu bağlantıyı açacak bir uygulama bulunamadı</string>
     <string name="whats_new_subtitle">En son özellikleri ve güncellemeleri görün</string>
-    <string name="watch_video_saved_toast">Downloads/LensLock klasörüne kaydedildi</string>
+    <string name="watch_video_saved_toast">Downloads/FadCam klasörüne kaydedildi</string>
     <string name="video_info_file_name">Dosya Adı</string>
     <string name="video_info_file_size">Dosya Boyutu</string>
     <string name="video_info_file_path">Dosya Yolu</string>
@@ -508,8 +508,8 @@
     <string name="shortcut_purpose_stop">Bu kısayol, mevcut kaydı durdurur.</string>
     <string name="shortcut_purpose_toggle">Kaydı varsayılan kamerayla başlatan veya durduran tek bir dinamik kısayol — manuel kontrol için ayrı Başlat ve Durdur kısayollarını kullanın.</string>
     <string name="shortcut_purpose_torch">Bu kısayol, feneri açar/kapatır.</string>
-    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve LensLock/FadShot konumuna kaydeder.</string>
-    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve LensLock/FadShot konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
+    <string name="shortcut_purpose_photo">Bu kısayol, arka kameradan bir fotoğraf çeker ve FadCam/FadShot konumuna kaydeder.</string>
+    <string name="shortcut_purpose_screenshot">Bu kısayol, bir ekran görüntüsü alır ve FadCam/FadShot konumuna kaydeder (Ayarlar &gt; Gizlilik &gt; Erişilebilirlik\'ten Erişilebilirlik iznini etkinleştirin).</string>
     <string name="widget_customize_action_label">Özelleştir</string>
     <string name="widget_customize_action_subtitle">Saat, tarih, tema seçenekleri</string>
     <string name="shortcut_start_current">Mevcut ile Başlat</string>
@@ -520,7 +520,7 @@
     <string name="screenshot_capture_failed">Ekran görüntüsü alınamadı</string>
     <string name="screenshot_capture_system_saved">Ekran görüntüsü sistem tarafından alındı. Sistem ekran görüntülerine kaydedildi.</string>
     <string name="screenshot_accessibility_enable_needed">Kayıt istemi olmadan bu kısayolu kullanmak için Erişilebilirlik\'te &quot;FadRec Ekran Görüntüsü&quot;nü etkinleştirin.</string>
-    <string name="screenshot_accessibility_service_desc">FadRec kısayolu için ekran görüntüsü alır ve LensLock/FadShot\'a kaydeder.</string>
+    <string name="screenshot_accessibility_service_desc">FadRec kısayolu için ekran görüntüsü alır ve FadCam/FadShot\'a kaydeder.</string>
     <string name="shortcuts_video_category">Video Kaydı</string>
     <string name="shortcuts_picture_category">Resim</string>
     <string name="stream_view_all_endpoints_desc">Tüm API uç noktalarını görüntüle (GET/POST)</string>
@@ -1011,9 +1011,9 @@
     <string name="display_settings_title">Görüntü</string>
     <string name="video_menu_save_copy_or_move_title">Galeriye Kaydet</string>
     <string name="video_menu_save_copy">Galeriye Kopyala</string>
-    <string name="video_menu_save_copy_desc">Downloads/LensLock içinde bir kopya oluştur (orijinal dosya korunur)</string>
+    <string name="video_menu_save_copy_desc">Downloads/FadCam içinde bir kopya oluştur (orijinal dosya korunur)</string>
     <string name="video_menu_save_move">Galeriye Taşı</string>
-    <string name="video_menu_save_move_desc">Dosyayı Downloads/LensLock konumuna taşı (depolama alanından tasarruf sağlar)</string>
+    <string name="video_menu_save_move_desc">Dosyayı Downloads/FadCam konumuna taşı (depolama alanından tasarruf sağlar)</string>
     <string name="watch_delete_confirm_title">Çöp Kutusuna Taşınsın mı?</string>
     <string name="watch_delete_confirm_msg">\"%s\" çöp kutusuna taşınacak.</string>
     <string name="watch_delete_confirm_action">Çöp Kutusuna Taşı</string>
@@ -1363,7 +1363,7 @@
 <string name="shortcuts_choose_from_app_icons">Uygulama simgelerinden seç</string>
 <string name="shortcuts_choose_from_gallery">Galeriden seç</string>
 <string name="shortcut_purpose_start_front">Bu kısayol, ön kamera ile kaydı başlatır.</string>
-<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve LensLock/FadShot konumuna kaydeder.</string>
+<string name="shortcut_purpose_photo_front">Bu kısayol, ön kamera fotoğrafı çeker ve FadCam/FadShot konumuna kaydeder.</string>
 <string name="shortcut_start_back">Arkadan Başlat</string>
 <string name="shortcut_start_front">Önden Başlat</string>
 <string name="preview_quick_actions_title">Önizleme hızlı işlemleri</string>
@@ -1690,7 +1690,7 @@
     <string name="debug_log_max_lines_current">Şu anda %d satır (varsayılan: 5000)</string>
     <string name="restore_destination_title">Geri Yükleme Konumu Seç</string>
     <string name="restore_destination_downloads">İndirilenler Klasörü</string>
-    <string name="restore_destination_downloads_desc">Genel Downloads/LensLock/ klasörü</string>
+    <string name="restore_destination_downloads_desc">Genel Downloads/FadCam/ klasörü</string>
     <string name="restore_destination_internal">Dahili Depolama</string>
     <string name="restore_destination_internal_desc">Uygulamanın özel depolaması</string>
     <string name="restore_destination_original">Orijinal Konum</string>

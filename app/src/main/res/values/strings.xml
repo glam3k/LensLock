@@ -7,7 +7,7 @@
     <string name="fadsec_info">LensLock is an open-source project. For more information, click on \'view source code\' below.</string>
     <string name="app_description">
         <![CDATA[
-    LensLock is an ad-free, open-source camera and screen recorder that prioritizes privacy by not tracking or collecting any data. It is built on LensLock and is available on GitHub.
+    LensLock is an ad-free, open-source camera and screen recorder that prioritizes privacy by not tracking or collecting any data. It is built on FadCam and is available on GitHub.
     ]]>
     </string>
 
@@ -237,10 +237,10 @@
     <string name="video_menu_save">Save to Gallery</string>
     <string name="video_menu_save_copy_or_move_title">Save to Gallery</string>
     <string name="video_menu_save_copy">Copy to Gallery</string>
-    <string name="video_menu_save_copy_desc">Create a copy in Downloads/LensLock (original file kept)</string>
+    <string name="video_menu_save_copy_desc">Create a copy in Downloads/FadCam (original file kept)</string>
     <string name="video_menu_save_move">Move to Gallery</string>
-    <string name="video_menu_save_move_desc">Move file to Downloads/LensLock (saves storage space)</string>
-    <string name="watch_video_saved_toast">Saved to Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Move file to Downloads/FadCam (saves storage space)</string>
+    <string name="watch_video_saved_toast">Saved to Downloads/FadCam</string>
     <string name="watch_delete_confirm_title">Move to Trash?</string>
     <string name="watch_delete_confirm_msg">"%s" will be moved to trash.</string>
     <string name="watch_delete_confirm_action">Move to Trash</string>
@@ -781,7 +781,7 @@
     <string name="torch_recording_note">Cannot change torch while recording</string>
     <string name="torch_both">Both Torches</string>
     <string name="setting_debug_title">Debug Logging</string>
-    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (FADCAM_debug.html) into the public Downloads/LensLock/ folder. Share this file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
+    <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (FADCAM_debug.html) into the public Downloads/FadCam/ folder. Share this file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
     <!-- Watermark unified strings -->
     <string name="watermark_preview_heading">Preview</string>
     <string name="watermark_options_heading">Options</string>
@@ -960,9 +960,9 @@
     <string name="shortcut_purpose_stop">This shortcut stops the current recording.</string>
     <string name="shortcut_purpose_toggle">A single dynamic shortcut that starts or stops the recording using the default camera — use the separate Start and Stop shortcuts for manual control.</string>
     <string name="shortcut_purpose_torch">This shortcut toggles the torch.</string>
-    <string name="shortcut_purpose_photo">This shortcut captures a back camera photo and saves it to LensLock/FadShot location.</string>
-    <string name="shortcut_purpose_photo_front">This shortcut captures a front camera photo and saves it to LensLock/FadShot location.</string>
-    <string name="shortcut_purpose_screenshot">This shortcut captures a screen shot and saves it to LensLock/FadShot location (Enable the Accessibility permission from Settings > Privacy > Accessibility).</string>
+    <string name="shortcut_purpose_photo">This shortcut captures a back camera photo and saves it to FadCam/FadShot location.</string>
+    <string name="shortcut_purpose_photo_front">This shortcut captures a front camera photo and saves it to FadCam/FadShot location.</string>
+    <string name="shortcut_purpose_screenshot">This shortcut captures a screen shot and saves it to FadCam/FadShot location (Enable the Accessibility permission from Settings > Privacy > Accessibility).</string>
     <!-- Widget sheet action labels (avoid hardcoded) -->
     <string name="widget_customize_action_label">Customize</string>
     <string name="widget_customize_action_subtitle">Time, date, theme options</string>
@@ -987,7 +987,7 @@
     <string name="screenshot_capture_failed">Could not capture screenshot</string>
     <string name="screenshot_capture_system_saved">Screenshot captured by system. Saved in system screenshots.</string>
     <string name="screenshot_accessibility_enable_needed">Enable "FadRec Screenshot" in Accessibility to use this shortcut without recording prompt.</string>
-    <string name="screenshot_accessibility_service_desc">Captures a screenshot for the FadRec shortcut and saves it in LensLock/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Captures a screenshot for the FadRec shortcut and saves it in FadCam/FadShot.</string>
     <string name="shortcuts_video_category">Video Recording</string>
     <string name="shortcuts_picture_category">Picture</string>
     <string name="preview_quick_actions_title">Preview quick actions</string>
@@ -1828,7 +1828,7 @@
     <!-- Trash Restore Destination Strings -->
     <string name="restore_destination_title">Choose Restore Location</string>
     <string name="restore_destination_downloads">Downloads Folder</string>
-    <string name="restore_destination_downloads_desc">Public Downloads/LensLock/ folder</string>
+    <string name="restore_destination_downloads_desc">Public Downloads/FadCam/ folder</string>
     <string name="restore_destination_internal">Internal Storage</string>
     <string name="restore_destination_internal_desc">App\'s private storage</string>
     <string name="restore_destination_original">Original Location</string>

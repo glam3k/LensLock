@@ -232,10 +232,10 @@
     <string name="video_menu_save">Salvesta galeriisse</string>
     <string name="video_menu_save_copy_or_move_title">Salvesta galeriisse</string>
     <string name="video_menu_save_copy">Kopeeri galeriisse</string>
-    <string name="video_menu_save_copy_desc">Loo koopia aadressile Downloads/LensLock (algne fail säilitatakse)</string>
+    <string name="video_menu_save_copy_desc">Loo koopia aadressile Downloads/FadCam (algne fail säilitatakse)</string>
     <string name="video_menu_save_move">Teisalda galeriisse</string>
-    <string name="video_menu_save_move_desc">Teisalda fail aadressile Downloads/LensLock (säästab salvestusruumi)</string>
-    <string name="watch_video_saved_toast">Salvestatud aadressile Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Teisalda fail aadressile Downloads/FadCam (säästab salvestusruumi)</string>
+    <string name="watch_video_saved_toast">Salvestatud aadressile Downloads/FadCam</string>
     <string name="watch_delete_confirm_title">Teisalda prügikasti?</string>
     <string name="watch_delete_confirm_msg">\"%s\" teisaldatakse prügikasti.</string>
     <string name="watch_delete_confirm_action">Teisalda prügikasti</string>
@@ -856,9 +856,9 @@
     <string name="shortcut_purpose_stop">See otsetee peatab praeguse salvestamise.</string>
     <string name="shortcut_purpose_toggle">Üks dünaamiline otsetee, mis alustab või peatab salvestuse vaikekaameraga — käsitsi juhtimiseks kasuta eraldi Salvesta ja Peata otseteid.</string>
     <string name="shortcut_purpose_torch">See otsetee lülitab taskulampi.</string>
-    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle LensLock/FadShot asukohta.</string>
-    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle LensLock/FadShot asukohta.</string>
-    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle LensLock/FadShot asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
+    <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle FadCam/FadShot asukohta.</string>
+    <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle FadCam/FadShot asukohta.</string>
+    <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle FadCam/FadShot asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
     <string name="widget_customize_action_label">Kohanda</string>
     <string name="widget_customize_action_subtitle">Aeg, kuupäev, teema valikud</string>
     <string name="more_options">Rohkem valikuid</string>
@@ -876,7 +876,7 @@
     <string name="screenshot_capture_failed">Ekraanipildi jäädvustamine nurjus</string>
     <string name="screenshot_capture_system_saved">Süsteem jäädvustas ekraanipildi. Salvestatud süsteemi ekraanipiltidesse.</string>
     <string name="screenshot_accessibility_enable_needed">Luba \"FadRec ekraanipilt\" juurdepääsetavuses, et kasutada seda otseteed ilma salvestusviipata.</string>
-    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi FadRec otsetee jaoks ja salvestab selle LensLock/FadShot kausta.</string>
+    <string name="screenshot_accessibility_service_desc">Jäädvustab ekraanipildi FadRec otsetee jaoks ja salvestab selle FadCam/FadShot kausta.</string>
     <string name="shortcuts_video_category">Video salvestamine</string>
     <string name="shortcuts_picture_category">Pilt</string>
     <string name="preview_quick_actions_title">Eelvaate kiirtoimingud</string>

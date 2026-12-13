@@ -566,10 +566,10 @@
     <string name="display_settings_title">Anzeige</string>
     <string name="video_menu_save_copy_or_move_title">In Galerie speichern</string>
     <string name="video_menu_save_copy">In Galerie kopieren</string>
-    <string name="video_menu_save_copy_desc">Eine Kopie in Downloads/LensLock erstellen (Originaldatei bleibt erhalten)</string>
+    <string name="video_menu_save_copy_desc">Eine Kopie in Downloads/FadCam erstellen (Originaldatei bleibt erhalten)</string>
     <string name="video_menu_save_move">In Galerie verschieben</string>
-    <string name="video_menu_save_move_desc">Datei nach Downloads/LensLock verschieben (spart Speicherplatz)</string>
-    <string name="watch_video_saved_toast">Gespeichert unter Downloads/LensLock</string>
+    <string name="video_menu_save_move_desc">Datei nach Downloads/FadCam verschieben (spart Speicherplatz)</string>
+    <string name="watch_video_saved_toast">Gespeichert unter Downloads/FadCam</string>
     <string name="watch_delete_confirm_title">In Papierkorb verschieben?</string>
     <string name="watch_delete_confirm_msg">„%s" wird in den Papierkorb verschoben.</string>
     <string name="watch_delete_confirm_action">In Papierkorb verschieben</string>
@@ -918,7 +918,7 @@
     <string name="raw_audio_banner">Vollständig unverarbeitetes Audio ist auf diesem Gerät nicht verfügbar</string>
     <string name="settings_location_watermark_title">Standort-Wasserzeichen</string>
     <string name="delete_single_video_subtitle">Diese Aufnahme entfernen</string>
-    <string name="note_debug_detailed">Wenn aktiviert, schreibt LensLock eine Debug-Protokoll-HTML-Datei (FADCAM_debug.html) im öffentlichen Ordner Downloads/LensLock/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
+    <string name="note_debug_detailed">Wenn aktiviert, schreibt LensLock eine Debug-Protokoll-HTML-Datei (FADCAM_debug.html) im öffentlichen Ordner Downloads/FadCam/. Teile diese Datei beim Melden von Problemen. Deaktivieren, um zukünftige Schreibvorgänge zu stoppen.\nHinweis: Debug-Protokollierung kann während der Aufnahme Performance-Overhead hinzufügen – deaktiviert lassen, außer zur Fehlersuche.</string>
     <string name="watermark_preview_heading">Vorschau</string>
     <string name="watermark_options_heading">Optionen</string>
     <string name="watermark_style_row_title">Wasserzeichen-Stil</string>
@@ -1563,7 +1563,7 @@
     <string name="restore_confirm_message">%1$d Element(e) nach %2$s wiederherstellen?</string>
     <string name="restore_confirm_title">Wiederherstellung bestätigen</string>
     <string name="restore_destination_downloads">Downloads-Ordner</string>
-    <string name="restore_destination_downloads_desc">Öffentlicher Ordner Downloads/LensLock/</string>
+    <string name="restore_destination_downloads_desc">Öffentlicher Ordner Downloads/FadCam/</string>
     <string name="restore_destination_internal">Interner Speicher</string>
     <string name="restore_destination_internal_desc">Privater Speicher der App</string>
     <string name="restore_destination_original">Ursprünglicher Ort</string>
@@ -1587,7 +1587,7 @@
     <string name="screen_rec_settings_subtitle">Qualität, Audio &amp; Ausgabeeinstellungen</string>
     <string name="screen_rec_settings_title">Bildschirmaufnahme</string>
     <string name="screenshot_accessibility_enable_needed">Aktiviere „FadRec-Screenshot" in den Bedienungshilfen, um diesen Shortcut ohne Aufnahmeaufforderung zu verwenden.</string>
-    <string name="screenshot_accessibility_service_desc">Erfasst einen Screenshot für den FadRec-Shortcut und speichert ihn in LensLock/FadShot.</string>
+    <string name="screenshot_accessibility_service_desc">Erfasst einen Screenshot für den FadRec-Shortcut und speichert ihn in FadCam/FadShot.</string>
     <string name="screenshot_capture_failed">Screenshot konnte nicht erfasst werden</string>
     <string name="screenshot_capture_saved">Screenshot gespeichert</string>
     <string name="screenshot_capture_system_saved">Screenshot vom System erfasst. In System-Screenshots gespeichert.</string>
@@ -1608,9 +1608,9 @@
     <string name="settings_security_title">Sicherheit</string>
     <string name="settings_watermark_subtitle">Overlay-Branding-Modus</string>
     <string name="share_feedback">Feedback teilen</string>
-    <string name="shortcut_purpose_photo">Dieser Shortcut erfasst ein Foto mit der Rückkamera und speichert es unter LensLock/FadShot.</string>
-    <string name="shortcut_purpose_photo_front">Dieser Shortcut erfasst ein Foto mit der Frontkamera und speichert es unter LensLock/FadShot.</string>
-    <string name="shortcut_purpose_screenshot">Dieser Shortcut erfasst einen Screenshot und speichert ihn unter LensLock/FadShot (aktiviere die Bedienungshilfen-Berechtigung unter Einstellungen > Datenschutz > Bedienungshilfen).</string>
+    <string name="shortcut_purpose_photo">Dieser Shortcut erfasst ein Foto mit der Rückkamera und speichert es unter FadCam/FadShot.</string>
+    <string name="shortcut_purpose_photo_front">Dieser Shortcut erfasst ein Foto mit der Frontkamera und speichert es unter FadCam/FadShot.</string>
+    <string name="shortcut_purpose_screenshot">Dieser Shortcut erfasst einen Screenshot und speichert ihn unter FadCam/FadShot (aktiviere die Bedienungshilfen-Berechtigung unter Einstellungen > Datenschutz > Bedienungshilfen).</string>
     <string name="shortcut_purpose_start">Dieser Shortcut startet die Aufnahme mit der Rückkamera.</string>
     <string name="shortcut_purpose_start_current">Dieser Shortcut startet die Aufnahme mit dem aktuell ausgewählten Kameramodus.</string>
     <string name="shortcut_purpose_start_dual">Dieser Shortcut startet die Dual-Kamera-Aufnahme (PiP).</string>
