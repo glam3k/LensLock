@@ -90,21 +90,12 @@ public class AboutFragment extends BaseFragment {
         TextView appName = view.findViewById(R.id.app_name);
         TextView appVersion = view.findViewById(R.id.app_version);
         TextView appDescription = view.findViewById(R.id.app_description);
-        MaterialCardView fadSecInfoCard = view.findViewById(R.id.fadsec_info_card);
         MaterialButton sourceCodeButton = view.findViewById(R.id.source_code_button);
-        MaterialButton donateButton = view.findViewById(R.id.donate_button);
         MaterialButton checkUpdatesButton = view.findViewById(R.id.check_updates_button);
-        TextView emailText = view.findViewById(R.id.email_text);
-        TextView discordText = view.findViewById(R.id.discord_text);
-        TextView xText = view.findViewById(R.id.x_text);
         MaterialCardView privacyInfoCard = view.findViewById(R.id.privacy_info_card);
         ScrollView scrollView = view.findViewById(R.id.scroll_view);
 
-        // Initialize footer elements
-        ImageView ivFadSecLabLogo = view.findViewById(R.id.ivFadSecLabLogo);
-        TextView tvAboutFooter = view.findViewById(R.id.tvAboutFooter);
-
-        // Copyright footer: make the https://fadcam.fadseclab.com part clickable (opens browser)
+        // Copyright footer: make the project URL part clickable (opens browser)
         TextView tvCopyright = view.findViewById(R.id.tv_copyright_info);
         if (tvCopyright != null) {
             String copyright = tvCopyright.getText().toString();
@@ -119,7 +110,7 @@ public class AboutFragment extends BaseFragment {
                         try {
                             widget.getContext().startActivity(new Intent(
                                     Intent.ACTION_VIEW,
-                                    Uri.parse("https://fadcam.fadseclab.com")));
+                                    Uri.parse("https://github.com/glam3k/LensLock")));
                         } catch (Exception e) {
                             FLog.w("About", "open website failed", e);
                         }
@@ -232,22 +223,10 @@ public class AboutFragment extends BaseFragment {
         checkUpdatesButton.setTextColor(Color.WHITE);
         checkUpdatesButton.setIconTint(ColorStateList.valueOf(Color.WHITE));
         checkUpdatesButton.setStrokeColor(ColorStateList.valueOf(colorButton));
-        fadSecInfoCard.setCardBackgroundColor(colorDialog);
-        fadSecInfoCard.setStrokeColor(colorButton);
-        TextView fadSecInfoText = fadSecInfoCard.findViewById(R.id.fadsec_info_text);
-        if (fadSecInfoText != null) fadSecInfoText.setTextColor(Color.WHITE);
         sourceCodeButton.setBackgroundTintList(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray_button_filled)));
         sourceCodeButton.setStrokeColor(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray)));
         sourceCodeButton.setTextColor(Color.WHITE);
         sourceCodeButton.setIconTint(ColorStateList.valueOf(Color.WHITE));
-        int gold = ContextCompat.getColor(requireContext(), R.color.gold);
-        int black = ContextCompat.getColor(requireContext(), R.color.black);
-        donateButton.setBackgroundTintList(ColorStateList.valueOf(gold));
-        donateButton.setTextColor(black);
-        donateButton.setIconTint(ColorStateList.valueOf(black));
-        emailText.setTextColor(Color.WHITE);
-        discordText.setTextColor(Color.WHITE);
-        if (xText != null) xText.setTextColor(Color.WHITE);
         privacyInfoCard.setCardBackgroundColor(colorDialog);
         privacyInfoCard.setStrokeColor(colorButton);
         LinearLayout privacyHeader = privacyInfoCard.findViewById(R.id.privacy_info_header);
@@ -261,60 +240,6 @@ public class AboutFragment extends BaseFragment {
         if (privacyInfoContent != null) privacyInfoContent.setTextColor(Color.WHITE);
         String[] questions = getResources().getStringArray(R.array.questions_array);
         String[] answers = getResources().getStringArray(R.array.answers_array);
-        
-        // Setup footer text with Palestine and Pakistan flags
-        if (tvAboutFooter != null) {
-            String footer = "Made with Palestine at FadSec Lab in Pakistan";
-            android.text.SpannableString spannable = new android.text.SpannableString(footer);
-            
-            // Palestine flag image
-            Drawable palestine = androidx.core.content.res.ResourcesCompat.getDrawable(getResources(), R.drawable.palestine, null);
-            if (palestine != null) {
-                int size = (int) android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_DIP, 18, getResources().getDisplayMetrics());
-                palestine.setBounds(0, 0, size, size);
-                android.text.style.ImageSpan palestineSpan = new android.text.style.ImageSpan(palestine, android.text.style.ImageSpan.ALIGN_BOTTOM);
-                int palestineIndex = footer.indexOf("Palestine");
-                if (palestineIndex != -1) {
-                    spannable.setSpan(palestineSpan, palestineIndex, palestineIndex + "Palestine".length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-                }
-            }
-            
-            // Pakistan flag image
-            Drawable pakistan = androidx.core.content.res.ResourcesCompat.getDrawable(getResources(), R.drawable.pakistan, null);
-            if (pakistan != null) {
-                int size = (int) android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_DIP, 18, getResources().getDisplayMetrics());
-                pakistan.setBounds(0, 0, size, size);
-                android.text.style.ImageSpan pakistanSpan = new android.text.style.ImageSpan(pakistan, android.text.style.ImageSpan.ALIGN_BOTTOM);
-                int pakistanIndex = footer.indexOf("Pakistan");
-                if (pakistanIndex != -1) {
-                    spannable.setSpan(pakistanSpan, pakistanIndex, pakistanIndex + "Pakistan".length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-                }
-            }
-            
-            // FadSec Lab clickable, bold, and red
-            int fadSecLabStart = footer.indexOf("FadSec Lab");
-            int fadSecLabEnd = fadSecLabStart + "FadSec Lab".length();
-            if (fadSecLabStart >= 0) {
-                spannable.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD), fadSecLabStart, fadSecLabEnd, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-                spannable.setSpan(new android.text.style.ClickableSpan() {
-                    @Override
-                    public void onClick(@NonNull View widget) {
-                        Intent browserIntent = new Intent(Intent.ACTION_VIEW, Uri.parse("https://fadcam.fadseclab.com"));
-                        widget.getContext().startActivity(browserIntent);
-                    }
-                    @Override
-                    public void updateDrawState(android.text.TextPaint ds) {
-                        super.updateDrawState(ds);
-                        ds.setColor(Color.parseColor("#E43C3C")); // Red color
-                        ds.setUnderlineText(false); // No underline
-                    }
-                }, fadSecLabStart, fadSecLabEnd, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-            }
-            
-            tvAboutFooter.setText(spannable);
-            tvAboutFooter.setTextColor(isSnowVeilTheme() ? Color.BLACK : Color.WHITE);
-            tvAboutFooter.setMovementMethod(android.text.method.LinkMovementMethod.getInstance());
-        }
         
         // Check current theme to determine answers color
         String currentThemeAnswers = com.fadcam.SharedPreferencesManager.getInstance(requireContext()).sharedPreferences.getString(com.fadcam.Constants.PREF_APP_THEME, Constants.DEFAULT_APP_THEME);
@@ -347,15 +272,8 @@ public class AboutFragment extends BaseFragment {
         privacyInfoContent.setText(Html.fromHtml(qnaContent.toString(), Html.FROM_HTML_MODE_LEGACY));
         // The source code lives in the main FadCam repository for every flavor (Lite is a
         // build flavor of it), so this must point at the repo, not the org landing page.
-        sourceCodeButton.setOnClickListener(v -> openUrl("https://github.com/anonfaded/FadCam"));
-        donateButton.setOnClickListener(v -> {
-            PatreonSupportBottomSheet bottomSheet = new PatreonSupportBottomSheet();
-            bottomSheet.show(getParentFragmentManager(), "PatreonSupportBottomSheet");
-        });
+        sourceCodeButton.setOnClickListener(v -> openUrl("https://github.com/glam3k/LensLock"));
         checkUpdatesButton.setOnClickListener(v -> checkForUpdates());
-        emailText.setOnClickListener(v -> sendEmail());
-        discordText.setOnClickListener(v -> openUrl("https://discord.gg/kvAZvdkuuN"));
-        if (xText != null) xText.setOnClickListener(v -> openUrl("https://x.com/anon_faded"));
         setupPrivacyInfo(privacyInfoCard, scrollView);
         view.findViewById(R.id.check_updates_button).setOnClickListener(v -> checkForUpdates());
 
@@ -724,20 +642,7 @@ public class AboutFragment extends BaseFragment {
     private void applySnowVeilToCards(View rootView) {
         try {
             // Find MaterialCardViews in the fragment
-            MaterialCardView fadsecInfoCard = rootView.findViewById(R.id.fadsec_info_card);
             MaterialCardView privacyInfoCard = rootView.findViewById(R.id.privacy_info_card);
-            
-            // Apply Snow Veil theme styles to cards
-            if (fadsecInfoCard != null) {
-                fadsecInfoCard.setCardBackgroundColor(Color.WHITE);
-                fadsecInfoCard.setStrokeColor(Color.LTGRAY);
-                
-                // Find text views inside the card and set color
-                TextView fadsecInfoText = fadsecInfoCard.findViewById(R.id.fadsec_info_text);
-                if (fadsecInfoText != null) {
-                    fadsecInfoText.setTextColor(Color.BLACK);
-                }
-            }
             
             if (privacyInfoCard != null) {
                 privacyInfoCard.setCardBackgroundColor(Color.WHITE);
@@ -763,7 +668,6 @@ public class AboutFragment extends BaseFragment {
             
             // Apply to other UI elements
             MaterialButton sourceCodeButton = rootView.findViewById(R.id.source_code_button);
-            MaterialButton donateButton = rootView.findViewById(R.id.donate_button);
             MaterialButton checkUpdatesButton = rootView.findViewById(R.id.check_updates_button);
             
             if (sourceCodeButton != null) {
@@ -773,28 +677,10 @@ public class AboutFragment extends BaseFragment {
                 sourceCodeButton.setBackgroundTintList(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.gray_button_filled)));
             }
             
-            if (donateButton != null) {
-                donateButton.setTextColor(Color.BLACK);
-                donateButton.setIconTint(ColorStateList.valueOf(Color.BLACK));
-            }
-            
             if (checkUpdatesButton != null) {
                 checkUpdatesButton.setTextColor(Color.BLACK);
                 checkUpdatesButton.setIconTint(ColorStateList.valueOf(Color.BLACK));
                 checkUpdatesButton.setStrokeColor(ColorStateList.valueOf(Color.BLACK));
-            }
-            
-            // Find and apply black tint ONLY to the email icon
-            TextView emailText = rootView.findViewById(R.id.email_text);
-            if (emailText != null) {
-                // For the email icon, use direct approach to set the drawable tint
-                Drawable[] emailDrawables = emailText.getCompoundDrawablesRelative();
-                if (emailDrawables[0] != null) { // Start drawable
-                    Drawable emailIcon = emailDrawables[0].mutate(); // Create a mutable copy
-                    emailIcon.setTint(Color.BLACK);
-                    emailText.setCompoundDrawablesRelativeWithIntrinsicBounds(emailIcon, null, null, null);
-                }
-                emailText.setTextColor(Color.BLACK);
             }
             
         } catch (Exception e) {

@@ -28,7 +28,6 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AppCompatDelegate;
 import androidx.fragment.app.Fragment;
 
-import com.fadcam.pro.ProReminderManager;
 import com.fadcam.security.TabLock;
 import com.fadcam.ui.RecordsFragment;
 import com.fadcam.ui.HomeFragment;
@@ -383,14 +382,6 @@ public class MainActivity extends AppCompatActivity {
     }
 
     /**
-     * Check if Pro feature badge should be shown.
-     * Called from HomeFragment to determine badge visibility.
-     */
-    public boolean shouldShowProBadge() {
-        return NewFeatureManager.shouldShowBadge(this, "pro");
-    }
-
-    /**
      * Present a fragment in the overlay container, avoiding duplicate dark blank
      * state.
      */
@@ -480,9 +471,6 @@ public class MainActivity extends AppCompatActivity {
         // Check for onboarding BEFORE applying theme or language
         boolean completedOnboarding = sharedPreferencesManager.sharedPreferences.getBoolean(Constants.COMPLETED_ONBOARDING_KEY, false);
         boolean showOnboarding = sharedPreferencesManager.isShowOnboarding();
-        boolean skipWhatsNew = BuildConfig.ENABLE_PRO_REMINDER
-                && getIntent().getBooleanExtra(
-                        ProReminderManager.EXTRA_SKIP_WHATS_NEW, false);
         FLog.d("MainActivity", "Should show onboarding: " + showOnboarding);
 
         if (showOnboarding) {
@@ -494,18 +482,14 @@ public class MainActivity extends AppCompatActivity {
                 finish();
                 return;
             }
-            // A weekly-notification tap is a direct intent: skip What's New for this launch
-            // (it will show again on the next normal launch) and let the handler open Pro.
-            if (!skipWhatsNew) {
-                // User HAS completed onboarding - show What's New screen instead
-                // Skip WhatsNewActivity on Wear OS: WebView is not supported
-                if (!RuntimeCompat.isWatchDevice(this)) {
-                    Intent intent = new Intent(this, com.fadcam.ui.WhatsNewActivity.class);
-                    startActivity(intent);
-                }
-                finish(); // Finish this activity so it's not in the back stack
-                return;
+            // User HAS completed onboarding - show What's New screen instead
+            // Skip WhatsNewActivity on Wear OS: WebView is not supported
+            if (!RuntimeCompat.isWatchDevice(this)) {
+                Intent intent = new Intent(this, com.fadcam.ui.WhatsNewActivity.class);
+                startActivity(intent);
             }
+            finish(); // Finish this activity so it's not in the back stack
+            return;
         }
 
         // Now that we know we're not showing onboarding, continue with normal
@@ -705,8 +689,6 @@ public class MainActivity extends AppCompatActivity {
         // same behaviour without duplicating it.
         com.fadcam.ui.SideSheet.install(getSupportFragmentManager());
 
-        // A weekly-notification tap routes through Home first, so backing out of Pro
-        // returns to the app (and the after-Pro confirmation) instead of the launcher.
         navItemSelectedListener = item -> {
             int itemId = item.getItemId();
             int targetPosition = -1;

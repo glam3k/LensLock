@@ -20,9 +20,12 @@ public final class BrandAssets {
      * The FadCam wordmark for this build: the Lite artwork (the same one the Lite home header
      * shows) or the Full one.
      */
+    /**
+     * The LensLock logo for this build. LensLock is a single product, so both the
+     * home header and the recording watermark use the app's own icon instead of
+     * the inherited FadCam wordmark.
+     */
     public static int logo() {
-        return BuildConfig.LITE_EDITION
-                ? R.drawable.fadcam_lite_header_icon
-                : R.drawable.menu_icon_unknown;
+        return R.drawable.ic_launcher_foreground;
     }
 }

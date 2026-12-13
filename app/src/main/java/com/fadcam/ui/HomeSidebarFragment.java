@@ -917,14 +917,6 @@ public class HomeSidebarFragment extends DialogFragment {
                     dismiss();
                 });
         else hideCard(view, R.id.card_update_beta);
-
-        if (r.hasPro) setupCard(view, R.id.card_update_pro, R.id.tv_pro_version,
-                cur, r.proVersion, () -> {
-                    ProUpdateBottomSheet.newInstance(r.proVersion, r.proUrl, cur)
-                            .show(getParentFragmentManager(), "ProSheet");
-                    dismiss();
-                });
-        else hideCard(view, R.id.card_update_pro);
     }
 
     private void setupCard(View v, int cardId, int verId, String cur, String latest, Runnable onClick) {
@@ -938,12 +930,7 @@ public class HomeSidebarFragment extends DialogFragment {
         // Determine colors based on card type
         int currentColor = 0xFFFF5252; // Default red for current version
         int newColor = 0xFF66BB6A;     // Default green for new version
-        
-        if (cardId == R.id.card_update_pro) {
-            currentColor = 0xFFFFFFFF;  // White for Pro current version
-            newColor = 0xFFFFD700;      // Gold for Pro new version
-        }
-        
+
         sp.setSpan(new android.text.style.ForegroundColorSpan(currentColor), 0, curEnd, 0);
         sp.setSpan(new android.text.style.ForegroundColorSpan(newColor), curEnd, text.length(), 0);
         t.setText(sp);

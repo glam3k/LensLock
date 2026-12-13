@@ -56,8 +56,6 @@
             android:paddingTop="40dp"
             android:paddingBottom="24dp">
 
-        <!-- Existing elements -->
-
         <ImageView
             android:id="@+id/app_icon"
             android:layout_width="100dp"
@@ -103,29 +101,9 @@
             android:gravity="center"
             android:text="@string/app_description"
             android:textColor="?attr/colorOnPrimary" />
-        
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/fadsec_info_card"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            app:cardBackgroundColor="?attr/colorDialog"
-            app:cardCornerRadius="8dp"
-            app:strokeColor="?attr/colorButton" >
 
-            <TextView
-                android:id="@+id/fadsec_info_text"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:padding="16dp"
-                android:text="@string/fadsec_info"
-                android:textColor="?attr/colorButton" />
-
-        </com.google.android.material.card.MaterialCardView>
-
-
-
-        <!-- Third-party attribution. The list itself is generated at build time. -->
+        <!-- Third-party attribution. The list itself is generated at build time.
+             Kept because LensLock is GPL-3.0 and must ship its license notices. -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/open_source_licenses_card"
             android:layout_width="match_parent"
@@ -198,64 +176,13 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center_horizontal"
-            android:layout_marginTop="32dp"
+            android:layout_marginTop="24dp"
             android:text="@string/view_source_code"
             app:icon="@drawable/ic_github"
             app:backgroundTint="?attr/colorDialog"
             android:textColor="?attr/colorOnPrimary"
             app:strokeColor="?attr/colorButton"
             app:iconTint="?attr/colorOnPrimary"/>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/donate_button"
-            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_horizontal"
-            android:layout_marginTop="16dp"
-            android:text="@string/support_on_patreon"
-            android:textColor="?attr/colorOnPrimary"
-            app:backgroundTint="?attr/colorButton"
-            app:icon="@drawable/ic_patreon"
-            app:iconTint="?attr/colorOnPrimary"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            android:text="@string/contact"
-            android:textStyle="bold"
-            android:textColor="?attr/colorHeading" />
-
-        <TextView
-            android:id="@+id/email_text"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:drawablePadding="8dp"
-            android:text="@string/send_email"
-            app:drawableStartCompat="@drawable/ic_email"
-            android:textColor="?attr/colorButton" />
-
-        <TextView
-            android:id="@+id/discord_text"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:drawablePadding="8dp"
-            android:text="@string/join_community"
-            app:drawableStartCompat="@drawable/ic_discord"
-            android:textColor="?attr/colorButton" />
-
-        <TextView
-            android:id="@+id/x_text"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:drawablePadding="8dp"
-            android:text="@string/follow_on_x"
-            app:drawableStartCompat="@drawable/ic_x"
-            android:textColor="?attr/colorButton" />
 
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/privacy_info_card"
@@ -313,42 +240,6 @@
             android:text="@string/copyright_info"
             android:textAlignment="center"
             android:textColor="?attr/colorButton" />
-
-        <!-- Added Footer Group -->
-        <LinearLayout
-            android:id="@+id/footerGroup"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:gravity="center_horizontal"
-            android:layout_marginTop="24dp">
-
-            <ImageView
-                android:id="@+id/ivFadSecLabLogo"
-                android:layout_width="80dp"
-                android:layout_height="wrap_content"
-                android:src="@drawable/fadseclab"
-                android:layout_marginBottom="0dp"
-                android:scaleType="centerInside"
-                android:adjustViewBounds="true"
-                android:contentDescription="@string/app_name"
-                android:layout_gravity="center_horizontal" />
-                
-            <TextView
-                android:id="@+id/tvAboutFooter"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:gravity="center"
-                android:paddingTop="8dp"
-                android:paddingBottom="16dp"
-                android:textSize="15sp"
-                android:textColor="?attr/colorOnPrimary"
-                android:textStyle="normal"
-                android:maxLines="1"
-                android:ellipsize="end"
-                android:importantForAccessibility="auto"
-                android:text="@string/patreon_footer_text" />
-        </LinearLayout>
         </LinearLayout>
     </ScrollView>
 

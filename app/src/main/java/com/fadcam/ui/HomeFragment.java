@@ -94,8 +94,6 @@ import com.fadcam.VideoCodec;
 import com.fadcam.services.RecordingService;
 import com.fadcam.services.TorchService;
 import com.fadcam.dualcam.service.DualCameraRecordingService;
-import com.fadcam.pro.ProReminderManager;
-import com.fadcam.pro.ProReminderNotification;
 import com.fadcam.ui.helpers.HomeFragmentHelper;
 import com.fadcam.ui.components.ModeSwitcherComponent;
 import com.fadcam.utils.DebouncedRunnable;
@@ -129,19 +127,7 @@ public class HomeFragment extends BaseFragment {
 
     private static final String TAG = "HomeFragment";
     private static final long UPDATE_CHECK_INTERVAL_MS = 60L * 60L * 1000L;
-    private static final long PRO_REMINDER_SETTLE_MS = 1500L;
-    private static final long AFTER_PRO_SETTLE_MS = 350L;
 
-    private final Runnable proReminderRunnable = this::maybeShowProReminder;
-    private final Runnable afterProRunnable = this::showAfterProIfPending;
-    /**
-     * The dossier only opens after a recording finishes in this session, so opening the app
-     * to start an urgent recording never puts a modal upsell in the way. Reset by process
-     * death; design mode bypasses it for previews.
-     */
-    private boolean proReminderAfterRecording;
-    /** A cold start can still be laying out Home when the first check fires; retry briefly. */
-    private int proReminderVisibilityRetries;
     /** Plain AlertDialogs are not fragments, so track the one Home may be showing. */
     private AlertDialog visibleAlertDialog;
     private static final int LOCATION_PERMISSION_REQUEST_CODE = 100;
@@ -1834,10 +1820,6 @@ public class HomeFragment extends BaseFragment {
         VideoStatsCache.invalidateStats(sharedPreferencesManager);
         com.fadcam.data.VideoIndexRepository.getInstance(requireContext()).invalidateIndex();
         updateStats(); // Will query Room DB (fast) then background delta scan updates it
-        if (BuildConfig.ENABLE_PRO_REMINDER) {
-            proReminderAfterRecording = true;
-            scheduleProReminderCheck(2000L);
-        }
     }
 
     // Inside HomeFragment.java
@@ -2031,7 +2013,6 @@ public class HomeFragment extends BaseFragment {
     @Override
     public void onStop() {
         super.onStop();
-        removeProReminderCallbacks();
         // unregisterStatsReceiver(); // Unregister receiver when fragment stops
 
         FLog.d(TAG, "HomeFragment stopped");
@@ -2184,148 +2165,6 @@ public class HomeFragment extends BaseFragment {
         // Start bubble rotation animation when visible (battery optimization)
         startBubbleRotation();
         isLaunchingPhotoCapture = false;
-
-        // The Pro reminder waits for the screen to settle, then re-checks every safe guard.
-        // The after-Pro confirmation is one-shot; this also covers process death while the
-        // Pro screen was open. Ownership builds compile this flag false and schedule nothing.
-        if (BuildConfig.ENABLE_PRO_REMINDER) {
-            proReminderVisibilityRetries = 0;
-            scheduleAfterProCheck(AFTER_PRO_SETTLE_MS);
-            scheduleProReminderCheck(PRO_REMINDER_SETTLE_MS);
-        }
-    }
-
-    private void scheduleProReminderCheck(long delayMs) {
-        View root = getView();
-        if (root == null) return;
-        root.removeCallbacks(proReminderRunnable);
-        root.postDelayed(proReminderRunnable, delayMs);
-    }
-
-    private void scheduleAfterProCheck(long delayMs) {
-        View root = getView();
-        if (root == null) return;
-        root.removeCallbacks(afterProRunnable);
-        root.postDelayed(afterProRunnable, delayMs);
-    }
-
-    private void removeProReminderCallbacks() {
-        View root = getView();
-        if (root == null) return;
-        root.removeCallbacks(proReminderRunnable);
-        root.removeCallbacks(afterProRunnable);
-    }
-
-    /**
-     * Shows the weekly Pro prompt only on a settled, focused Home screen. Never during a
-     * recording/preview, never over a sheet/dialog, never from a shortcut or background start.
-     */
-    private void maybeShowProReminder() {
-        if (!BuildConfig.ENABLE_PRO_REMINDER || !ProReminderManager.isSupported()) return;
-        if (!isAdded() || getContext() == null || getActivity() == null) return;
-        if (isHidden() || !isResumed()) return;
-        if (!isVisible()) {
-            // The fragment can be resumed a frame or two before its view is actually shown
-            // on a slow cold start. Retry briefly instead of dropping this visit entirely.
-            if (proReminderVisibilityRetries++ < 6) {
-                scheduleProReminderCheck(500L);
-            }
-            return;
-        }
-        proReminderVisibilityRetries = 0;
-        if (recordingState != RecordingState.NONE
-                || isPreviewOnlyActive || isPreviewOnlyStartPending
-                || isLaunchingPhotoCapture) return;
-        if (isScreenRecordingActive()) return;
-        if (getActivity().isFinishing() || getActivity().isDestroyed()) return;
-        if (!getActivity().hasWindowFocus()) return;
-        if (getParentFragmentManager().isStateSaved()) return;
-        if (isProReminderDialogShowing() || hasVisibleDialogOrSheet()) return;
-
-        if (ProReminderManager.isAfterProPending(requireContext())) {
-            showAfterProIfPending();
-            return;
-        }
-
-        // Both touchpoints are mandatory. If the alarm was late/missed, or the app opened
-        // first, post the notification now and only then raise the dossier. shouldPostNotification
-        // covers both the first cycle (3 days + one recording) and the 7-day alarm cycles, and
-        // it also respects the notification permission/channel state.
-        if (ProReminderManager.shouldPostNotification(requireContext())) {
-            if (ProReminderNotification.post(requireContext())) {
-                ProReminderManager.markNotificationPosted(requireContext());
-            }
-        }
-
-        // The tray notification is asynchronous, but the card is modal. Only raise it at a
-        // natural boundary - right after a recording finishes. If the user does not record,
-        // fall back to the first Home visit after day six of the cycle.
-        if (!proReminderAfterRecording) {
-            long fallbackAt = ProReminderManager.getCardFallbackAt(requireContext());
-            if (fallbackAt <= 0L || System.currentTimeMillis() < fallbackAt) {
-                return;
-            }
-        }
-
-        int copyIndex = ProReminderManager.claimPresentation(requireContext());
-        if (copyIndex < 0) return;
-        // Do not cancel the tray notification here: both touchpoints are required in a cycle.
-        try {
-            ProReminderDialogFragment.newInstance(copyIndex)
-                    .show(getParentFragmentManager(), ProReminderDialogFragment.TAG);
-        } catch (IllegalStateException e) {
-            ProReminderManager.releaseClaim(requireContext());
-        }
-    }
-
-    private void showAfterProIfPending() {
-        if (!BuildConfig.ENABLE_PRO_REMINDER || !ProReminderManager.isSupported()) return;
-        if (!isAdded() || getContext() == null || getActivity() == null) return;
-        if (isHidden() || !isResumed() || !isVisible()) return;
-        if (isScreenRecordingActive()) return;
-        if (recordingState != RecordingState.NONE
-                || isPreviewOnlyActive || isPreviewOnlyStartPending
-                || isLaunchingPhotoCapture) return;
-        if (getParentFragmentManager().isStateSaved()) return;
-        if (isAfterProDialogShowing() || hasVisibleDialogOrSheet()) return;
-        if (!ProReminderManager.isAfterProPending(requireContext())) return;
-        try {
-            // Do not stack a fresh reminder behind the confirmation in the same Home visit.
-            View root = getView();
-            if (root != null) root.removeCallbacks(proReminderRunnable);
-            new ProReminderAfterDialogFragment()
-                    .show(getParentFragmentManager(), ProReminderAfterDialogFragment.TAG);
-        } catch (IllegalStateException ignored) {
-        }
-    }
-
-    private boolean isAfterProDialogShowing() {
-        try {
-            Fragment fragment = getParentFragmentManager()
-                    .findFragmentByTag(ProReminderAfterDialogFragment.TAG);
-            return fragment instanceof DialogFragment && fragment.isAdded();
-        } catch (Exception e) {
-            return false;
-        }
-    }
-
-    private boolean isScreenRecordingActive() {
-        try {
-            return SharedPreferencesManager.getInstance(requireContext())
-                    .isScreenRecordingInProgress();
-        } catch (Exception e) {
-            return false;
-        }
-    }
-
-    private boolean isProReminderDialogShowing() {
-        try {
-            Fragment fragment = getParentFragmentManager()
-                    .findFragmentByTag(ProReminderDialogFragment.TAG);
-            return fragment instanceof DialogFragment && fragment.isAdded();
-        } catch (Exception e) {
-            return false;
-        }
     }
 
     /** Shows a plain AlertDialog and remembers it for the safe-screen guard. */
@@ -2336,42 +2175,6 @@ public class HomeFragment extends BaseFragment {
             if (visibleAlertDialog == d) visibleAlertDialog = null;
         });
         dialog.show();
-    }
-
-    private boolean hasVisibleDialogOrSheet() {
-        try {
-            if (visibleAlertDialog != null && visibleAlertDialog.isShowing()) return true;
-            if (hasVisibleDialogOrSheet(getParentFragmentManager().getFragments())) return true;
-            if (hasVisibleDialogOrSheet(getChildFragmentManager().getFragments())) return true;
-            if (getActivity() != null) {
-                View overlay = getActivity().findViewById(R.id.overlay_fragment_container);
-                if (overlay != null && overlay.getVisibility() == View.VISIBLE) return true;
-            }
-        } catch (Exception ignored) {
-        }
-        return false;
-    }
-
-    private boolean hasVisibleDialogOrSheet(List<Fragment> fragments) {
-        if (fragments == null) return false;
-        for (Fragment fragment : fragments) {
-            if (fragment instanceof DialogFragment && fragment.isAdded()
-                    && !fragment.isHidden()) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    private void dismissProReminderDialog() {
-        try {
-            Fragment fragment = getParentFragmentManager()
-                    .findFragmentByTag(ProReminderDialogFragment.TAG);
-            if (fragment instanceof DialogFragment) {
-                ((DialogFragment) fragment).dismissAllowingStateLoss();
-            }
-        } catch (Exception ignored) {
-        }
     }
 
     private void clearPreviewOnlyPendingState(boolean resetHintText) {
@@ -4760,62 +4563,7 @@ public class HomeFragment extends BaseFragment {
         // the duplicate block that animated the wrapper here was removed (it
         // caused the control row to re-center with a slide on cold start).
 
-        View btnGetPro = view.findViewById(R.id.btnGetPro);
-        View proBadgeDot = view.findViewById(R.id.proBadgeDot);
-        
-        if (btnGetPro != null) {
-            // The pill states what this APK IS: owners see their tier, everyone else is invited
-            // to it. The screen behind it switches to the owner view on the same signal.
-            String runningTier = com.fadcam.BuildConfig.TIER;
-            boolean isProBuild = !"FREE".equals(runningTier);
-            if (isProBuild && btnGetPro instanceof android.widget.TextView) {
-                ((android.widget.TextView) btnGetPro).setText(
-                        "PRO_PLUS".equals(runningTier)
-                                ? R.string.pro_screen_tier_plus
-                                : R.string.pro_screen_tier);
-            }
-            btnGetPro.setContentDescription(getString(isProBuild
-                    ? R.string.pro_screen_navigation_owned : R.string.pro_screen_navigation));
-            // Update badge visibility based on pro feature state
-            if (proBadgeDot != null) {
-                if (isProBuild) {
-                    // Owners already have it — an upsell dot would be noise.
-                    proBadgeDot.setVisibility(View.GONE);
-                } else {
-                    try {
-                        MainActivity mainActivity = (MainActivity) getActivity();
-                        if (mainActivity != null && mainActivity.shouldShowProBadge()) {
-                            proBadgeDot.setVisibility(View.VISIBLE);
-                        } else {
-                            proBadgeDot.setVisibility(View.GONE);
-                        }
-                    } catch (Exception e) {
-                        FLog.e(TAG, "Error checking pro badge state", e);
-                    }
-                }
-            }
-            
-            btnGetPro.setOnClickListener(v -> {
-                // Mark pro feature as seen when clicking Pro button
-                try {
-                    com.fadcam.ui.utils.NewFeatureManager.markFeatureAsSeen(requireContext(), "pro");
-                    // Hide badge after clicking
-                    if (proBadgeDot != null) {
-                        proBadgeDot.setVisibility(View.GONE);
-                    }
-                } catch (Exception e) {
-                    FLog.e(TAG, "Error marking pro as seen", e);
-                }
-                
-                // Open FadCam Pro Activity; its own cinematic is the entrance.
-                Intent intent = new Intent(getActivity(), FadCamProActivity.class);
-                intent.addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION);
-                startActivity(intent);
-                if (getActivity() != null) {
-                    getActivity().overridePendingTransition(0, 0);
-                }
-            });
-        }
+        // (Get Pro button removed — LensLock has no Pro upsell)
 
         // -----
         View headerBar = view.findViewById(R.id.header_bar);
@@ -8091,9 +7839,6 @@ public class HomeFragment extends BaseFragment {
 
             if (count > 0) {
                 lastKnownVideoCount = count;
-                if (BuildConfig.ENABLE_PRO_REMINDER) {
-                    ProReminderManager.markSuccessfulRecording(requireContext());
-                }
             }
             if (bytes > 0) lastKnownSizeMB = bytes / (1024L * 1024L);
 
@@ -8138,9 +7883,6 @@ public class HomeFragment extends BaseFragment {
 
                 if (videoCount[0] > 0) {
                     lastKnownVideoCount = videoCount[0];
-                    if (BuildConfig.ENABLE_PRO_REMINDER && getContext() != null) {
-                        ProReminderManager.markSuccessfulRecording(getContext());
-                    }
                 }
                 if (sizeInMB[0] > 0) lastKnownSizeMB = sizeInMB[0];
 
@@ -12855,8 +12597,6 @@ public class HomeFragment extends BaseFragment {
             }
         } else {
             // Tab switched away — pause heavy operations
-            removeProReminderCallbacks();
-            dismissProReminderDialog();
             pauseUpdateHandlers();
             if (!isLaunchingPhotoCapture) {
                 stopBubbleRotation();

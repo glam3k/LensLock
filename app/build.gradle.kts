@@ -32,8 +32,8 @@ android {
         minSdk = 24
         targetSdk = 36
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 45
+        versionName = "4.5.0"
         buildConfigField("boolean", "LITE_EDITION", "false")
         buildConfigField("boolean", "ENABLE_PRO_REMINDER", "false")
         buildConfigField("String", "TIER", "\"FREE\"")
