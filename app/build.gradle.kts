@@ -3,6 +3,7 @@ import java.util.Properties
 
 plugins {
     alias(libs.plugins.androidApplication)
+    alias(libs.plugins.kotlinAndroid)
     alias(libs.plugins.licenseReport)
 }
 
@@ -193,6 +194,12 @@ android {
         checkReleaseBuilds = false
         disable += "MissingTranslation"
         disable += "WearPasswordInput"
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
 }
 

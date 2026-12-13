@@ -75,24 +75,22 @@ class VolumeDoubleTapService : AccessibilityService() {
     }
 
     private fun handleTrigger(triggerType: String) {
-        val (actionType, customString) = when (triggerType) {
-            "volume_down" -> com.fadcam.camera.CameraSettingsRepository.ActionType.valueOf(
-                android.content.SharedPreferences.Editor().putString("action_volume_down", "LOG").toString()
-            ) to com.fadcam.camera.CameraSettingsRepository.getCustomString("custom_string_volume_down")
-            "volume_up" -> com.fadcam.camera.CameraSettingsRepository.ActionType.valueOf(
-                android.content.SharedPreferences.Editor().putString("action_volume_up", "LOG").toString()
-            ) to com.fadcam.camera.CameraSettingsRepository.getCustomString("custom_string_volume_up")
-            "both_volumes" -> com.fadcam.camera.CameraSettingsRepository.ActionType.valueOf(
-                android.content.SharedPreferences.Editor().putString("action_both_volumes", "LOG").toString()
-            ) to com.fadcam.camera.CameraSettingsRepository.getCustomString("custom_string_both_volumes")
-            else -> com.fadcam.camera.CameraSettingsRepository.ActionType.NONE to ""
+        val actionType = when (triggerType) {
+            "volume_down" -> settings.volumeDownAction
+            "volume_up" -> settings.volumeUpAction
+            "both_volumes" -> settings.bothVolumesAction
+            else -> com.fadcam.camera.CameraSettingsRepository.ActionType.NONE
         }
-        
+
         if (actionType == com.fadcam.camera.CameraSettingsRepository.ActionType.NONE) return
-        
+
         val message = when (actionType) {
-            com.fadcam.camera.CameraSettingsRepository.ActionType.LOG -> "Trigger executed"
-            com.fadcam.camera.CameraSettingsRepository.ActionType.CUSTOM_STRING -> customString
+            com.fadcam.camera.CameraSettingsRepository.ActionType.CUSTOM_STRING -> when (triggerType) {
+                "volume_down" -> settings.volumeDownCustomString
+                "volume_up" -> settings.volumeUpCustomString
+                "both_volumes" -> settings.bothVolumesCustomString
+                else -> ""
+            }
             else -> "Trigger executed"
         }
         
