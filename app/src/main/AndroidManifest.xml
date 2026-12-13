@@ -117,6 +117,35 @@
             <category android:name="android.intent.category.LAUNCHER" />
         </intent-filter>
     </activity>
+    
+    <!-- App Icon Switcher (activity aliases for icon switching) -->
+    <activity-alias
+        android:name=".MainActivity.DefaultIcon"
+        android:enabled="true"
+        android:exported="true"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:targetActivity=".MainActivity">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity-alias>
+
+    <activity-alias
+        android:name=".MainActivity.FadedIcon"
+        android:enabled="false"
+        android:exported="true"
+        android:label="LensLock"
+        android:icon="@mipmap/ic_launcher_faded"
+        android:roundIcon="@mipmap/ic_launcher_faded_round"
+        android:targetActivity=".MainActivity">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity-alias>
 
     <!-- Volume double-tap trigger accessibility service -->
     <service
