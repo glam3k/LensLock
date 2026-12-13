@@ -167,9 +167,7 @@ public class OnboardingActivity extends AppIntro
 
         // Add slides in the correct sequence
         addSlide(AppIntroCustomLayoutFragment.newInstance(R.layout.onboarding_intro_slide));
-        addSlide(new OnboardingCapabilitiesFragment());
         addSlide(new OnboardingPermissionsFragment());
-        addSlide(new OnboardingHumanFragment());
 
         // Hide only the Done button while keeping navigation buttons
         setSkipButtonEnabled(false); // No skip button needed
@@ -253,12 +251,8 @@ public class OnboardingActivity extends AppIntro
                     }
                     acceptedPage = position;
                     updateNavigationButtons(position);
-                    viewPager.post(() -> notifyCapabilitiesPage(
-                            toLogicalPage(viewPager.getCurrentItem()) == 1));
-                    viewPager.postDelayed(() -> notifyCapabilitiesPage(
-                            toLogicalPage(viewPager.getCurrentItem()) == 1), 220L);
                     viewPager.post(() -> {
-                        if (toLogicalPage(viewPager.getCurrentItem()) == 2) notifyPermissionsPage();
+                        if (toLogicalPage(viewPager.getCurrentItem()) == 1) notifyPermissionsPage();
                     });
                 }
 
@@ -572,10 +566,6 @@ public class OnboardingActivity extends AppIntro
     /** True when the slide at {@code page} has been read/granted enough to leave. */
     private boolean isPagePolicyRespected(int page) {
         if (page == 1) {
-            OnboardingCapabilitiesFragment capabilities = findCapabilitiesFragment();
-            return capabilities == null || capabilities.isPolicyRespected();
-        }
-        if (page == 2) {
             OnboardingPermissionsFragment permissions = findPermissionsFragment();
             return permissions == null || permissions.isPolicyRespected();
         }
@@ -613,9 +603,7 @@ public class OnboardingActivity extends AppIntro
      */
     private int logicalSlideIndex(Fragment fragment) {
         if (fragment instanceof AppIntroCustomLayoutFragment) return 0;
-        if (fragment instanceof OnboardingCapabilitiesFragment) return 1;
-        if (fragment instanceof OnboardingPermissionsFragment) return 2;
-        if (fragment instanceof OnboardingHumanFragment) return 3;
+        if (fragment instanceof OnboardingPermissionsFragment) return 1;
         return -1;
     }
 
@@ -628,8 +616,8 @@ public class OnboardingActivity extends AppIntro
         ViewPager viewPager = findViewById(com.github.appintro.R.id.view_pager);
         if (viewPager == null) return;
 
-        // The pager adapter can arrive after the first resume; the flow always has 4 slides.
-        int slideCount = viewPager.getAdapter() == null ? 4 : viewPager.getAdapter().getCount();
+        // Two slides: intro (0) and permissions (1).
+        int slideCount = viewPager.getAdapter() == null ? 2 : viewPager.getAdapter().getCount();
         position = toLogicalPage(position);
         isFirstSlide = position == 0;
         isLastSlide = position == slideCount - 1;
@@ -637,13 +625,6 @@ public class OnboardingActivity extends AppIntro
         // The library's own arrows and indicator stay out of the way; the dock owns them.
         if (backButton != null) backButton.setVisibility(View.GONE);
         if (nextButton != null) nextButton.setVisibility(View.GONE);
-
-        if (position == 1 && !capabilitiesNextRevealed) {
-            OnboardingCapabilitiesFragment capabilities = findCapabilitiesFragment();
-            if (capabilities != null && capabilities.isAtBottom()) {
-                capabilitiesNextRevealed = true;
-            }
-        }
 
         if (dockBack != null) {
             dockBack.setVisibility(View.VISIBLE);
@@ -653,18 +634,14 @@ public class OnboardingActivity extends AppIntro
             dockIndicator.selectPosition(position);
         }
 
-        // The gate itself never depends on the hint: the arrow stays muted until the
-        // showcase has actually been read to the end.
-        boolean scrollGate = position == 1 && !capabilitiesNextRevealed;
         boolean permissionsBlocked = false;
-        if (position == 2) {
+        if (position == 1) {
             OnboardingPermissionsFragment permissions = findPermissionsFragment();
-            permissionsBlocked = permissions == null || !permissions.isPolicyRespected();
+            permissionsBlocked = permissions != null && !permissions.isPolicyRespected();
         }
-        setDockNextVisible(!isLastSlide,
-                !isLastSlide && !scrollGate && !permissionsBlocked);
+        setDockNextVisible(!isLastSlide, !isLastSlide && !permissionsBlocked);
         setDockDoneVisible(isLastSlide);
-        setScrollHintVisible(scrollGate);
+        setScrollHintVisible(false);
     }
 
     /** TV/D-pad focus feedback: a quiet scale around the dock control. */
@@ -822,12 +799,7 @@ public class OnboardingActivity extends AppIntro
 
     @Override
     public void onCapabilitiesScrollState(boolean atBottom) {
-        // The gate is live: scrolling back up brings the cue and the quiet arrow back.
-        capabilitiesNextRevealed = atBottom;
-        ViewPager pager = findViewById(com.github.appintro.R.id.view_pager);
-        if (pager != null && toLogicalPage(pager.getCurrentItem()) == 1) {
-            updateNavigationButtons(1);
-        }
+        // Capabilities slide removed from LensLock onboarding.
     }
 
     @Override
@@ -921,7 +893,7 @@ public class OnboardingActivity extends AppIntro
         dockIndicator.setDotSize(dotSize);
         dockIndicator.setDotMargin(dotMargin);
         View dots = dockIndicator.newInstance(this);
-        dockIndicator.initialize(4);
+        dockIndicator.initialize(2);
         dots.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         LinearLayout.LayoutParams dotsLp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -952,6 +924,7 @@ public class OnboardingActivity extends AppIntro
         done.setImageResource(R.drawable.ic_check);
         done.setColorFilter(ContextCompat.getColor(this, R.color.pro_gold));
         done.setContentDescription(getString(R.string.onboarding_done));
+        done.setOnClickListener(v -> finishOnboarding());
         done.setVisibility(View.INVISIBLE);
 
         FrameLayout slot = new FrameLayout(this);
@@ -1158,10 +1131,8 @@ public class OnboardingActivity extends AppIntro
         if (pager != null) {
             pager.post(() -> updateNavigationButtons(pager.getCurrentItem()));
             pager.postDelayed(() -> updateNavigationButtons(pager.getCurrentItem()), 240L);
-            pager.post(() -> notifyCapabilitiesPage(toLogicalPage(pager.getCurrentItem()) == 1));
-            pager.postDelayed(() -> notifyCapabilitiesPage(toLogicalPage(pager.getCurrentItem()) == 1), 240L);
             pager.post(() -> {
-                if (toLogicalPage(pager.getCurrentItem()) == 2) notifyPermissionsPage();
+                if (toLogicalPage(pager.getCurrentItem()) == 1) notifyPermissionsPage();
             });
         }
     }
@@ -1174,7 +1145,7 @@ public class OnboardingActivity extends AppIntro
     private OnboardingPermissionsFragment findPermissionsFragment() {
         Fragment target = getSupportFragmentManager().findFragmentByTag(
                 "android:switcher:" + com.github.appintro.R.id.view_pager + ":"
-                        + toAdapterPage(2));
+                        + toAdapterPage(1));
         if (target instanceof OnboardingPermissionsFragment) {
             return (OnboardingPermissionsFragment) target;
         }
@@ -1189,8 +1160,8 @@ public class OnboardingActivity extends AppIntro
     /** Called by the permission slide whenever the grant state changes. */
     public void onPermissionsStateChanged() {
         ViewPager pager = findViewById(com.github.appintro.R.id.view_pager);
-        if (pager != null && toLogicalPage(pager.getCurrentItem()) == 2) {
-            updateNavigationButtons(2);
+        if (pager != null && toLogicalPage(pager.getCurrentItem()) == 1) {
+            updateNavigationButtons(1);
         }
     }
 

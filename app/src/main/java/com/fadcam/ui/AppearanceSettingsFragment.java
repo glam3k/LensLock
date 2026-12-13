@@ -62,7 +62,6 @@ public class AppearanceSettingsFragment extends Fragment {
         );
         setupThemeRow(view);
         setupLanguageRow(view);
-        setupAppIconRow(view);
         setupSplashScreenRow(view);
         setupTabTransitionRow(view);
         setupEyeColorRow(view);
@@ -421,79 +420,6 @@ public class AppearanceSettingsFragment extends Fragment {
     }
 
 
-    private void setupAppIconRow(View root) {
-        View row = root.findViewById(R.id.row_app_icon);
-        TextView value = root.findViewById(R.id.value_app_icon);
-        if (row == null || value == null) return;
-        String currentIcon =
-            sharedPreferencesManager.sharedPreferences.getString(
-                Constants.PREF_APP_ICON,
-                Constants.APP_ICON_DEFAULT
-            );
-        setAppIconButtonText(value, currentIcon);
-        row.setOnClickListener(v -> showAppIconSelectionDialog(value));
-    }
-
-    private void setAppIconButtonText(TextView button, String key) {
-        if (Constants.APP_ICON_FADED.equals(key)) {
-            button.setText(getString(R.string.app_icon_faded));
-        } else {
-            button.setText(getString(R.string.app_icon_default));
-        }
-    }
-
-    /** Icon option: original label string + descriptive codename badge (like shortcuts). */
-    private com.fadcam.ui.picker.OptionItem iconOption(String key, String label, String badge, int mipmap) {
-        return new com.fadcam.ui.picker.OptionItem(
-            key, label, null, null, mipmap, null, null, null, null,
-            badge, R.drawable.badge_icon_codename, null);
-    }
-
-    private void showAppIconSelectionDialog(TextView valueView) {
-        final String resultKey = "picker_result_app_icon";
-        getParentFragmentManager().setFragmentResultListener(
-                resultKey,
-                this,
-                (k, b) -> {
-                    if (
-                        b.containsKey(
-                            com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SELECTED_ID
-                        )
-                    ) {
-                        String id = b.getString(
-                            com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SELECTED_ID
-                        );
-                        if (id != null) {
-                            updateAppIcon(id);
-                            setAppIconButtonText(valueView, id);
-                        }
-                    }
-                }
-            );
-        java.util.ArrayList<com.fadcam.ui.picker.OptionItem> items =
-            new java.util.ArrayList<>();
-        // Only the two launcher aliases that still exist in the manifest.
-        items.add(
-            iconOption(Constants.APP_ICON_DEFAULT, getString(R.string.app_icon_default), "Original", R.mipmap.ic_launcher)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_FADED, getString(R.string.app_icon_faded), "Faded", R.mipmap.ic_launcher_faded)
-        );
-        String current = sharedPreferencesManager.sharedPreferences.getString(
-            Constants.PREF_APP_ICON,
-            Constants.APP_ICON_DEFAULT
-        );
-        com.fadcam.ui.picker.PickerBottomSheetFragment sheet =
-            com.fadcam.ui.picker.PickerBottomSheetFragment.newInstanceGrid(
-                getString(R.string.setting_app_icon_title),
-                items,
-                current,
-                resultKey,
-                getString(R.string.helper_app_icon_option)
-            );
-        sheet.show(getParentFragmentManager(), "app_icon_picker_sheet");
-    }
-
     // -------------- Splash Screen picker -----------
     private void setupSplashScreenRow(View root) {
         View row = root.findViewById(R.id.row_splash_screen);
@@ -638,37 +564,6 @@ public class AppearanceSettingsFragment extends Fragment {
                 getString(R.string.helper_tab_transition_speed)
             );
         sheet.show(getParentFragmentManager(), "tab_transition_picker_sheet");
-    }
-
-    private void updateAppIcon(String iconKey) {
-        PackageManager pm = requireContext().getPackageManager();
-        ComponentName defaultIcon = new ComponentName(
-            requireContext(), "com.fadcam.MainActivity.DefaultIcon");
-        ComponentName fadedIcon = new ComponentName(
-            requireContext(), "com.fadcam.MainActivity.FadedIcon");
-
-        boolean useFaded = Constants.APP_ICON_FADED.equals(iconKey);
-        pm.setComponentEnabledSetting(
-            useFaded ? defaultIcon : fadedIcon,
-            PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
-            PackageManager.DONT_KILL_APP);
-        pm.setComponentEnabledSetting(
-            useFaded ? fadedIcon : defaultIcon,
-            PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
-            PackageManager.DONT_KILL_APP);
-
-        sharedPreferencesManager.sharedPreferences
-            .edit()
-            .putString(Constants.PREF_APP_ICON,
-                useFaded ? Constants.APP_ICON_FADED : Constants.APP_ICON_DEFAULT)
-            .apply();
-        Toast.makeText(
-            requireContext(), R.string.app_icon_changed, Toast.LENGTH_LONG).show();
-        try {
-            com.fadcam.shortcuts.ShortcutsManager sm =
-                new com.fadcam.shortcuts.ShortcutsManager(requireContext());
-            sm.refreshShortcuts();
-        } catch (Exception ignored) {}
     }
 
     // -------------- Header Logo Style Picker -----------
