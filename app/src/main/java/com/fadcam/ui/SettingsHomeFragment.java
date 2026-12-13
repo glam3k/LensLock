@@ -516,15 +516,6 @@ public class SettingsHomeFragment extends BaseFragment {
                 if (f != null) openSubFragment(f);
             });
         }
-        bindRow(root, R.id.group_thermal_guardian, () -> {
-            android.widget.Toast.makeText(requireContext(), R.string.mini_app_coming_soon_desc, android.widget.Toast.LENGTH_SHORT).show();
-        });
-        bindRow(root, R.id.group_audio_vision, () -> {
-            android.widget.Toast.makeText(requireContext(), R.string.mini_app_coming_soon_desc, android.widget.Toast.LENGTH_SHORT).show();
-        });
-        bindRow(root, R.id.group_scheduled_recording, () -> {
-            android.widget.Toast.makeText(requireContext(), R.string.mini_app_coming_soon_desc, android.widget.Toast.LENGTH_SHORT).show();
-        });
         bindRow(root, R.id.group_automation, () -> openSubFragment(new AutomationSettingsFragment()));
         bindRow(root, R.id.group_widgets, () -> openSubFragment(new ShortcutsSettingsFragment()));
         bindRow(root, R.id.group_notifications, () -> openSubFragment(new NotificationSettingsFragment()));
@@ -599,14 +590,8 @@ public class SettingsHomeFragment extends BaseFragment {
         });
         int[] ids = {R.id.mode_selector_btn, R.id.group_screen_recording, R.id.group_digital_forensics,
                 R.id.header_advanced, R.id.group_card_advanced_nav, R.id.header_mini_apps,
-                R.id.group_mini_torch, R.id.group_mini_compass, R.id.group_mini_sound_meter,
-                R.id.group_mini_sensor, R.id.group_mini_speedometer, R.id.group_mini_clinometer,
-                R.id.group_mini_qr_scanner, R.id.group_mini_pedometer, R.id.group_mini_metal_detector,
-                R.id.group_mini_parking_marker, R.id.group_mini_qr_generator};
-        int[] miniIds = {R.id.group_mini_torch, R.id.group_mini_compass, R.id.group_mini_sound_meter,
-                R.id.group_mini_sensor, R.id.group_mini_speedometer, R.id.group_mini_clinometer,
-                R.id.group_mini_qr_scanner, R.id.group_mini_pedometer, R.id.group_mini_metal_detector,
-                R.id.group_mini_parking_marker, R.id.group_mini_qr_generator};
+                R.id.group_mini_torch, R.id.group_mini_qr_scanner};
+        int[] miniIds = {R.id.group_mini_torch, R.id.group_mini_qr_scanner};
         java.util.Set<android.view.View> miniParents = new java.util.HashSet<>();
         for (int id : ids) {
             android.view.View v = root.findViewById(id);
@@ -633,9 +618,7 @@ public class SettingsHomeFragment extends BaseFragment {
         if (com.fadcam.BuildConfig.LITE_EDITION) {
             android.view.View header = root.findViewById(R.id.header_mini_apps);
             if (header != null) header.setVisibility(android.view.View.GONE);
-            int[] miniCardIds = {R.id.group_mini_torch, R.id.group_mini_compass, R.id.group_mini_sound_meter,
-                    R.id.group_mini_sensor, R.id.group_mini_speedometer, R.id.group_mini_clinometer,
-                    R.id.group_mini_qr_scanner, R.id.group_mini_pedometer, R.id.group_mini_metal_detector};
+            int[] miniCardIds = {R.id.group_mini_torch, R.id.group_mini_qr_scanner};
             for (int id : miniCardIds) {
                 android.view.View card = root.findViewById(id);
                 if (card != null) card.setVisibility(android.view.View.GONE);
@@ -650,38 +633,10 @@ public class SettingsHomeFragment extends BaseFragment {
                 FLog.w("SettingsHome", "Failed to open torch", e);
             }
         });
-        setupMiniCard(root, R.id.group_mini_compass, R.string.mini_app_compass_title,
-                R.string.mini_app_compass_desc, "explore", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "compass"));
-        setupMiniCard(root, R.id.group_mini_sound_meter, R.string.mini_app_sound_meter_title,
-                R.string.mini_app_sound_meter_desc, "graphic_eq", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "sound_meter"));
-        setupMiniCard(root, R.id.group_mini_sensor, R.string.mini_app_sensor_dashboard_title,
-                R.string.mini_app_sensor_dashboard_desc, "sensors", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "sensor_dashboard"));
-        setupMiniCard(root, R.id.group_mini_speedometer, R.string.mini_app_speedometer_title,
-                R.string.mini_app_speedometer_desc, "speed", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "speedometer"));
-        setupMiniCard(root, R.id.group_mini_clinometer, R.string.mini_app_clinometer_title,
-                R.string.mini_app_clinometer_desc, "architecture", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "clinometer"));
         setupMiniCard(root, R.id.group_mini_qr_scanner, R.string.mini_app_qr_scanner_title,
-                R.string.mini_app_qr_scanner_desc, "qr_code_scanner", 0, // no "Soon" badge — it's ready
-                () -> {
+                R.string.mini_app_qr_scanner_desc, "qr_code_scanner", 0, () -> {
                     com.fadcam.FeatureRegistry.features().openQrScanner(requireContext());
                 });
-        setupMiniCard(root, R.id.group_mini_pedometer, R.string.mini_app_pedometer_title,
-                R.string.mini_app_pedometer_desc, "directions_walk", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "pedometer"));
-        setupMiniCard(root, R.id.group_mini_metal_detector, R.string.mini_app_metal_detector_title,
-                R.string.mini_app_metal_detector_desc, "travel_explore", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "metal_detector"));
-        setupMiniCard(root, R.id.group_mini_parking_marker, R.string.mini_app_parking_marker_title,
-                R.string.mini_app_parking_marker_desc, "location_on", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "parking_marker"));
-        setupMiniCard(root, R.id.group_mini_qr_generator, R.string.mini_app_qr_generator_title,
-                R.string.mini_app_qr_generator_desc, "qr_code_2", R.string.mini_app_coming_soon,
-                () -> HomeSidebarFragment.showMiniAppComingSoon(this, "qr_generator"));
     }
 
     private void bindRow(View root, int id, Runnable action) {
@@ -713,10 +668,7 @@ public class SettingsHomeFragment extends BaseFragment {
     private void equalizeMiniCardRows(View root) {
         root.post(() -> {
             int[][] rows = {
-                {R.id.group_mini_torch, R.id.group_mini_qr_scanner, R.id.group_mini_sound_meter},
-                {R.id.group_mini_sensor, R.id.group_mini_speedometer, R.id.group_mini_clinometer},
-                {R.id.group_mini_compass, R.id.group_mini_pedometer, R.id.group_mini_metal_detector},
-                {R.id.group_mini_parking_marker, R.id.group_mini_qr_generator}
+                {R.id.group_mini_torch, R.id.group_mini_qr_scanner}
             };
             for (int[] row : rows) {
                 int maxHeight = 0;

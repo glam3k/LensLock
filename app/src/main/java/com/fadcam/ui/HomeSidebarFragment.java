@@ -271,19 +271,6 @@ public class HomeSidebarFragment extends DialogFragment {
             closeButton.setOnClickListener(v -> dismiss());
         }
 
-        // Profiles row (coming soon) — hidden in Lite edition
-        View profilesRow = view.findViewById(R.id.row_profiles);
-        if (profilesRow != null) {
-            if (com.fadcam.BuildConfig.LITE_EDITION) {
-                profilesRow.setVisibility(android.view.View.GONE);
-            } else {
-                profilesRow.setOnClickListener(v -> {
-                    showProfilesComingSoon();
-                    dismiss();
-                });
-            }
-        }
-
         // Tips row
         View tipsRow = view.findViewById(R.id.row_tips);
         if (tipsRow != null) {
@@ -673,25 +660,6 @@ public class HomeSidebarFragment extends DialogFragment {
             if (miniAppSeeAllRow != null) container.addView(miniAppSeeAllRow);
         } catch (Exception e) {
             FLog.w("HomeSidebar", "Failed to apply mini app visibility", e);
-        }
-    }
-
-    private void showProfilesComingSoon() {
-        try {
-            ArrayList<OptionItem> items = new ArrayList<>();
-            items.add(new OptionItem("profiles",
-                    "Set up multiple profiles with different configurations and switch between them instantly.\n\n"
-                    + "Example use cases:\n"
-                    + "• Low storage mode — reduced resolution & bitrate\n"
-                    + "• High quality mode — max resolution & FPS\n"
-                    + "• Night mode — optimized exposure settings\n"
-                    + "• Share profiles across devices", (String) null));
-            PickerBottomSheetFragment picker = PickerBottomSheetFragment.newInstance(
-                    "Profiles", items, "profiles", "profile_coming_soon",
-                    "Coming in a future update", true);
-            picker.show(getParentFragmentManager(), "profiles_coming_soon");
-        } catch (Exception e) {
-            FLog.w("HomeSidebar", "Failed to show profiles info", e);
         }
     }
 

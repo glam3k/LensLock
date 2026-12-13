@@ -52,51 +52,7 @@
             android:layout_marginEnd="0dp" app:dividerColor="#262626"/>
 
         <!-- Profiles placeholder -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="@drawable/settings_group_card_bg"
-            android:layout_marginTop="4dp"
-            android:clickable="true"
-            android:focusable="true">
 
-        <LinearLayout
-            android:id="@+id/row_profiles"
-            style="@style/SettingsGroupRow"
-            android:clickable="true" android:focusable="true"
-            android:minHeight="56dp">
-
-            <TextView android:layout_width="24dp" android:layout_height="24dp"
-                android:layout_marginEnd="16dp" android:fontFamily="@font/materialicons"
-                android:text="account_circle" android:textColor="?attr/colorHeading"
-                android:textSize="18sp" android:gravity="center"/>
-
-            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:orientation="vertical">
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="@string/sidebar_profiles" android:textColor="?attr/colorHeading"
-                    android:textSize="15sp" android:textStyle="bold"/>
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="@string/sidebar_profiles_desc"
-                    android:textColor="?attr/pickerTextSecondary" android:textSize="12sp"
-                    android:layout_marginTop="2dp"/>
-            </LinearLayout>
-
-            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical">
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="@string/mini_app_coming_soon"
-                    android:textColor="@android:color/white" android:textSize="9sp"
-                    android:textStyle="bold" android:textAllCaps="true"
-                    android:background="@drawable/bg_coming_soon_badge"
-                    android:paddingHorizontal="6dp" android:paddingVertical="2dp"/>
-                <ImageView android:layout_width="14dp" android:layout_height="14dp"
-                    android:layout_marginStart="6dp" android:src="@drawable/ic_arrow_right"
-                    app:tint="@android:color/darker_gray"/>
-            </LinearLayout>
-        </LinearLayout>
-        </LinearLayout>
 
         <!-- Group: Update Available -->
         <LinearLayout
