@@ -1219,16 +1219,9 @@ public class OnboardingActivity extends AppIntro
         // Log the change to verify it happened
         FLog.d("OnboardingActivity", "Onboarding marked as completed");
 
-        // START: Navigate to What's New screen after onboarding completes
-        // Show What's New screen if onboarding display is enabled (which it should be on first install)
-        // This ensures the What's New screen appears right after onboarding completes
-        // Skip WhatsNewActivity on Wear OS: WebView is not supported
-        if (!com.fadcam.utils.RuntimeCompat.isWatchDevice(this)) {
-            Intent intent = new Intent(this, WhatsNewActivity.class);
-            startActivity(intent);
-        }
+        // Go straight to the app; LensLock has no upstream What's New screen.
+        startActivity(new Intent(this, MainActivity.class));
         finish();
-        // END: Navigate to What's New screen after onboarding completes
     }
 
     /**

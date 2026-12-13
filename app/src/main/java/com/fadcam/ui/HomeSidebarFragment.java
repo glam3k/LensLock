@@ -284,15 +284,6 @@ public class HomeSidebarFragment extends DialogFragment {
             }
         }
 
-        // What's New row
-        View whatsNewRow = view.findViewById(R.id.row_whats_new);
-        if (whatsNewRow != null) {
-            whatsNewRow.setOnClickListener(v -> {
-                openWhatsNew();
-                dismiss();
-            });
-        }
-
         // Tips row
         View tipsRow = view.findViewById(R.id.row_tips);
         if (tipsRow != null) {
@@ -851,15 +842,6 @@ public class HomeSidebarFragment extends DialogFragment {
                 guard++;
             }
         }
-    }
-
-    private void openWhatsNew() {
-        // WhatsNewActivity uses WebView which is not supported on Wear OS — skip on watch.
-        try {
-            if (com.fadcam.utils.RuntimeCompat.isWatchDevice(requireContext())) return;
-        } catch (Exception ignored) {}
-        android.content.Intent intent = new android.content.Intent(requireContext(), com.fadcam.ui.WhatsNewActivity.class);
-        startActivity(intent);
     }
 
     private void openTipsPicker() {

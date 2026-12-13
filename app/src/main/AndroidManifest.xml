@@ -191,7 +191,6 @@
         </intent-filter>
     </activity>
     <activity android:name=".ui.OnboardingActivity" android:theme="@style/Theme.FadCam.Onboarding" />
-    <activity android:name=".ui.WhatsNewActivity" android:theme="@style/Theme.FadCam.WhatsNew" />
 
     <!-- Services and receivers remain unchanged -->
     <service android:name=".services.RecordingService" android:enabled="true" android:exported="false" android:foregroundServiceType="camera|microphone|location" />
