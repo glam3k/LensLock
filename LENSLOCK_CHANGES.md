@@ -301,4 +301,4 @@ GPL-3.0 (same as upstream FadCam)
 
 ---
 
-*Last updated: $(date)*
+*Last updated: 2025-12-12*
