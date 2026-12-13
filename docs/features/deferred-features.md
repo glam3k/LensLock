@@ -33,8 +33,8 @@ deferred and no longer listed in Settings:
 - Parking Marker
 - QR Generator
 
-The sidebar still carries a few of these behind a "Soon" placeholder; they should
-be removed from the sidebar when that mini-app reorder subsystem is pruned.
+The sidebar mini-app section lists the same two shipped tools only. The old
+reorder/info/"See all" surface was removed along with the placeholder rows.
 
 ## Modes
 
