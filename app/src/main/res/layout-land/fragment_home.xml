@@ -51,7 +51,7 @@
         </FrameLayout>
 
         <!-- App Title (centered) -->
-        <ImageView android:id="@+id/ivAppTitle" android:layout_width="@dimen/home_land_header_logo_w" android:layout_height="@dimen/home_land_header_logo_h" android:src="@drawable/menu_icon_unknown" android:translationX="@dimen/home_land_stroke" android:focusable="true" android:nextFocusUp="@+id/btnHamburgerMenu" android:nextFocusDown="@+id/btnGetPro" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+        <ImageView android:id="@+id/ivAppTitle" android:layout_width="@dimen/home_land_header_logo_w" android:layout_height="@dimen/home_land_header_logo_h" android:src="@drawable/ic_launcher_foreground" android:translationX="@dimen/home_land_stroke" android:focusable="true" android:nextFocusUp="@+id/btnHamburgerMenu" android:nextFocusDown="@+id/btnGetPro" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
 
         <!-- Golden Pro Button with Shimmer and Badge -->
         <FrameLayout
@@ -521,7 +521,7 @@
                             android:layout_width="@dimen/home_land_avatar"
                             android:layout_height="@dimen/home_land_avatar"
                             android:layout_gravity="center"
-                            android:src="@drawable/toggle_off"
+                            android:src="@drawable/ic_launcher_foreground"
                             android:scaleType="fitCenter"
                             android:contentDescription="@string/ui_preview_area" />
 
@@ -532,7 +532,7 @@
                             android:layout_width="@dimen/home_land_avatar"
                             android:layout_height="@dimen/home_land_avatar"
                             android:layout_gravity="center"
-                            android:src="@drawable/toggle_eyes_only"
+                            android:src="@drawable/ic_launcher_foreground"
                             android:scaleType="fitCenter"
                             android:alpha="0"
                             android:contentDescription="@null" />

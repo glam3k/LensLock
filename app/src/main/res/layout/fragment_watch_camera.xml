@@ -28,7 +28,7 @@
             android:id="@+id/iv_watch_app_title"
             android:layout_width="68dp"
             android:layout_height="16dp"
-            android:src="@drawable/menu_icon_unknown"
+            android:src="@drawable/ic_launcher_foreground"
             android:scaleType="fitCenter"
             android:clickable="true"
             android:focusable="true"

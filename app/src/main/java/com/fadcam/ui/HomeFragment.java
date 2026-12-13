@@ -10639,7 +10639,7 @@ public class HomeFragment extends BaseFragment {
             zzzHomeBadgeGroup.setVisibility(View.VISIBLE);
             zzzHomeBadgeGroup.setAlpha(0f);
         }
-        ivPreviewAvatar.setImageResource(R.drawable.toggle_off);
+        ivPreviewAvatar.setImageResource(R.drawable.ic_launcher_foreground);
         ivPreviewAvatar.setAlpha(1f);
         ivPreviewAvatar.setScaleX(1f);
         ivPreviewAvatar.setScaleY(1f);
@@ -10876,7 +10876,7 @@ public class HomeFragment extends BaseFragment {
                     android.graphics.drawable.Drawable d = ivPreviewAvatar.getDrawable();
                     Runnable afterOff = () -> {
                         if (ivPreviewAvatar == null || !ivPreviewAvatar.isAttachedToWindow()) return;
-                        ivPreviewAvatar.setImageResource(R.drawable.toggle_off);
+                        ivPreviewAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                         startHomeBreathing(); // start breathing AFTER animation completes
                         showHomeZzzLetters(true);
                     };
@@ -10895,7 +10895,7 @@ public class HomeFragment extends BaseFragment {
                     }
                 });
             } else {
-                ivPreviewAvatar.setImageResource(R.drawable.toggle_off);
+                ivPreviewAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                 startHomeBreathing();
                 showHomeZzzLetters(false);
             }
@@ -10999,33 +10999,17 @@ public class HomeFragment extends BaseFragment {
 
     private static final int RES_IDLE = 0, RES_BLINK = 1, RES_WAKE = 2, RES_SLEEP = 3;
     private static final int[] HOME_DEFAULT_DRAWABLES = {
-        R.drawable.toggle_on_idle, R.drawable.toggle_on_blink,
-        R.drawable.toggle_on_anim, R.drawable.toggle_off_anim
+        R.drawable.ic_launcher_foreground, R.drawable.ic_launcher_foreground,
+        R.drawable.ic_launcher_foreground, R.drawable.ic_launcher_foreground
     };
-    /** Maps eye-color ARGB ints → [idle, blink, wake, sleep] drawable resource IDs. */
-    private static final java.util.Map<Integer, int[]> HOME_EYE_COLOR_DRAWABLES;
-    static {
-        java.util.Map<Integer, int[]> m = new java.util.HashMap<>();
-        m.put(0xFFE60012, new int[]{ R.drawable.toggle_on_idle_ruby,    R.drawable.toggle_on_blink_ruby,    R.drawable.toggle_on_anim_ruby,    R.drawable.toggle_off_anim_ruby });
-        m.put(0xFF00B8D4, new int[]{ R.drawable.toggle_on_idle_cyan,    R.drawable.toggle_on_blink_cyan,    R.drawable.toggle_on_anim_cyan,    R.drawable.toggle_off_anim_cyan });
-        m.put(0xFFAA00FF, new int[]{ R.drawable.toggle_on_idle_violet,  R.drawable.toggle_on_blink_violet,  R.drawable.toggle_on_anim_violet,  R.drawable.toggle_off_anim_violet });
-        m.put(0xFF2962FF, new int[]{ R.drawable.toggle_on_idle_cobalt,  R.drawable.toggle_on_blink_cobalt,  R.drawable.toggle_on_anim_cobalt,  R.drawable.toggle_off_anim_cobalt });
-        m.put(0xFFFFAB00, new int[]{ R.drawable.toggle_on_idle_amber,   R.drawable.toggle_on_blink_amber,   R.drawable.toggle_on_anim_amber,   R.drawable.toggle_off_anim_amber });
-        m.put(0xFF00C853, new int[]{ R.drawable.toggle_on_idle_lime,    R.drawable.toggle_on_blink_lime,    R.drawable.toggle_on_anim_lime,    R.drawable.toggle_off_anim_lime });
-        m.put(0xFFC51162, new int[]{ R.drawable.toggle_on_idle_magenta, R.drawable.toggle_on_blink_magenta, R.drawable.toggle_on_anim_magenta, R.drawable.toggle_off_anim_magenta });
-        HOME_EYE_COLOR_DRAWABLES = java.util.Collections.unmodifiableMap(m);
-    }
 
     /**
      * Returns the drawable resource for the given animation state,
      * choosing the color-specific variant when a custom eye color is set.
      */
     private int resolveHomeDrawable(int resIndex) {
-        if (sharedPreferencesManager == null) return HOME_DEFAULT_DRAWABLES[resIndex];
-        int eyeColor = sharedPreferencesManager.sharedPreferences.getInt(
-                Constants.PREF_AVATAR_EYE_COLOR, Constants.DEFAULT_AVATAR_EYE_COLOR);
-        int[] res = HOME_EYE_COLOR_DRAWABLES.get(eyeColor);
-        return res != null ? res[resIndex] : HOME_DEFAULT_DRAWABLES[resIndex];
+        // LensLock uses one mark for every avatar state.
+        return R.drawable.ic_launcher_foreground;
     }
 
     private void startHomeBlinkLoop() {

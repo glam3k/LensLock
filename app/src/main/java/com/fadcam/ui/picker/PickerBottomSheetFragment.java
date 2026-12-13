@@ -1089,11 +1089,11 @@ public class PickerBottomSheetFragment extends BottomSheetDialogFragment {
                         int c = item.colorInt;
                         android.graphics.drawable.Drawable baseAvatar =
                                 androidx.core.content.ContextCompat.getDrawable(
-                                        requireContext(), R.drawable.toggle_on_idle);
+                                        requireContext(), R.drawable.ic_launcher_foreground);
                         if (c != 0 && c != 0xFFFFFFFF && baseAvatar != null) {
                             android.graphics.drawable.Drawable eyeOverlay =
                                     androidx.core.content.ContextCompat.getDrawable(
-                                            requireContext(), R.drawable.toggle_eyes_only);
+                                            requireContext(), R.drawable.ic_launcher_foreground);
                             if (eyeOverlay != null) {
                                 eyeOverlay = eyeOverlay.mutate();
                                 eyeOverlay.setTint(c);

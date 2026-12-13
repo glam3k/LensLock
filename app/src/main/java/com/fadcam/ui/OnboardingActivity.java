@@ -381,7 +381,7 @@ public class OnboardingActivity extends AppIntro
                                 R.string.onboarding_mascot_greeting_casual);
                         if (ivOnboardingAvatar != null) {
                             // ===== SLEEP STATE =====
-                            ivOnboardingAvatar.setImageResource(R.drawable.toggle_off);
+                            ivOnboardingAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                             final Handler handler = new Handler(android.os.Looper.getMainLooper());
                             final boolean[] wakeDone = {false};
                             final boolean[] blinkLoopActive = {false};
@@ -424,12 +424,12 @@ public class OnboardingActivity extends AppIntro
                                 if (tvZ2 != null) tvZ2.animate().alpha(0f).setDuration(200).withEndAction(() -> tvZ2.setVisibility(View.GONE)).start();
                                 if (tvZ3 != null) tvZ3.animate().alpha(0f).setDuration(200).withEndAction(() -> tvZ3.setVisibility(View.GONE)).start();
                                 // Play wake AVD immediately
-                                ivOnboardingAvatar.setImageResource(R.drawable.toggle_on_anim);
+                                ivOnboardingAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                                 ivOnboardingAvatar.post(() -> {
                                         android.graphics.drawable.Drawable wakeDrawable = ivOnboardingAvatar.getDrawable();
                                         // afterWake handles Hi! greeting — no pre-pop needed here
                                         Runnable afterWake = () -> {
-                                            ivOnboardingAvatar.setImageResource(R.drawable.toggle_on_idle);
+                                            ivOnboardingAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                                             // Idle breathing (alpha + scale pulse)
                                             ValueAnimator idleBreath = ValueAnimator.ofFloat(0f, 1f);
                                             idleBreath.setDuration(2600);
@@ -456,7 +456,7 @@ public class OnboardingActivity extends AppIntro
                                             final Runnable[] blinkRef = {null};
                                             blinkRef[0] = () -> {
                                                 if (!blinkLoopActive[0]) return;
-                                                ivOnboardingAvatar.setImageResource(R.drawable.toggle_on_blink);
+                                                ivOnboardingAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                                                 android.graphics.drawable.Drawable bd = ivOnboardingAvatar.getDrawable();
                                                 if (bd instanceof android.graphics.drawable.Animatable2) {
                                                     android.graphics.drawable.Animatable2 blinkAvd = (android.graphics.drawable.Animatable2) bd;
@@ -466,7 +466,7 @@ public class OnboardingActivity extends AppIntro
                                                         public void onAnimationEnd(android.graphics.drawable.Drawable d2) {
                                                             if (!blinkLoopActive[0]) return;
                                                             ivOnboardingAvatar.post(() -> {
-                                                                ivOnboardingAvatar.setImageResource(R.drawable.toggle_on_idle);
+                                                                ivOnboardingAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                                                                 int nb = 2600 + new java.util.Random().nextInt(2200);
                                                                 handler.postDelayed(blinkRef[0], nb);
                                                             });
@@ -477,7 +477,7 @@ public class OnboardingActivity extends AppIntro
                                                     ((android.graphics.drawable.Animatable) bd).start();
                                                     handler.postDelayed(() -> {
                                                         if (!blinkLoopActive[0]) return;
-                                                        ivOnboardingAvatar.setImageResource(R.drawable.toggle_on_idle);
+                                                        ivOnboardingAvatar.setImageResource(R.drawable.ic_launcher_foreground);
                                                         handler.postDelayed(blinkRef[0], 3000);
                                                     }, 280);
                                                 }

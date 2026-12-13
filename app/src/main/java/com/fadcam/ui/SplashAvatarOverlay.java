@@ -77,8 +77,8 @@ public final class SplashAvatarOverlay {
      * TEST OVERRIDE — splash avatar only. Red eyes here while Home keeps whatever
      * the user picked. Set both to 0 to follow the user's Home eye colour again.
      */
-    private static final int TEST_IDLE_DRAWABLE = R.drawable.toggle_on_idle_splashred;
-    private static final int TEST_SLEEP_DRAWABLE = R.drawable.toggle_off_anim_splashred;
+    private static final int TEST_IDLE_DRAWABLE = R.drawable.ic_launcher_foreground;
+    private static final int TEST_SLEEP_DRAWABLE = R.drawable.ic_launcher_foreground;
 
     /** Brightness of the dormant splash avatar; matches splash_avatar_scrim. */
     private static final float START_ALPHA = 0.85f;

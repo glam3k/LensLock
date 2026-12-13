@@ -511,7 +511,7 @@
                         android:layout_width="@dimen/home_avatar_size"
                         android:layout_height="@dimen/home_avatar_size"
                         android:layout_gravity="center"
-                        android:src="@drawable/toggle_off"
+                        android:src="@drawable/ic_launcher_foreground"
                         android:scaleType="fitCenter"
                         android:contentDescription="@string/ui_preview_area" />
 
@@ -522,57 +522,14 @@
                         android:layout_width="@dimen/home_avatar_size"
                         android:layout_height="@dimen/home_avatar_size"
                         android:layout_gravity="center"
-                        android:src="@drawable/toggle_eyes_only"
+                        android:src="@drawable/ic_launcher_foreground"
                         android:scaleType="fitCenter"
                         android:alpha="0"
                         android:contentDescription="@null" />
 
                     <!-- zzz badge: shown when preview is disabled (sleeping).
                          layout_gravity=top|end positions it at top-right of the 120dp avatar. -->
-                    <LinearLayout
-                        android:id="@+id/zzz_home_badge_group"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_gravity="top|end"
-                        android:layout_marginEnd="4dp"
-                        android:orientation="horizontal"
-                        android:gravity="bottom"
-                        android:visibility="gone" android:clipChildren="false" android:clipToPadding="false">
-
-                        <TextView
-                            android:id="@+id/tv_home_zzz_1"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:tag="preserve_color"
-                            android:text="z"
-                            android:textSize="@dimen/home_zzz_size_1"
-                            android:textColor="#a8d8f0"
-                            android:fontFamily="sans-serif-black"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:id="@+id/tv_home_zzz_2"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:tag="preserve_color"
-                            android:text="Z"
-                            android:textSize="@dimen/home_zzz_size_2"
-                            android:textColor="#ceecf8"
-                            android:fontFamily="sans-serif-black"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:id="@+id/tv_home_zzz_3"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:tag="preserve_color"
-                            android:text="Z"
-                            android:textSize="@dimen/home_zzz_size_3"
-                            android:textColor="#e8f5fd"
-                            android:fontFamily="sans-serif-black"
-                            android:textStyle="bold" />
-
-                    </LinearLayout>
+                    
 
                 </FrameLayout>
 

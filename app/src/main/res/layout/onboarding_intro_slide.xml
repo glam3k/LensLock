@@ -76,51 +76,13 @@
                     android:layout_height="104dp"
                     android:layout_gravity="center"
                     android:contentDescription="@string/app_name"
-                    android:src="@drawable/toggle_off" />
+                    android:src="@drawable/ic_launcher_foreground" />
 
-                <TextView
-                    android:id="@+id/tvOnboardZ1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="top|end"
-                    android:layout_marginTop="14dp"
-                    android:layout_marginEnd="16dp"
-                    android:fontFamily="monospace"
-                    android:text="z"
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="12sp"
-                    android:textStyle="bold"
-                    android:visibility="invisible" />
+                <TextView android:id="@+id/tvOnboardZ1" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+                <TextView android:id="@+id/tvOnboardZ2" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+                <TextView android:id="@+id/tvOnboardZ3" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
 
-                <TextView
-                    android:id="@+id/tvOnboardZ2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="top|end"
-                    android:layout_marginTop="2dp"
-                    android:layout_marginEnd="6dp"
-                    android:fontFamily="monospace"
-                    android:text="Z"
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="17sp"
-                    android:textStyle="bold"
-                    android:visibility="invisible" />
-
-                <TextView
-                    android:id="@+id/tvOnboardZ3"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="top|end"
-                    android:layout_marginTop="-12dp"
-                    android:layout_marginEnd="-4dp"
-                    android:fontFamily="monospace"
-                    android:text="Z"
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="23sp"
-                    android:textStyle="bold"
-                    android:visibility="invisible" />
-
-                <TextView
+                                                                <TextView
                     android:id="@+id/tvHiGreeting"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"

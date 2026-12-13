@@ -21,7 +21,7 @@
         android:width="@dimen/splash_avatar_start_size"
         android:height="@dimen/splash_avatar_start_size"
         android:gravity="center"
-        android:drawable="@drawable/toggle_on_idle_splashred" />
+        android:drawable="@drawable/ic_launcher_foreground" />
     <item
         android:width="@dimen/splash_avatar_start_size"
         android:height="@dimen/splash_avatar_start_size"

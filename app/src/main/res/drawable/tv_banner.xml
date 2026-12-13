@@ -14,7 +14,7 @@
         </shape>
     </item>
     <item
-        android:drawable="@drawable/menu_icon_unknown"
+        android:drawable="@drawable/ic_launcher_foreground"
         android:gravity="center"
         android:width="200dp"
         android:height="90dp" />

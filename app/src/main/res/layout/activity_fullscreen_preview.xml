@@ -59,7 +59,7 @@
                 android:layout_width="140dp"
                 android:layout_height="140dp"
                 android:layout_gravity="center"
-                android:src="@drawable/toggle_off"
+                android:src="@drawable/ic_launcher_foreground"
                 android:scaleType="fitCenter"
                 android:contentDescription="@string/ui_preview_area" />
 
@@ -70,7 +70,7 @@
                 android:layout_width="140dp"
                 android:layout_height="140dp"
                 android:layout_gravity="center"
-                android:src="@drawable/toggle_eyes_only"
+                android:src="@drawable/ic_launcher_foreground"
                 android:scaleType="fitCenter"
                 android:alpha="0"
                 android:contentDescription="@null" />
