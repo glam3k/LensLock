@@ -1,7 +1,7 @@
 <resources>
 
     <!-- Base activity theme. -->
-    <style name="applock__theme_activity" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="applock__theme_activity" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowTitleSize">0dp</item>
         <item name="android:windowIsTranslucent">false</item>
         <item name="android:windowBackground">@color/applock__activity_background</item>
