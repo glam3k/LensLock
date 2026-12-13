@@ -652,6 +652,10 @@ dependencies {
     annotationProcessor(libs.compiler)
     annotationProcessor(libs.room.compiler)
 
+    // Root capabilities
+    implementation("androidx.security:security-crypto:1.1.0-alpha06")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
+
     // ffmpeg-kit: FULL flavors only (src/full code: Faditor, remux, batch export/merge,
     // duration probe, fix-video). Lite flavors never compile ffmpeg code, so the AAR is
     // scoped per Full flavor instead of global — this is the biggest Lite APK size win.
