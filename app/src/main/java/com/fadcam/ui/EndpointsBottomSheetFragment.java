@@ -68,9 +68,6 @@ public class EndpointsBottomSheetFragment extends BottomSheetDialogFragment {
         addEndpoint(postContainer, "Set Stream Quality", "/config/streamQuality", "POST");
         addEndpoint(postContainer, "Set Battery Warning", "/config/batteryWarning", "POST");
         addEndpoint(postContainer, "Set Volume Level", "/audio/volume", "POST");
-        addEndpoint(postContainer, "Ring Alarm", "/alarm/ring", "POST");
-        addEndpoint(postContainer, "Stop Alarm", "/alarm/stop", "POST");
-        addEndpoint(postContainer, "Schedule Alarm", "/alarm/schedule", "POST");
     }
 
     private void addEndpoint(LinearLayout container, String label, String endpoint, String method) {

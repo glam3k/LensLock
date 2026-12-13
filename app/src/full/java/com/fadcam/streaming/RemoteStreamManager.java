@@ -84,12 +84,6 @@ public class RemoteStreamManager {
     private int mediaVolume = 15; // Device media volume level (0-15)
     private int maxMediaVolume = 15; // Maximum media volume (initialized from AudioManager)
     
-    // Alarm state (security buzzer for CCTV)
-    private boolean alarmRinging = false; // Is alarm currently playing
-    private String selectedAlarmSound = "office_phone.mp3"; // Default alarm sound (office phone)
-    private long alarmDurationMs = -1; // Duration in milliseconds (-1 = infinite)
-    private long alarmStartTime = 0; // When alarm started ringing
-    
     // Tracks the timestamp of the last successfully uploaded segment to the cloud relay.
     // Used by the dashboard to detect when the relay stream has gone stale/dead.
     private volatile long lastRelayUploadMs = 0;
@@ -855,7 +849,6 @@ public class RemoteStreamManager {
                 "\"mirrorEnabled\": %s, \"aeLockEnabled\": %s, " +
                 "\"torchState\": %s, " +
                 "\"volume\": %d, \"maxVolume\": %d, \"volumePercentage\": %.1f, " +
-                "\"alarm\": {\"isRinging\": %s, \"sound\": %s, \"durationMs\": %d, \"remainingMs\": %d}, " +
                 "\"authEnabled\": %s, \"authTimeoutMs\": %d, \"authSessionsCount\": %d, \"authSessionsCleared\": %s, " +
                 "\"events\": %s, " +
                 "\"clients\": %s, " +
@@ -907,10 +900,6 @@ public class RemoteStreamManager {
                 mediaVolume,
                 maxMediaVolume,
                 volumePercentage,
-                alarmRinging,
-                com.fadcam.streaming.util.JsonEscaper.escapeToJsonString(selectedAlarmSound),
-                alarmDurationMs,
-                alarmRinging ? getRemainingAlarmDurationMs() : 0,
                 authEnabled,
                 autoLockTimeoutMs,
                 activeSessionsCount,
@@ -1036,88 +1025,6 @@ public class RemoteStreamManager {
      */
     public int getMaxMediaVolume() {
         return maxMediaVolume;
-    }
-    
-    // ===== ALARM STATE MANAGEMENT =====
-    
-    /**
-     * Check if alarm is currently ringing.
-     */
-    public boolean isAlarmRinging() {
-        return alarmRinging;
-    }
-    
-    /**
-     * Set alarm ringing state.
-     */
-    public void setAlarmRinging(boolean ringing) {
-        this.alarmRinging = ringing;
-        if (ringing) {
-            this.alarmStartTime = System.currentTimeMillis();
-            FLog.i(TAG, "🚨 Alarm started ringing: " + selectedAlarmSound + " (Duration: " + (alarmDurationMs == -1 ? "infinite" : alarmDurationMs + "ms") + ")");
-        } else {
-            FLog.i(TAG, "🔇 Alarm stopped");
-        }
-    }
-    
-    /**
-     * Get selected alarm sound filename.
-     */
-    public String getSelectedAlarmSound() {
-        return selectedAlarmSound;
-    }
-    
-    /**
-     * Set selected alarm sound.
-     */
-    public void setSelectedAlarmSound(String soundFileName) {
-        if (soundFileName != null && !soundFileName.isEmpty()) {
-            this.selectedAlarmSound = soundFileName;
-            FLog.d(TAG, "Selected alarm sound: " + soundFileName);
-        }
-    }
-    
-    /**
-     * Get alarm duration in milliseconds (-1 = infinite).
-     */
-    public long getAlarmDurationMs() {
-        return alarmDurationMs;
-    }
-    
-    /**
-     * Set alarm duration. Use -1 for infinite.
-     */
-    public void setAlarmDurationMs(long durationMs) {
-        this.alarmDurationMs = durationMs;
-        FLog.d(TAG, "Alarm duration set to: " + (durationMs == -1 ? "infinite" : durationMs + "ms"));
-    }
-    
-    /**
-     * Get alarm start time (Unix timestamp).
-     */
-    public long getAlarmStartTime() {
-        return alarmStartTime;
-    }
-    
-    /**
-     * Get remaining alarm duration in milliseconds (0 if alarm not ringing or expired).
-     */
-    public long getRemainingAlarmDurationMs() {
-        if (!alarmRinging || alarmDurationMs == -1) {
-            return alarmDurationMs; // Return -1 for infinite
-        }
-        long elapsed = System.currentTimeMillis() - alarmStartTime;
-        long remaining = alarmDurationMs - elapsed;
-        return Math.max(0, remaining);
-    }
-    
-    /**
-     * Tracking method to check if alarm should still be playing.
-     */
-    public boolean shouldAlarmStillPlay() {
-        if (!alarmRinging) return false;
-        if (alarmDurationMs == -1) return true; // Infinite duration
-        return getRemainingAlarmDurationMs() > 0;
     }
     
     /**

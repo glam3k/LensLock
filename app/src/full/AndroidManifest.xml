@@ -33,7 +33,5 @@
 <activity android:name=".fadrec.ui.TransparentPermissionActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:excludeFromRecents="true" android:noHistory="true" android:exported="false" android:taskAffinity="" android:launchMode="singleInstance" />
 <activity android:name=".fadrec.ui.ProjectNamingDialogActivity" android:theme="@style/Theme.LensLock.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
 <activity android:name=".fadrec.ui.ProjectSelectionDialogActivity" android:theme="@style/Theme.LensLock.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
-<service android:name=".services.AlarmService" android:foregroundServiceType="mediaPlayback" android:exported="true">
-    </service>
 </application>
 </manifest>

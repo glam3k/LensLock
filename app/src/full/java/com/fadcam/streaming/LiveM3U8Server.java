@@ -174,12 +174,6 @@ import fi.iki.elonen.NanoHTTPD;
                 response = setVideoCodec(session);
             } else if ("/audio/volume".equals(uri)) {
                 response = setVolume(session);
-            } else if ("/alarm/ring".equals(uri)) {
-                response = ringAlarm(session);
-            } else if ("/alarm/stop".equals(uri)) {
-                response = stopAlarm();
-            } else if ("/alarm/schedule".equals(uri)) {
-                response = scheduleAlarm(session);
             } else if ("/camera/switch".equals(uri)) {
                 response = switchCamera(session);
             } else if ("/config/zoom".equals(uri)) {
@@ -1667,182 +1661,12 @@ import fi.iki.elonen.NanoHTTPD;
      * Ring alarm (security buzzer) with specified sound and duration.
      * Expects JSON: {"sound": "office_phone.mp3", "duration_ms": 10000} or {"sound": "office_phone.mp3", "duration_ms": -1} for infinite
      */
-    private Response ringAlarm(IHTTPSession session) {
-        try {
-            FLog.i(TAG, "🚨 Alarm ring requested via web interface");
-            
-            // Parse JSON body
-            java.util.Map<String, String> files = new java.util.HashMap<>();
-            session.parseBody(files);
-            
-            String postData = files.get("postData");
-            if (postData == null || postData.isEmpty()) {
-                return jsonResponse(Response.Status.BAD_REQUEST, 
-                    "{\"status\": \"error\", \"message\": \"Missing request body\"}");
-            }
-            
-            org.json.JSONObject json = new org.json.JSONObject(postData);
-            
-            // Get sound filename (required)
-            String soundFile = json.optString("sound", "office_phone.mp3");
-            if (soundFile.isEmpty()) {
-                return jsonResponse(Response.Status.BAD_REQUEST, 
-                    "{\"status\": \"error\", \"message\": \"Sound file not specified\"}");
-            }
-            
-            // Get duration in milliseconds (-1 = infinite)
-            long durationMs = json.optLong("duration_ms", -1);
-            
-            // Update stream manager state
-            streamManager.setSelectedAlarmSound(soundFile);
-            streamManager.setAlarmDurationMs(durationMs);
-            streamManager.setAlarmRinging(true);
-            
-            // Start alarm playback via AlarmService
-            android.content.Intent alarmIntent = new android.content.Intent(context, com.fadcam.services.AlarmService.class);
-            alarmIntent.setAction("com.fadcam.action.RING_ALARM");
-            alarmIntent.putExtra("sound", soundFile);
-            alarmIntent.putExtra("duration_ms", durationMs);
-            
-            try {
-                android.os.Build.VERSION_CODES versionCodes = null;
-                if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
-                    androidx.core.content.ContextCompat.startForegroundService(context, alarmIntent);
-                } else {
-                    context.startService(alarmIntent);
-                }
-                FLog.i(TAG, "AlarmService started");
-            } catch (Exception e) {
-                FLog.e(TAG, "Error starting AlarmService", e);
-                return jsonResponse(Response.Status.INTERNAL_ERROR, 
-                    "{\"status\": \"error\", \"message\": \"Failed to start alarm service\"}");
-            }
-            
-            return jsonResponse(Response.Status.OK, 
-                "{\"status\": \"success\", \"message\": \"Alarm ringing\", \"sound\": \"" + soundFile + "\", \"duration_ms\": " + durationMs + "}");
-            
-        } catch (Exception e) {
-            FLog.e(TAG, "Error ringing alarm", e);
-            return jsonResponse(Response.Status.INTERNAL_ERROR, 
-                "{\"status\": \"error\", \"message\": \"" + e.getMessage() + "\"}");
-        }
-    }
-
     /**
      * Stop alarm (security buzzer).
      */
-    private Response stopAlarm() {
-        try {
-            FLog.i(TAG, "🔇 Alarm stop requested via web interface");
-            
-            // Update stream manager state
-            streamManager.setAlarmRinging(false);
-            
-            // Stop alarm playback via AlarmService
-            android.content.Intent alarmIntent = new android.content.Intent(context, com.fadcam.services.AlarmService.class);
-            alarmIntent.setAction("com.fadcam.action.STOP_ALARM");
-            context.startService(alarmIntent);
-            
-            FLog.i(TAG, "Stop alarm service command sent");
-            
-            return jsonResponse(Response.Status.OK, 
-                "{\"status\": \"success\", \"message\": \"Alarm stopped\"}");
-            
-        } catch (Exception e) {
-            FLog.e(TAG, "Error stopping alarm", e);
-            return jsonResponse(Response.Status.INTERNAL_ERROR, 
-                "{\"status\": \"error\", \"message\": \"" + e.getMessage() + "\"}");
-        }
-    }
-
     /**
      * Schedule alarm for future time.
      */
-    private Response scheduleAlarm(IHTTPSession session) {
-        try {
-            FLog.i(TAG, "📅 Alarm schedule requested via web interface");
-            
-            // Parse JSON body
-            java.util.Map<String, String> files = new java.util.HashMap<>();
-            session.parseBody(files);
-            
-            String postData = files.get("postData");
-            if (postData == null || postData.isEmpty()) {
-                return jsonResponse(Response.Status.BAD_REQUEST, 
-                    "{\"status\": \"error\", \"message\": \"Missing request body\"}");
-            }
-            
-            org.json.JSONObject json = new org.json.JSONObject(postData);
-            
-            // Get scheduled time (required)
-            long scheduledTime = json.optLong("scheduledTime", -1);
-            if (scheduledTime <= 0) {
-                return jsonResponse(Response.Status.BAD_REQUEST, 
-                    "{\"status\": \"error\", \"message\": \"Invalid scheduled time\"}");
-            }
-            
-            // Get sound filename (required)
-            String soundFile = json.optString("sound", "office_phone.mp3");
-            if (soundFile.isEmpty()) {
-                return jsonResponse(Response.Status.BAD_REQUEST, 
-                    "{\"status\": \"error\", \"message\": \"Sound file not specified\"}");
-            }
-            
-            // Get duration in milliseconds (-1 = infinite)
-            long durationMs = json.optLong("duration_ms", 30000);
-            
-            // Calculate delay in milliseconds
-            long currentTime = System.currentTimeMillis();
-            long delayMs = scheduledTime - currentTime;
-            
-            if (delayMs <= 0) {
-                return jsonResponse(Response.Status.BAD_REQUEST, 
-                    "{\"status\": \"error\", \"message\": \"Scheduled time must be in the future\"}");
-            }
-            
-            // Use AlarmManager to schedule the alarm
-            android.app.AlarmManager alarmManager = (android.app.AlarmManager) context.getSystemService(android.content.Context.ALARM_SERVICE);
-            android.content.Intent alarmIntent = new android.content.Intent(context, com.fadcam.services.AlarmService.class);
-            alarmIntent.setAction("com.fadcam.action.RING_ALARM");
-            alarmIntent.putExtra("sound", soundFile);
-            alarmIntent.putExtra("duration_ms", durationMs);
-            
-            android.app.PendingIntent pendingIntent = android.app.PendingIntent.getService(
-                context, 
-                1001, // Unique ID for scheduled alarms
-                alarmIntent,
-                android.app.PendingIntent.FLAG_UPDATE_CURRENT | android.app.PendingIntent.FLAG_IMMUTABLE
-            );
-            
-            // Schedule using setAndAllowWhileIdle for reliability even in doze mode
-            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
-                alarmManager.setAndAllowWhileIdle(
-                    android.app.AlarmManager.RTC_WAKEUP,
-                    scheduledTime,
-                    pendingIntent
-                );
-            } else {
-                alarmManager.setExactAndAllowWhileIdle(
-                    android.app.AlarmManager.RTC_WAKEUP,
-                    scheduledTime,
-                    pendingIntent
-                );
-            }
-            
-            FLog.i(TAG, "✅ Alarm scheduled for " + new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm:ss").format(new java.util.Date(scheduledTime)) + 
-                " (in " + (delayMs / 1000) + " seconds)");
-            
-            return jsonResponse(Response.Status.OK, 
-                "{\"status\": \"success\", \"message\": \"Alarm scheduled\", \"sound\": \"" + soundFile + 
-                "\", \"duration_ms\": " + durationMs + ", \"scheduled_for\": " + scheduledTime + "}");
-            
-        } catch (Exception e) {
-            FLog.e(TAG, "Error scheduling alarm", e);
-            return jsonResponse(Response.Status.INTERNAL_ERROR, 
-                "{\"status\": \"error\", \"message\": \"" + e.getMessage() + "\"}");
-        }
-    }
-
     /**
      * Handle POST /api/notifications
      * Body: { "action": "save" | "clear", "history": JSON array (for save action) }

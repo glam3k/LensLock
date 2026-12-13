@@ -149,23 +149,6 @@ class ServerStatus {
         this.maxVolume = data.maxVolume ?? 15;
         this.volumePercentage = data.volumePercentage ?? 0;
 
-        // Alarm state (nested object)
-        if (data.alarm && typeof data.alarm === 'object') {
-            this.alarm = {
-                isRinging: data.alarm.isRinging || false,
-                sound: data.alarm.sound || 'office_phone.mp3',
-                durationMs: data.alarm.durationMs ?? -1,
-                remainingMs: data.alarm.remainingMs ?? 0
-            };
-        } else {
-            this.alarm = {
-                isRinging: false,
-                sound: 'office_phone.mp3',
-                durationMs: -1,
-                remainingMs: 0
-            };
-        }
-
         // Stats
         this.dataTransferredMb = data.totalDataTransferredMb || 0;
         this.uptimeSeconds = data.uptimeSeconds || 0;
