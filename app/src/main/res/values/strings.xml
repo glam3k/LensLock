@@ -1332,7 +1332,7 @@
     <string name="permissions_required">A few permissions</string>
     <string name="permissions_description">LensLock needs a few permissions to record and save your videos.</string>
     <string name="grant_permissions">Grant Permissions</string>
-    <string name="permissions_note">You must grant all permissions to continue.</string>
+    <string name="permissions_note">Grant these now, or later in Settings.</string>
     <string name="permissions_granted">All permissions granted. You\'re good to go!</string>
 
 

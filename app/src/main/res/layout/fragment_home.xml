@@ -511,6 +511,7 @@
                         android:layout_width="@dimen/home_avatar_size"
                         android:layout_height="@dimen/home_avatar_size"
                         android:layout_gravity="center"
+                        android:alpha="0.9"
                         android:src="@drawable/ic_launcher_foreground"
                         android:scaleType="fitCenter"
                         android:contentDescription="@string/ui_preview_area" />
@@ -581,7 +582,7 @@
             <TextView android:id="@+id/tvPreviewPlaceholder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="@string/ui_preview_area" android:textColor="?attr/homeRailTextPrimary" android:textSize="24sp" android:visibility="gone" />
 
             <!-- Hint text for long press to enable preview (shown when recording with preview disabled) -->
-            <TextView android:id="@+id/tvPreviewHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center|bottom" android:layout_marginBottom="@dimen/home_preview_hint_margin_bottom" android:text="@string/preview_enable_hint" android:textColor="?attr/colorHeading" android:textSize="@dimen/home_preview_hint_text" android:alpha="0.75" android:letterSpacing="0.05" android:includeFontPadding="false" android:visibility="gone" />
+            <TextView android:id="@+id/tvPreviewHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center|bottom" android:layout_marginBottom="@dimen/home_preview_hint_margin_bottom" android:text="@string/preview_enable_hint" android:textColor="#B7C3CC" android:textSize="@dimen/home_preview_hint_text" android:alpha="0.75" android:letterSpacing="0.05" android:includeFontPadding="false" android:visibility="gone" />
 
             <LinearLayout
                 android:id="@+id/containerPreviewZoomHud"
