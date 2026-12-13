@@ -111,14 +111,11 @@
         android:launchMode="singleTop"
         android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
         android:exported="true"
-        android:theme="@style/Theme.FadCam.Splash">
-        <intent-filter>
-            <action android:name="android.intent.action.MAIN" />
-            <category android:name="android.intent.category.LAUNCHER" />
-        </intent-filter>
-    </activity>
-    
-    <!-- App Icon Switcher (activity aliases for icon switching) -->
+        android:theme="@style/Theme.FadCam.Splash" />
+
+    <!-- App Icon Switcher (activity aliases for icon switching).
+         The base MainActivity has NO launcher filter: only the enabled alias is
+         the launcher entry, otherwise every alias plus the base would show an icon. -->
     <activity-alias
         android:name=".MainActivity.DefaultIcon"
         android:enabled="true"

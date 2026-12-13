@@ -435,26 +435,11 @@ public class AppearanceSettingsFragment extends Fragment {
     }
 
     private void setAppIconButtonText(TextView button, String key) {
-        if (key.equals(Constants.APP_ICON_DEFAULT)) button.setText(
-            getString(R.string.app_icon_default)
-        );
-        else if (key.equals(Constants.APP_ICON_MINIMAL)) button.setText(getString(R.string.app_icon_minimal));
-        else if (key.equals(Constants.APP_ICON_ALTERNATIVE)) button.setText(getString(R.string.app_icon_alternative));
-        else if (key.equals(Constants.APP_ICON_FADED)) button.setText(getString(R.string.app_icon_faded));
-        else if (key.equals(Constants.APP_ICON_PALESTINE)) button.setText(getString(R.string.app_icon_palestine));
-        else if (key.equals(Constants.APP_ICON_PAKISTAN)) button.setText(getString(R.string.app_icon_pakistan));
-        else if (key.equals(Constants.APP_ICON_FADSECLAB)) button.setText(getString(R.string.app_icon_fadseclab));
-        else if (key.equals(Constants.APP_ICON_NOORISTIC)) button.setText(getString(R.string.app_icon_nooristic));
-        else if (key.equals(Constants.APP_ICON_BAT)) button.setText(getString(R.string.app_icon_bat));
-        else if (key.equals(Constants.APP_ICON_REDBINARY)) button.setText(getString(R.string.app_icon_redbinary));
-        else if (key.equals(Constants.APP_ICON_NOTES)) button.setText(getString(R.string.app_icon_notes));
-        else if (key.equals(Constants.APP_ICON_CALCULATOR)) button.setText(getString(R.string.app_icon_calculator));
-        else if (key.equals(Constants.APP_ICON_CLOCK)) button.setText(getString(R.string.app_icon_clock));
-        else if (key.equals(Constants.APP_ICON_WEATHER)) button.setText(getString(R.string.app_icon_weather));
-        else if (key.equals(Constants.APP_ICON_FOOTBALL)) button.setText(getString(R.string.app_icon_football));
-        else if (key.equals(Constants.APP_ICON_CAR)) button.setText(getString(R.string.app_icon_car));
-        else if (key.equals(Constants.APP_ICON_JET)) button.setText(getString(R.string.app_icon_jet));
-        else if (key.equals(Constants.APP_ICON_BLACK)) button.setText("");
+        if (Constants.APP_ICON_FADED.equals(key)) {
+            button.setText(getString(R.string.app_icon_faded));
+        } else {
+            button.setText(getString(R.string.app_icon_default));
+        }
     }
 
     /** Icon option: original label string + descriptive codename badge (like shortcuts). */
@@ -487,60 +472,12 @@ public class AppearanceSettingsFragment extends Fragment {
             );
         java.util.ArrayList<com.fadcam.ui.picker.OptionItem> items =
             new java.util.ArrayList<>();
-        // Provide iconResId mapping to mipmap resources (assumes names exist)
+        // Only the two launcher aliases that still exist in the manifest.
         items.add(
             iconOption(Constants.APP_ICON_DEFAULT, getString(R.string.app_icon_default), "Original", R.mipmap.ic_launcher)
         );
         items.add(
-            iconOption(Constants.APP_ICON_MINIMAL, getString(R.string.app_icon_minimal), "Minimal", R.mipmap.ic_launcher_minimal)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_ALTERNATIVE, getString(R.string.app_icon_alternative), "Detective", R.mipmap.ic_launcher_2)
-        );
-        items.add(
             iconOption(Constants.APP_ICON_FADED, getString(R.string.app_icon_faded), "Faded", R.mipmap.ic_launcher_faded)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_PALESTINE, getString(R.string.app_icon_palestine), "Sumud صمود", R.mipmap.ic_launcher_palestine)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_PAKISTAN, getString(R.string.app_icon_pakistan), "MadeInPK", R.mipmap.ic_launcher_pakistan)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_FADSECLAB, getString(R.string.app_icon_fadseclab), "r00t", R.mipmap.ic_launcher_fadseclab)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_NOORISTIC, getString(R.string.app_icon_nooristic), "Nooristic", R.mipmap.ic_launcher_nooristic)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_BAT, getString(R.string.app_icon_bat), "FadBat", R.mipmap.ic_launcher_bat)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_REDBINARY, getString(R.string.app_icon_redbinary), "RedBinary", R.mipmap.ic_launcher_redbinary)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_NOTES, getString(R.string.app_icon_notes), "Notes", R.mipmap.ic_launcher_notes)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_CALCULATOR, getString(R.string.app_icon_calculator), "Calculator", R.mipmap.ic_launcher_calculator)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_CLOCK, getString(R.string.app_icon_clock), "Clock", R.mipmap.ic_launcher_clock)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_WEATHER, getString(R.string.app_icon_weather), "Weather", R.mipmap.ic_launcher_weather)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_FOOTBALL, getString(R.string.app_icon_football), "Football", R.mipmap.ic_launcher_football)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_CAR, getString(R.string.app_icon_car), "Car", R.mipmap.ic_launcher_car)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_JET, getString(R.string.app_icon_jet), "Jet", R.mipmap.ic_launcher_jet)
-        );
-        items.add(
-            iconOption(Constants.APP_ICON_BLACK, "", "Black", R.mipmap.ic_launcher_black)
         );
         String current = sharedPreferencesManager.sharedPreferences.getString(
             Constants.PREF_APP_ICON,
@@ -703,153 +640,30 @@ public class AppearanceSettingsFragment extends Fragment {
         sheet.show(getParentFragmentManager(), "tab_transition_picker_sheet");
     }
 
-    private void updateAppIcon(String iconKey) {        PackageManager pm = requireContext().getPackageManager();
+    private void updateAppIcon(String iconKey) {
+        PackageManager pm = requireContext().getPackageManager();
         ComponentName defaultIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.DefaultIcon"
-        );
-        ComponentName alternativeIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.AlternativeIcon"
-        );
+            requireContext(), "com.fadcam.MainActivity.DefaultIcon");
         ComponentName fadedIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.FadedIcon"
-        );
-        ComponentName palestineIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.PalestineIcon"
-        );
-        ComponentName pakistanIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.PakistanIcon"
-        );
-        ComponentName fadseclabIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.FadSecLabIcon"
-        );
-        ComponentName nooristicIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.NooristicIcon"
-        );
-        ComponentName batIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.BatIcon"
-        );
-        ComponentName redbinaryIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.RedBinaryIcon"
-        );
-        ComponentName notesIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.NotesIcon"
-        );
-        ComponentName calculatorIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.CalculatorIcon"
-        );
-        ComponentName clockIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.ClockIcon"
-        );
-        ComponentName weatherIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.WeatherIcon"
-        );
-        ComponentName footballIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.FootballIcon"
-        );
-        ComponentName carIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.CarIcon"
-        );
-        ComponentName jetIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.JetIcon"
-        );
-        ComponentName minimalIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.MinimalIcon"
-        );
-        ComponentName blackIcon = new ComponentName(
-            requireContext(),
-            "com.fadcam.MainActivity.BlackIcon"
-        );
+            requireContext(), "com.fadcam.MainActivity.FadedIcon");
 
-        ComponentName[] all = {
-            defaultIcon,
-            alternativeIcon,
-            fadedIcon,
-            palestineIcon,
-            pakistanIcon,
-            fadseclabIcon,
-            nooristicIcon,
-            batIcon,
-            redbinaryIcon,
-            notesIcon,
-            calculatorIcon,
-            clockIcon,
-            weatherIcon,
-            footballIcon,
-            carIcon,
-            jetIcon,
-            minimalIcon,
-            blackIcon,
-        };
-        for (ComponentName cn : all) {
-            pm.setComponentEnabledSetting(
-                cn,
-                PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
-                PackageManager.DONT_KILL_APP
-            );
-        }
-
-        ComponentName enable = defaultIcon;
-        if (Constants.APP_ICON_DEFAULT.equals(iconKey)) enable = defaultIcon;
-        else if (Constants.APP_ICON_ALTERNATIVE.equals(iconKey)) enable =
-            alternativeIcon;
-        else if (Constants.APP_ICON_FADED.equals(iconKey)) enable = fadedIcon;
-        else if (Constants.APP_ICON_PALESTINE.equals(iconKey)) enable =
-            palestineIcon;
-        else if (Constants.APP_ICON_PAKISTAN.equals(iconKey)) enable =
-            pakistanIcon;
-        else if (Constants.APP_ICON_FADSECLAB.equals(iconKey)) enable =
-            fadseclabIcon;
-        else if (Constants.APP_ICON_NOORISTIC.equals(iconKey)) enable = nooristicIcon;
-        else if (Constants.APP_ICON_BAT.equals(iconKey)) enable = batIcon;
-        else if (Constants.APP_ICON_REDBINARY.equals(iconKey)) enable =
-            redbinaryIcon;
-        else if (Constants.APP_ICON_NOTES.equals(iconKey)) enable = notesIcon;
-        else if (Constants.APP_ICON_CALCULATOR.equals(iconKey)) enable =
-            calculatorIcon;
-        else if (Constants.APP_ICON_CLOCK.equals(iconKey)) enable = clockIcon;
-        else if (Constants.APP_ICON_WEATHER.equals(iconKey)) enable =
-            weatherIcon;
-        else if (Constants.APP_ICON_FOOTBALL.equals(iconKey)) enable =
-            footballIcon;
-        else if (Constants.APP_ICON_CAR.equals(iconKey)) enable = carIcon;
-        else if (Constants.APP_ICON_JET.equals(iconKey)) enable = jetIcon;
-        else if (Constants.APP_ICON_MINIMAL.equals(iconKey)) enable =
-            minimalIcon;
-        else if (Constants.APP_ICON_BLACK.equals(iconKey)) enable = blackIcon;
-
+        boolean useFaded = Constants.APP_ICON_FADED.equals(iconKey);
         pm.setComponentEnabledSetting(
-            enable,
+            useFaded ? defaultIcon : fadedIcon,
+            PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+            PackageManager.DONT_KILL_APP);
+        pm.setComponentEnabledSetting(
+            useFaded ? fadedIcon : defaultIcon,
             PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
-            PackageManager.DONT_KILL_APP
-        );
+            PackageManager.DONT_KILL_APP);
+
         sharedPreferencesManager.sharedPreferences
             .edit()
-            .putString(Constants.PREF_APP_ICON, iconKey)
+            .putString(Constants.PREF_APP_ICON,
+                useFaded ? Constants.APP_ICON_FADED : Constants.APP_ICON_DEFAULT)
             .apply();
-        // Use existing translated string resource for icon change confirmation
         Toast.makeText(
-            requireContext(),
-            R.string.app_icon_changed,
-            Toast.LENGTH_LONG
-        ).show();
-        // Refresh shortcuts so pinned/dynamic shortcuts update their icons/labels where supported.
+            requireContext(), R.string.app_icon_changed, Toast.LENGTH_LONG).show();
         try {
             com.fadcam.shortcuts.ShortcutsManager sm =
                 new com.fadcam.shortcuts.ShortcutsManager(requireContext());
