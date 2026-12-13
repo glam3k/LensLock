@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- LensLock icon: Camera lens with lock -->
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1E1E1E"
+        android:pathData="M54,4C27.686,4 4,27.686 4,54s23.686,50 50,50s50,-23.686 50,-50S106.314,4 54,4z"/>
+    <!-- Camera body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,54c0,-11.046 8.954,-20 20,-20s20,8.954 20,20 -8.954,20 -20,20S34,65.046 34,54zM54,70c-8.837,0 -16,-7.163 -16,-16s7.163,-16 16,-16 16,7.163 16,16S62.837,70 54,70z"/>
+    <!-- Lock shackle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,42c-6.627,0 -12,5.373 -12,12s5.373,12 12,12 12,-5.373 12,-12S60.627,42 54,42zM54,58c-3.314,0 -6,-2.686 -6,-6s2.686,-6 6,-6 6,2.686 6,6S57.314,58 54,58z"/>
+    <!-- Camera lens center -->
+    <path
+        android:fillColor="#1E1E1E"
+        android:pathData="M54,48c-3.314,0 -6,2.686 -6,6s2.686,6 6,6 6,-2.686 6,-6S57.314,48 54,48z"/>
+    <!-- Flash indicator -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M78,30L86,42L74,42Z"/>
+</vector>

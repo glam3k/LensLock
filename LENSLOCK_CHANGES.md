@@ -228,12 +228,11 @@ LensLock/
 
 | Issue | Status |
 |-------|--------|
-| `ScreenRecordingService` stripped from APK by ProGuard | 🔴 **Blocked** — class compiles but stripped during packaging |
-| ProGuard rules for FadRec classes added | ✅ Done |
+| `ScreenRecordingService` missing from APK | ✅ **Fixed** — was never R8; the `full` source set simply wasn't compiled in the stale build, and `default` lacked the Lite-style manifest exclusions |
+| ProGuard rules for FadRec classes added | ✅ Done (redundant — `-keep class * extends android.app.Service` already covers them) |
 | Test on physical device (emulator can't test volume keys) | ⏳ Pending |
 | Lockscreen recording via volume keys | ⏳ Pending |
 | Custom icons (replace FadCam icons) | ⏳ Pending |
-| Lockscreen recording via volume keys | ⏳ Pending |
 
 ---
 
@@ -282,16 +281,28 @@ d0bdac8f  Add app icon switcher (activity aliases)
 
 ---
 
-## Current Blocker
+## Flavor / Manifest Model (resolved)
 
-**ScreenRecordingService class compiles but stripped from APK by R8/ProGuard.**
+LensLock keeps upstream FadCam's shared `src/main/AndroidManifest.xml`, which declares the
+**full** component set. The two flavors split the code:
 
-- Class compiles: ✅ `build/intermediates/javac/fullDebug/.../ScreenRecordingService.class`
-- Manifest declaration: ✅ `<service android:name=".fadrec.services.ScreenRecordingService" ...>`
-- ProGuard rule added: ✅ `-keep public class com.fadcam.fadrec.services.ScreenRecordingService { *; }`
-- **But missing from final APK** — likely R8 stripping despite keep rule
+| Flavor | Code | Manifest |
+|--------|------|----------|
+| `default` (stripped) | `src/main/java` only | `src/default/AndroidManifest.xml` removes every Full-only component (FadRec, streaming, alarm, mini apps) and the MediaProjection/special-use permissions |
+| `full` (everything) | `src/main/java` + `src/full/java` | shared main manifest, all components kept |
 
-**Next step:** Debug why R8 strips it despite keep rule. Check if `full` flavor has minify enabled for debug builds.
+Full-only dependencies (LiteRT, OpenCV, ffmpeg-kit) are scoped to `fullImplementation`
+only, so the stripped build stays small (`~16 MB` release vs `~34 MB` full release).
+
+**Why it looked like R8 was stripping `ScreenRecordingService`:**
+- `debug` has no `isMinifyEnabled`, so R8 never runs on debug builds at all.
+- The keep rule was never the problem; `-keep public class * extends android.app.Service`
+  already retains every service.
+- The stale `build/intermediates/javac/fullDebug` output contained 0 `fadrec` classes —
+  the `src/full/java` source set hadn't been compiled / was from an old partial build.
+  A clean `assembleFullDebug` includes `ScreenRecordingService` in the dex.
+- The `default` flavor used to declare FadRec in the shared manifest without compiling it;
+  that mismatch is what produced the "missing class" symptom on stripped builds.
 
 ---
 

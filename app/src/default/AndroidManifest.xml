@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stripped ("default") flavor manifest.
+
+     The shared main manifest describes the full FadCam component set. The
+     default flavor does not compile src/full/java, so every Full-only component
+     (FadRec screen recording, streaming, alarm, mini apps) must be removed here
+     or the manifest would reference classes that are not in the APK.
+
+     The "full" flavor compiles src/full/java and keeps these components. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Screen recording (FadRec) permissions are Full-only -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        tools:node="remove" />
+
+    <application>
+        <!-- Mini apps are Full-only in the stripped build -->
+        <activity
+            android:name="com.fadcam.ui.miniapps.QRScannerActivity"
+            tools:node="remove" />
+        <receiver
+            android:name="com.fadcam.ui.miniapps.TorchNotificationReceiver"
+            tools:node="remove" />
+
+        <!-- Remote/streaming and alarm services are Full-only -->
+        <service
+            android:name="com.fadcam.streaming.RemoteStreamService"
+            tools:node="remove" />
+        <service
+            android:name="com.fadcam.services.AlarmService"
+            tools:node="remove" />
+
+        <!-- Screen recording (FadRec) is Full-only -->
+        <activity
+            android:name="com.fadcam.fadrec.ui.overlay.TextEditorActivity"
+            tools:node="remove" />
+        <activity
+            android:name="com.fadcam.fadrec.ui.TransparentPermissionActivity"
+            tools:node="remove" />
+        <activity
+            android:name="com.fadcam.fadrec.ui.ColorPickerDialogActivity"
+            tools:node="remove" />
+        <activity
+            android:name="com.fadcam.fadrec.ui.ProjectNamingDialogActivity"
+            tools:node="remove" />
+        <activity
+            android:name="com.fadcam.fadrec.ui.ProjectSelectionDialogActivity"
+            tools:node="remove" />
+        <service
+            android:name="com.fadcam.fadrec.services.ScreenRecordingService"
+            tools:node="remove" />
+        <service
+            android:name="com.fadcam.fadrec.services.ScreenRecordingTileService"
+            tools:node="remove" />
+        <service
+            android:name="com.fadcam.fadrec.ui.FloatingControlsService"
+            tools:node="remove" />
+        <service
+            android:name="com.fadcam.fadrec.ui.AnnotationService"
+            tools:node="remove" />
+    </application>
+</manifest>

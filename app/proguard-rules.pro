@@ -154,6 +154,19 @@
 -keep public class * extends android.content.BroadcastReceiver
 -keep public class * extends android.content.ContentProvider
 
+# Keep FadRec screen recording services
+-keep public class com.fadcam.fadrec.services.ScreenRecordingService { *; }
+-keep public class com.fadcam.fadrec.services.ScreenRecordingTileService { *; }
+-keep public class com.fadcam.fadrec.ui.TransparentPermissionActivity { *; }
+-keep public class com.fadcam.fadrec.ui.FloatingControlsService { *; }
+-keep public class com.fadcam.fadrec.ui.AnnotationService { *; }
+-keep public class com.fadcam.fadrec.ui.ColorPickerDialogActivity { *; }
+-keep public class com.fadcam.fadrec.ui.ProjectNamingDialogActivity { *; }
+-keep public class com.fadcam.fadrec.ui.ProjectSelectionDialogActivity { *; }
+-keep public class com.fadcam.fadrec.ui.ScreenRecordingSettingsFragment { *; }
+-keep public class com.fadcam.fadrec.ScreenRecordingState { *; }
+-keep public class com.fadcam.fadrec.encoding.ScreenRecordingPipeline { *; }
+
 # FeatureRegistry loads Full-only classes (src/full) reflectively — keep them reachable
 -keep class com.fadcam.ui.FaditorMiniFragment { public <init>(); }
 -keep class com.fadcam.ui.faditor.FaditorEditorActivity { public <init>(); }

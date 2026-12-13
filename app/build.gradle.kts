@@ -40,7 +40,6 @@ android {
         buildConfigField("String", "UPDATE_REPO", "\"LensLock\"")
         buildConfigField("String", "UPDATE_PRO_REPO", "\"LensLockPro\"")
         vectorDrawables.useSupportLibrary = true
-        vectorDrawables.useSupportLibrary = true
         
         ndk {
             debugSymbolLevel = "FULL"
@@ -240,8 +239,10 @@ dependencies {
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
 
-    // Full flavor dependencies (for screen recording, dual-cam, Faditor, etc.)
-    val fullFlavors = listOf("default", "full")
+    // Full flavor dependencies (screen recording, dual-cam, motion/detection, Faditor, etc.)
+    // Scoped to the "full" flavor only: the stripped "default" flavor does not compile
+    // src/full/java, so it must not pull in LiteRT/OpenCV/ffmpeg.
+    val fullFlavors = listOf("full")
     fullFlavors.forEach { flavor ->
         add("${flavor}Implementation", libs.litert)
         add("${flavor}Implementation", libs.litert.api)
@@ -263,13 +264,8 @@ dependencies {
     annotationProcessor(libs.compiler)
     annotationProcessor(libs.room.compiler)
 
-    // Root capabilities
-    implementation("androidx.security:security-crypto:1.1.0-alpha06")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
-
-    // ffmpeg-kit
+    // ffmpeg-kit (Full flavor only — src/full code: Faditor, remux, batch export, probe)
     val ffmpegAar = mapOf("name" to "ffmpeg-kit-full-6.0-2.LTS", "ext" to "aar")
-    add("defaultImplementation", ffmpegAar)
     add("fullImplementation", ffmpegAar)
 
     implementation(libs.smart.exception.java)

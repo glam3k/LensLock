@@ -263,6 +263,7 @@
 
     <!-- Transparent dialog activity for color picker -->
     <activity android:name=".fadrec.ui.ColorPickerDialogActivity" android:theme="@style/Theme.FadCam.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />
+    <activity android:name=".fadrec.ui.TransparentPermissionActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:excludeFromRecents="true" android:noHistory="true" android:exported="false" android:taskAffinity="" android:launchMode="singleInstance" />
 
     <!-- Transparent dialog activity for project naming -->
     <activity android:name=".fadrec.ui.ProjectNamingDialogActivity" android:theme="@style/Theme.FadCam.TransparentDialog" android:excludeFromRecents="true" android:exported="false" />

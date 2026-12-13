@@ -38,6 +38,7 @@
     <color name="colorToggle">@color/greenPastel</color>
     <color name="colorDialog">@color/gray</color>
     <color name="colorStatusBar">@color/gray</color>
+    <color name="lenslock_ic_launcher_background">#1A1A2E</color>
     <!-- Fix End: Add color references for new theme attributes for maintainability -->
 
     <color name="dark_red_card">#3B1818</color> <!-- Very dark, muted red for storage card -->
