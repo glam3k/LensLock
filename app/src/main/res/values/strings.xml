@@ -1917,6 +1917,7 @@ Licensed under GPL-3.0</string>
     <string name="remote_security_logout_all">Logout All Sessions</string>
     <string name="remote_security_logout_all_desc">Revoke all active remote sessions</string>
     <string name="remote_security_password_required">Password must be 4-32 characters</string>
+    <string name="remote_security_password_required_to_start">Set a dashboard password before starting the server.</string>
     <string name="remote_security_password_set">Password updated successfully</string>
     <string name="remote_security_password_empty">Please enter a password</string>
     <string name="remote_security_sessions_cleared">All sessions logged out</string>

@@ -7,9 +7,13 @@ import android.content.SharedPreferences;
 import com.fadcam.Constants;
 import com.fadcam.streaming.model.SessionToken;
 
+import android.util.Base64;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.security.SecureRandom;
+import java.security.spec.KeySpec;
+import javax.crypto.SecretKeyFactory;
+import javax.crypto.spec.PBEKeySpec;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -48,7 +52,7 @@ public class RemoteAuthManager {
      * Check if authentication is enabled
      */
     public boolean isAuthEnabled() {
-        return prefs.getBoolean(Constants.PREF_REMOTE_AUTH_ENABLED, false);
+        return prefs.getBoolean(Constants.PREF_REMOTE_AUTH_ENABLED, true);
     }
     
     /**
@@ -111,8 +115,18 @@ public class RemoteAuthManager {
             return false;
         }
         
-        String inputHash = hashPassword(password);
-        boolean isValid = storedHash.equals(inputHash);
+        boolean isValid;
+        if (storedHash.startsWith("pbkdf2$")) {
+            isValid = verifyPbkdf2(password, storedHash);
+        } else {
+            String legacy = legacySha256(password);
+            isValid = legacy != null && MessageDigest.isEqual(
+                    legacy.getBytes(java.nio.charset.StandardCharsets.UTF_8),
+                    storedHash.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            if (isValid) {
+                setPassword(password);
+            }
+        }
         
         if (!isValid) {
             FLog.d(TAG, "Password verification failed: hash mismatch");
@@ -236,10 +250,50 @@ public class RemoteAuthManager {
      */
     private String hashPassword(String password) {
         try {
+            byte[] salt = new byte[16];
+            secureRandom.nextBytes(salt);
+            int iterations = 120_000;
+            byte[] hash = pbkdf2(password, salt, iterations);
+            if (hash == null) return null;
+            return "pbkdf2$" + iterations
+                    + "$" + Base64.encodeToString(salt, Base64.NO_WRAP)
+                    + "$" + Base64.encodeToString(hash, Base64.NO_WRAP);
+        } catch (Exception e) {
+            FLog.e(TAG, "Password hashing failed", e);
+            return null;
+        }
+    }
+
+    private boolean verifyPbkdf2(String password, String stored) {
+        try {
+            String[] parts = stored.split("\\$");
+            if (parts.length != 4) return false;
+            int iterations = Integer.parseInt(parts[1]);
+            byte[] salt = Base64.decode(parts[2], Base64.NO_WRAP);
+            byte[] expected = Base64.decode(parts[3], Base64.NO_WRAP);
+            byte[] actual = pbkdf2(password, salt, iterations);
+            return actual != null && MessageDigest.isEqual(expected, actual);
+        } catch (Exception e) {
+            FLog.w(TAG, "PBKDF2 verification failed", e);
+            return false;
+        }
+    }
+
+    private byte[] pbkdf2(String password, byte[] salt, int iterations) {
+        try {
+            KeySpec spec = new PBEKeySpec(password.toCharArray(), salt, iterations, 256);
+            return SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256")
+                    .generateSecret(spec).getEncoded();
+        } catch (Exception e) {
+            FLog.e(TAG, "PBKDF2 derivation failed", e);
+            return null;
+        }
+    }
+
+    private String legacySha256(String password) {
+        try {
             MessageDigest digest = MessageDigest.getInstance("SHA-256");
-            byte[] hash = digest.digest(password.getBytes());
-            
-            // Convert to hex string
+            byte[] hash = digest.digest(password.getBytes(java.nio.charset.StandardCharsets.UTF_8));
             StringBuilder hexString = new StringBuilder();
             for (byte b : hash) {
                 String hex = Integer.toHexString(0xff & b);

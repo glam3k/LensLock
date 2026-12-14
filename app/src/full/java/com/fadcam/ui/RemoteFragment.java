@@ -104,6 +104,7 @@ public class RemoteFragment extends BaseFragment {
     private com.fadcam.ui.utils.StorageProgressRingView remoteMemoryProgressRing;
     
     private RemoteStreamService streamService;
+    private boolean ignoreStreamingToggle;
     private boolean serviceBound = false;
     private Handler statusUpdateHandler;
     private Runnable statusUpdateRunnable;
@@ -226,6 +227,7 @@ public class RemoteFragment extends BaseFragment {
         
         // Setup toggle listener
         streamingToggle.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            if (ignoreStreamingToggle) return;
             if (isChecked) {
                 startStreaming();
             } else {
@@ -457,6 +459,17 @@ public class RemoteFragment extends BaseFragment {
     
     private void startStreaming() {
         FLog.i(TAG, "Starting streaming");
+
+        RemoteAuthManager authManager = RemoteAuthManager.getInstance(requireContext());
+        if (authManager.isAuthEnabled() && !authManager.hasPassword()) {
+            Toast.makeText(requireContext(), R.string.remote_security_password_required_to_start,
+                    Toast.LENGTH_LONG).show();
+            ignoreStreamingToggle = true;
+            streamingToggle.setChecked(false);
+            ignoreStreamingToggle = false;
+            showSetPasswordSheet(() -> streamingToggle.setChecked(true));
+            return;
+        }
         
         com.fadcam.StreamingMode mode = prefsManager.getStreamingMode();
         RemoteStreamManager.getInstance().setStreamingMode(mode);
@@ -541,6 +554,7 @@ public class RemoteFragment extends BaseFragment {
 
         updateRequirementsDisplay();
         streamingToggle.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            if (ignoreStreamingToggle) return;
             if (isChecked) {
                 startStreaming();
             } else {
@@ -835,7 +849,7 @@ public class RemoteFragment extends BaseFragment {
             
             if (isChecked && !authManager.hasPassword()) {
                 // First time enabling - prompt for password
-                showSetPasswordSheet();
+                showSetPasswordSheet(null);
             }
         });
         // Auth enable row click — tapping anywhere on the row triggers the toggle.
@@ -850,7 +864,7 @@ public class RemoteFragment extends BaseFragment {
                 Toast.makeText(requireContext(), R.string.remote_security_enable_first, Toast.LENGTH_SHORT).show();
                 return;
             }
-            showSetPasswordSheet();
+            showSetPasswordSheet(null);
         });
         
         // Auto-Lock Timeout row
@@ -888,7 +902,7 @@ public class RemoteFragment extends BaseFragment {
     /**
      * Show InputActionBottomSheetFragment for password setting
      */
-    private void showSetPasswordSheet() {
+    private void showSetPasswordSheet(@Nullable Runnable onSuccess) {
         RemoteAuthManager authManager = RemoteAuthManager.getInstance(requireContext());
         String initialValue = ""; // Empty, not dots
         String hint = "Enter new password";
@@ -935,6 +949,7 @@ public class RemoteFragment extends BaseFragment {
                 
                 // Update password value display
                 remoteAuthPasswordValue.setText("••••••••");
+                if (onSuccess != null) onSuccess.run();
             }
         });
         
