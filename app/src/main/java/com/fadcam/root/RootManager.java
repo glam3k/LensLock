@@ -71,6 +71,27 @@ public final class RootManager {
                 15000);
     }
 
+    /**
+     * Grants the normal app permissions and special accesses for this package.
+     * Root-only convenience; location is deliberately left for the user to opt in.
+     */
+    public Result grantSetupPermissions(String packageName, boolean modernMedia) {
+        String media = modernMedia
+                ? "pm grant " + packageName + " android.permission.READ_MEDIA_VIDEO;"
+                : "pm grant " + packageName + " android.permission.READ_EXTERNAL_STORAGE;"
+                  + " pm grant " + packageName + " android.permission.WRITE_EXTERNAL_STORAGE;";
+        String command =
+                "pm grant " + packageName + " android.permission.CAMERA;"
+                + " pm grant " + packageName + " android.permission.RECORD_AUDIO;"
+                + " " + media
+                + " pm grant " + packageName + " android.permission.POST_NOTIFICATIONS;"
+                + " appops set " + packageName + " SYSTEM_ALERT_WINDOW allow;"
+                + " appops set " + packageName + " MANAGE_EXTERNAL_STORAGE allow;"
+                + " cmd deviceidle whitelist +" + packageName + ";"
+                + " echo ROOT_SETUP_OK";
+        return runRootCommand(command, 20000);
+    }
+
     /** Run an internal, fixed command. Never pass untrusted input here. */
     public Result runRootCommand(String command, long timeoutMs) {
         String su = findSu();

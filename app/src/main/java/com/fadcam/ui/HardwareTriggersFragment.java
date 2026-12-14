@@ -233,12 +233,17 @@ public class HardwareTriggersFragment extends BaseFragment {
         String component = requireContext().getPackageName()
                 + "/com.fadcam.triggers.HardwareTriggerService";
         new Thread(() -> {
-            RootManager.Result result = RootManager.getInstance(requireContext())
-                    .enableAccessibilityService(component);
+            RootManager root = RootManager.getInstance(requireContext());
+            RootManager.Result access = root.enableAccessibilityService(component);
+            RootManager.Result perms = root.grantSetupPermissions(
+                    requireContext().getPackageName(),
+                    android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU);
+            boolean ok = access.isSuccess()
+                    && perms.stdout != null && perms.stdout.contains("ROOT_SETUP_OK");
             if (getActivity() == null) return;
             requireActivity().runOnUiThread(() -> {
                 if (rootStatus == null) return;
-                if (result.isSuccess()) {
+                if (ok) {
                     rootStatus.setText(R.string.hardware_root_setup_done);
                     rootStatus.setTextColor(0xFF4CAF50);
                     if (masterSwitch != null) masterSwitch.setChecked(true);
