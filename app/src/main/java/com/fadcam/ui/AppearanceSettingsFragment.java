@@ -144,13 +144,6 @@ public class AppearanceSettingsFragment extends Fragment {
             new java.util.ArrayList<>();
         items.add(
             new com.fadcam.ui.picker.OptionItem(
-                Constants.SPLASH_STYLE_NONE,
-                getString(R.string.splash_style_none),
-                getString(R.string.splash_style_none_desc)
-            )
-        );
-        items.add(
-            new com.fadcam.ui.picker.OptionItem(
                 "Crimson Bloom",
                 getString(R.string.theme_red),
                 null,
