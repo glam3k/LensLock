@@ -2494,6 +2494,12 @@ Licensed under GPL-3.0</string>
     <string name="mic_pause">Pause</string>
     <string name="mic_resume">Resume</string>
     <string name="mic_open_records">Open recordings</string>
+    <string name="mic_quality">Quality: %1$s</string>
+    <string name="mic_quality_title">Mic quality</string>
+    <string name="mic_quality_helper">Controls audio bitrate, sample rate and mono/stereo.</string>
+    <string name="mic_quality_voice">Voice — 64 kbps mono</string>
+    <string name="mic_quality_standard">Standard — 128 kbps mono</string>
+    <string name="mic_quality_high">High — 192 kbps stereo</string>
     <string name="mic_mute">Mute</string>
     <string name="mic_unmute">Unmute</string>
     <string name="mic_permission_needed">Microphone permission is required</string>

@@ -39,6 +39,7 @@ Hybrid-MP4 finalization or streaming pipelines.
 - Actions: start, stop, pause, resume, query.
 - State broadcast: `ACTION_MIC_RECORDING_STATE` with state and elapsed time.
 - Completion uses the existing `ACTION_RECORDING_COMPLETE` broadcast so Records refreshes.
+- The notification has pause/resume, mute/unmute and stop actions.
 
 Pause is handled by `MediaRecorder.pause()` / `resume()`. Elapsed time excludes paused
 periods. The UI derives the live timer from the last broadcast and `elapsedRealtime()`.

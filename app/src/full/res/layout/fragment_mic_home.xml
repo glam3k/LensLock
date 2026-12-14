@@ -108,6 +108,16 @@
         app:cornerRadius="14dp" />
 
     <com.google.android.material.button.MaterialButton
+        android:id="@+id/mic_quality"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/mic_quality_standard"
+        android:textAllCaps="false"
+        app:cornerRadius="14dp" />
+
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/mic_open_records"
         style="@style/Widget.Material3.Button.TextButton"
         android:layout_width="match_parent"
