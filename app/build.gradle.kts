@@ -219,7 +219,6 @@ dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
 
     implementation(libs.activity)
-    implementation(libs.appintro.v631)
     implementation(libs.appcompat)
     implementation(libs.camerax.camera2)
     implementation(libs.camerax.core)
