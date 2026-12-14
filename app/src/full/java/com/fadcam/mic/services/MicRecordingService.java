@@ -29,6 +29,7 @@ import com.fadcam.R;
 import com.fadcam.SharedPreferencesManager;
 import com.fadcam.mic.AudioMp4Recorder;
 import com.fadcam.mic.MicRecordingState;
+import com.fadcam.mic.MicQuality;
 import com.fadcam.utils.RecordingStoragePaths;
 
 import java.io.File;
@@ -165,17 +166,18 @@ public class MicRecordingService extends Service {
         final String uriForLog = outputUriString;
         workerHandler.post(() -> {
             try {
+                MicQuality quality = MicQuality.fromId(prefs.getMicQuality());
                 audioRecorder = fileForRecorder != null
                         ? new AudioMp4Recorder(
                             this, fileForRecorder,
-                            Math.max(8000, prefs.getAudioSamplingRate()),
-                            1,
-                            Math.max(64000, Math.min(prefs.getAudioBitrate(), 320000)))
+                            quality.sampleRate,
+                            quality.channels,
+                            quality.bitrate)
                         : new AudioMp4Recorder(
                             this, pfdForRecorder.getFileDescriptor(),
-                            Math.max(8000, prefs.getAudioSamplingRate()),
-                            1,
-                            Math.max(64000, Math.min(prefs.getAudioBitrate(), 320000)));
+                            quality.sampleRate,
+                            quality.channels,
+                            quality.bitrate);
                 audioRecorder.setMuted(MicRecordingState.isMuted());
                 audioRecorder.start();
                 startedAtElapsed = SystemClock.elapsedRealtime();
@@ -314,6 +316,7 @@ public class MicRecordingService extends Service {
     private void setMicMuted(boolean muted) {
         MicRecordingState.setMuted(muted);
         if (audioRecorder != null) audioRecorder.setMuted(muted);
+        updateNotification();
         broadcastState();
     }
 
@@ -350,6 +353,12 @@ public class MicRecordingService extends Service {
         PendingIntent pauseResumePending = PendingIntent.getService(this,
                 paused ? 3 : 2, pauseResume,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        boolean muted = MicRecordingState.isMuted();
+        Intent muteIntent = new Intent(this, MicRecordingService.class)
+                .setAction(Constants.INTENT_ACTION_SET_MIC_MUTED)
+                .putExtra(Constants.EXTRA_MIC_MUTED, !muted);
+        PendingIntent mutePending = PendingIntent.getService(this, 4, muteIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         return new NotificationCompat.Builder(this, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_mic)
                 .setContentTitle(getString(R.string.mic_recording_notification_title))
@@ -363,6 +372,9 @@ public class MicRecordingService extends Service {
                                 : R.drawable.ic_notification_pause,
                         getString(paused ? R.string.mic_resume : R.string.mic_pause),
                         pauseResumePending)
+                .addAction(R.drawable.ic_mic,
+                        getString(muted ? R.string.mic_unmute : R.string.mic_mute),
+                        mutePending)
                 .addAction(R.drawable.ic_notification_stop,
                         getString(R.string.notification_action_stop), stopPending)
                 .build();

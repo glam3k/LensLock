@@ -266,6 +266,7 @@ public class SharedPreferencesManager {
     // -----
 
     // -----
+    private static final String PREF_KEY_MIC_QUALITY = "mic_quality";
     private static final String PREF_KEY_AUDIO_INPUT_SOURCE =
         "audio_input_source";
     public static final String AUDIO_INPUT_SOURCE_PHONE = "phone_mic";
@@ -2069,6 +2070,17 @@ public class SharedPreferencesManager {
             PREF_KEY_AUDIO_INPUT_SOURCE,
             AUDIO_INPUT_SOURCE_PHONE
         );
+    }
+
+    public String getMicQuality() {
+        return sharedPreferences.getString(PREF_KEY_MIC_QUALITY,
+                com.fadcam.mic.MicQuality.STANDARD);
+    }
+
+    public void setMicQuality(String quality) {
+        sharedPreferences.edit()
+                .putString(PREF_KEY_MIC_QUALITY, com.fadcam.mic.MicQuality.normalize(quality))
+                .apply();
     }
 
     // -----

@@ -26,10 +26,14 @@ import com.fadcam.Constants;
 import com.fadcam.MainActivity;
 import com.fadcam.R;
 import com.fadcam.SharedPreferencesManager;
+import com.fadcam.mic.MicQuality;
 import com.fadcam.mic.services.MicRecordingService;
+import com.fadcam.ui.picker.OptionItem;
+import com.fadcam.ui.picker.PickerBottomSheetFragment;
 import com.fadcam.ui.components.ModeSwitcherComponent;
 import com.google.android.material.button.MaterialButton;
 
+import java.util.ArrayList;
 import java.util.Locale;
 
 /** Home screen for the audio-only recording mode. */
@@ -40,6 +44,7 @@ public class MicHomeFragment extends Fragment {
     private MaterialButton startStop;
     private MaterialButton pauseResume;
     private MaterialButton mute;
+    private MaterialButton quality;
     private TextView timer;
     private TextView status;
 
@@ -72,6 +77,7 @@ public class MicHomeFragment extends Fragment {
         startStop = view.findViewById(R.id.mic_start_stop);
         pauseResume = view.findViewById(R.id.mic_pause_resume);
         mute = view.findViewById(R.id.mic_mute);
+        quality = view.findViewById(R.id.mic_quality);
         timer = view.findViewById(R.id.mic_timer);
         status = view.findViewById(R.id.mic_status);
 
@@ -100,6 +106,17 @@ public class MicHomeFragment extends Fragment {
                     .putExtra(Constants.EXTRA_MIC_MUTED, !muted);
             requireContext().startService(intent);
         });
+        quality.setOnClickListener(v -> showQualityPicker());
+        getParentFragmentManager().setFragmentResultListener(
+                "mic_quality_picker", this, (key, result) -> {
+                    String id = result.getString(
+                            PickerBottomSheetFragment.BUNDLE_SELECTED_ID);
+                    if (id != null) {
+                        SharedPreferencesManager.getInstance(requireContext()).setMicQuality(id);
+                        refreshQualityButton();
+                    }
+                });
+        refreshQualityButton();
         view.findViewById(R.id.mic_open_records).setOnClickListener(v -> {
             if (getActivity() instanceof MainActivity) {
                 ((MainActivity) getActivity()).switchFragment(1, true);
@@ -125,6 +142,33 @@ public class MicHomeFragment extends Fragment {
 
         updateUi();
         queryState();
+    }
+
+    private void showQualityPicker() {
+        ArrayList<OptionItem> items = new ArrayList<>();
+        items.add(new OptionItem(MicQuality.VOICE,
+                getString(R.string.mic_quality_voice)));
+        items.add(new OptionItem(MicQuality.STANDARD,
+                getString(R.string.mic_quality_standard)));
+        items.add(new OptionItem(MicQuality.HIGH,
+                getString(R.string.mic_quality_high)));
+        PickerBottomSheetFragment.newInstance(
+                        getString(R.string.mic_quality_title),
+                        items,
+                        SharedPreferencesManager.getInstance(requireContext()).getMicQuality(),
+                        "mic_quality_picker",
+                        getString(R.string.mic_quality_helper))
+                .show(getParentFragmentManager(), "mic_quality_picker");
+    }
+
+    private void refreshQualityButton() {
+        if (quality == null || !isAdded()) return;
+        String id = SharedPreferencesManager.getInstance(requireContext()).getMicQuality();
+        int label;
+        if (MicQuality.VOICE.equals(id)) label = R.string.mic_quality_voice;
+        else if (MicQuality.HIGH.equals(id)) label = R.string.mic_quality_high;
+        else label = R.string.mic_quality_standard;
+        quality.setText(getString(R.string.mic_quality, getString(label)));
     }
 
     private void startMic() {
