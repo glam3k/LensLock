@@ -3747,12 +3747,6 @@ Licensed under GPL-3.0</string>
     <string name="setting_theme">السمة</string>
     <string name="setting_language">اللغة</string>
     <string name="setting_app_icon">أيقونة التطبيق</string>
-    <string name="setting_splash_screen">شاشة البدء</string>
-    <string name="splash_screen_dialog_title">اختر شاشة البدء</string>
-    <string name="splash_screen_helper">اختر ما يعرضه LensLock عند بدء التشغيل.</string>
-    <string name="splash_style_avatar_desc">يستيقظ الأفاتار ثم ينام ويستقر في الشاشة الرئيسية</string>
-    <string name="splash_style_flag">علم LensLock</string>
-    <string name="splash_style_flag_desc">شاشة البدء الكلاسيكية بالعلم</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">ممكّن</string>

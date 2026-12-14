@@ -2531,7 +2531,6 @@ Licensed under GPL-3.0</string>
     <string name="setting_theme">Theme</string>
     <string name="setting_language">Language</string>
     <string name="setting_app_icon">App Icon</string>
-    <string name="setting_splash_screen">Splash Screen</string>
     <string name="setting_tab_transition_speed">Tab Transition Speed</string>
     <string name="helper_tab_transition_speed">How long the fade lasts when you switch tabs. Choose Off for instant switching.</string>
     <string name="tab_transition_off">Off (instant)</string>
@@ -2539,14 +2538,6 @@ Licensed under GPL-3.0</string>
     <string name="tab_transition_normal">Normal (Default)</string>
     <string name="tab_transition_slow">Slow</string>
     <string name="tab_transition_very_slow">Very slow</string>
-    <string name="splash_screen_dialog_title">Choose Splash Screen</string>
-    <string name="splash_screen_helper">Choose what LensLock shows when it starts.</string>
-    <string name="splash_style_none">Off (instant)</string>
-    <string name="splash_style_none_desc">Skip the custom intro and show Home immediately.</string>
-    <string name="splash_style_avatar" translatable="false">Fadex</string>
-    <string name="splash_style_avatar_desc">Awake avatar falls asleep and settles into Home</string>
-    <string name="splash_style_flag">LensLock Flag</string>
-    <string name="splash_style_flag_desc">Classic flag splash screen</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Enabled</string>

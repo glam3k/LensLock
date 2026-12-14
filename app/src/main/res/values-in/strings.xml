@@ -2276,12 +2276,6 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
     <string name="setting_theme">Tema</string>
     <string name="setting_language">Bahasa</string>
     <string name="setting_app_icon">Ikon Aplikasi</string>
-    <string name="setting_splash_screen">Layar Pembuka</string>
-    <string name="splash_screen_dialog_title">Pilih Layar Pembuka</string>
-    <string name="splash_screen_helper">Pilih apa yang ditampilkan LensLock saat dimulai.</string>
-    <string name="splash_style_avatar_desc">Avatar terbangun, tertidur, lalu mendarat di Beranda</string>
-    <string name="splash_style_flag">Bendera LensLock</string>
-    <string name="splash_style_flag_desc">Layar pembuka bendera klasik</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Diaktifkan</string>

@@ -2127,12 +2127,6 @@ Licensed under GPL-3.0</string>
     <string name="setting_theme">Tema</string>
     <string name="setting_language">Idioma</string>
     <string name="setting_app_icon">Icono de la app</string>
-    <string name="setting_splash_screen">Pantalla de inicio</string>
-    <string name="splash_screen_dialog_title">Elegir pantalla de inicio</string>
-    <string name="splash_screen_helper">Elige qué muestra LensLock al iniciarse.</string>
-    <string name="splash_style_avatar_desc">El avatar se despierta, se duerme y se posa en Inicio</string>
-    <string name="splash_style_flag">Bandera de LensLock</string>
-    <string name="splash_style_flag_desc">Pantalla de inicio clásica con bandera</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Activado</string>

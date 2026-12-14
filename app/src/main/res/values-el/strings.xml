@@ -2120,12 +2120,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="setting_theme">Θέμα</string>
     <string name="setting_language">Γλώσσα</string>
     <string name="setting_app_icon">Εικονίδιο εφαρμογής</string>
-    <string name="setting_splash_screen">Οθόνη εκκίνησης</string>
-    <string name="splash_screen_dialog_title">Επιλογή οθόνης εκκίνησης</string>
-    <string name="splash_screen_helper">Επιλέξτε τι εμφανίζει το LensLock κατά την εκκίνηση.</string>
-    <string name="splash_style_avatar_desc">Ο avatar ξυπνά, κοιμάται και προσγειώνεται στην Αρχική</string>
-    <string name="splash_style_flag">Σημαία LensLock</string>
-    <string name="splash_style_flag_desc">Κλασική οθόνη εκκίνησης με σημαία</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Ενεργοποιημένο</string>

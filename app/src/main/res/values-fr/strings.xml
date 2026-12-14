@@ -3698,12 +3698,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="setting_theme">Thème</string>
     <string name="setting_language">Langue</string>
     <string name="setting_app_icon">Icône de l\'appli</string>
-    <string name="setting_splash_screen">Écran de démarrage</string>
-    <string name="splash_screen_dialog_title">Choisir l\'écran de démarrage</string>
-    <string name="splash_screen_helper">Choisissez ce que LensLock affiche au démarrage.</string>
-    <string name="splash_style_avatar_desc">L\'avatar se réveille, s\'endort et se pose sur l\'accueil</string>
-    <string name="splash_style_flag">Drapeau LensLock</string>
-    <string name="splash_style_flag_desc">Écran de démarrage classique avec drapeau</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Activé</string>

@@ -1886,12 +1886,6 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
     <string name="setting_theme">Da App Zaher</string>
     <string name="setting_language">Zhaba</string>
     <string name="setting_app_icon">App icon</string>
-    <string name="setting_splash_screen">Da Start Screen</string>
-    <string name="splash_screen_dialog_title">Start Screen Wacha</string>
-    <string name="splash_screen_helper">Wacha che LensLock da start pa waqt sa nishanee.</string>
-    <string name="splash_style_avatar_desc">Avatar paida kegi, khwab wali shi, ao Home ta rasi</string>
-    <string name="splash_style_flag">LensLock Bayraq</string>
-    <string name="splash_style_flag_desc">Zaghlai bayraq wala start screen</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Faal De</string>
