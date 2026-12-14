@@ -1,26 +1,30 @@
 ---
 title: "Microphone Recording Mode"
-description: "Audio-only recording architecture: Mic mode, MediaRecorder service, storage, indexing and playback."
+description: "Audio-only recording architecture: Mic mode, fragmented AAC/MP4 service, storage, indexing and playback."
 date: 2026-12-14
 author: LensLock
 category: Engineering
 tags:
   - Android
   - Audio
-  - MediaRecorder
+  - AAC
+  - Fragmented MP4
   - Recording
 ---
 
 # Microphone Recording Mode
 
 Mic mode is deliberately separate from the camera recording pipeline. It records an
-AAC audio track to an MP4 container and does not use the camera, OpenGL, watermark,
-Hybrid-MP4 finalization or streaming pipelines.
+AAC audio track to an MP4 container and does not use the camera, OpenGL, watermark or
+streaming pipelines.
 
 ## Components
 
 - `MicRecordingService` (`src/full`) — foreground audio recorder.
 - `MicHomeFragment` (`src/full`) — timer, permission, start/pause/resume/stop.
+- `AudioMp4Recorder` — AudioRecord/AAC/fragmented muxer capture loop.
+- `MicQuality` — Voice/Standard/High presets.
+- `MicRecordingState` — process-local active/mute guard.
 - `fragment_mic_home.xml` — mic-mode home screen.
 - `FullFeatures` — exposes the mic Home fragment; Lite gets `null`.
 - `ModeSwitcherComponent` — enables the `Mic` segment in Full builds.
@@ -40,9 +44,11 @@ Hybrid-MP4 finalization or streaming pipelines.
 - State broadcast: `ACTION_MIC_RECORDING_STATE` with state and elapsed time.
 - Completion uses the existing `ACTION_RECORDING_COMPLETE` broadcast so Records refreshes.
 - The notification has pause/resume, mute/unmute and stop actions.
+- Quality presets: Voice (64k mono), Standard (128k mono), High (192k stereo).
 
-Pause is handled by `MediaRecorder.pause()` / `resume()`. Elapsed time excludes paused
-periods. The UI derives the live timer from the last broadcast and `elapsedRealtime()`.
+Pause stops reading from `AudioRecord` and resumes the same encoder/muxer timeline.
+Elapsed time excludes paused periods. The UI derives the live timer from the last
+broadcast and `elapsedRealtime()`.
 
 ## Storage and playback
 
@@ -52,7 +58,7 @@ Records without a second database:
 - `Category.MIC`
 - `MediaType.AUDIO` (audio-only MP4; no video track)
 - Duration is probed like other recordings.
-- Thumbnail extraction fails gracefully and shows the media placeholder.
+- The list shows a mic icon instead of attempting a video thumbnail.
 - `VideoPlayerActivity` plays the audio track and shows the waveform/controls.
 
 The Mic chip in Records filters this category. Internal and SAF storage are both
@@ -74,13 +80,15 @@ Mic mode intentionally keeps routing simple:
 
 This is a deliberate scope decision, not a claim that Bluetooth recording works.
 
-## Limitations
+## Behaviour and Limits
 
-- No per-device microphone source picker in the mic screen yet.
-- No waveform metadata/sidecar; playback derives the waveform.
-- Hardware start/stop/toggle and mute actions route to Mic mode when `FADMIC` is active.
-- In-app mute writes zero PCM samples while keeping the AAC timeline continuous.
-- Wired/USB/Bluetooth input routing uses the saved Audio settings preference. Bluetooth
-  SCO mode is not explicitly negotiated yet, so some headsets may require the system
-  default route.
-- MediaRecorder is stopped by the service; process death can leave an unfinalized file.
+- Hardware start/stop/toggle, mute, unmute and toggle-mute route to Mic mode when
+  `FADMIC` is active.
+- In-app and notification mute write zero PCM samples while keeping the AAC timeline
+  continuous.
+- Input source is selected in Settings → Audio Recording; the mic screen links to it.
+- Bluetooth SCO/hot-swap is intentionally unsupported. Use phone, wired or USB mics and
+  do not change input devices mid-recording.
+- No duration limit yet.
+- No waveform sidecar; playback derives the waveform.
+- Mic recording is Full-flavor only.

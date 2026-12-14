@@ -13,12 +13,12 @@ distributed fork for rooted devices.
   so both builds can be installed side by side.
 - Never expose root commands over the LAN dashboard or any network API.
 
-## Candidate features
+## Implemented
 
 - Global volume-key triggers while the app is in the background.
-- Privileged file operations and silent media-store refresh.
-- Optional silent update/install flows.
-- System-level controls that are impossible with normal app permissions.
+- Root setup grants app permissions and enables both accessibility services.
+- Trigger actions for recording, camera, torch, screenshot, lock, mute and open-app.
+- Mode-aware recording triggers for Camera, Screen and Mic.
 
 ## Safety rules
 
@@ -37,8 +37,10 @@ Magisk module, with GPL-3.0 source available as required.
 
 - Separate app identity: `com.lenslock.root` (debug: `com.lenslock.root.beta`).
 - Separate public storage folder: `LensLockRoot`.
-- Minimal `RootManager` with `su` detection and a fixed `id` check.
-- Root status is visible in Settings → Advanced → Hardware Triggers.
+- `RootManager` with `su` detection, fixed internal commands and setup permissions.
+- `HardwareTriggerService` accessibility trigger router.
+- Root status, setup and trigger mappings live under Settings → Advanced → Hardware
+  Triggers.
 
 ## Testing
 
