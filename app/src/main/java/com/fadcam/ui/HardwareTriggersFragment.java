@@ -230,15 +230,17 @@ public class HardwareTriggersFragment extends BaseFragment {
         if (rootStatus == null) return;
         rootStatus.setText(R.string.hardware_root_setup_applying);
         rootStatus.setTextColor(0xFFFFA726);
-        String component = requireContext().getPackageName()
-                + "/com.fadcam.triggers.HardwareTriggerService";
+        String pkg = requireContext().getPackageName();
+        String triggerComponent = pkg + "/com.fadcam.triggers.HardwareTriggerService";
+        String screenshotComponent = pkg + "/com.fadcam.service.FadRecScreenshotAccessibilityService";
         new Thread(() -> {
             RootManager root = RootManager.getInstance(requireContext());
-            RootManager.Result access = root.enableAccessibilityService(component);
+            RootManager.Result triggers = root.enableAccessibilityService(triggerComponent);
+            RootManager.Result screenshots = root.enableAccessibilityService(screenshotComponent);
             RootManager.Result perms = root.grantSetupPermissions(
-                    requireContext().getPackageName(),
+                    pkg,
                     android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU);
-            boolean ok = access.isSuccess()
+            boolean ok = triggers.isSuccess() && screenshots.isSuccess()
                     && perms.stdout != null && perms.stdout.contains("ROOT_SETUP_OK");
             if (getActivity() == null) return;
             requireActivity().runOnUiThread(() -> {
