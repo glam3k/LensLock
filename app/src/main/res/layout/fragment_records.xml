@@ -455,6 +455,13 @@
                     android:text="@string/records_filter_stream" />
 
                 <com.fadcam.ui.utils.AnimatedChip
+                    android:id="@+id/chip_filter_mic"
+                    style="@style/Widget.LensLock.RecordsFilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/records_filter_mic" />
+
+                <com.fadcam.ui.utils.AnimatedChip
                     android:id="@+id/chip_filter_shot"
                     style="@style/Widget.LensLock.RecordsFilterChip"
                     android:layout_width="wrap_content"

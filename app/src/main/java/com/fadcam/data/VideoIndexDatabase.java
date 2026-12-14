@@ -20,7 +20,7 @@ import com.fadcam.data.entity.VideoIndexEntity;
  */
 @Database(
     entities = {VideoIndexEntity.class},
-    version = 3,
+    version = 4,
     exportSchema = false
 )
 public abstract class VideoIndexDatabase extends RoomDatabase {
@@ -44,6 +44,14 @@ public abstract class VideoIndexDatabase extends RoomDatabase {
         }
     };
 
+    /** Migration 3→4: mic files were originally indexed as VIDEO before AUDIO existed. */
+    public static final androidx.room.migration.Migration MIGRATION_3_4 = new androidx.room.migration.Migration(3, 4) {
+        @Override
+        public void migrate(androidx.sqlite.db.SupportSQLiteDatabase db) {
+            db.execSQL("UPDATE video_index SET media_type = 'AUDIO' WHERE category = 'MIC'");
+        }
+    };
+
     public abstract VideoIndexDao videoIndexDao();
 
     /**
@@ -61,7 +69,7 @@ public abstract class VideoIndexDatabase extends RoomDatabase {
                             VideoIndexDatabase.class,
                             DB_NAME
                         )
-                        .addMigrations(MIGRATION_1_2, MIGRATION_2_3)
+                        .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
                         .fallbackToDestructiveMigration(true)
                         .build();
                 }

@@ -387,6 +387,7 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
         final String displayName = videoItem.displayName != null ? videoItem.displayName : "Unnamed Video";
         final String uriString = videoUri.toString();
         final boolean isImage = videoItem.mediaType == VideoItem.MediaType.IMAGE;
+        final boolean isAudio = videoItem.mediaType == VideoItem.MediaType.AUDIO;
 
         // Tag the holder with its current URI so async callbacks can detect stale ViewHolder reuse.
         holder.currentUri = uriString;
@@ -587,7 +588,7 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
 
         // Only set the thumbnail if holder view is visible (important optimization)
         if (holder.imageViewThumbnail != null && holder.itemView.getVisibility() == View.VISIBLE) {
-            setThumbnail(holder, videoUri, isImage);
+            setThumbnail(holder, videoUri, isImage, isAudio);
         }
 
         // --- Last-viewed progress bar handling (optimized with caching) ---
@@ -1050,7 +1051,8 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
      * thumbnails, skeleton rows, load errors). Photos and videos get distinct icons so a
      * mixed records list stays scannable; both share the same vectors' 24dp weight.
      */
-    private int placeholderFor(boolean isImage) {
+    private int placeholderFor(boolean isImage, boolean isAudio) {
+        if (isAudio) return R.drawable.ic_mic;
         return isImage ? R.drawable.ic_photo_placeholder : R.drawable.ic_video_placeholder;
     }
 
@@ -1067,14 +1069,28 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
      * <p>Every placeholder path goes through here so the two states stay identical.
      */
     private void showThumbnailPlaceholder(@NonNull RecordViewHolder holder, boolean isImage) {
+        showThumbnailPlaceholder(holder, isImage, false);
+    }
+
+    private void showThumbnailPlaceholder(@NonNull RecordViewHolder holder,
+                                          boolean isImage, boolean isAudio) {
         if (holder.imageViewThumbnail == null) return;
         holder.imageViewThumbnail.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
-        holder.imageViewThumbnail.setImageResource(placeholderFor(isImage));
+        holder.imageViewThumbnail.setImageResource(placeholderFor(isImage, isAudio));
     }
 
     private void setThumbnail(RecordViewHolder holder, Uri videoUri, boolean isImage) {
+        setThumbnail(holder, videoUri, isImage, false);
+    }
+
+    private void setThumbnail(RecordViewHolder holder, Uri videoUri,
+                              boolean isImage, boolean isAudio) {
         if (holder.imageViewThumbnail == null || context == null)
             return;
+        if (isAudio) {
+            showThumbnailPlaceholder(holder, false, true);
+            return;
+        }
         // Honor user preference: hide thumbnails if requested
         try {
             if (sharedPreferencesManager != null && sharedPreferencesManager.isHideThumbnailsEnabled()) {
@@ -1226,7 +1242,8 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
                     VideoItem videoItem = ((VideoItemEntry) entries.get(position)).item;
                     if (videoItem != null && videoItem.uri != null) {
                         setThumbnail(holder, videoItem.uri,
-                                videoItem.mediaType == VideoItem.MediaType.IMAGE);
+                                videoItem.mediaType == VideoItem.MediaType.IMAGE,
+                                videoItem.mediaType == VideoItem.MediaType.AUDIO);
                     }
                 }
                 return;

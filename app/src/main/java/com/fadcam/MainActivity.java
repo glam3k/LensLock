@@ -2791,9 +2791,11 @@ public class MainActivity extends AppCompatActivity {
     private static final String FRAGMENT_TAG_PREFIX = "tab_fragment_";
     private static final String HOME_FRAGMENT_TAG_FADCAM = FRAGMENT_TAG_PREFIX + "0_fadcam";
     private static final String HOME_FRAGMENT_TAG_FADREC = FRAGMENT_TAG_PREFIX + "0_fadrec";
+    private static final String HOME_FRAGMENT_TAG_FADMIC = FRAGMENT_TAG_PREFIX + "0_fadmic";
 
     private String getHomeFragmentTagForCurrentMode() {
         String currentMode = sharedPreferencesManager.getCurrentRecordingMode();
+        if (Constants.MODE_FADMIC.equals(currentMode)) return HOME_FRAGMENT_TAG_FADMIC;
         return Constants.MODE_FADREC.equals(currentMode)
                 ? HOME_FRAGMENT_TAG_FADREC
                 : HOME_FRAGMENT_TAG_FADCAM;
@@ -2808,7 +2810,8 @@ public class MainActivity extends AppCompatActivity {
 
     private java.util.List<String> getFragmentTagsForPosition(int position) {
         if (position == 0) {
-            return Arrays.asList(HOME_FRAGMENT_TAG_FADCAM, HOME_FRAGMENT_TAG_FADREC);
+            return Arrays.asList(HOME_FRAGMENT_TAG_FADCAM, HOME_FRAGMENT_TAG_FADREC,
+                    HOME_FRAGMENT_TAG_FADMIC);
         }
         return Collections.singletonList(FRAGMENT_TAG_PREFIX + position);
     }
@@ -3260,7 +3263,10 @@ public class MainActivity extends AppCompatActivity {
                 // Home tab - check current mode (FadRec is Full-only; Lite always uses FadCam)
                 String currentMode = sharedPreferencesManager.getCurrentRecordingMode();
                 Fragment fadRecHome = com.fadcam.FeatureRegistry.features().createFadRecHomeFragment();
-                if (com.fadcam.Constants.MODE_FADREC.equals(currentMode) && fadRecHome != null) {
+                Fragment fadMicHome = com.fadcam.FeatureRegistry.features().createMicHomeFragment();
+                if (com.fadcam.Constants.MODE_FADMIC.equals(currentMode) && fadMicHome != null) {
+                    newFragment = fadMicHome;
+                } else if (com.fadcam.Constants.MODE_FADREC.equals(currentMode) && fadRecHome != null) {
                     newFragment = fadRecHome;
                 } else {
                     newFragment = new com.fadcam.ui.HomeFragment();

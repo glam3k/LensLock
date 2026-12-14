@@ -1341,6 +1341,14 @@ public class RecordingService extends Service {
                 if (onDone != null) onDone.run();
                 return;
             }
+            // Mic mode keeps its state process-local; the static state resets on process
+            // death, which is exactly when its files must become recoverable.
+            if (com.fadcam.mic.MicRecordingState.isActive()) {
+                FLog.d(TAG, "Self-healing scan skipped: mic recording is "
+                        + com.fadcam.mic.MicRecordingState.get());
+                if (onDone != null) onDone.run();
+                return;
+            }
             // Single-flight: coalesce bursts (e.g. many DB rows indexed at once)
             // into one scan; if one is already running, request one follow-up.
             if (!scanRunning.compareAndSet(false, true)) {

@@ -101,6 +101,15 @@ public final class FullFeaturesImpl implements FullFeatures {
     }
 
     @Override
+    public Fragment createMicHomeFragment() {
+        try {
+            return new com.fadcam.mic.ui.MicHomeFragment();
+        } catch (Throwable t) {
+            return null;
+        }
+    }
+
+    @Override
     public Fragment createWatchRemoteFragment() {
         try {
             return new com.fadcam.ui.WatchRemoteFragment();

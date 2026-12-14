@@ -27,6 +27,8 @@ Central hub for LensLock documentation, guides and development resources.
 ### Video Recording
 - [Dual Camera](architecture/dual-camera.md) — Overview of the dual camera recording system.
 - [Hybrid MP4](architecture/hybrid-mp4.md) — The crash-safe Hybrid MP4 recording pipeline.
+- [Microphone Recording](architecture/mic-recording.md) — Audio-only mode, MediaRecorder service, storage and playback.
+- [Media Index and Filesystem Consistency](architecture/media-index.md) — Recording storage, the Room index, reconciliation, and safe external file automation.
 
 ### Streaming
 - [Standard Streaming Publisher (planned)](architecture/rtmp-publisher.md) — RTMP push to a self-hosted MediaMTX server, replacing the removed cloud relay.

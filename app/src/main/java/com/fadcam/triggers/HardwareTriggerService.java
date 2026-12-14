@@ -150,13 +150,27 @@ public class HardwareTriggerService extends AccessibilityService {
         try {
             switch (action) {
                 case HardwareTriggerPrefs.ACTION_START_RECORDING:
-                    launch(RecordingStartActivity.class);
+                    if (isMicMode()) {
+                        startMicService(Constants.INTENT_ACTION_START_MIC_RECORDING);
+                    } else {
+                        launch(RecordingStartActivity.class);
+                    }
                     break;
                 case HardwareTriggerPrefs.ACTION_STOP_RECORDING:
-                    launch(RecordingStopActivity.class);
+                    if (isMicMode()) {
+                        startMicService(Constants.INTENT_ACTION_STOP_MIC_RECORDING);
+                    } else {
+                        launch(RecordingStopActivity.class);
+                    }
                     break;
                 case HardwareTriggerPrefs.ACTION_TOGGLE_RECORDING:
-                    launch(RecordingToggleActivity.class);
+                    if (isMicMode()) {
+                        startMicService(com.fadcam.mic.MicRecordingState.isActive()
+                                ? Constants.INTENT_ACTION_STOP_MIC_RECORDING
+                                : Constants.INTENT_ACTION_START_MIC_RECORDING);
+                    } else {
+                        launch(RecordingToggleActivity.class);
+                    }
                     break;
                 case HardwareTriggerPrefs.ACTION_TAKE_PHOTO:
                     launch(PhotoCaptureActivity.class);
@@ -193,13 +207,37 @@ public class HardwareTriggerService extends AccessibilityService {
                 case HardwareTriggerPrefs.ACTION_TOGGLE_MUTE:
                     SharedPreferencesManager spm = SharedPreferencesManager.getInstance(this);
                     boolean screenMode = Constants.MODE_FADREC.equals(spm.getCurrentRecordingMode());
-                    setMuted(!(screenMode ? spm.isScreenRecordingMuted() : spm.isAudioMuted()));
+                    boolean next = isMicMode()
+                            ? !com.fadcam.mic.MicRecordingState.isMuted()
+                            : !(screenMode ? spm.isScreenRecordingMuted() : spm.isAudioMuted());
+                    setMuted(next);
                     break;
                 default:
                     break;
             }
         } catch (Exception e) {
             FLog.w(TAG, "Hardware action failed: " + action, e);
+        }
+    }
+
+    private boolean isMicMode() {
+        return Constants.MODE_FADMIC.equals(
+                SharedPreferencesManager.getInstance(this).getCurrentRecordingMode());
+    }
+
+    private void startMicService(String action) {
+        Intent intent = new Intent(action);
+        intent.setComponent(new ComponentName(getPackageName(),
+                "com.fadcam.mic.services.MicRecordingService"));
+        try {
+            if (Constants.INTENT_ACTION_START_MIC_RECORDING.equals(action)
+                    && Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                startForegroundService(intent);
+            } else {
+                startService(intent);
+            }
+        } catch (Exception e) {
+            FLog.w(TAG, "Mic hardware trigger failed: " + action, e);
         }
     }
 
@@ -211,6 +249,21 @@ public class HardwareTriggerService extends AccessibilityService {
 
     private void setMuted(boolean muted) {
         SharedPreferencesManager spm = SharedPreferencesManager.getInstance(this);
+        if (isMicMode()) {
+            com.fadcam.mic.MicRecordingState.setMuted(muted);
+            if (com.fadcam.mic.MicRecordingState.isActive()) {
+                Intent micMute = new Intent(Constants.INTENT_ACTION_SET_MIC_MUTED);
+                micMute.setComponent(new ComponentName(getPackageName(),
+                        "com.fadcam.mic.services.MicRecordingService"));
+                micMute.putExtra(Constants.EXTRA_MIC_MUTED, muted);
+                try {
+                    startService(micMute);
+                } catch (Exception e) {
+                    FLog.w(TAG, "Mic mute dispatch failed", e);
+                }
+            }
+            return;
+        }
         if (Constants.MODE_FADREC.equals(spm.getCurrentRecordingMode())) {
             spm.setScreenRecordingMuted(muted);
             Intent intent = new Intent(Constants.INTENT_ACTION_SET_SCREEN_RECORDING_MUTE);
