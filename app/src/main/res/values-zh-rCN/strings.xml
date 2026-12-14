@@ -3864,12 +3864,6 @@ Licensed under GPL-3.0</string>
     <string name="setting_theme">主题</string>
     <string name="setting_language">语言</string>
     <string name="setting_app_icon">应用图标</string>
-    <string name="setting_splash_screen">启动画面</string>
-    <string name="splash_screen_dialog_title">选择启动画面</string>
-    <string name="splash_screen_helper">选择 LensLock 启动时显示的内容。</string>
-    <string name="splash_style_avatar_desc">头像醒来、入睡并落入主页</string>
-    <string name="splash_style_flag">LensLock 旗帜</string>
-    <string name="splash_style_flag_desc">经典旗帜启动画面</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">已启用</string>

@@ -55,7 +55,6 @@ import android.view.animation.DecelerateInterpolator;
 import androidx.core.graphics.ColorUtils;
 import com.google.android.material.navigation.NavigationBarItemView;
 import androidx.core.splashscreen.SplashScreen; // SplashScreen API
-import androidx.core.splashscreen.SplashScreenViewProvider;
 import android.view.WindowManager;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -101,13 +100,6 @@ public class MainActivity extends AppCompatActivity {
 
     // Add SharedPreferencesManager field
     private SharedPreferencesManager sharedPreferencesManager;
-    // Launch splash hand-off. The system SplashScreen view is kept on screen
-    // until the Home avatar is ready, then animated into place in one window.
-    private SplashScreen splashScreen;
-    private boolean splashReady = false;
-    private boolean splashAborted = false;
-    private HomeFragment splashHomeFragment;
-    private com.fadcam.ui.SplashLogoOverlay splashAvatarOverlay;
     // Cloak overlay view reference
     private View cloakOverlay;
     private android.widget.ImageView cloakIconView;
@@ -410,18 +402,13 @@ public class MainActivity extends AppCompatActivity {
         } catch (Exception e) {
             FLog.w("UpdateCheck", "App identity log failed: " + e.getMessage());
         }
-        // Install the splash before super.onCreate so the platform/compat splash
-        // view is ours to animate; keep it on screen until Home is ready.
-        SplashScreen splashScreen = SplashScreen.installSplashScreen(this);
+        SplashScreen.installSplashScreen(this);
         super.onCreate(savedInstanceState);
         if (RuntimeCompat.shouldUseWatchUi(this)) {
             startActivity(new Intent(this, com.fadcam.ui.WatchMainActivity.class));
             finish();
             return;
         }
-        this.splashScreen = splashScreen;
-        splashScreen.setKeepOnScreenCondition(() -> !splashReady);
-        splashScreen.setOnExitAnimationListener(this::onSplashExit);
         swipeTouchSlop = ViewConfiguration.get(this).getScaledTouchSlop();
 
         // Apply user-selected theme AFTER splash so postSplashScreenTheme replaced by
@@ -619,19 +606,10 @@ public class MainActivity extends AppCompatActivity {
         if (savedInstanceState == null) {
             // Fresh launch — load Home tab
             switchFragment(0, false); // Uses commitNow() for instant, synchronous load
-            prepareSplashAnimation();
             scheduleTabPrewarm();
         } else {
             // Configuration change / process death — FragmentManager restores all added fragments
             // We need to find which was the current one and ensure others are hidden
-            // The system splash belongs to a cold start only. prepareSplashAnimation() is the
-            // only path that sets splashReady=true, and it runs in the fresh-launch branch
-            // above. On a recreation (theme/language change, process restore) it was never
-            // called, so keepOnScreenCondition stayed true and the splash window covered the
-            // app forever — a full black screen with only dialogs visible on top. Release it
-            // immediately instead of replaying the intro.
-            splashAborted = true;
-            splashReady = true;
             // Overlay screens (Settings sub-tabs such as Appearance) live in their own
             // container that ships hidden in the XML. FragmentManager restores the fragment,
             // but a view's visibility is a View property and is not part of that state, so
@@ -1259,21 +1237,6 @@ public class MainActivity extends AppCompatActivity {
         super.onStart();
     }
 
-    @Override
-    protected void onStop() {
-        // If the user leaves mid-splash, restore the real Home avatar before the
-        // activity is hidden so returning to the app never shows a frozen frame.
-        splashAborted = true;
-        splashReady = true;
-        if (splashAvatarOverlay != null) {
-            splashAvatarOverlay.cancel();
-            splashAvatarOverlay = null;
-        } else if (splashHomeFragment != null
-                && splashHomeFragment.isSplashTransitionActive()) {
-            splashHomeFragment.cancelSplashTransition();
-        }
-        super.onStop();
-    }
 
     @Override
     protected void onSaveInstanceState(@androidx.annotation.NonNull android.os.Bundle outState) {
@@ -1351,13 +1314,6 @@ public class MainActivity extends AppCompatActivity {
                     return;
                 }
 
-                // Back during the launch avatar animation finishes the animation
-                // instead of leaving the app.
-                if (splashAvatarOverlay != null && splashAvatarOverlay.isShowing()) {
-                    splashAvatarOverlay.skip();
-                    return;
-                }
-
                 // Unified: handle any visible overlay fragment (trash or settings)
                 if (handleOverlayBack()) {
                     return;
@@ -1393,114 +1349,6 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
-    }
-
-    /**
-     * Keeps the system splash on screen until the Home avatar is laid out, then
-     * releases it. The exit listener owns the single-window avatar animation.
-     */
-    private void prepareSplashAnimation() {
-        // Custom splash animation removed: release the system starting window
-        // immediately and go straight to Home.
-        splashReady = true;
-    }
-
-    /**
-     * Called once the system splash is ready to leave the screen. Everything from
-     * here happens inside the splash window itself, so there is no activity cut.
-     */
-    private void onSplashExit(SplashScreenViewProvider provider) {
-        if (isFinishing() || isDestroyed() || splashAborted) {
-            if (splashHomeFragment != null && splashAvatarOverlay == null
-                    && splashHomeFragment.isSplashTransitionActive()) {
-                splashHomeFragment.cancelSplashTransition();
-            }
-            provider.remove();
-            return;
-        }
-        // The overlay is already attached underneath the system splash. Give it the
-        // exact size the system splash is showing before dropping the splash, so its
-        // first frame is the same image instead of a resized one.
-        if (splashAvatarOverlay != null) {
-            try {
-                android.view.View icon = provider.getIconView();
-                if (icon instanceof android.widget.ImageView) {
-                    android.graphics.drawable.Drawable d =
-                            ((android.widget.ImageView) icon).getDrawable();
-                    android.graphics.Rect bounds = new android.graphics.Rect();
-                    if (d != null) d.copyBounds(bounds);
-                    int canvas = Math.max(bounds.width(), icon.getWidth());
-                    if (d != null && canvas > 0) {
-                        splashAvatarOverlay.adoptSplashIcon(d, canvas);
-                    }
-                }
-            } catch (Exception e) {
-                com.fadcam.FLog.d("SplashAvatar", "splash icon hand-off failed: " + e);
-            }
-            provider.remove();
-            return;
-        }
-        String style = sharedPreferencesManager != null
-                ? sharedPreferencesManager.sharedPreferences.getString(
-                        Constants.PREF_SPLASH_STYLE, Constants.SPLASH_STYLE_DEFAULT)
-                : Constants.SPLASH_STYLE_DEFAULT;
-        if (Constants.SPLASH_STYLE_FLAG.equals(style) || splashHomeFragment == null) {
-            runFallbackSplashExit(provider);
-            return;
-        }
-        // Overlay was already attached in onCreate; just drop the system splash.
-        if (splashAvatarOverlay != null) {
-            provider.remove();
-            return;
-        }
-        runFallbackSplashExit(provider);
-    }
-    /**
-     * Flag style and non-Home launches: no avatar motion. Crossfade the flag (or
-     * simply fade the system splash) and reveal the already-laid-out Home.
-     */
-    private void runFallbackSplashExit(SplashScreenViewProvider provider) {
-        if (splashHomeFragment != null && splashAvatarOverlay == null
-                && splashHomeFragment.isSplashTransitionActive()) {
-            splashHomeFragment.cancelSplashTransition();
-        }
-        String style = sharedPreferencesManager != null
-                ? sharedPreferencesManager.sharedPreferences.getString(
-                        Constants.PREF_SPLASH_STYLE, Constants.SPLASH_STYLE_DEFAULT)
-                : Constants.SPLASH_STYLE_DEFAULT;
-        View splash = provider.getView();
-        if (splash == null) {
-            provider.remove();
-            return;
-        }
-        if (Constants.SPLASH_STYLE_FLAG.equals(style) && splash instanceof ViewGroup) {
-            View icon = provider.getIconView();
-            if (icon != null) {
-                icon.animate().alpha(0f).setDuration(180L).start();
-            }
-            android.widget.ImageView flag = new android.widget.ImageView(this);
-            flag.setImageResource(R.drawable.ic_launcher_foreground);
-            flag.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
-            flag.setAlpha(0f);
-            android.widget.FrameLayout.LayoutParams lp =
-                    new android.widget.FrameLayout.LayoutParams(
-                            ViewGroup.LayoutParams.WRAP_CONTENT,
-                            ViewGroup.LayoutParams.WRAP_CONTENT,
-                            android.view.Gravity.CENTER);
-            ((ViewGroup) splash).addView(flag, lp);
-            flag.animate().alpha(1f).setDuration(200L).start();
-            splash.postDelayed(() -> splash.animate()
-                    .alpha(0f)
-                    .setDuration(220L)
-                    .withEndAction(provider::remove)
-                    .start(), 900L);
-            return;
-        }
-        splash.animate()
-                .alpha(0f)
-                .setDuration(160L)
-                .withEndAction(provider::remove)
-                .start();
     }
 
     /**
@@ -1991,15 +1839,6 @@ public class MainActivity extends AppCompatActivity {
         super.onDestroy();
         // Clean up handler callbacks to prevent memory leaks
         backPressHandler.removeCallbacks(backPressRunnable);
-        splashAborted = true;
-        splashReady = true;
-        if (splashAvatarOverlay != null) {
-            splashAvatarOverlay.cancel();
-            splashAvatarOverlay = null;
-        } else if (splashHomeFragment != null
-                && splashHomeFragment.isSplashTransitionActive()) {
-            splashHomeFragment.cancelSplashTransition();
-        }
     }
 
     // Helper to resolve theme color attribute
@@ -3103,15 +2942,6 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void scheduleTabPrewarm() {
-        if (splashAvatarOverlay != null) {
-            // Inflating another tab costs ~360ms on low-end phones. Doing it on a
-            // fixed 3s timer landed exactly on the launch animation's landing and
-            // stalled its final frames, so wait until the animation is over.
-            splashAvatarOverlay.setOnLanded(this::startTabPrewarmTimer);
-            // Fail-safe in case the overlay is cancelled (activity left mid-splash).
-            backPressHandler.postDelayed(this::startTabPrewarmTimer, 9000L);
-            return;
-        }
         startTabPrewarmTimer();
     }
 

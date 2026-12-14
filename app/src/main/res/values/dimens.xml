@@ -58,10 +58,8 @@
     <dimen name="home_control_start_min_w">52dp</dimen>
     <dimen name="home_controls_bottom_margin">2dp</dimen>
     <dimen name="home_avatar_size">80dp</dimen>
-    <dimen name="splash_avatar_hero_size">160dp</dimen>
     <!-- Size the splash avatar is first drawn at (in the starting window / system
          splash icon) and the size SplashAvatarOverlay's first frame starts from. -->
-    <dimen name="splash_avatar_start_size">74dp</dimen>
     <dimen name="home_preview_stroke_width">6dp</dimen>
     <dimen name="home_preview_hint_margin_bottom">32dp</dimen>
     <dimen name="home_fold_toggle_w">36dp</dimen>

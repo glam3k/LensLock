@@ -2039,12 +2039,6 @@ Licensed under GPL-3.0</string>
     <string name="setting_theme">Teema</string>
     <string name="setting_language">Keel</string>
     <string name="setting_app_icon">Rakenduse ikoon</string>
-    <string name="setting_splash_screen">Avakuva</string>
-    <string name="splash_screen_dialog_title">Vali avakuva</string>
-    <string name="splash_screen_helper">Vali, mida LensLock käivitamisel näitab.</string>
-    <string name="splash_style_avatar_desc">Avatar ärkab, jääb magama ja maandub avakuvale</string>
-    <string name="splash_style_flag">LensLocki lipp</string>
-    <string name="splash_style_flag_desc">Klassikaline lipuga avakuva</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Lubatud</string>

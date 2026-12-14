@@ -365,15 +365,6 @@ public class HomeFragment extends BaseFragment {
     private Runnable homeBlinkRunnable;
     private final Random homeBlinkRandom = new Random();
     private boolean homeAvatarLastEnabled = false;
-    /**
-     * True while MainActivity's splash overlay owns the avatar view. The Home
-     * avatar stays INVISIBLE and its idle animations are suppressed until the
-     * overlay lands exactly on top of it.
-     */
-    private boolean splashTransitionActive = false;
-    private final Handler splashHandoffHandler = new Handler(Looper.getMainLooper());
-    private Runnable splashHandoffTimeout;
-
     // ── Header Logo Avatar blink loop ────────────────────────────────────────
     private final Handler headerBlinkHandler = new Handler(Looper.getMainLooper());
     private Runnable headerBlinkRunnable;
@@ -10552,139 +10543,8 @@ public class HomeFragment extends BaseFragment {
      * Home avatar is ALWAYS sleeping — it only shows when the camera feed is not visible,
      * so there is no "awake" state needed here.
      */
-    /**
-     * Called by the launch splash overlay before it starts moving. Hides the real
-     * avatar and freezes its idle animation so the overlay is the only visible
-     * avatar; returns the target view for exact bounds measurement.
-     */
-    public View beginSplashTransition() {
-        if (ivPreviewAvatar == null || getView() == null || isHidden()) {
-            com.fadcam.FLog.d("SplashAvatar", "begin: unavailable avatar="
-                    + (ivPreviewAvatar != null) + " view=" + (getView() != null)
-                    + " hidden=" + isHidden());
-            return null;
-        }
-        View avatarArea = getView().findViewById(R.id.fl_preview_avatar);
-        if (avatarArea == null) {
-            com.fadcam.FLog.d("SplashAvatar", "begin: no avatar container");
-            return null;
-        }
-        if (ivPreviewAvatar.getWidth() <= 0 || ivPreviewAvatar.getHeight() <= 0) {
-            com.fadcam.FLog.d("SplashAvatar", "begin: avatar not laid out "
-                    + ivPreviewAvatar.getWidth() + "x" + ivPreviewAvatar.getHeight());
-            return null;
-        }
-        // The avatar container may still be GONE on a cold start (it flips visible
-        // only after the service reports its preview state). It must be visible for
-        // the landing measurement, so show it here.
-        if (avatarArea.getVisibility() != View.VISIBLE) {
-            avatarArea.setVisibility(View.VISIBLE);
-        }
-
-        // Establish a still, sleeping Home state WITHOUT starting any animator.
-        // Calling applyHomeAvatarState() here started the moon twinkle and the
-        // avatar breathing while the overlay was still fading, which is what made
-        // the moon flash brighter than normal as Home was revealed.
-        stopHomeBlinkLoop();
-        stopHomeBreathing();
-        stopHomeFloatingZAnims();
-        if (ambianceTwinkleAnim != null) {
-            ambianceTwinkleAnim.cancel();
-            ambianceTwinkleAnim = null;
-        }
-        homeAvatarLastEnabled = false;
-        View ambiance = getView().findViewById(R.id.iv_sleep_ambiance);
-        if (ambiance != null) {
-            ambiance.animate().cancel();
-            ambiance.setScaleX(1f);
-            ambiance.setScaleY(1f);
-            ambiance.setAlpha(0.55f);
-        }
-        if (ivWakeSun != null) {
-            ivWakeSun.animate().cancel();
-            ivWakeSun.setAlpha(0f);
-        }
-        if (zzzHomeBadgeGroup != null) {
-            // Lay the badge out now, while the overlay still covers Home, and keep
-            // it at alpha 0. Making it VISIBLE at the landing frame instead forced
-            // a layout pass on the exact frame the avatar lands (a dropped frame).
-            resetHomeZLetters();
-            zzzHomeBadgeGroup.setAlpha(1f);
-            zzzHomeBadgeGroup.setVisibility(View.VISIBLE);
-            zzzHomeBadgeGroup.setAlpha(0f);
-        }
-        ivPreviewAvatar.setImageResource(R.drawable.ic_launcher_foreground);
-        ivPreviewAvatar.setAlpha(1f);
-        ivPreviewAvatar.setScaleX(1f);
-        ivPreviewAvatar.setScaleY(1f);
-        ivPreviewAvatar.setTranslationY(0f);
-        ivPreviewAvatar.setVisibility(View.INVISIBLE);
-        splashTransitionActive = true;
-        if (splashHandoffTimeout != null) {
-            splashHandoffHandler.removeCallbacks(splashHandoffTimeout);
-        }
-        splashHandoffTimeout = () -> {
-            if (splashTransitionActive) cancelSplashTransition();
-        };
-        splashHandoffHandler.postDelayed(splashHandoffTimeout, 5000L);
-        return ivPreviewAvatar;
-    }
-
-    /** Called when the splash overlay has landed on the avatar's exact bounds. */
-    public void finishSplashTransition() {
-        if (!splashTransitionActive) return;
-        splashTransitionActive = false;
-        clearSplashHandoffTimeout();
-        if (ivPreviewAvatar == null) return;
-        // Match the first frame of startHomeBreathing() so the swap is invisible.
-        ivPreviewAvatar.setAlpha(0.62f);
-        ivPreviewAvatar.setScaleX(0.96f);
-        ivPreviewAvatar.setScaleY(0.96f);
-        ivPreviewAvatar.setTranslationY(0f);
-        ivPreviewAvatar.setVisibility(View.VISIBLE);
-        applyHomeAvatarState(false, false);
-        if (zzzHomeBadgeGroup != null) {
-            zzzHomeBadgeGroup.setAlpha(1f);
-        }
-    }
-
-    /**
-     * The real Home zzz badge, so the launch overlay can land its own badge on
-     * exactly the same pixels instead of approximating the offset.
-     */
-    public View getSplashHandoffZzzBadge() {
-        return zzzHomeBadgeGroup;
-    }
-
-    /** True while the launch overlay owns the avatar and it must not be touched. */
-    public boolean isSplashTransitionActive() {
-        return splashTransitionActive;
-    }
-
-    /** Restores the real avatar if the splash overlay is interrupted. */
-    public void cancelSplashTransition() {
-        splashTransitionActive = false;
-        clearSplashHandoffTimeout();
-        if (ivPreviewAvatar == null) return;
-        ivPreviewAvatar.setAlpha(1f);
-        ivPreviewAvatar.setScaleX(1f);
-        ivPreviewAvatar.setScaleY(1f);
-        ivPreviewAvatar.setTranslationY(0f);
-        ivPreviewAvatar.setVisibility(View.VISIBLE);
-        applyHomeAvatarState(false, false);
-    }
-
-    private void clearSplashHandoffTimeout() {
-        if (splashHandoffTimeout != null) {
-            splashHandoffHandler.removeCallbacks(splashHandoffTimeout);
-            splashHandoffTimeout = null;
-        }
-    }
-
     private void startBubbleRotation() {
         if (ivPreviewAvatar == null) return;
-        if (splashTransitionActive) return;
-        clearSplashHandoffTimeout();
         ivPreviewAvatar.setVisibility(View.VISIBLE);
         applyHomeAvatarState(false, false); // always sleeping in home fragment
     }

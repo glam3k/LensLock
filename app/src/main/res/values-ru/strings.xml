@@ -2693,12 +2693,6 @@ Licensed under GPL-3.0</string>
     <string name="setting_theme">Тема</string>
     <string name="setting_language">Язык</string>
     <string name="setting_app_icon">Иконка приложения</string>
-    <string name="setting_splash_screen">Экран запуска</string>
-    <string name="splash_screen_dialog_title">Выберите экран запуска</string>
-    <string name="splash_screen_helper">Выберите, что LensLock показывает при запуске.</string>
-    <string name="splash_style_avatar_desc">Аватар просыпается, засыпает и опускается на главный экран</string>
-    <string name="splash_style_flag">Флаг LensLock</string>
-    <string name="splash_style_flag_desc">Классический экран запуска с флагом</string>
 
     <!-- Audio Settings -->
     <string name="setting_enabled">Включено</string>
