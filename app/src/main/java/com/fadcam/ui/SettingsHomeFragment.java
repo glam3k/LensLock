@@ -600,16 +600,12 @@ public class SettingsHomeFragment extends BaseFragment {
 
     /** Refresh inline value TextViews in settings rows (e.g. resolution subtitle). */
     private void refreshAppInlineValues(View root) {
-        android.widget.TextView vOn = root.findViewById(R.id.value_onboarding);
         android.widget.TextView vDebug = root.findViewById(R.id.value_debug_logging);
         com.fadcam.SharedPreferencesManager prefs = com.fadcam.SharedPreferencesManager.getInstance(requireContext());
-        if (vOn != null) { vOn.setText(prefs.isShowOnboarding() ? getString(R.string.universal_enable) : getString(R.string.universal_disable)); }
         if (vDebug != null) { vDebug.setText(prefs.isDebugLoggingEnabled() ? getString(R.string.universal_enable) : getString(R.string.universal_disable)); }
     }
 
     private void wireAppInlineRows(View root) {
-        View rowOnboarding = root.findViewById(R.id.group_onboarding);
-        if (rowOnboarding != null) { rowOnboarding.setOnClickListener(v -> showOnboardingSwitchSheet()); }
         View rowDebug = root.findViewById(R.id.group_debug_logging);
         if (rowDebug != null) {
             rowDebug.setOnClickListener(v -> {
@@ -617,25 +613,6 @@ public class SettingsHomeFragment extends BaseFragment {
                 sheet.show(getParentFragmentManager(), "debug_log_tools");
             });
         }
-    }
-
-    private void showOnboardingSwitchSheet() {
-        final String resultKey = "picker_result_onboarding";
-        com.fadcam.SharedPreferencesManager prefs = com.fadcam.SharedPreferencesManager.getInstance(requireContext());
-        boolean enabled = prefs.isShowOnboarding();
-        getParentFragmentManager().setFragmentResultListener(resultKey, this, (k, b) -> {
-            if (b.containsKey(com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SWITCH_STATE)) {
-                boolean state = b.getBoolean(com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SWITCH_STATE);
-                if (state) { prefs.sharedPreferences.edit().putBoolean(com.fadcam.Constants.FIRST_INSTALL_CHECKED_KEY, false).apply(); }
-                prefs.setShowOnboarding(state);
-                refreshAppInlineValues(requireView());
-            }
-        });
-        String helper = getString(R.string.note_onboarding);
-        com.fadcam.ui.picker.PickerBottomSheetFragment sheet = com.fadcam.ui.picker.PickerBottomSheetFragment.newInstanceWithSwitch(
-                getString(R.string.setting_onboarding_title), new java.util.ArrayList<>(), null, resultKey, helper,
-                getString(R.string.setting_onboarding_title), enabled);
-        sheet.show(getParentFragmentManager(), "onboarding_switch_sheet");
     }
 
     private void showDebugLoggingSwitchSheet() {
