@@ -184,7 +184,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                 try { com.fadcam.ui.OverlayNavUtil.dismiss(requireActivity()); } catch (Throwable ignored) {}
             });
         }
-        
+
         // Setup menu button click listener
         ImageView menuButton = view.findViewById(R.id.action_trash_auto_delete_settings);
         if (menuButton != null) {
@@ -585,7 +585,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
     /**
      * Updates the appearance of the delete button based on whether items are
      * selected
-     * 
+     *
      * @param anySelected true if any items are selected, false otherwise
      */
     private void updateDeleteButtonAppearance(boolean anySelected) {
@@ -619,7 +619,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
     /**
      * Updates the appearance of the restore button based on whether items are
      * selected
-     * 
+     *
      * @param anySelected true if any items are selected, false otherwise
      */
     private void updateRestoreButtonAppearance(boolean anySelected) {
@@ -679,7 +679,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
         // Update button states
         buttonRestoreSelected.setEnabled(anySelected);
         buttonDeleteSelectedPermanently.setEnabled(anySelected);
-        
+
         // Update button appearances
         updateDeleteButtonAppearance(anySelected);
         updateRestoreButtonAppearance(anySelected);
@@ -689,7 +689,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
             if (isInSelectionMode && trashAdapter != null) {
                 int selectedCount = trashAdapter.getSelectedItemsCount();
                 long totalSize = 0L;
-                
+
                 // Calculate total size by reading ACTUAL trash files (same method as cards)
                 File trashDirectory = TrashManager.getTrashDirectory(requireContext());
                 for (TrashItem selectedItem : trashAdapter.getSelectedItems()) {
@@ -704,7 +704,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                         totalSize += itemSize;
                     }
                 }
-                
+
                 String sizeStr = Formatter.formatShortFileSize(requireContext(), totalSize);
                 String titleText_new = selectedCount + " selected • " + sizeStr;
                 titleText.animateSlot(titleText_new, 300);
@@ -1197,7 +1197,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
 
     /**
      * Checks if the fragment is currently in selection mode
-     * 
+     *
      * @return true if in selection mode, false otherwise
      */
     private boolean isInSelectionMode() {
@@ -1355,7 +1355,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
 
     /**
      * Sets dialog button colors based on theme
-     * 
+     *
      * @param dialog The dialog whose buttons need color adjustment
      */
     private void setDialogButtonColors(AlertDialog dialog) {
@@ -1395,7 +1395,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
 
     /**
      * Shows a picker dialog to select restore destination
-     * 
+     *
      * @param selectedItems The list of selected trash items to restore
      */
     private void showRestoreDestinationPicker(List<TrashItem> selectedItems) {
@@ -1403,14 +1403,14 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
 
         // Get available restore destinations
         List<TrashManager.RestoreDestination> destinations = TrashManager.getAvailableRestoreDestinations(selectedItems);
-        
+
         // Create option items for the picker
         ArrayList<OptionItem> options = new ArrayList<>();
-        
+
         for (TrashManager.RestoreDestination destination : destinations) {
             String title;
             String subtitle;
-            
+
             switch (destination) {
                 case DOWNLOADS_FOLDER:
                     title = getString(R.string.restore_destination_downloads);
@@ -1427,7 +1427,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                 default:
                     continue;
             }
-            
+
             options.add(OptionItem.withLigature(destination.name(), title, "folder"));
         }
 
@@ -1453,7 +1453,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
 
     /**
      * Performs the actual restore operation with the selected destination
-     * 
+     *
      * @param selectedItems The list of items to restore
      * @param destination   The destination to restore to
      */
@@ -1478,7 +1478,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
 
         // Show confirmation dialog
         String message = getString(R.string.restore_confirm_message, selectedItems.size(), destinationName);
-        
+
         AlertDialog dialog = themedDialogBuilder(requireContext())
                 .setTitle(getString(R.string.restore_confirm_title))
                 .setMessage(message)
@@ -1487,10 +1487,10 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                 })
                 .setPositiveButton(getString(R.string.restore_confirm_button), (dialogInterface, which) -> {
                     // Show progress notification and start background operation
-                    String itemText = selectedItems.size() == 1 ? 
-                        selectedItems.get(0).getOriginalDisplayName() : 
+                    String itemText = selectedItems.size() == 1 ?
+                        selectedItems.get(0).getOriginalDisplayName() :
                         selectedItems.size() + " items";
-                    Toast.makeText(getContext(), 
+                    Toast.makeText(getContext(),
                             getString(R.string.background_restore_progress, itemText),
                             Toast.LENGTH_SHORT).show();
                     performRestoreInBackground(selectedItems, destination);
@@ -1513,15 +1513,15 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
      */
     private void refreshRecordsFragment() {
         boolean refreshSuccess = false;
-        
+
         try {
             // Method 1: Try to find RecordsFragment directly
             if (getActivity() instanceof com.fadcam.MainActivity) {
                 com.fadcam.MainActivity mainActivity = (com.fadcam.MainActivity) getActivity();
-                
+
                 // Try different possible tags for ViewPager2 fragments
                 String[] possibleTags = {"f0", "f1", "f2"}; // Records could be at different positions
-                
+
                 for (String tag : possibleTags) {
                     androidx.fragment.app.Fragment fragment = mainActivity.getSupportFragmentManager().findFragmentByTag(tag);
                     FLog.d("TrashFragment", "Checking tag " + tag + ": " + (fragment != null ? fragment.getClass().getSimpleName() : "null"));
@@ -1532,7 +1532,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                         break;
                     }
                 }
-                
+
                 // Method 2: Try to find by iterating through all fragments
                 if (!refreshSuccess) {
                     java.util.List<androidx.fragment.app.Fragment> allFragments = mainActivity.getSupportFragmentManager().getFragments();
@@ -1547,14 +1547,14 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                         }
                     }
                 }
-                
+
                 // Also refresh HomeFragment stats
                 refreshHomeFragmentStats(mainActivity);
             }
         } catch (Exception e) {
             FLog.e("TrashFragment", "Failed to refresh RecordsFragment directly", e);
         }
-        
+
         // Method 3: Fallback to broadcast if direct method failed
         if (!refreshSuccess) {
             try {
@@ -1576,7 +1576,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
             // Try to find HomeFragment
             String[] possibleTags = {"f0", "f1", "f2"}; // Home could be at different positions
             boolean refreshSuccess = false;
-            
+
             for (String tag : possibleTags) {
                 androidx.fragment.app.Fragment fragment = mainActivity.getSupportFragmentManager().findFragmentByTag(tag);
                 if (fragment instanceof com.fadcam.ui.HomeFragment) {
@@ -1586,7 +1586,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                     break;
                 }
             }
-            
+
             // Try iteration if tag method failed
             if (!refreshSuccess) {
                 for (androidx.fragment.app.Fragment fragment : mainActivity.getSupportFragmentManager().getFragments()) {
@@ -1598,7 +1598,7 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                     }
                 }
             }
-            
+
             if (!refreshSuccess) {
                 FLog.w("TrashFragment", "Could not find HomeFragment to refresh stats after restore.");
             }
@@ -1612,21 +1612,19 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
      */
     private void performDeleteInBackground(List<TrashItem> selectedItems) {
         if (getContext() == null) return;
-        
+
         // Perform actual operation in background
         if (executorService == null || executorService.isShutdown()) {
             executorService = java.util.concurrent.Executors.newSingleThreadExecutor();
         }
-        
+
         executorService.submit(() -> {
             boolean success = TrashManager.permanentlyDeleteItems(getContext(), selectedItems);
-            
+
             if (getActivity() != null) {
                 getActivity().runOnUiThread(() -> {
                     if (success) {
-                        Toast.makeText(getContext(),
-                                getString(R.string.trash_items_deleted_toast, selectedItems.size()),
-                                Toast.LENGTH_SHORT).show();
+
                         loadTrashItems();
                     } else {
                         Toast.makeText(getContext(), getString(R.string.trash_error_deleting_items_toast),
@@ -1642,15 +1640,15 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
      */
     private void performRestoreInBackground(List<TrashItem> selectedItems, TrashManager.RestoreDestination destination) {
         if (getContext() == null) return;
-        
+
         // Perform actual restore operation
         if (executorService == null || executorService.isShutdown()) {
             executorService = java.util.concurrent.Executors.newSingleThreadExecutor();
         }
-        
+
         executorService.submit(() -> {
             boolean success = TrashManager.restoreItemsFromTrash(getContext(), selectedItems, destination);
-            
+
             String destinationName;
             switch (destination) {
                 case DOWNLOADS_FOLDER:
@@ -1666,18 +1664,18 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
                     destinationName = getString(R.string.restore_destination_downloads);
                     break;
             }
-            
+
             String resultMessage = success
                     ? getString(R.string.restore_success_message, selectedItems.size(), destinationName)
                     : getString(R.string.restore_error_message);
-            
+
             if (getActivity() != null) {
                 getActivity().runOnUiThread(() -> {
                     Toast.makeText(getContext(), resultMessage, Toast.LENGTH_LONG).show();
-                    
+
                     if (success) {
                         loadTrashItems(); // Refresh trash list
-                        
+
                         // Add a small delay to ensure UI is ready, then refresh Records tab
                         new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(() -> {
                             refreshRecordsFragment();
@@ -1718,15 +1716,15 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
             public void onResetConfirmed() {
                 // Dismiss the sheet first
                 sheet.dismiss();
-                
+
                 // When DELETE is typed correctly, proceed with deletion
-                String itemText = selectedItems.size() == 1 ? 
-                    selectedItems.get(0).getOriginalDisplayName() : 
+                String itemText = selectedItems.size() == 1 ?
+                    selectedItems.get(0).getOriginalDisplayName() :
                     selectedItems.size() + " items";
                 Toast.makeText(getContext(),
                         getString(R.string.background_delete_progress, itemText),
                         Toast.LENGTH_SHORT).show();
-                
+
                 // Start delete operation in background with service notifications
                 performDeleteInBackground(selectedItems);
             }
@@ -1765,11 +1763,10 @@ public class TrashFragment extends BaseFragment implements TrashAdapter.OnTrashI
             public void onResetConfirmed() {
                 // Dismiss the sheet first
                 sheet.dismiss();
-                
+
                 // When DELETE is typed correctly, proceed with emptying all trash
                 if (TrashManager.emptyAllTrash(getContext())) {
-                    Toast.makeText(getContext(), getString(R.string.trash_emptied_toast), Toast.LENGTH_SHORT)
-                            .show();
+
                     loadTrashItems();
                 } else {
                     Toast.makeText(getContext(), getString(R.string.trash_error_deleting_items_toast),

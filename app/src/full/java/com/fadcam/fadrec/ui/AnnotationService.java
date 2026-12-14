@@ -454,7 +454,6 @@ public class AnnotationService extends Service {
                         for (File project : projects) {
                             projectFileManager.deleteProject(project.getName());
                         }
-                        Toast.makeText(this, getString(R.string.annotation_all_deleted), Toast.LENGTH_SHORT).show();
                         parentDialog.dismiss();
                         // Reset current project to prevent re-saving the just-deleted state
                         currentProjectName = null;
@@ -579,7 +578,6 @@ public class AnnotationService extends Service {
                     .setPositiveButton("Delete", (dialog, which) -> {
                         boolean deleted = projectFileManager.deleteProject(folderName);
                         if (deleted) {
-                            Toast.makeText(AnnotationService.this, getString(R.string.annotation_project_deleted), Toast.LENGTH_SHORT).show();
                             parentDialog.dismiss();
                             // Reopen dialog to refresh list
                             showProjectManagementDialog();
@@ -652,7 +650,6 @@ public class AnnotationService extends Service {
             updateProjectNameDisplay();
             updateNotification();
 
-            Toast.makeText(this, getString(R.string.annotation_loaded_project, projectName), Toast.LENGTH_SHORT).show();
             FLog.i(TAG, "========== PROJECT LOADED AND APPLIED ==========");
         } else {
             FLog.e(TAG, "❌ Failed to load project: " + projectName);
@@ -704,7 +701,6 @@ public class AnnotationService extends Service {
         // Save the new project
         projectFileManager.saveProject(newState, currentProjectName);
 
-        Toast.makeText(this, getString(R.string.annotation_new_project, newProjectName), Toast.LENGTH_SHORT).show();
         FLog.d(TAG, "Created new project: " + newProjectName);
     }
 
@@ -1633,7 +1629,6 @@ public class AnnotationService extends Service {
                     activeLayer.addObject(newText);
                     annotationView.invalidate();
                     saveCurrentState();
-                    Toast.makeText(this, getString(R.string.annotation_text_added), Toast.LENGTH_SHORT).show();
                     FLog.d(TAG, "New text object created");
                 } else {
                     Toast.makeText(this, getString(R.string.annotation_layer_locked), Toast.LENGTH_SHORT).show();
@@ -1821,7 +1816,6 @@ public class AnnotationService extends Service {
             textObject.setDeleted(true);
             annotationView.invalidate();
             saveCurrentState();
-            Toast.makeText(this, getString(R.string.annotation_text_deleted), Toast.LENGTH_SHORT).show();
             FLog.d(TAG, "Text object soft deleted");
         }
     }
@@ -2618,8 +2612,6 @@ public class AnnotationService extends Service {
                     annotationView.switchToPage(index);
                     updateUndoRedoButtons();
                     pageTabBarOverlay.refresh();
-                    Toast.makeText(AnnotationService.this, "📄 " + state.getPages().get(index).getName(),
-                            Toast.LENGTH_SHORT).show();
                 }
 
                 @Override
@@ -2638,7 +2630,6 @@ public class AnnotationService extends Service {
                     FLog.d(TAG, "Redo count: " + annotationView.getRedoCount());
 
                     updateUndoRedoButtons();
-                    Toast.makeText(AnnotationService.this, getString(R.string.annotation_created, pageName), Toast.LENGTH_SHORT).show();
                     FLog.d(TAG, "=== PAGE ADD COMPLETED ===");
                 }
 
@@ -2660,7 +2651,6 @@ public class AnnotationService extends Service {
 
                         updateUndoRedoButtons();
                         pageTabBarOverlay.refresh();
-                        Toast.makeText(AnnotationService.this, getString(R.string.annotation_deleted, pageName), Toast.LENGTH_SHORT).show();
                         FLog.d(TAG, "=== PAGE DELETE COMPLETED ===");
                     }
                 }
@@ -2686,11 +2676,7 @@ public class AnnotationService extends Service {
                     }
 
                     if (movedPage != null) {
-                        Toast.makeText(AnnotationService.this,
-                                getString(R.string.annotation_reordered, movedPage.getName()), Toast.LENGTH_SHORT).show();
                     } else {
-                        Toast.makeText(AnnotationService.this,
-                                getString(R.string.annotation_pages_reordered), Toast.LENGTH_SHORT).show();
                     }
 
                     FLog.d(TAG, "Active page index is now: " + state.getActivePageIndex());
@@ -2735,7 +2721,6 @@ public class AnnotationService extends Service {
                             annotationView.invalidate();
                             updatePageLayerInfo();
                             layerPanelOverlay.refresh();
-                            Toast.makeText(AnnotationService.this, "🎨 " + layer.getName(), Toast.LENGTH_SHORT).show();
                         }
                     }
 
@@ -2748,7 +2733,6 @@ public class AnnotationService extends Service {
                             // invalidate() alone doesn't update the pre-rendered layer bitmap
                             annotationView.notifyStateChangedWithRedraw();
                             String msg = visible ? "👁️ Visible" : "🚫 Hidden";
-                            Toast.makeText(AnnotationService.this, msg, Toast.LENGTH_SHORT).show();
                         }
                     }
 
@@ -2759,7 +2743,6 @@ public class AnnotationService extends Service {
                             layer.setLocked(locked);
                             updatePageLayerInfo();
                             String msg = locked ? "🔒 Locked" : "🔓 Unlocked";
-                            Toast.makeText(AnnotationService.this, msg, Toast.LENGTH_SHORT).show();
                         }
                     }
 
@@ -2772,7 +2755,6 @@ public class AnnotationService extends Service {
                             // Pinned layers affect visibility when canvas is hidden
                             annotationView.notifyStateChangedWithRedraw();
                             String msg = pinned ? "📌 Pinned (stays visible when canvas hidden)" : "📌 Unpinned";
-                            Toast.makeText(AnnotationService.this, msg, Toast.LENGTH_SHORT).show();
                         }
                     }
 
@@ -2831,7 +2813,6 @@ public class AnnotationService extends Service {
 
                         updatePageLayerInfo();
                         layerPanelOverlay.refresh();
-                        Toast.makeText(AnnotationService.this, getString(R.string.annotation_created, layerName), Toast.LENGTH_SHORT).show();
                         FLog.d(TAG, "=== LAYER ADD COMPLETED ===");
                     }
 
@@ -2873,9 +2854,6 @@ public class AnnotationService extends Service {
 
                                 updatePageLayerInfo();
                                 layerPanelOverlay.refresh();
-                                Toast.makeText(AnnotationService.this,
-                                        getString(R.string.annotation_deleted_preserved, layerName), Toast.LENGTH_SHORT)
-                                        .show();
                                 FLog.d(TAG, "=== LAYER DELETE COMPLETED ===");
                             }
                         }
@@ -2902,8 +2880,6 @@ public class AnnotationService extends Service {
                             updatePageLayerInfo();
                             layerPanelOverlay.refresh();
 
-                            Toast.makeText(AnnotationService.this,
-                                    getString(R.string.annotation_reordered, fromLayer.getName()), Toast.LENGTH_SHORT).show();
 
                             FLog.d(TAG, "Active layer index is now: " + currentPage.getActiveLayerIndex());
                             FLog.d(TAG, "=== LAYER REORDER COMPLETED ===");
@@ -2934,7 +2910,6 @@ public class AnnotationService extends Service {
 
                 AnnotationPage page = state.getPages().get(nextIndex);
                 String message = "📄 " + page.getName() + " (" + (nextIndex + 1) + "/" + totalPages + ")";
-                Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
                 FLog.d(TAG, "Switched to page: " + page.getName() + " (" + (nextIndex + 1) + "/" + totalPages + ")");
             }
         }
@@ -2959,7 +2934,6 @@ public class AnnotationService extends Service {
                         String lockIcon = newLockState ? "🔒" : "🔓";
                         String message = lockIcon + " " + currentLayer.getName() + " "
                                 + (newLockState ? "Locked" : "Unlocked");
-                        Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
                         FLog.d(TAG, "Layer " + currentLayer.getName() + " locked: " + newLockState);
                     }
                 }
@@ -2983,7 +2957,6 @@ public class AnnotationService extends Service {
                 updateUndoRedoButtons();
 
                 String message = getString(R.string.annotation_created, pageName);
-                Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
                 FLog.d(TAG, "Added new page: " + pageName);
             }
         }
@@ -3004,7 +2977,6 @@ public class AnnotationService extends Service {
                     updatePageLayerInfo(); // Update the layer counter
 
                     String message = getString(R.string.annotation_created, layerName);
-                    Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
                     FLog.d(TAG, "Added new layer: " + layerName);
                 }
             }
@@ -3500,7 +3472,6 @@ public class AnnotationService extends Service {
                 currentEditingTextObject = null;
                 
                 saveCurrentState();
-                Toast.makeText(this, getString(R.string.annotation_text_updated), Toast.LENGTH_SHORT).show();
                 FLog.d(TAG, "Text modified via command pattern - undo stack size: " + currentPage.getUndoStackSize());
             } else {
                 FLog.e(TAG, "Could not find layer containing text object");
@@ -3535,7 +3506,6 @@ public class AnnotationService extends Service {
                 annotationView.notifyStateChangedWithRedraw();
                 
                 saveCurrentState();
-                Toast.makeText(this, getString(R.string.annotation_text_added), Toast.LENGTH_SHORT).show();
                 FLog.d(TAG, "New text created via command pattern - undo stack size: " + currentPage.getUndoStackSize());
                 
                 // Auto-collapse menu to show text in selection mode
@@ -3685,8 +3655,6 @@ public class AnnotationService extends Service {
                                     layerPanelOverlay.refresh();
                                 }
                                 FLog.d(TAG, "Layer renamed to: " + newName);
-                                Toast.makeText(this, getString(R.string.rename_dialog_toast_success, newName),
-                                        Toast.LENGTH_SHORT).show();
                             }
                         }
                     });
@@ -3721,8 +3689,6 @@ public class AnnotationService extends Service {
                             }
                             updatePageLayerInfo();
                             FLog.d(TAG, "Page renamed to: " + newName);
-                            Toast.makeText(this, getString(R.string.rename_dialog_toast_success, newName),
-                                    Toast.LENGTH_SHORT).show();
                         }
                     });
             FLog.d(TAG, "Rename page dialog shown");
@@ -4020,14 +3986,12 @@ public class AnnotationService extends Service {
             iconCanvas.setTextColor(androidx.core.content.ContextCompat.getColor(this, android.R.color.holo_blue_light));
             labelCanvas.setText(getString(R.string.annotation_hide_canvas));
             descCanvas.setText(getString(R.string.annotation_hide_canvas_desc));
-            Toast.makeText(this, getString(R.string.annotation_canvas_visible), Toast.LENGTH_SHORT).show();
         } else {
             // Canvas HIDDEN - only pinned layers shown
             iconCanvas.setText("visibility_off");
             iconCanvas.setTextColor(androidx.core.content.ContextCompat.getColor(this, android.R.color.darker_gray));
             labelCanvas.setText(getString(R.string.annotation_show_canvas));
             descCanvas.setText(getString(R.string.annotation_pinned_layers_visible));
-            Toast.makeText(this, getString(R.string.annotation_canvas_hidden_pinned), Toast.LENGTH_SHORT).show();
         }
 
         FLog.d(TAG, "Canvas visible: " + visible);
@@ -4481,7 +4445,6 @@ public class AnnotationService extends Service {
                     activeLayer.addObject(shapeObject);
                     annotationView.invalidate();
                     saveCurrentState();
-                    Toast.makeText(this, getString(R.string.annotation_shape_added), Toast.LENGTH_SHORT).show();
                 } else {
                     Toast.makeText(this, getString(R.string.annotation_layer_locked), Toast.LENGTH_SHORT).show();
                 }

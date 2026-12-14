@@ -476,7 +476,6 @@ public class RemoteFragment extends BaseFragment {
         requireContext().bindService(intent, serviceConnection, Context.BIND_AUTO_CREATE);
         
         streamStartTime = System.currentTimeMillis();
-        Toast.makeText(requireContext(), getString(R.string.remote_stream_starting), Toast.LENGTH_SHORT).show();
     }
     
     private void stopStreaming() {
@@ -500,7 +499,6 @@ public class RemoteFragment extends BaseFragment {
         RemoteStreamManager.getInstance().setStreamingEnabled(false);
         
         streamStartTime = 0;
-        Toast.makeText(requireContext(), getString(R.string.remote_stream_stopped), Toast.LENGTH_SHORT).show();
         updateUI();
     }
     
@@ -509,10 +507,7 @@ public class RemoteFragment extends BaseFragment {
         RemoteStreamManager.getInstance().setStreamingMode(newMode);
         updateModeDisplay();
         
-        Toast.makeText(requireContext(), 
-            newMode == com.fadcam.StreamingMode.STREAM_ONLY ? 
-                "Stream Only mode" : "Stream & Save mode", 
-            Toast.LENGTH_SHORT).show();
+
     }
     
     private void updateModeDisplay() {
@@ -930,7 +925,6 @@ public class RemoteFragment extends BaseFragment {
                 
                 // Set password (hashed internally)
                 authManager.setPassword(password);
-                Toast.makeText(requireContext(), R.string.remote_security_password_set, Toast.LENGTH_SHORT).show();
                 
                 // Update password value display
                 remoteAuthPasswordValue.setText("••••••••");
@@ -983,8 +977,6 @@ public class RemoteFragment extends BaseFragment {
                     RemoteAuthManager authManager = RemoteAuthManager.getInstance(requireContext());
                     int timeoutMinutes = parseTimeoutMinutes(selectedId);
                     authManager.setAutoLockTimeout(timeoutMinutes);
-                    
-                    Toast.makeText(requireContext(), getString(R.string.remote_autolock_set, displayText), Toast.LENGTH_SHORT).show();
                 }
             }
         );
