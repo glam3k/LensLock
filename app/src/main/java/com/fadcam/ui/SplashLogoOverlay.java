@@ -545,7 +545,6 @@ public final class SplashLogoOverlay {
             // re-draws vector paths on the GPU frame by frame.
             avatarImage.setImageDrawable(rasterise(LogoDrawables.SLEEPING_STATIC));
         }
-        showZzz();
     }
 
     private void showZzz() {

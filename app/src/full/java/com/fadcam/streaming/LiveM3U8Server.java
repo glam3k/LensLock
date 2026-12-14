@@ -142,7 +142,7 @@ import fi.iki.elonen.NanoHTTPD;
                 response = getNotifications();
             } else if ("/".equals(uri)) {
                 response = serveLandingPage();
-            } else if (uri.startsWith("/css/") || uri.startsWith("/js/") || uri.startsWith("/assets/") || uri.startsWith("/fadex/")) {
+            } else if (uri.startsWith("/css/") || uri.startsWith("/js/") || uri.startsWith("/assets/") || uri.startsWith("/vendor/") || uri.startsWith("/fadex/")) {
                 // Serve static web assets (CSS, JS, images, fonts, notification configs)
                 response = serveStaticFile(uri);
             } else {

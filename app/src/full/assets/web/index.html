@@ -488,7 +488,7 @@
             <div class="video-container">
                 <!-- No autoplay - we call play() manually when stream is ready. This prevents MIME type errors on empty video -->
                 <video id="videoPlayer" playsinline muted controls></video>
-                <div class="video-overlay" id="videoOverlay" onclick="(function(){ const s = currentStatus; const cloud = typeof LensLockRemote !== 'undefined' && LensLockRemote.isCloudMode && LensLockRemote.isCloudMode(); const age = s?.lastRelayUploadMs > 0 ? (Date.now() - s.lastRelayUploadMs) : -1; const fresh = !cloud || age === -1 || age < 60000; if (s?.state === 'ready' && s?.isRecording && fresh) playStream(); else console.log('[Video] Stream not ready or relay stale'); })()">
+                <div class="video-overlay" id="videoOverlay" onclick="(function(){ const s = currentStatus; if (s?.state === 'ready' && s?.isRecording) playStream(); })()">
                     <div class="overlay-content">
                         <div class="overlay-icon" id="overlayIcon">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -848,7 +848,7 @@
                 const entry = {
                     expectedValue: expectedValue,
                     timestamp: Date.now(),
-                    timeout: 12000, // 12 second max wait (cloud mode can be slow)
+                    timeout: 12000, // 12 second max wait
                     cardSelector: cardSelector
                 };
                 this.entries[field] = entry;
@@ -1367,107 +1367,85 @@
 
         function showClientsModal() {
             if (!currentStatus) return;
-            
-            // Check if we're in cloud mode (cloudViewers > 0 means relay is being used)
-            const isCloudMode = currentStatus.cloudMode;
-            
+
             let clientsHtml = `
                 <div class="modal-section">
                     <div class="modal-rows-group">
                         <div class="modal-row-container">
-                            <div class="modal-row-label">${isCloudMode ? 'Cloud Viewers' : 'Connected Clients'}</div>
-                            <div class="modal-row-value">${isCloudMode && !currentStatus.cloudViewerTelemetryAvailable ? 'Unavailable' : (currentStatus.activeConnections || 0)}</div>
+                            <div class="modal-row-label">Connected Clients</div>
+                            <div class="modal-row-value">${currentStatus.activeConnections || 0}</div>
                         </div>
                     </div>
                 </div>
             `;
-            
-            if (isCloudMode) {
-                // CLOUD MODE: Only show aggregate stats (per-viewer details not available without IP tracking)
+
+            if (currentStatus.clients && currentStatus.clients.length > 0) {
+                let totalGetCalls = 0;
+                let totalPostCalls = 0;
+                currentStatus.clients.forEach(client => {
+                    totalGetCalls += client.getRequests || 0;
+                    totalPostCalls += client.postRequests || 0;
+                });
+
                 clientsHtml += `
                     <div class="modal-section">
-                        <div class="modal-section-title">Cloud Streaming</div>
+                        <div class="modal-section-title">API Summary</div>
                         <div class="modal-rows-group">
                             <div class="modal-row-container">
-                                <div class="modal-row-label">Relay Total Served</div>
-                                <div class="modal-row-value">${currentStatus.cloudViewerTelemetryAvailable ? `${currentStatus.dataTransferredMb?.toFixed(1) || '0'} MB` : 'Unavailable'}</div>
+                                <div class="modal-row-label">Total GET Requests</div>
+                                <div class="modal-row-value">${totalGetCalls}</div>
                             </div>
-                        </div>
-                        <div class="modal-info-note" style="margin-top: 12px; padding: 10px; background: rgba(255,255,255,0.05); border-radius: 8px; font-size: 11px; color: rgba(255,255,255,0.5); line-height: 1.4;">
-                            <span style="color: rgba(255,255,255,0.7);">Zero-Log Policy:</span> Viewer count uses anonymous relay leases. Only aggregate data is shown; viewer IP addresses are never processed.
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">Total POST Requests</div>
+                                <div class="modal-row-value">${totalPostCalls}</div>
+                            </div>
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">Total API Calls</div>
+                                <div class="modal-row-value">${totalGetCalls + totalPostCalls}</div>
+                            </div>
                         </div>
                     </div>
                 `;
-            } else {
-                // LOCAL MODE: Show full per-client details (client IPs are private/local)
-                if (currentStatus.clients && currentStatus.clients.length > 0) {
-                    let totalGetCalls = 0;
-                    let totalPostCalls = 0;
-                    currentStatus.clients.forEach(client => {
-                        totalGetCalls += client.getRequests || 0;
-                        totalPostCalls += client.postRequests || 0;
-                    });
-                    
+
+                clientsHtml += '<div class="modal-section"><div class="modal-section-title">Client Details</div>';
+                currentStatus.clients.forEach((client) => {
+                    const sessionMinutes = Math.floor((client.sessionDurationSeconds || 0) / 60);
                     clientsHtml += `
-                        <div class="modal-section">
-                            <div class="modal-section-title">API Summary</div>
-                            <div class="modal-rows-group">
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">Total GET Requests</div>
-                                    <div class="modal-row-value">${totalGetCalls}</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">Total POST Requests</div>
-                                    <div class="modal-row-value">${totalPostCalls}</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">Total API Calls</div>
-                                    <div class="modal-row-value">${totalGetCalls + totalPostCalls}</div>
-                                </div>
+                        <div class="modal-rows-group">
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">IP Address</div>
+                                <div class="modal-row-value" style="font-size: 11px;">${client.ip || 'N/A'}</div>
+                            </div>
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">Data Served</div>
+                                <div class="modal-row-value">${client.mbServed ? client.mbServed.toFixed(1) : '0'} MB</div>
+                            </div>
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">Avg Bitrate</div>
+                                <div class="modal-row-value">${(client.averageBitrateMbps || 0).toFixed(2)} Mbps</div>
+                            </div>
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">Session Duration</div>
+                                <div class="modal-row-value">${sessionMinutes}m ${(client.sessionDurationSeconds || 0) % 60}s</div>
+                            </div>
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">GET Requests</div>
+                                <div class="modal-row-value">${client.getRequests || 0}</div>
+                            </div>
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">POST Requests</div>
+                                <div class="modal-row-value">${client.postRequests || 0}</div>
+                            </div>
+                            <div class="modal-row-container">
+                                <div class="modal-row-label">Total API Calls</div>
+                                <div class="modal-row-value">${(client.totalApiCalls || 0)}</div>
                             </div>
                         </div>
                     `;
-                    
-                    clientsHtml += '<div class="modal-section"><div class="modal-section-title">Client Details</div>';
-                    currentStatus.clients.forEach((client, idx) => {
-                        const sessionMinutes = Math.floor((client.sessionDurationSeconds || 0) / 60);
-                        clientsHtml += `
-                            <div class="modal-rows-group">
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">IP Address</div>
-                                    <div class="modal-row-value" style="font-size: 11px;">${client.ip || 'N/A'}</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">Data Served</div>
-                                    <div class="modal-row-value">${client.mbServed ? client.mbServed.toFixed(1) : '0'} MB</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">Avg Bitrate</div>
-                                    <div class="modal-row-value">${(client.averageBitrateMbps || 0).toFixed(2)} Mbps</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">Session Duration</div>
-                                    <div class="modal-row-value">${sessionMinutes}m ${(client.sessionDurationSeconds || 0) % 60}s</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">GET Requests</div>
-                                    <div class="modal-row-value">${client.getRequests || 0}</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">POST Requests</div>
-                                    <div class="modal-row-value">${client.postRequests || 0}</div>
-                                </div>
-                                <div class="modal-row-container">
-                                    <div class="modal-row-label">Total API Calls</div>
-                                    <div class="modal-row-value">${(client.totalApiCalls || 0)}</div>
-                                </div>
-                            </div>
-                        `;
-                    });
-                    clientsHtml += '</div>';
-                }
+                });
+                clientsHtml += '</div>';
             }
-            
+
             document.getElementById('clientsContent').innerHTML = clientsHtml;
             document.getElementById('clientsModal').classList.add('visible');
         }
@@ -1696,7 +1674,7 @@
                 </div>
                 <div class="modal-info-box" style="background: rgba(255,255,255,0.05); border-radius: 8px;margin-top:12px;">
                     <div class="modal-info-text" style="line-height: 1.5;">
-                        Counts media served by the local LAN stream server only. Nothing is uploaded to a cloud relay.
+                        Counts media served by the local LAN stream server. Nothing leaves your local network.
                     </div>
                 </div>
             `;
@@ -1903,7 +1881,7 @@
             executingState.start('torchOn', newState, '.torch-card');
             
             try {
-                // Send the API call (returns quickly in cloud mode)
+                // Send the API call
                 const result = await dashboardViewModel.toggleTorch();
                 
                 // If server returned actual state, use it (local mode)
@@ -1914,7 +1892,6 @@
                     console.log('[Torch] Server confirmed:', actualState);
                     updateUI(currentStatus);
                 }
-                // In cloud mode, result is { success: true, instant: true } - no state data
                 // executingState will check and update when status poll returns matching value
             } catch (error) {
                 console.error('[Torch] Failed to toggle:', error);
@@ -2493,7 +2470,6 @@
             try {
                 // Call the API
                 await dashboardViewModel.toggleRecording();
-                // In cloud mode, command is sent
                 // executingState will check and update when status poll returns matching value
             } catch (error) {
                 console.error('[Recording] Failed to toggle:', error);
@@ -2575,36 +2551,9 @@
             
             hlsLoaded = true;
             
-            // Determine stream URL based on mode
-            // Cloud mode: Use relay server URL
-            // Local mode: Use phone's direct URL
-            let streamUrl;
-            if (typeof LensLockRemote !== 'undefined' && LensLockRemote.isCloudMode && LensLockRemote.isCloudMode()) {
-                streamUrl = LensLockRemote.getRelayHlsUrl();
-                if (!streamUrl) {
-                    console.error('[HlsService] Cloud mode but no relay HLS URL available');
-                    hlsLoaded = false; // Reset so auto-play can retry on next poll
-                    return;
-                }
-                console.log('[HlsService] ☁️ Cloud mode: Loading stream from relay:', streamUrl);
-            } else {
-                streamUrl = CONFIG.BASE_URL + CONFIG.ENDPOINTS.HLS;
-                console.log('[HlsService] 📱 Local mode: Loading stream from:', streamUrl);
-            }
-            
-            // Debug: Fetch manifest to see what's being served (cloud mode uses token in xhrSetup)
-            const _debugIsCloud = typeof LensLockRemote !== 'undefined' && LensLockRemote.isCloudMode && LensLockRemote.isCloudMode();
-            const debugUrl = _debugIsCloud
-                ? (() => { const t = LensLockRemote.getStreamToken(); return t ? `${streamUrl}?token=${encodeURIComponent(t)}` : streamUrl; })()
-                : streamUrl;
-            fetch(debugUrl)
-                .then(r => r.text())
-                .then(manifest => {
-                    console.log('[DEBUG] Raw M3U8 Manifest:');
-                    console.log(manifest);
-                })
-                .catch(e => console.log('[DEBUG] Manifest fetch error:', e.message));
-            
+            const streamUrl = CONFIG.BASE_URL + CONFIG.ENDPOINTS.HLS;
+            console.log('[HlsService] Local stream:', streamUrl);
+
             // Fresh HLS.js instance for clean state
             // This ensures no cached init segment from previous recording
             if (hlsService && hlsService.hls) {
@@ -2953,28 +2902,12 @@
             const overlayIcon = document.getElementById('overlayIcon');
             const overlaySpinner = document.getElementById('overlaySpinner');
 
-            // In cloud mode, verify the relay is receiving fresh segment uploads.
-            // If no segment was uploaded in the last 60 seconds, the stream is stale/dead
-            // (recording may have stopped or uploads failed) even if state=ready.
-            // lastRelayUploadMs=0 means it's a new session that hasn't uploaded yet — allow through.
-            const isCloudStream = typeof LensLockRemote !== 'undefined' && LensLockRemote.isCloudMode && LensLockRemote.isCloudMode();
-            const relayAge = status.lastRelayUploadMs > 0 ? (Date.now() - status.lastRelayUploadMs) : -1;
-            const isRelayFresh = !isCloudStream || relayAge === -1 || relayAge < 60000;
-
-            if (status.state === 'ready' && status.isRecording && !status.isPaused && isRelayFresh) {
+            if (status.state === 'ready' && status.isRecording && !status.isPaused) {
                 videoOverlay.classList.remove('disabled', 'loading');
                 overlayIcon.style.display = '';
                 overlaySpinner.style.display = 'none';
                 overlayTitle.textContent = 'Stream ready';
                 overlayText.textContent = 'Tap to play';
-            } else if (status.state === 'ready' && status.isRecording && !status.isPaused && !isRelayFresh) {
-                // Cloud relay has no fresh uploads — recording stopped or uploads failed
-                videoOverlay.classList.add('disabled');
-                videoOverlay.classList.remove('loading');
-                overlayIcon.style.display = '';
-                overlaySpinner.style.display = 'none';
-                overlayTitle.textContent = 'Stream offline';
-                overlayText.textContent = 'No recent video from device';
             } else if (status.isPaused) {
                 // Recording to disk is paused. If the live view is running, keep
                 // showing the video instead of a blocking overlay.
@@ -3087,7 +3020,7 @@
             // NOTE: This MUST run AFTER recording state sync above, so that
             // lastRecordingState is already set and won't trigger a destroy
             // immediately after playStream() creates the HLS instance.
-            if (status.state === 'ready' && status.isRecording && !hlsLoaded && isRelayFresh) {
+            if (status.state === 'ready' && status.isRecording && !hlsLoaded) {
                 console.log('📺 Stream ready! Loading now...');
                 playStream();
             }
@@ -3104,7 +3037,7 @@
             const statusAge = status.getStatusAge ? status.getStatusAge() : 0;
             
             // Debug: Log staleness calculation details on EVERY update (remove throttle for debugging)
-            console.log(`[Staleness Debug] lastUpdated=${status.lastUpdated}, cloudMode=${status.cloudMode}, age=${statusAge}ms, state=${stalenessState}`);
+            console.log(`[Staleness Debug] lastUpdated=${status.lastUpdated}, age=${statusAge}ms, state=${stalenessState}`);
             
             // Map staleness to LED classes and colors
             const stalenessLedMap = {
@@ -3242,7 +3175,7 @@
                 if (uptimeEl) uptimeEl.textContent = formattedUptime;
                 
                 const clientsEl = document.getElementById('clientsValue');
-                if (clientsEl) clientsEl.textContent = status.cloudMode && !status.cloudViewerTelemetryAvailable ? 'N/A' : (status.activeConnections || '0');
+                if (clientsEl) clientsEl.textContent = status.activeConnections || '0';
             }
             
             // Update iOS-style cards with visualizations
@@ -3259,9 +3192,9 @@
                 
                 // Update data transfer card
                 const dataTransferred = status.dataTransferredMb || 0;
-                const displayDataTransfer = status.cloudMode && !status.cloudViewerTelemetryAvailable
-                    ? 'N/A'
-                    : dataTransferred > 1000 ? (dataTransferred / 1024).toFixed(2) + ' GB' : dataTransferred.toFixed(1) + ' MB';
+                const displayDataTransfer = dataTransferred > 1000
+                    ? (dataTransferred / 1024).toFixed(2) + ' GB'
+                    : dataTransferred.toFixed(1) + ' MB';
                 const dataTransferEl = document.getElementById('dataTransferValue');
                 if (dataTransferEl) dataTransferEl.textContent = displayDataTransfer;
                 
@@ -3894,7 +3827,7 @@
         });
 
         /**
-         * Set device volume via API (works in local and cloud mode)
+         * Set device volume via API
          * Shows "Executing..." overlay and waits for actual confirmation.
          */
         async function setVolume(percentage) {
@@ -3904,7 +3837,7 @@
             executingState.start('volumePercentage', percentage, '.volume-card');
             
             try {
-                // Use ApiService for cloud-compatible requests
+                // Use ApiService for local requests
                 const result = await apiService.post('/audio/volume', { percentage: percentage });
                 console.log('[Volume] Response:', result);
                 
@@ -3919,7 +3852,6 @@
                         updateUI(currentStatus);
                     }
                 } else if (result.success) {
-                    // Cloud mode: command sent, wait for status poll to confirm
                     // (executingState will check and update when status poll returns matching value)
                     console.log('✅ Volume command sent (waiting for phone confirmation)');
                 } else {
@@ -4297,60 +4229,24 @@
          * Logout and clear session
          */
         async function logoutNow() {
-            const isCloud = typeof LensLockRemote !== 'undefined' &&
-                            typeof LensLockRemote.isCloudMode === 'function' &&
-                            LensLockRemote.isCloudMode();
-
-            // Close the profile dropdown before showing dialog
             document.getElementById('profileDropdown')?.classList.remove('visible');
 
-            if (isCloud) {
-                const confirmed = await showConfirmOverlay({
-                    title: 'Clear Encryption Key',
-                    message: 'This will remove your decryption key from this browser. The stream will pause and you will need to re-enter your LabPass the next time you watch. Your recordings and account remain completely untouched.',
-                    confirmText: 'Clear Key',
-                    cancelText: 'Keep Watching',
-                    destructive: true,
-                    iconHtml: '<div style="padding:8px;background:#27272a;border:1px solid #3f3f46;border-radius:10px;color:#dc2626;"><svg class="ll-icon" style="font-size:16px;"><use href="#ll-lock"></use></svg></div>'
-                });
-                if (!confirmed) return;
+            const confirmed = await showConfirmOverlay({
+                title: 'Sign Out',
+                message: 'This will end your session and return you to the lock screen. Your device will keep recording if it is currently active — signing out here only closes your browser session.',
+                confirmText: 'Sign Out',
+                cancelText: 'Stay',
+                destructive: true,
+                iconHtml: '<div style="padding:8px;background:#27272a;border:1px solid #3f3f46;border-radius:10px;color:#a1a1aa;"><svg class="ll-icon" style="font-size:16px;"><use href="#ll-sign-out-alt"></use></svg></div>'
+            });
+            if (!confirmed) return;
 
-                // Cloud mode: clear the E2E master key from IndexedDB, then re-prompt
-                try {
-                    if (typeof E2EKeyManager !== 'undefined') {
-                        await E2EKeyManager.clear();
-                        console.log('[Auth] Cloud mode — E2E key cleared from IndexedDB');
-                    }
-                    showToast('🔒 Encryption key cleared — re-enter LabPass to resume', 3000);
-                    // Re-show the unlock modal so the user can enter a different LabPass
-                    if (typeof LensLockRemote.showE2EUnlockModal === 'function') {
-                        LensLockRemote.showE2EUnlockModal();
-                    }
-                } catch (error) {
-                    console.error('[Auth] Failed to clear E2E key:', error);
-                }
-            } else {
-                const confirmed = await showConfirmOverlay({
-                    title: 'Sign Out',
-                    message: 'This will end your session and return you to the lock screen. Your device will keep recording if it is currently active — signing out here only closes your browser session.',
-                    confirmText: 'Sign Out',
-                    cancelText: 'Stay',
-                    destructive: true,
-                    iconHtml: '<div style="padding:8px;background:#27272a;border:1px solid #3f3f46;border-radius:10px;color:#a1a1aa;"><svg class="ll-icon" style="font-size:16px;"><use href="#ll-sign-out-alt"></use></svg></div>'
-                });
-                if (!confirmed) return;
-
-                try {
-                    await authService.logout();
-                    showLockScreen();
-                    showToast('👋 Signed out', 1500);
-
-                    // DON'T pause polling - we need to continue checking auth status changes
-                    // for real-time updates (e.g., when auth is disabled on phone side)
-                    // Polling will pause stream but will keep checking auth state
-                } catch (error) {
-                    console.error('[Auth] Logout failed:', error);
-                }
+            try {
+                await authService.logout();
+                showLockScreen();
+                showToast('👋 Signed out', 1500);
+            } catch (error) {
+                console.error('[Auth] Logout failed:', error);
             }
         }
 
@@ -4462,26 +4358,12 @@
                     console.log('[Profile] Button clicked!');
                     e.stopPropagation();
 
-                    // Update logout item label based on mode
-                    const isCloud = typeof LensLockRemote !== 'undefined' &&
-                                    typeof LensLockRemote.isCloudMode === 'function' &&
-                                    LensLockRemote.isCloudMode();
                     const logoutIcon  = document.getElementById('profileLogoutIcon');
                     const logoutLabel = document.getElementById('profileLogoutLabel');
                     const securityItem = document.getElementById('profileSecurityItem');
-                    
-                    // Hide Security Settings button in cloud mode (local-only feature)
-                    if (securityItem) {
-                        securityItem.style.display = isCloud ? 'none' : 'flex';
-                    }
-                    
-                    if (isCloud) {
-                        if (logoutIcon) setIconHref(logoutIcon, '#ll-lock');
-                        if (logoutLabel) logoutLabel.textContent = 'Lock Stream';
-                    } else {
-                        if (logoutIcon) setIconHref(logoutIcon, '#ll-sign-out-alt');
-                        if (logoutLabel) logoutLabel.textContent = 'Logout';
-                    }
+                    if (securityItem) securityItem.style.display = 'flex';
+                    if (logoutIcon) setIconHref(logoutIcon, '#ll-sign-out-alt');
+                    if (logoutLabel) logoutLabel.textContent = 'Logout';
 
                     const isVisible = profileDropdown.classList.contains('visible');
                     console.log('[Profile] Current state - isVisible:', isVisible);
@@ -4541,7 +4423,7 @@
         </div>
     </div>
 
-    <!-- LensLock Remote Cloud Integration (only loads features on web access) -->
+    <!-- LensLock local-only helpers -->
     <script src="js/lenslock-remote.js?v=2.5.0"></script>
 </body>
 </html>

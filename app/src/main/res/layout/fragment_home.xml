@@ -695,6 +695,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:visibility="gone"
                         android:text="@string/quick_timer_label"
                         android:textColor="@android:color/white"
                         android:textSize="@dimen/home_quick_label_size"
@@ -750,6 +751,7 @@
                         android:id="@+id/tvQuickMuteLabel"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:visibility="gone"
                         android:text="@string/quick_mute_label"
                         android:textColor="@android:color/white"
                         android:textSize="@dimen/home_quick_label_size"
@@ -787,6 +789,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:visibility="gone"
                         android:text="Full"
                         android:textColor="@android:color/white"
                         android:textSize="@dimen/home_quick_label_size"
@@ -824,6 +827,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:visibility="gone"
                         android:text="Photo"
                         android:textColor="@android:color/white"
                         android:textSize="@dimen/home_quick_label_size"

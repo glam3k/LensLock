@@ -66,7 +66,6 @@ public class RemoteFragment extends BaseFragment {
     private FrameLayout glowContainer;
     private LinearLayout rootUrlContainer;
     private LinearLayout recordingModeRow;
-    private LinearLayout viewEndpointsRow;
     private LinearLayout clientsRow;
     private LinearLayout fpsFormatRow;
     private LinearLayout uptimeRow;
@@ -169,7 +168,6 @@ public class RemoteFragment extends BaseFragment {
         rootUrlContainer = view.findViewById(R.id.root_url_container);
         recordingModeRow = view.findViewById(R.id.recording_mode_row);
         recordingModeValue = view.findViewById(R.id.recording_mode_value);
-        viewEndpointsRow = view.findViewById(R.id.view_endpoints_row);
         clientsRow = view.findViewById(R.id.clients_row);
         fpsFormatRow = view.findViewById(R.id.fps_format_row);
         uptimeRow = view.findViewById(R.id.uptime_row);
@@ -241,7 +239,6 @@ public class RemoteFragment extends BaseFragment {
         recordingModeRow.setOnClickListener(v -> showRecordingModePicker());
         
         // View endpoints row click listener
-        viewEndpointsRow.setOnClickListener(v -> showEndpointsPicker());
         
         // Clients row click listener
         clientsRow.setOnClickListener(v -> showClientDetailsPicker());
@@ -778,18 +775,6 @@ public class RemoteFragment extends BaseFragment {
         picker.show(getParentFragmentManager(), "recording_mode_picker");
     }
     
-    private void showEndpointsPicker() {
-        String serverUrl = "";
-        if (streamService != null && serviceBound && streamService.isServerRunning()) {
-            String serverUrlWithPort = streamService.getDeviceIpWithPort();
-            if (serverUrlWithPort != null) {
-                serverUrl = "http://" + serverUrlWithPort;
-            }
-        }
-        
-        EndpointsBottomSheetFragment endpointsSheet = EndpointsBottomSheetFragment.newInstance(serverUrl);
-        endpointsSheet.show(getParentFragmentManager(), "endpoints_sheet");
-    }
     
     private void showQualityPresetPicker() {
         RemoteStreamManager manager = RemoteStreamManager.getInstance();
