@@ -13,14 +13,12 @@ import android.os.SystemClock;
 import android.view.KeyEvent;
 import android.view.accessibility.AccessibilityEvent;
 import android.accessibilityservice.AccessibilityServiceInfo;
-import android.widget.Toast;
 
 import com.fadcam.CameraSwitchActivity;
 import com.fadcam.Constants;
 import com.fadcam.FLog;
 import com.fadcam.MainActivity;
 import com.fadcam.PhotoCaptureActivity;
-import com.fadcam.R;
 import com.fadcam.RecordingStartActivity;
 import com.fadcam.RecordingStopActivity;
 import com.fadcam.RecordingToggleActivity;
@@ -175,8 +173,7 @@ public class HardwareTriggerService extends AccessibilityService {
                         shot.setPackage(getPackageName());
                         sendBroadcast(shot);
                     } else {
-                        Toast.makeText(this, R.string.hardware_trigger_screenshot_needs_access,
-                                Toast.LENGTH_SHORT).show();
+                        FLog.w(TAG, "Screenshot trigger ignored: screenshot access is off");
                     }
                     break;
                 case HardwareTriggerPrefs.ACTION_LOCK_SCREEN:

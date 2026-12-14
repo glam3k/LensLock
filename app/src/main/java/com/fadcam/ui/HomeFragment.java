@@ -3189,13 +3189,8 @@ public class HomeFragment extends BaseFragment {
                     }
                 }
                 
-                // Show success toast - debounce duplicates (ignore if within 500ms of last)
-                long now = System.currentTimeMillis();
-                if (now - lastCameraSwitchCompleteTime > 500) {
-                    lastCameraSwitchCompleteTime = now;
-                    String message = "Camera switched to " + (toType.equals("FRONT") ? "front" : "rear");
-                    Toast.makeText(getContext(), message, Toast.LENGTH_SHORT).show();
-                }
+                // Camera switch completion is reflected by the preview/UI state.
+                lastCameraSwitchCompleteTime = System.currentTimeMillis();
             }
         };
 
@@ -4794,16 +4789,8 @@ public class HomeFragment extends BaseFragment {
         textureView.setEnabled(true);
 
         // Add a simple click listener as a test
-        textureView.setOnClickListener(v -> {
-            FLog.d(TAG, "TextureView OnClickListener triggered!");
-            if (isRecordingOrPaused()) {
-                Toast.makeText(
-                    requireContext(),
-                    "TextureView clicked! (fallback)",
-                    Toast.LENGTH_SHORT
-                ).show();
-            }
-        });
+        textureView.setOnClickListener(v ->
+                FLog.d(TAG, "TextureView OnClickListener triggered!"));
 
         // Also set up touch listener on parent FrameLayout as backup
         View parentFrame = (View) textureView.getParent();
@@ -9190,9 +9177,6 @@ public class HomeFragment extends BaseFragment {
         // ── Dual Camera path — swap PiP cameras ──────────────────────
         if (isDualRecordingActive) {
             swapDualCameras();
-            Toast.makeText(getContext(),
-                    getString(R.string.dual_cameras_swapped),
-                    Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -9227,11 +9211,8 @@ public class HomeFragment extends BaseFragment {
                 return;
             }
 
-            // Show feedback - keep button ENABLED so user can see it's responsive
+            // Keep the button enabled so it stays responsive; the preview shows the result.
             vibrateTouch();
-            Toast.makeText(getContext(),
-                    getString(R.string.home_switching_to_camera, getString(targetType == CameraType.FRONT ? R.string.camera_front : R.string.camera_rear)),
-                    Toast.LENGTH_SHORT).show();
             FLog.d(TAG, "Camera switch intent sent, button stays enabled for responsiveness");
         } else {
             // Not recording: update preference only (old behavior)
@@ -9245,13 +9226,8 @@ public class HomeFragment extends BaseFragment {
                 )
                 .apply();
 
-            String message = (targetType == CameraType.FRONT) 
-                ? getString(R.string.switched_front_camera)
-                : getString(R.string.switched_rear_camera);
-            
             FLog.d(TAG, "Camera preference updated to " + targetType);
             vibrateTouch();
-            Toast.makeText(getContext(), message, Toast.LENGTH_SHORT).show();
             updateMirrorButtonVisibilityAndState();
         }
     }
@@ -9967,7 +9943,6 @@ public class HomeFragment extends BaseFragment {
                 editor.apply();
 
                 FLog.d(TAG, "Saved torch settings - Both: " + "both".equals(sel) + ", Source: " + sel + ", CameraId: " + torchIdToSave);
-                Toast.makeText(requireContext(), getString(R.string.home_torch_set, sel), Toast.LENGTH_SHORT).show();
             });
 
             com.fadcam.ui.picker.PickerBottomSheetFragment sheet =
@@ -12571,11 +12546,6 @@ public class HomeFragment extends BaseFragment {
             if ("#673AB7".equals(savedColor)) {
                 // If it's still the default purple
                 sharedPreferencesManager.setClockCardColor("#424242"); // Force set to Dark Grey
-                Toast.makeText(
-                    requireContext(),
-                    "Applied Dark Grey for AMOLED theme",
-                    Toast.LENGTH_SHORT
-                ).show();
                 FLog.i(
                     TAG,
                     "FORCE RESET: Changed saved clock color from Purple to Dark Grey for AMOLED"

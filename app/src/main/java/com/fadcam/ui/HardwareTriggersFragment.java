@@ -7,7 +7,6 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -62,10 +61,6 @@ public class HardwareTriggersFragment extends BaseFragment {
         if (masterRow != null) masterRow.setOnClickListener(v -> masterSwitch.performClick());
         masterSwitch.setOnCheckedChangeListener((buttonView, isChecked) -> {
             HardwareTriggerPrefs.setEnabled(requireContext(), isChecked);
-            if (isChecked && !HardwareTriggerService.isServiceEnabled(requireContext())) {
-                Toast.makeText(requireContext(), R.string.hardware_trigger_service_needed,
-                        Toast.LENGTH_LONG).show();
-            }
         });
 
         View accessibilityRow = view.findViewById(R.id.row_hardware_accessibility);
@@ -222,7 +217,6 @@ public class HardwareTriggersFragment extends BaseFragment {
                         ? R.string.hardware_root_available
                         : R.string.hardware_root_unavailable);
                 rootStatus.setTextColor(available ? 0xFF4CAF50 : 0xFFFF5252);
-                Toast.makeText(requireContext(), detail, Toast.LENGTH_SHORT).show();
             });
         });
     }

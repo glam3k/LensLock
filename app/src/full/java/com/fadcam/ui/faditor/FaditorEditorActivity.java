@@ -2129,7 +2129,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
                 if (c != null) c.setCustomCropBounds(0f, 0f, 1f, 1f);
                 highlightActivePresetChip("free");
             }
-            Toast.makeText(this, R.string.faditor_crop_reset, Toast.LENGTH_SHORT).show();
         });
 
         // Set clip to "custom" and defer crop overlay activation until layout is complete.
@@ -2193,7 +2192,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
                         newPreset, newL, newT, newR, newB));
             }
             // else keep "custom" preset with current bounds
-            Toast.makeText(this, R.string.faditor_crop_applied, Toast.LENGTH_SHORT).show();
             FLog.d(TAG, "Crop applied: preset=" + clip.getCropPreset()
                     + ", bounds=[" + clip.getCropLeft() + "," + clip.getCropTop()
                     + "," + clip.getCropRight() + "," + clip.getCropBottom() + "]");
@@ -2409,7 +2407,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
             // Format label for toast
             String displayLabel = preset.replace("_", ":");
             if ("original".equals(preset)) displayLabel = "Original";
-            Toast.makeText(this, getString(R.string.faditor_canvas_applied, displayLabel), Toast.LENGTH_SHORT).show();
         });
         sheet.show(getSupportFragmentManager(), "canvas_picker");
     }
@@ -2493,7 +2490,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
     private void extractAudioFromCurrentClip() {
         Clip clip = getSelectedClip();
         if (clip == null || clip.isImageClip()) {
-            Toast.makeText(this, R.string.faditor_audio_no_track, Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -2905,8 +2901,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
                     handleClose();
                 } else {
                     lastBackPressTime = now;
-                    Toast.makeText(FaditorEditorActivity.this,
-                            R.string.faditor_back_press_exit, Toast.LENGTH_SHORT).show();
                 }
             }
         });
@@ -3431,7 +3425,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
             refreshTotalTimeDisplay();
             saveProjectNow();
 
-            Toast.makeText(this, R.string.faditor_asset_added, Toast.LENGTH_SHORT).show();
             FLog.d(TAG, "Image asset added at index " + insertIndex
                     + " duration=" + IMAGE_CLIP_DURATION_MS + "ms uri=" + imageUri);
         } catch (Exception e) {
@@ -3527,7 +3520,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
         refreshTotalTimeDisplay();
         saveProjectNow();
 
-        Toast.makeText(this, R.string.faditor_asset_added, Toast.LENGTH_SHORT).show();
         FLog.d(TAG, "Video asset added at index " + insertIndex
                 + " duration=" + durationMs + "ms uri=" + playableUri);
     }
@@ -3593,7 +3585,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
             refreshTimelineAfterStructuralChange();
             selectSegment(selectedClipIndex);
             saveProjectNow();
-            Toast.makeText(this, R.string.faditor_split_success, Toast.LENGTH_SHORT).show();
         } catch (Exception e) {
             FLog.e(TAG, "splitAtPlayhead failed", e);
             Toast.makeText(this, R.string.faditor_split_error, Toast.LENGTH_SHORT).show();
@@ -3647,7 +3638,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
         rebuildComposition();
         updateToolAvailability();
         scheduleAutoSave();
-        Toast.makeText(this, R.string.faditor_split_success, Toast.LENGTH_SHORT).show();
     }
 
     /**
@@ -3664,7 +3654,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
 
             Timeline timeline = project.getTimeline();
             if (timeline.getClipCount() <= 1) {
-                Toast.makeText(this, R.string.faditor_delete_last_segment, Toast.LENGTH_SHORT).show();
                 return;
             }
 
@@ -3673,8 +3662,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
             int deleteIndex = selectedClipIndex >= 0
                     ? selectedClipIndex : editorTimeline.getSegmentAtPlayhead();
             if (deleteIndex < 0 || deleteIndex >= timeline.getClipCount()) {
-                Toast.makeText(this, R.string.faditor_select_segment_first,
-                        Toast.LENGTH_SHORT).show();
                 return;
             }
 
@@ -3691,7 +3678,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
             refreshTimelineAfterStructuralChange();
             selectSegment(newIndex);
             saveProjectNow();
-            Toast.makeText(this, R.string.faditor_segment_deleted, Toast.LENGTH_SHORT).show();
         } catch (Exception e) {
             FLog.e(TAG, "deleteSelectedSegment failed", e);
         }
@@ -3718,7 +3704,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
         updateAudioToolUI();
         updateToolAvailability();
         saveProjectNow();
-        Toast.makeText(this, R.string.faditor_segment_deleted, Toast.LENGTH_SHORT).show();
     }
 
     /**
@@ -3742,7 +3727,6 @@ public class FaditorEditorActivity extends AppCompatActivity {
             refreshTimelineAfterStructuralChange();
             selectSegment(newIndex);
             saveProjectNow();
-            Toast.makeText(this, R.string.faditor_segment_duplicated, Toast.LENGTH_SHORT).show();
         } catch (Exception e) {
             FLog.e(TAG, "duplicateSelectedSegment failed", e);
         }

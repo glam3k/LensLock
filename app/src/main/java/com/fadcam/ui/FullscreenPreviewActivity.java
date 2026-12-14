@@ -1224,8 +1224,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
             Intent intent = new Intent(this, DualCameraRecordingService.class);
             intent.setAction(Constants.INTENT_ACTION_SWAP_DUAL_CAMERAS);
             startService(intent);
-            Toast.makeText(this, getString(R.string.dual_cameras_swapped),
-                    Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -1242,9 +1240,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
             pinchZoomRatio = prefs.getSpecificZoomRatio(targetType);
             updateZoomHudUi(pinchZoomRatio);
             updateMirrorButtonVisibilityAndState();
-            Toast.makeText(this,
-                    "Switched to " + (targetType == CameraType.FRONT ? "front" : "rear") + " camera",
-                    Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -1252,10 +1247,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
         switchIntent.setAction(Constants.INTENT_ACTION_SWITCH_CAMERA);
         switchIntent.putExtra(Constants.INTENT_EXTRA_CAMERA_TYPE_SWITCH, targetType.toString());
         startService(switchIntent);
-
-        Toast.makeText(this,
-                getString(R.string.home_switching_to_camera, getString(targetType == CameraType.FRONT ? R.string.camera_front : R.string.camera_rear)),
-                Toast.LENGTH_SHORT).show();
         updateMirrorButtonVisibilityAndState();
         rootLayout.postDelayed(this::updateMirrorButtonVisibilityAndState, 700);
     }
