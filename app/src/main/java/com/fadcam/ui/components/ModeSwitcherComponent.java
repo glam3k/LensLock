@@ -121,9 +121,11 @@ public class ModeSwitcherComponent {
                 }
             });
 
-            // Resolve persisted mode (fallback if invalid / coming soon)
+            // Resolve persisted mode (fallback if invalid / not available in this build)
             String persisted = sharedPreferencesManager.getCurrentRecordingMode();
-            if (Constants.MODE_FADMIC.equals(persisted)) persisted = Constants.MODE_FADCAM;
+            if (com.fadcam.BuildConfig.LITE_EDITION && Constants.MODE_FADMIC.equals(persisted)) {
+                persisted = Constants.MODE_FADCAM;
+            }
             // FadRec (screen recording) is Full-only: hide the segment in Lite
             if (com.fadcam.BuildConfig.LITE_EDITION) {
                 if (Constants.MODE_FADREC.equals(persisted)) persisted = Constants.MODE_FADCAM;
@@ -133,6 +135,9 @@ public class ModeSwitcherComponent {
 
             segmentFadCam.setBackground(null);
             segmentFadRec.setBackground(null);
+            if (com.fadcam.BuildConfig.LITE_EDITION && segmentFadMic != null) {
+                segmentFadMic.setVisibility(android.view.View.GONE);
+            }
             segmentFadMic.setBackground(null);
 
             // Set text colors immediately (before view is shown) to prevent flicker
@@ -470,12 +475,6 @@ public class ModeSwitcherComponent {
 
         if (mode.equals(currentMode)) return; // no-op
 
-        if (Constants.MODE_FADMIC.equals(mode)) { // blocked mode
-            showComingSoonToast(context.getString(R.string.fadmic_coming_soon));
-            if (listener != null) listener.onComingSoonRequested("FadMic");
-            return;
-        }
-
         Runnable modeSelectionAction = () -> {
             if (listener == null) return;
             switch (mode) {
@@ -483,6 +482,7 @@ public class ModeSwitcherComponent {
                     listener.onModeSelected(mode);
                     break;
                 case Constants.MODE_FADREC:
+                case Constants.MODE_FADMIC:
                     listener.onModeSelected(mode);
                     break;
                 default:

@@ -127,7 +127,7 @@ public class FastFileScanner {
             thread.setDaemon(true);
             return thread;
         });
-        CountDownLatch latch = new CountDownLatch(7); // 6 category submits + 1 extra countDown
+        CountDownLatch latch = new CountDownLatch(8); // 7 category submits + 1 extra countDown
 
         // Camera
         scanner.submit(() -> {
@@ -167,6 +167,16 @@ public class FastFileScanner {
             try {
                 scanInternalDirectory(results, new File(baseDir, Constants.RECORDING_SUBDIR_STREAM),
                         VideoItem.Category.STREAM);
+            } finally {
+                latch.countDown();
+            }
+        });
+
+        // Mic
+        scanner.submit(() -> {
+            try {
+                scanInternalDirectory(results, new File(baseDir, Constants.RECORDING_SUBDIR_MIC),
+                        VideoItem.Category.MIC);
             } finally {
                 latch.countDown();
             }
@@ -258,6 +268,7 @@ public class FastFileScanner {
                 Constants.RECORDING_SUBDIR_SCREEN,
                 Constants.RECORDING_SUBDIR_FADITOR,
                 Constants.RECORDING_SUBDIR_STREAM,
+                Constants.RECORDING_SUBDIR_MIC,
                 Constants.RECORDING_SUBDIR_SHOT,
                 Constants.RECORDING_SUBDIR_MINIAPPS
         };
@@ -389,7 +400,7 @@ public class FastFileScanner {
             entity.lastModified = lastMod > 0 ? lastMod : (fromName > 0 ? fromName : System.currentTimeMillis());
 
             entity.category = category.name();
-            entity.mediaType = mediaType;
+            entity.mediaType = category == VideoItem.Category.MIC ? "AUDIO" : mediaType;
             entity.shotSubtype = (category == VideoItem.Category.SHOT
                     ? resolveShotSubtype(name) : VideoItem.ShotSubtype.UNKNOWN).name();
             entity.cameraSubtype = (category == VideoItem.Category.CAMERA
@@ -429,7 +440,7 @@ public class FastFileScanner {
         entity.lastModified = lastMod > 0 ? lastMod : (fromName > 0 ? fromName : System.currentTimeMillis());
 
         entity.category = category.name();
-        entity.mediaType = mediaType;
+        entity.mediaType = category == VideoItem.Category.MIC ? "AUDIO" : mediaType;
 
         // Resolve subtypes — use folder-based first, then fall back to name-based
         entity.shotSubtype = (category == VideoItem.Category.SHOT
@@ -481,6 +492,7 @@ public class FastFileScanner {
             scanSafCategory(results, recordingRoot, Constants.RECORDING_SUBDIR_SCREEN, VideoItem.Category.SCREEN);
             scanSafCategory(results, recordingRoot, Constants.RECORDING_SUBDIR_FADITOR, VideoItem.Category.FADITOR);
             scanSafCategory(results, recordingRoot, Constants.RECORDING_SUBDIR_STREAM, VideoItem.Category.STREAM);
+            scanSafCategory(results, recordingRoot, Constants.RECORDING_SUBDIR_MIC, VideoItem.Category.MIC);
             scanSafCategory(results, recordingRoot, Constants.RECORDING_SUBDIR_SHOT, VideoItem.Category.SHOT);
             scanSafCategory(results, recordingRoot, Constants.RECORDING_SUBDIR_MINIAPPS, VideoItem.Category.MINIAPPS);
 
@@ -661,7 +673,7 @@ public class FastFileScanner {
         entity.fileSize = size;
         entity.lastModified = lastMod > 0 ? lastMod : System.currentTimeMillis();
         entity.category = category.name();
-        entity.mediaType = mediaTypeStr;
+        entity.mediaType = category == VideoItem.Category.MIC ? "AUDIO" : mediaTypeStr;
         entity.shotSubtype = resolveEffectiveShotSubtype(shotSubtype, name).name();
         entity.cameraSubtype = resolveEffectiveCameraSubtype(cameraSubtype, name).name();
         entity.faditorSubtype = resolveEffectiveFaditorSubtype(faditorSubtype, name).name();
@@ -685,6 +697,10 @@ public class FastFileScanner {
         if (lower.endsWith(".jpg") || lower.endsWith(".jpeg") || lower.endsWith(".png") || lower.endsWith(".webp")) {
             return "IMAGE";
         }
+        if (lower.endsWith(".m4a") || lower.endsWith(".aac") || lower.endsWith(".wav")
+                || lower.endsWith(".mp3") || lower.endsWith(".ogg") || lower.endsWith(".opus")) {
+            return "AUDIO";
+        }
         return null;
     }
 
@@ -696,6 +712,7 @@ public class FastFileScanner {
         if (fileName.startsWith(Constants.RECORDING_FILE_PREFIX_FADREC)) return VideoItem.Category.SCREEN;
         if (fileName.startsWith("Faditor_")) return VideoItem.Category.FADITOR;
         if (fileName.startsWith("Stream_")) return VideoItem.Category.STREAM;
+        if (fileName.startsWith(Constants.RECORDING_FILE_PREFIX_FADMIC)) return VideoItem.Category.MIC;
         if (fileName.startsWith(Constants.RECORDING_FILE_PREFIX_FADSHOT)) return VideoItem.Category.SHOT;
         return VideoItem.Category.UNKNOWN;
     }

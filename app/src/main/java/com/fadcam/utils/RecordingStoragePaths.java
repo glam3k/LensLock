@@ -22,6 +22,7 @@ public final class RecordingStoragePaths {
         SCREEN,
         FADITOR,
         STREAM,
+        MIC,
         SHOT,
         MINIAPPS,
         MINIAPPS_QR,
@@ -61,6 +62,8 @@ public final class RecordingStoragePaths {
                 return Constants.RECORDING_SUBDIR_FADITOR;
             case STREAM:
                 return Constants.RECORDING_SUBDIR_STREAM;
+            case MIC:
+                return Constants.RECORDING_SUBDIR_MIC;
             case SHOT:
                 return Constants.RECORDING_SUBDIR_SHOT;
             case MINIAPPS:
@@ -81,6 +84,7 @@ public final class RecordingStoragePaths {
         if (Constants.RECORDING_SUBDIR_SCREEN.equals(folderName)) return Category.SCREEN;
         if (Constants.RECORDING_SUBDIR_FADITOR.equals(folderName)) return Category.FADITOR;
         if (Constants.RECORDING_SUBDIR_STREAM.equals(folderName)) return Category.STREAM;
+        if (Constants.RECORDING_SUBDIR_MIC.equals(folderName)) return Category.MIC;
         if (Constants.RECORDING_SUBDIR_SHOT.equals(folderName)) return Category.SHOT;
         if (Constants.RECORDING_SUBDIR_MINIAPPS.equals(folderName)) return Category.MINIAPPS;
         if (Constants.RECORDING_SUBDIR_MINIAPPS_QR.equals(folderName)) return Category.MINIAPPS_QR;

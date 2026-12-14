@@ -40,6 +40,7 @@ public class FastFileScannerSignatureTest {
                 Constants.RECORDING_SUBDIR_SCREEN,
                 Constants.RECORDING_SUBDIR_FADITOR,
                 Constants.RECORDING_SUBDIR_STREAM,
+                Constants.RECORDING_SUBDIR_MIC,
                 Constants.RECORDING_SUBDIR_SHOT,
                 Constants.RECORDING_SUBDIR_MINIAPPS}) {
             File dir = new File(base, category);
@@ -122,6 +123,7 @@ public class FastFileScannerSignatureTest {
                 Constants.RECORDING_SUBDIR_SCREEN,
                 Constants.RECORDING_SUBDIR_FADITOR,
                 Constants.RECORDING_SUBDIR_STREAM,
+                Constants.RECORDING_SUBDIR_MIC,
                 Constants.RECORDING_SUBDIR_SHOT,
                 Constants.RECORDING_SUBDIR_MINIAPPS
         };

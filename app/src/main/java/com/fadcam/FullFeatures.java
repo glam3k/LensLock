@@ -59,6 +59,9 @@ public interface FullFeatures {
     /** Screen-recording home fragment (FadRec mode) — Full-only; null in Lite. */
     @Nullable
     Fragment createFadRecHomeFragment();
+    /** Microphone-recording home fragment (FadMic mode) — Full-only; null in Lite. */
+    @Nullable
+    Fragment createMicHomeFragment();
 
     /** Watch remote tab fragment — Full-only (needs streaming); null in Lite. */
     @Nullable

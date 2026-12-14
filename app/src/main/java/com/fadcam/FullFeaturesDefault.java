@@ -60,6 +60,10 @@ public final class FullFeaturesDefault implements FullFeatures {
     public androidx.fragment.app.Fragment createFadRecHomeFragment() {
         return null;
     }
+    @Override
+    public androidx.fragment.app.Fragment createMicHomeFragment() {
+        return null;
+    }
 
     @Override
     public androidx.fragment.app.Fragment createWatchRemoteFragment() {

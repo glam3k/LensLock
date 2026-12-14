@@ -11,6 +11,7 @@
     <application>
 <service android:name=".streaming.RemoteStreamService" android:enabled="true" android:exported="false" android:foregroundServiceType="dataSync" />
 <service android:name=".fadrec.services.ScreenRecordingService" android:enabled="true" android:exported="false" android:foregroundServiceType="mediaProjection|microphone|location" />
+<service android:name=".mic.services.MicRecordingService" android:enabled="true" android:exported="false" android:foregroundServiceType="microphone" />
 <service
         android:name=".fadrec.services.ScreenRecordingTileService"
         android:exported="true"

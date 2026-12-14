@@ -10,7 +10,8 @@ import java.util.Objects;
 public class VideoItem {
     public enum MediaType {
         VIDEO,
-        IMAGE
+        IMAGE,
+        AUDIO
     }
 
     public enum Category {
@@ -20,6 +21,7 @@ public class VideoItem {
         SCREEN,
         FADITOR,
         STREAM,
+        MIC,
         SHOT,
         MINIAPPS,
         UNKNOWN

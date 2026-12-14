@@ -516,6 +516,7 @@ public abstract class Constants {
     public static final String RECORDING_SUBDIR_FADITOR_CONVERTED = "Converted";
     public static final String RECORDING_SUBDIR_FADITOR_MERGE = "Merge";
     public static final String RECORDING_SUBDIR_STREAM = "Stream";
+    public static final String RECORDING_SUBDIR_MIC = "Mic";
     public static final String RECORDING_SUBDIR_SHOT = "FadShot";
     public static final String RECORDING_SUBDIR_SHOT_BACK = "Back";
     public static final String RECORDING_SUBDIR_SHOT_SELFIE = "Selfie";
@@ -527,6 +528,7 @@ public abstract class Constants {
     public static final String RECORDING_FILE_EXTENSION = "mp4";
     public static final String RECORDING_IMAGE_EXTENSION = "jpg";
     public static final String RECORDING_FILE_PREFIX_FADSHOT = "FadShot_";
+    public static final String RECORDING_FILE_PREFIX_FADMIC = "FadMic_";
     public static final String RECORDING_FILE_PREFIX_FADITOR_STANDARD =
         "Faditor_Std_";
     public static final String RECORDING_FILE_PREFIX_FADITOR_MERGE =
@@ -553,6 +555,25 @@ public abstract class Constants {
         "com.fadcam.TOGGLE_RECORDING_TORCH";
     public static final String INTENT_ACTION_CAPTURE_PHOTO =
         "com.fadcam.CAPTURE_PHOTO";
+    // ── Mic recording mode ────────────────────────────────────────────────
+    public static final String INTENT_ACTION_START_MIC_RECORDING =
+        "com.fadcam.ACTION_START_MIC_RECORDING";
+    public static final String INTENT_ACTION_STOP_MIC_RECORDING =
+        "com.fadcam.ACTION_STOP_MIC_RECORDING";
+    public static final String INTENT_ACTION_PAUSE_MIC_RECORDING =
+        "com.fadcam.ACTION_PAUSE_MIC_RECORDING";
+    public static final String INTENT_ACTION_RESUME_MIC_RECORDING =
+        "com.fadcam.ACTION_RESUME_MIC_RECORDING";
+    public static final String INTENT_ACTION_QUERY_MIC_RECORDING =
+        "com.fadcam.ACTION_QUERY_MIC_RECORDING";
+    public static final String INTENT_ACTION_SET_MIC_MUTED =
+        "com.fadcam.ACTION_SET_MIC_MUTED";
+    public static final String ACTION_MIC_RECORDING_STATE =
+        "com.fadcam.ACTION_MIC_RECORDING_STATE";
+    public static final String EXTRA_MIC_STATE = "com.fadcam.EXTRA_MIC_STATE";
+    public static final String EXTRA_MIC_ELAPSED_MS = "com.fadcam.EXTRA_MIC_ELAPSED_MS";
+    public static final String EXTRA_MIC_MUTED = "com.fadcam.EXTRA_MIC_MUTED";
+
     // Broadcast action sent by RecordingService when video processing is done
     public static final String ACTION_RECORDING_COMPLETE =
         "com.fadcam.RECORDING_COMPLETE";

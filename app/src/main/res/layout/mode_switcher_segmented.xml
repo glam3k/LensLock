@@ -42,7 +42,7 @@
         </FrameLayout>
 
         <!-- FadMic Segment -->
-        <FrameLayout android:id="@+id/segment_fadmic" android:layout_width="0dp" android:layout_height="@dimen/home_switcher_height" android:layout_weight="1" android:clickable="true" android:focusable="true" android:visibility="gone"
+        <FrameLayout android:id="@+id/segment_fadmic" android:layout_width="0dp" android:layout_height="@dimen/home_switcher_height" android:layout_weight="1" android:clickable="true" android:focusable="true" android:visibility="visible"
             android:nextFocusUp="@+id/btnGetPro"
             android:nextFocusDown="@+id/rowCamera" android:clipChildren="false" android:clipToPadding="false">
 

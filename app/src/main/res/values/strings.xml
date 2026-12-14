@@ -396,6 +396,8 @@ Licensed under GPL-3.0</string>
     <string name="records_filter_screen" translatable="false">Screen</string>
     <string name="records_filter_faditor" translatable="false">Editor</string>
     <string name="records_filter_stream">Stream</string>
+    <string name="records_filter_mic">Mic</string>
+    <string name="records_filter_helper_mic">Microphone recordings</string>
     <string name="records_filter_shot" translatable="false">Photos</string>
     <string name="records_filter_camera_all">All</string>
     <string name="records_filter_camera_back">Back</string>
@@ -2477,6 +2479,24 @@ Licensed under GPL-3.0</string>
 
     <!-- Mic -->
     <string name="fadmic_coming_soon">Mic recording coming soon!</string>
+    <string name="mic_recording_notification_title">Mic recording</string>
+    <string name="mic_recording_notification_recording">Recording audio</string>
+    <string name="mic_recording_notification_paused">Mic recording paused</string>
+    <string name="mic_recording_channel">Mic recording</string>
+    <string name="mic_recording_channel_description">Shows while microphone recording is active</string>
+    <string name="mic_home_title">Microphone</string>
+    <string name="mic_home_subtitle">Audio recording</string>
+    <string name="mic_home_idle">Ready to record audio</string>
+    <string name="mic_home_recording">Recording audio</string>
+    <string name="mic_home_paused">Recording paused</string>
+    <string name="mic_start">Start</string>
+    <string name="mic_stop">Stop</string>
+    <string name="mic_pause">Pause</string>
+    <string name="mic_resume">Resume</string>
+    <string name="mic_open_records">Open recordings</string>
+    <string name="mic_mute">Mute</string>
+    <string name="mic_unmute">Unmute</string>
+    <string name="mic_permission_needed">Microphone permission is required</string>
 
 
     <!-- Remote Recording Mode -->
