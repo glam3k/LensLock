@@ -12,7 +12,6 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -21,7 +20,6 @@ import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 
 import com.fadcam.R;
-import com.github.appintro.SlidePolicy;
 import com.google.android.material.button.MaterialButton;
 
 import java.util.ArrayList;
@@ -34,7 +32,7 @@ import java.util.List;
  * permission block and a battery block. Completed states are compact rows with a
  * checkmark; only genuine actions stay as buttons.</p>
  */
-public class OnboardingPermissionsFragment extends Fragment implements SlidePolicy {
+public class OnboardingPermissionsFragment extends Fragment {
 
     private static final String PREFS = "onboarding_permissions";
     private static final String KEY_REQUESTED = "requested_before";
@@ -222,6 +220,10 @@ public class OnboardingPermissionsFragment extends Fragment implements SlidePoli
         batterySuccessRow.setVisibility(ignoring ? View.VISIBLE : View.GONE);
     }
 
+    public boolean arePermissionsGranted() {
+        return permissionsGranted;
+    }
+
     /** The permission request must wait until this slide is actually visible. */
     public void onSlideShown() {
         // Never launch the system prompt on entry: the user starts it with the
@@ -233,18 +235,6 @@ public class OnboardingPermissionsFragment extends Fragment implements SlidePoli
     public void onResume() {
         super.onResume();
         checkPermissionsAndUpdateUI();
-    }
-
-    @Override
-    public boolean isPolicyRespected() {
-        return permissionsGranted;
-    }
-
-    @Override
-    public void onUserIllegallyRequestedNextPage() {
-        // Swiping past the gate only explains the requirement; it must not fire the
-        // runtime permission dialogs. Those start from the Grant Permissions button.
-        Toast.makeText(requireContext(), R.string.permissions_note, Toast.LENGTH_SHORT).show();
     }
 
     /** Refreshes language-specific text without recreating the fragment. */
