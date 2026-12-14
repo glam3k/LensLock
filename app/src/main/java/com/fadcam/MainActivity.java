@@ -1400,64 +1400,8 @@ public class MainActivity extends AppCompatActivity {
      * releases it. The exit listener owns the single-window avatar animation.
      */
     private void prepareSplashAnimation() {
-        if (isFinishing() || isDestroyed()) {
-            splashReady = true;
-            return;
-        }
-        Intent intent = getIntent();
-        if (intent != null && intent.getIntExtra("navigate_to_tab", -1) >= 0) {
-            splashReady = true;
-            return;
-        }
-        if (sharedPreferencesManager == null) {
-            sharedPreferencesManager = SharedPreferencesManager.getInstance(this);
-        }
-        // If the landing Home tab is locked, the opaque lock screen is the first
-        // thing that must be seen. Playing the avatar intro behind it would only
-        // delay the credential prompt and waste frames.
-        if (TabLock.isLocked(this, TabLock.TAB_HOME)) {
-            splashReady = true;
-            return;
-        }
-        String style = sharedPreferencesManager.sharedPreferences.getString(
-                Constants.PREF_SPLASH_STYLE, Constants.SPLASH_STYLE_DEFAULT);
-        if (Constants.SPLASH_STYLE_NONE.equals(style)) {
-            // No custom intro: release the system starting window immediately.
-            splashReady = true;
-            return;
-        }
-        if (Constants.SPLASH_STYLE_FLAG.equals(style)) {
-            // The exit listener crossfades into the flag; no avatar to hide.
-            splashReady = true;
-            return;
-        }
-        // FadRec's Home has a different layout and no sleeping avatar.
-        if (Constants.MODE_FADREC.equals(sharedPreferencesManager.getCurrentRecordingMode())) {
-            splashReady = true;
-            return;
-        }
-        // Honour the system "remove animations" accessibility setting.
-        float animatorScale = android.provider.Settings.Global.getFloat(
-                getContentResolver(),
-                android.provider.Settings.Global.ANIMATOR_DURATION_SCALE,
-                1f);
-        if (animatorScale == 0f) {
-            splashReady = true;
-            return;
-        }
-        Fragment fragment = getSupportFragmentManager()
-                .findFragmentById(R.id.fragment_container);
-        if (!(fragment instanceof HomeFragment)) {
-            splashReady = true;
-            return;
-        }
-        splashHomeFragment = (HomeFragment) fragment;
-        // Attach the overlay NOW, inside onCreate, so the app's very first frame
-        // already contains the avatar. The system splash has been made blank, so
-        // dismissing it later simply reveals the same avatar with no gap.
-        splashAvatarOverlay = new com.fadcam.ui.SplashLogoOverlay(
-                this, splashHomeFragment);
-        splashAvatarOverlay.start();
+        // Custom splash animation removed: release the system starting window
+        // immediately and go straight to Home.
         splashReady = true;
     }
 

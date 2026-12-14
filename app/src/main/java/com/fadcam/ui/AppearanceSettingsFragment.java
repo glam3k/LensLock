@@ -62,7 +62,6 @@ public class AppearanceSettingsFragment extends Fragment {
         );
         setupThemeRow(view);
         setupLanguageRow(view);
-        setupSplashScreenRow(view);
         setupTabTransitionRow(view);
         setupLogoRow(view);
         View backBtn = view.findViewById(R.id.back_button);
@@ -427,89 +426,6 @@ public class AppearanceSettingsFragment extends Fragment {
 
 
     // -------------- Splash Screen picker -----------
-    private void setupSplashScreenRow(View root) {
-        View row = root.findViewById(R.id.row_splash_screen);
-        TextView value = root.findViewById(R.id.value_splash_screen);
-        if (row == null || value == null) return;
-        String current =
-            sharedPreferencesManager.sharedPreferences.getString(
-                Constants.PREF_SPLASH_STYLE,
-                Constants.SPLASH_STYLE_DEFAULT
-            );
-        setSplashStyleText(value, current);
-        row.setOnClickListener(v -> showSplashStylePicker(value));
-    }
-
-    private void setSplashStyleText(TextView value, String key) {
-        if (Constants.SPLASH_STYLE_NONE.equals(key)) {
-            value.setText(R.string.splash_style_none);
-        } else if (Constants.SPLASH_STYLE_FLAG.equals(key)) {
-            value.setText(R.string.splash_style_flag);
-        } else {
-            value.setText(R.string.splash_style_avatar);
-        }
-    }
-
-    private void showSplashStylePicker(TextView valueView) {
-        final String resultKey = "picker_result_splash_style";
-        getParentFragmentManager().setFragmentResultListener(
-                resultKey,
-                this,
-                (k, b) -> {
-                    String id = b.getString(
-                        com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SELECTED_ID
-                    );
-                    if (id != null) {
-                        sharedPreferencesManager.sharedPreferences
-                            .edit()
-                            .putString(Constants.PREF_SPLASH_STYLE, id)
-                            .apply();
-                        setSplashStyleText(valueView, id);
-                    }
-                }
-            );
-        java.util.ArrayList<com.fadcam.ui.picker.OptionItem> items =
-            new java.util.ArrayList<>();
-        items.add(
-            new com.fadcam.ui.picker.OptionItem(
-                Constants.SPLASH_STYLE_NONE,
-                getString(R.string.splash_style_none),
-                getString(R.string.splash_style_none_desc)
-            )
-        );
-        items.add(
-            new com.fadcam.ui.picker.OptionItem(
-                Constants.SPLASH_STYLE_AVATAR,
-                getString(R.string.splash_style_avatar),
-                getString(R.string.splash_style_avatar_desc)
-            )
-        );
-        items.add(
-            new com.fadcam.ui.picker.OptionItem(
-                Constants.SPLASH_STYLE_FLAG,
-                getString(R.string.splash_style_flag),
-                getString(R.string.splash_style_flag_desc)
-            )
-        );
-        String current =
-            sharedPreferencesManager.sharedPreferences.getString(
-                Constants.PREF_SPLASH_STYLE,
-                Constants.SPLASH_STYLE_DEFAULT
-            );
-        com.fadcam.ui.picker.PickerBottomSheetFragment sheet =
-            com.fadcam.ui.picker.PickerBottomSheetFragment.newInstance(
-                getString(R.string.splash_screen_dialog_title),
-                items,
-                current,
-                resultKey,
-                getString(R.string.splash_screen_helper)
-            );
-        sheet.show(
-            getParentFragmentManager(),
-            "splash_style_picker_sheet"
-        );
-    }
-
     // ── Tab transition speed ─────────────────────────────────────────
     // Offered as named presets rather than a raw millisecond value: the presets map onto
     // durations that feel distinct, and they translate cleanly.
