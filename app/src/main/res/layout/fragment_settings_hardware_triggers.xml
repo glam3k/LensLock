@@ -88,6 +88,16 @@
                     </LinearLayout>
                     <TextView android:id="@+id/status_hardware_accessibility" style="@style/SettingsRowStatus" />
                 </LinearLayout>
+                <View style="@style/SettingsDivider" />
+
+                <LinearLayout android:id="@+id/row_hardware_root" style="@style/SettingsGroupRow">
+                    <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_lock" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_root_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_root_subtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/status_hardware_root" style="@style/SettingsRowStatus" />
+                </LinearLayout>
             </LinearLayout>
 
             <TextView

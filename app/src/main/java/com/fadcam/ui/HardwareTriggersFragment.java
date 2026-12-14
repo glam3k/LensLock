@@ -13,6 +13,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import com.fadcam.R;
+import com.fadcam.root.RootManager;
 import com.fadcam.triggers.HardwareTriggerPrefs;
 import com.fadcam.triggers.HardwareTriggerService;
 
@@ -28,6 +29,7 @@ public class HardwareTriggersFragment extends BaseFragment {
 
     private LensSwitch masterSwitch;
     private TextView accessibilityStatus;
+    private TextView rootStatus;
     private TextView valueVolumeDown;
     private TextView valueVolumeUp;
     private TextView valueBoth;
@@ -49,6 +51,7 @@ public class HardwareTriggersFragment extends BaseFragment {
 
         masterSwitch = view.findViewById(R.id.switch_hardware_triggers);
         accessibilityStatus = view.findViewById(R.id.status_hardware_accessibility);
+        rootStatus = view.findViewById(R.id.status_hardware_root);
         valueVolumeDown = view.findViewById(R.id.value_trigger_volume_down);
         valueVolumeUp = view.findViewById(R.id.value_trigger_volume_up);
         valueBoth = view.findViewById(R.id.value_trigger_both_volumes);
@@ -69,6 +72,11 @@ public class HardwareTriggersFragment extends BaseFragment {
         if (accessibilityRow != null) {
             accessibilityRow.setOnClickListener(v ->
                     startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
+        }
+
+        View rootRow = view.findViewById(R.id.row_hardware_root);
+        if (rootRow != null) {
+            rootRow.setOnClickListener(v -> checkRoot());
         }
 
         bind(view, R.id.row_trigger_volume_down, RESULT_VOLUME_DOWN,
@@ -200,6 +208,23 @@ public class HardwareTriggersFragment extends BaseFragment {
                 HardwareTriggerPrefs.TRIGGER_BOTH_VOLUMES));
         setValue(valueScreenLock, HardwareTriggerPrefs.getAction(requireContext(),
                 HardwareTriggerPrefs.TRIGGER_SCREEN_LOCK));
+    }
+
+    private void checkRoot() {
+        if (rootStatus == null) return;
+        rootStatus.setText(R.string.hardware_root_checking);
+        rootStatus.setTextColor(0xFFFFA726);
+        RootManager.getInstance(requireContext()).checkAsync((available, detail) -> {
+            if (!isAdded() || getActivity() == null) return;
+            requireActivity().runOnUiThread(() -> {
+                if (rootStatus == null) return;
+                rootStatus.setText(available
+                        ? R.string.hardware_root_available
+                        : R.string.hardware_root_unavailable);
+                rootStatus.setTextColor(available ? 0xFF4CAF50 : 0xFFFF5252);
+                Toast.makeText(requireContext(), detail, Toast.LENGTH_SHORT).show();
+            });
+        });
     }
 
     private void setValue(TextView view, String action) {

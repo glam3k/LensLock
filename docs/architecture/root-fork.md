@@ -33,6 +33,13 @@ distributed fork for rooted devices.
 Root builds cannot ship through Play Store. Distribute as a sideloaded APK or
 Magisk module, with GPL-3.0 source available as required.
 
+## Current implementation
+
+- Separate app identity: `com.lenslock.root` (debug: `com.lenslock.root.beta`).
+- Separate public storage folder: `LensLockRoot`.
+- Minimal `RootManager` with `su` detection and a fixed `id` check.
+- Root status is visible in Settings → Advanced → Hardware Triggers.
+
 ## Testing
 
 Test only on a rooted device or Magisk-enabled emulator. Verify `su -c id`

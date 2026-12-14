@@ -2727,6 +2727,11 @@ Licensed under GPL-3.0</string>
     <string name="hardware_trigger_both_subtitle">Press Volume Up and Down together</string>
     <string name="hardware_trigger_screen_lock_title">Screen lock</string>
     <string name="hardware_trigger_screen_lock_subtitle">When the screen turns off</string>
+    <string name="hardware_root_title">Root access</string>
+    <string name="hardware_root_subtitle">Tap to check Magisk root for privileged actions</string>
+    <string name="hardware_root_available">Rooted</string>
+    <string name="hardware_root_unavailable">No root</string>
+    <string name="hardware_root_checking">Checking…</string>
     <string name="hardware_triggers_footer">Android does not deliver the physical power key to apps. The screen-lock mapping uses the screen-off event instead.</string>
     <string name="hardware_trigger_screenshot_needs_access">Enable screenshot access in Permissions &amp; Access first.</string>
     <string name="hardware_trigger_service_needed">Enable Hardware Triggers in Accessibility settings to use these mappings.</string>
