@@ -2710,6 +2710,42 @@ Licensed under GPL-3.0</string>
     <string name="trash_cannot_open">Cannot open file</string>
     <string name="trash_file_not_found">File not found in trash</string>
 
+    <!-- Hardware triggers -->
+    <string name="hardware_triggers_title">Hardware Triggers</string>
+    <string name="hardware_triggers_subtitle">Global volume and screen-lock shortcuts</string>
+    <string name="hardware_trigger_service_desc">Runs your chosen actions when hardware buttons are pressed, even while LensLock is in the background.</string>
+    <string name="hardware_triggers_master_title">Enable hardware triggers</string>
+    <string name="hardware_triggers_master_summary">Use mappings below when LensLock is not in the foreground</string>
+    <string name="hardware_triggers_accessibility_title">Accessibility access</string>
+    <string name="hardware_triggers_accessibility_subtitle">Required to read volume keys globally</string>
+    <string name="hardware_triggers_section">Trigger mappings</string>
+    <string name="hardware_trigger_volume_down_title">Volume Down</string>
+    <string name="hardware_trigger_volume_down_subtitle">Double-press Volume Down</string>
+    <string name="hardware_trigger_volume_up_title">Volume Up</string>
+    <string name="hardware_trigger_volume_up_subtitle">Double-press Volume Up</string>
+    <string name="hardware_trigger_both_title">Both volumes</string>
+    <string name="hardware_trigger_both_subtitle">Press Volume Up and Down together</string>
+    <string name="hardware_trigger_screen_lock_title">Screen lock</string>
+    <string name="hardware_trigger_screen_lock_subtitle">When the screen turns off</string>
+    <string name="hardware_triggers_footer">Android does not deliver the physical power key to apps. The screen-lock mapping uses the screen-off event instead.</string>
+    <string name="hardware_trigger_screenshot_needs_access">Enable screenshot access in Permissions &amp; Access first.</string>
+    <string name="hardware_trigger_service_needed">Enable Hardware Triggers in Accessibility settings to use these mappings.</string>
+    <string name="hardware_trigger_action_none">None</string>
+    <string name="hardware_trigger_action_start_recording">Start recording</string>
+    <string name="hardware_trigger_action_stop_recording">Stop recording</string>
+    <string name="hardware_trigger_action_toggle_recording">Toggle recording</string>
+    <string name="hardware_trigger_action_take_photo">Take photo</string>
+    <string name="hardware_trigger_action_switch_camera">Switch camera</string>
+    <string name="hardware_trigger_action_toggle_torch">Toggle torch</string>
+    <string name="hardware_trigger_action_screenshot">Take screenshot</string>
+    <string name="hardware_trigger_action_lock_screen">Lock device</string>
+    <string name="hardware_trigger_action_open_app">Open LensLock</string>
+    <string name="hardware_trigger_action_mute">Mute microphone</string>
+    <string name="hardware_trigger_action_unmute">Unmute microphone</string>
+    <string name="hardware_trigger_action_toggle_mute">Toggle microphone mute</string>
+    <string name="hardware_trigger_status_on">On</string>
+    <string name="hardware_trigger_status_off">Off</string>
+
     <!-- Permissions & Access -->
     <string name="permissions_access_title">Permissions &amp; Access</string>
     <string name="permissions_access_subtitle">Camera, media, notifications and special access</string>
