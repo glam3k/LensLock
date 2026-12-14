@@ -167,6 +167,33 @@
         </intent-filter>
     </activity>
     <activity
+        android:name=".TorchToggleActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:excludeFromRecents="true"
+        android:noHistory="true"
+        android:exported="true"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity
+        android:name=".ui.WebViewActivity"
+        android:theme="@style/Base.Theme.LensLock"
+        android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode" />
+    <activity
+        android:name=".ui.WatchMainActivity"
+        android:theme="@style/Base.Theme.LensLock"
+        android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode" />
+    <activity
+        android:name=".ui.WatchFullscreenActivity"
+        android:theme="@style/Base.Theme.LensLock"
+        android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode" />
+    <activity
+        android:name=".ui.WatchVideoPlayerActivity"
+        android:theme="@style/Base.Theme.LensLock"
+        android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode" />
+    <activity
         android:name=".ui.VideoPlayerActivity"
         android:theme="@style/Base.Theme.LensLock"
         android:exported="false"

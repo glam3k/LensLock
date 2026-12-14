@@ -59,6 +59,21 @@ The Mic chip in Records filters this category. Internal and SAF storage are both
 supported; SAF files are written through a `ParcelFileDescriptor` and finalized through
 the same muxer/finalization path.
 
+## Microphone Routing Policy
+
+Mic mode intentionally keeps routing simple:
+
+- Default input source: Android's system-default microphone.
+- Wired/USB selection: applied through the shared Audio Recording input-source setting
+  and `AudioRecord.setPreferredDevice()`.
+- Bluetooth headset microphones are not explicitly supported: no SCO/communication-mode
+  negotiation is performed, so a BT mic may be ignored or fall back to the phone mic.
+- No hot-swap handling: changing or removing the input device mid-recording can leave
+  the active route unavailable. Restart recording after changing microphones.
+- High-quality capture should use the phone mic, a wired headset mic, or a USB mic.
+
+This is a deliberate scope decision, not a claim that Bluetooth recording works.
+
 ## Limitations
 
 - No per-device microphone source picker in the mic screen yet.
