@@ -2709,6 +2709,34 @@ Licensed under GPL-3.0</string>
     <string name="trash_cannot_open">Cannot open file</string>
     <string name="trash_file_not_found">File not found in trash</string>
 
+    <!-- Permissions & Access -->
+    <string name="permissions_access_title">Permissions &amp; Access</string>
+    <string name="permissions_access_subtitle">Camera, media, notifications and special access</string>
+    <string name="permissions_section_recording">For recording</string>
+    <string name="permissions_section_special">Special access</string>
+    <string name="permission_camera_mic_title">Camera &amp; microphone</string>
+    <string name="permission_camera_mic_subtitle">Required for video recording</string>
+    <string name="permission_media_title">Photos &amp; media</string>
+    <string name="permission_media_subtitle">Save recordings and screenshots</string>
+    <string name="permission_notifications_title">Recording notifications</string>
+    <string name="permission_notifications_subtitle">Background recording status</string>
+    <string name="permission_location_title">Location</string>
+    <string name="permission_location_subtitle">Optional geotags and location watermark</string>
+    <string name="permission_screenshot_title">Screenshot shortcut</string>
+    <string name="permission_screenshot_subtitle">Enable LensLock screenshot access in Accessibility</string>
+    <string name="permission_overlay_title">Display over other apps</string>
+    <string name="permission_overlay_subtitle">Floating recording controls</string>
+    <string name="permission_all_files_title">All files access</string>
+    <string name="permission_all_files_subtitle">Save to Downloads and SD cards</string>
+    <string name="permission_battery_title">Battery optimization</string>
+    <string name="permission_battery_subtitle">Keep long recordings running</string>
+    <string name="permission_app_settings_title">App settings</string>
+    <string name="permission_app_settings_subtitle">Open Android\'s full permission screen</string>
+    <string name="permission_status_granted">Granted</string>
+    <string name="permission_status_needed">Needed</string>
+    <string name="permission_status_optional">Optional</string>
+    <string name="permission_screen_recording_note">Screen recording is approved through Android\'s system prompt when you start recording. It cannot be pre-enabled here.</string>
+
     <!-- MainActivity -->
     <string name="press_back_again_exit">Press back again to exit</string>
 

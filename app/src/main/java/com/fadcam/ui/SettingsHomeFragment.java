@@ -469,6 +469,7 @@ public class SettingsHomeFragment extends BaseFragment {
         }
         bindRow(root, R.id.group_storage, () -> openSubFragment(new StorageSettingsFragment()));
         bindRow(root, R.id.group_security, () -> openSubFragment(new SecuritySettingsFragment()));
+        bindRow(root, R.id.group_permissions, () -> openSubFragment(new PermissionsSettingsFragment()));
         bindRow(root, R.id.group_motion_lab, () -> {
             // Full-only screen; Lite already hides this row.
             androidx.fragment.app.Fragment f =
