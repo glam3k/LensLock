@@ -44,7 +44,9 @@ public class MicHomeFragment extends Fragment {
     private MaterialButton startStop;
     private MaterialButton pauseResume;
     private MaterialButton mute;
-    private MaterialButton quality;
+    private TextView qualityValue;
+    private TextView inputValue;
+    private TextView storageValue;
     private TextView timer;
     private TextView status;
 
@@ -77,7 +79,9 @@ public class MicHomeFragment extends Fragment {
         startStop = view.findViewById(R.id.mic_start_stop);
         pauseResume = view.findViewById(R.id.mic_pause_resume);
         mute = view.findViewById(R.id.mic_mute);
-        quality = view.findViewById(R.id.mic_quality);
+        qualityValue = view.findViewById(R.id.value_mic_quality);
+        inputValue = view.findViewById(R.id.value_mic_input);
+        storageValue = view.findViewById(R.id.value_mic_storage);
         timer = view.findViewById(R.id.mic_timer);
         status = view.findViewById(R.id.mic_status);
 
@@ -106,7 +110,25 @@ public class MicHomeFragment extends Fragment {
                     .putExtra(Constants.EXTRA_MIC_MUTED, !muted);
             requireContext().startService(intent);
         });
-        quality.setOnClickListener(v -> showQualityPicker());
+        view.findViewById(R.id.row_mic_quality).setOnClickListener(v -> showQualityPicker());
+        view.findViewById(R.id.row_mic_input).setOnClickListener(v -> {
+            if (getActivity() != null) {
+                com.fadcam.ui.OverlayNavUtil.show(getActivity(),
+                        new com.fadcam.ui.AudioSettingsFragment(),
+                        "AudioSettingsFragment");
+            }
+        });
+        view.findViewById(R.id.row_mic_storage).setOnClickListener(v -> {
+            if (getActivity() != null) {
+                com.fadcam.ui.OverlayNavUtil.show(getActivity(),
+                        new com.fadcam.ui.StorageSettingsFragment(),
+                        "StorageSettingsFragment");
+            }
+        });
+        view.findViewById(R.id.mic_menu_button).setOnClickListener(v -> {
+            com.fadcam.ui.HomeSidebarFragment.newInstance()
+                    .show(getParentFragmentManager(), "HomeSidebar");
+        });
         getParentFragmentManager().setFragmentResultListener(
                 "mic_quality_picker", this, (key, result) -> {
                     String id = result.getString(
@@ -114,6 +136,7 @@ public class MicHomeFragment extends Fragment {
                     if (id != null) {
                         SharedPreferencesManager.getInstance(requireContext()).setMicQuality(id);
                         refreshQualityButton();
+        refreshMicInfo();
                     }
                 });
         refreshQualityButton();
@@ -162,13 +185,48 @@ public class MicHomeFragment extends Fragment {
     }
 
     private void refreshQualityButton() {
-        if (quality == null || !isAdded()) return;
+        if (qualityValue == null || !isAdded()) return;
         String id = SharedPreferencesManager.getInstance(requireContext()).getMicQuality();
         int label;
         if (MicQuality.VOICE.equals(id)) label = R.string.mic_quality_voice;
         else if (MicQuality.HIGH.equals(id)) label = R.string.mic_quality_high;
         else label = R.string.mic_quality_standard;
-        quality.setText(getString(R.string.mic_quality, getString(label)));
+        qualityValue.setText(label);
+    }
+
+    private void refreshMicInfo() {
+        if (!isAdded()) return;
+        SharedPreferencesManager prefs = SharedPreferencesManager.getInstance(requireContext());
+        if (inputValue != null) {
+            boolean wired = SharedPreferencesManager.AUDIO_INPUT_SOURCE_WIRED.equals(
+                    prefs.getAudioInputSource());
+            if (!wired) {
+                inputValue.setText(R.string.setting_audio_input_source_status_default);
+            } else {
+                String name = prefs.getAudioInputDeviceName();
+                inputValue.setText(name == null || name.isEmpty()
+                        ? getString(R.string.audio_input_source_headphones_no_mic)
+                        : name);
+            }
+        }
+        if (storageValue != null) {
+            if (!SharedPreferencesManager.STORAGE_MODE_CUSTOM.equals(prefs.getStorageMode())) {
+                storageValue.setText(R.string.storage_value_internal);
+            } else {
+                String label = null;
+                String uri = prefs.getCustomStorageUri();
+                try {
+                    if (uri != null) {
+                        androidx.documentfile.provider.DocumentFile doc =
+                                androidx.documentfile.provider.DocumentFile.fromTreeUri(
+                                        requireContext(), android.net.Uri.parse(uri));
+                        if (doc != null) label = doc.getName();
+                    }
+                } catch (Exception ignored) {
+                }
+                storageValue.setText(label == null ? "Custom" : ("Custom: " + label));
+            }
+        }
     }
 
     private void startMic() {
@@ -240,6 +298,9 @@ public class MicHomeFragment extends Fragment {
         }
 
         startStop.setText(active ? R.string.mic_stop : R.string.mic_start);
+        startStop.setBackgroundResource(active
+                ? com.fadcam.R.drawable.control_button_bg_red
+                : com.fadcam.R.drawable.control_button_bg_green);
         pauseResume.setEnabled(active);
         pauseResume.setText(paused ? R.string.mic_resume : R.string.mic_pause);
         mute.setEnabled(active);
@@ -247,6 +308,7 @@ public class MicHomeFragment extends Fragment {
         status.setText(paused ? R.string.mic_home_paused
                 : (recording ? R.string.mic_home_recording : R.string.mic_home_idle));
         updateTimerText();
+        refreshMicInfo();
     }
 
     private void startTimerTicks() {
