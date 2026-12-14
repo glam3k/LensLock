@@ -2541,6 +2541,8 @@ Licensed under GPL-3.0</string>
     <string name="tab_transition_very_slow">Very slow</string>
     <string name="splash_screen_dialog_title">Choose Splash Screen</string>
     <string name="splash_screen_helper">Choose what LensLock shows when it starts.</string>
+    <string name="splash_style_none">Off (instant)</string>
+    <string name="splash_style_none_desc">Skip the custom intro and show Home immediately.</string>
     <string name="splash_style_avatar" translatable="false">Fadex</string>
     <string name="splash_style_avatar_desc">Awake avatar falls asleep and settles into Home</string>
     <string name="splash_style_flag">LensLock Flag</string>

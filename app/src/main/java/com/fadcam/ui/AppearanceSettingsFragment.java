@@ -145,6 +145,13 @@ public class AppearanceSettingsFragment extends Fragment {
             new java.util.ArrayList<>();
         items.add(
             new com.fadcam.ui.picker.OptionItem(
+                Constants.SPLASH_STYLE_NONE,
+                getString(R.string.splash_style_none),
+                getString(R.string.splash_style_none_desc)
+            )
+        );
+        items.add(
+            new com.fadcam.ui.picker.OptionItem(
                 "Crimson Bloom",
                 getString(R.string.theme_red),
                 null,
@@ -434,11 +441,13 @@ public class AppearanceSettingsFragment extends Fragment {
     }
 
     private void setSplashStyleText(TextView value, String key) {
-        value.setText(
-            Constants.SPLASH_STYLE_FLAG.equals(key)
-                ? getString(R.string.splash_style_flag)
-                : getString(R.string.splash_style_avatar)
-        );
+        if (Constants.SPLASH_STYLE_NONE.equals(key)) {
+            value.setText(R.string.splash_style_none);
+        } else if (Constants.SPLASH_STYLE_FLAG.equals(key)) {
+            value.setText(R.string.splash_style_flag);
+        } else {
+            value.setText(R.string.splash_style_avatar);
+        }
     }
 
     private void showSplashStylePicker(TextView valueView) {
@@ -461,6 +470,13 @@ public class AppearanceSettingsFragment extends Fragment {
             );
         java.util.ArrayList<com.fadcam.ui.picker.OptionItem> items =
             new java.util.ArrayList<>();
+        items.add(
+            new com.fadcam.ui.picker.OptionItem(
+                Constants.SPLASH_STYLE_NONE,
+                getString(R.string.splash_style_none),
+                getString(R.string.splash_style_none_desc)
+            )
+        );
         items.add(
             new com.fadcam.ui.picker.OptionItem(
                 Constants.SPLASH_STYLE_AVATAR,

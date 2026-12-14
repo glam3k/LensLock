@@ -665,7 +665,8 @@ public abstract class Constants {
     public static final String PREF_SPLASH_STYLE = "pref_splash_style";
     public static final String SPLASH_STYLE_AVATAR = "avatar";
     public static final String SPLASH_STYLE_FLAG = "flag";
-    public static final String SPLASH_STYLE_DEFAULT = SPLASH_STYLE_AVATAR;
+    public static final String SPLASH_STYLE_NONE = "none";
+    public static final String SPLASH_STYLE_DEFAULT = SPLASH_STYLE_NONE;
 
     // ----- Avatar Eye Color Preference -----
     /** Stored as an ARGB int; 0 = white / no tint (default). */

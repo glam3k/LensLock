@@ -1421,6 +1421,11 @@ public class MainActivity extends AppCompatActivity {
         }
         String style = sharedPreferencesManager.sharedPreferences.getString(
                 Constants.PREF_SPLASH_STYLE, Constants.SPLASH_STYLE_DEFAULT);
+        if (Constants.SPLASH_STYLE_NONE.equals(style)) {
+            // No custom intro: release the system starting window immediately.
+            splashReady = true;
+            return;
+        }
         if (Constants.SPLASH_STYLE_FLAG.equals(style)) {
             // The exit listener crossfades into the flag; no avatar to hide.
             splashReady = true;
