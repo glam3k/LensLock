@@ -74,6 +74,11 @@ public class HardwareTriggersFragment extends BaseFragment {
             rootRow.setOnClickListener(v -> checkRoot());
         }
 
+        View rootSetupRow = view.findViewById(R.id.row_hardware_root_setup);
+        if (rootSetupRow != null) {
+            rootSetupRow.setOnClickListener(v -> runRootSetup());
+        }
+
         bind(view, R.id.row_trigger_volume_down, RESULT_VOLUME_DOWN,
                 R.string.hardware_trigger_volume_down_title);
         bind(view, R.id.row_trigger_volume_up, RESULT_VOLUME_UP,
@@ -219,6 +224,32 @@ public class HardwareTriggersFragment extends BaseFragment {
                 rootStatus.setTextColor(available ? 0xFF4CAF50 : 0xFFFF5252);
             });
         });
+    }
+
+    private void runRootSetup() {
+        if (rootStatus == null) return;
+        rootStatus.setText(R.string.hardware_root_setup_applying);
+        rootStatus.setTextColor(0xFFFFA726);
+        String component = requireContext().getPackageName()
+                + "/com.fadcam.triggers.HardwareTriggerService";
+        new Thread(() -> {
+            RootManager.Result result = RootManager.getInstance(requireContext())
+                    .enableAccessibilityService(component);
+            if (getActivity() == null) return;
+            requireActivity().runOnUiThread(() -> {
+                if (rootStatus == null) return;
+                if (result.isSuccess()) {
+                    rootStatus.setText(R.string.hardware_root_setup_done);
+                    rootStatus.setTextColor(0xFF4CAF50);
+                    if (masterSwitch != null) masterSwitch.setChecked(true);
+                    HardwareTriggerPrefs.setEnabled(requireContext(), true);
+                    refresh();
+                } else {
+                    rootStatus.setText(R.string.hardware_root_setup_failed);
+                    rootStatus.setTextColor(0xFFFF5252);
+                }
+            });
+        }, "root-setup").start();
     }
 
     private void setValue(TextView view, String action) {

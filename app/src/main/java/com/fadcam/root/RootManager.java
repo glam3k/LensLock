@@ -46,6 +46,31 @@ public final class RootManager {
         }, "root-check").start();
     }
 
+    /**
+     * Enables this app's accessibility service without opening Settings.
+     * Preserves any services already enabled. Root-only.
+     */
+    public Result enableAccessibilityService(String component) {
+        Result current = runRootCommand(
+                "settings get secure enabled_accessibility_services", 5000);
+        String list = current.stdout == null ? "" : current.stdout.trim();
+        if (list.equals("null")) list = "";
+        boolean present = false;
+        for (String part : list.split(":")) {
+            if (part.equals(component)) {
+                present = true;
+                break;
+            }
+        }
+        String updated = present || list.isEmpty() ? list : list + ":" + component;
+        if (!present) updated = list.isEmpty() ? component : updated;
+        String quoted = updated.replace("'", "'\\''");
+        return runRootCommand(
+                "settings put secure enabled_accessibility_services '" + quoted + "'"
+                        + " && settings put secure accessibility_enabled 1",
+                15000);
+    }
+
     /** Run an internal, fixed command. Never pass untrusted input here. */
     public Result runRootCommand(String command, long timeoutMs) {
         String su = findSu();

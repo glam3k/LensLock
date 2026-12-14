@@ -2732,6 +2732,11 @@ Licensed under GPL-3.0</string>
     <string name="hardware_root_available">Rooted</string>
     <string name="hardware_root_unavailable">No root</string>
     <string name="hardware_root_checking">Checking…</string>
+    <string name="hardware_root_setup_title">Root setup</string>
+    <string name="hardware_root_setup_subtitle">Enable the hardware-trigger accessibility service via Magisk</string>
+    <string name="hardware_root_setup_applying">Applying…</string>
+    <string name="hardware_root_setup_done">Applied</string>
+    <string name="hardware_root_setup_failed">Failed</string>
     <string name="hardware_triggers_footer">Android does not deliver the physical power key to apps. The screen-lock mapping uses the screen-off event instead.</string>
     <string name="hardware_trigger_screenshot_needs_access">Enable screenshot access in Permissions &amp; Access first.</string>
     <string name="hardware_trigger_service_needed">Enable Hardware Triggers in Accessibility settings to use these mappings.</string>
