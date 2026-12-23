@@ -1,8 +1,8 @@
 # Hardware Triggers
 
-Optional global shortcuts that run LensLock actions from the hardware volume keys
-or when the screen turns off. They work while LensLock is in the background and,
-by design, on the lock screen. Everything here uses standard Android APIs
+Optional global shortcuts that run LensLock actions from the hardware volume keys.
+They work while LensLock is in the background and, by default, on the lock screen
+(configurable with **Allow while locked**). Everything here uses standard Android APIs
 (`AccessibilityService`, foreground services, broadcasts, `Vibrator`) and needs
 **no root**. The root build only adds a convenience button that enables the
 required settings via `su`; the standard build works after enabling things
@@ -23,6 +23,8 @@ manually.
 4. Optional: enable **Screenshot access** in Permissions & Access if you want the
    Take screenshot trigger.
 5. Turn on **Enable hardware triggers** and map the triggers you want.
+6. Choose **Allow while locked** (on by default) to control whether volume-key
+   triggers are honored while the keyguard is locked.
 
 The root build also shows **Root access** (status) and **Root setup**, which uses
 `su` to enable both accessibility services, grant app permissions, apply the
@@ -38,14 +40,17 @@ required for the feature itself; it just replaces the manual steps.
 | **Volume Down** | Press Volume Down twice within **420 ms** | The first press behaves normally (volume step); the second press is consumed when a mapping is set |
 | **Volume Up** | Press Volume Up twice within **420 ms** | Same as above |
 | **Both volumes** | Press Volume Up and Volume Down within **240 ms** of each other (either order) | Checked before the single-key double-tap match |
-| **Screen lock** | Display turns off (`Intent.ACTION_SCREEN_OFF`) | The physical power key is system-reserved and cannot be intercepted; this fires on screen-off, not on pressing power while the screen is already off |
 
 Details:
 
+- Only volume keys are used; the physical power key is never intercepted, and
+  there is no screen-off or lock-device action.
 - Auto-repeat key events (`repeatCount > 0`) are ignored.
 - A trigger only fires when the master **Enable hardware triggers** switch is on,
   the accessibility service is enabled and that trigger is mapped to an action
   other than **None**.
+- While the device is locked, triggers only fire when **Allow while locked** is on.
+  When it is off, volume keys behave normally on the lock screen.
 - The service asks Android for key-event filtering
   (`FLAG_REQUEST_FILTER_KEY_EVENTS`); the config XML uses
   `canRequestFilterKeyEvents="true"` and no window-content access.
@@ -66,7 +71,6 @@ Each trigger maps to one action:
 | **Switch camera** | Idle: flips the saved lens between Back and Front for the next recording. Camera recording (single lens): swaps live without stopping the file. Dual camera selected: safe no-op (stays silent) |
 | **Toggle torch** | Toggles the torch via `TorchService` (or routes to the active recording service when LAN streaming is enabled) |
 | **Take screenshot** | Broadcasts to the screenshot accessibility service (`FadRecScreenshotAccessibilityService`). Requires Screenshot access to be enabled too, otherwise silent no-op |
-| **Lock device** | `performGlobalAction(GLOBAL_ACTION_LOCK_SCREEN)` (Android 9+); no-op if already locked |
 | **Open LensLock** | Launches the app normally. Does not bypass the lock screen |
 | **Mute microphone** | Sets the selected mode's mute state to muted (idempotent) |
 | **Unmute microphone** | Sets the selected mode's mute state to unmuted (idempotent) |
@@ -110,7 +114,7 @@ the request was a no-op.
 | Start / Stop / Toggle recording | **Haptic · Recording**, **Haptic · Not recording** | Start while already recording still plays **Recording**; Stop while idle plays **Not recording** |
 | Switch camera | **Haptic · Back camera**, **Haptic · Front camera** | Tells you which lens is selected/active after the switch |
 | Mute / Unmute / Toggle mute | **Haptic · Muted**, **Haptic · Unmuted** | Pressing Mute when already muted confirms **Muted** |
-| Take photo, Toggle torch, Take screenshot, Lock device, Open LensLock | Single **Haptic feedback** row | Plays on successful dispatch |
+| Take photo, Toggle torch, Take screenshot, Open LensLock | Single **Haptic feedback** row | Plays on successful dispatch |
 
 Assignment of outcomes:
 
@@ -121,7 +125,7 @@ Assignment of outcomes:
 - Switch camera resolves to the resulting lens. Dual mode cannot switch and
   stays silent.
 - Single-outcome actions stay silent when they cannot execute (screenshot access
-  disabled, lock action failed, screen-consent flow launched, exception).
+  disabled, screen-consent flow launched, exception).
 - Changing a trigger's action updates its haptic rows immediately; choosing
   **None** hides them.
 
@@ -183,11 +187,13 @@ Timing rules:
   filtering receives hardware volume keys without LensLock being in front.
 - Starting recording uses foreground services. Accessibility services are
   system-bound, so the platform permits background foreground-service starts.
-- The **Screen lock** trigger uses the screen-off broadcast; **Lock device** uses
-  `GLOBAL_ACTION_LOCK_SCREEN`.
+- **Allow while locked** (default on) gates key-event handling on
+  `KeyguardManager.isDeviceLocked()`. When off, events return unhandled so the
+  system keeps its normal lock-screen volume behavior and no trigger runs.
 - Secure keyguard rules still apply: no action unlocks the device or bypasses
   the lock screen, and secure surfaces/screenshots may be restricted by Android.
-- The power key is never delivered to accessibility services.
+- The power key is never delivered to accessibility services; there is no
+  screen-off trigger or Lock-device action.
 
 ---
 
@@ -195,8 +201,8 @@ Timing rules:
 
 | Component | Responsibility |
 |---|---|
-| `HardwareTriggerService` (`app/src/main/java/com/fadcam/triggers/`) | AccessibilityService. Filters volume keys in `onKeyEvent`, receives screen-off broadcasts, resolves timing and dispatches actions |
-| `HardwareTriggerPrefs` | `hardware_triggers` SharedPreferences: master switch, per-trigger actions, per-outcome haptic style/count/duration and legacy mapping |
+| `HardwareTriggerService` (`app/src/main/java/com/fadcam/triggers/`) | AccessibilityService. Filters volume keys in `onKeyEvent`, applies the lock-screen gate, resolves timing and dispatches actions |
+| `HardwareTriggerPrefs` | `hardware_triggers` SharedPreferences: master switch, Allow-while-locked switch, per-trigger actions, per-outcome haptic style/count/duration and legacy mapping |
 | `HardwareTriggersFragment` + `fragment_settings_hardware_triggers.xml` | Settings UI, dynamic outcome rows, pickers and previews |
 | `res/xml/hardware_trigger_service.xml` | Accessibility service capability declaration (key-event filtering, no window content) |
 | `HapticFeedbackPlayer` (`com.fadcam.haptics`) | Shared haptic playback (predefined ticks/clicks, repeated sequences, timed vibration), master-switch aware |
@@ -208,13 +214,11 @@ Flow:
 
 ```
 KeyEvent (volume) ──► HardwareTriggerService.onKeyEvent
+                         ├─ enabled + Allow-while-locked gate (KeyguardManager)
                          ├─ timing / match trigger mapping
                          └─ performAction(action) ──► outcome (Recording/Idle/…)
                                                        ├─ dispatch service intent / broadcast / prefs
                                                        └─ HapticFeedbackPlayer.play(outcome slot)
-
-ACTION_SCREEN_OFF ───► HardwareTriggerService screenOffReceiver
-                         └─ same performAction pipeline
 
 RecordingService / ScreenRecordingService / MicRecordingService
   └─ start/pause/resume/stop ──► RecordingHapticPulse (interval timer)
@@ -224,7 +228,8 @@ RecordingService / ScreenRecordingService / MicRecordingService
 Preference keys:
 
 - Per trigger: `trigger_volume_down_double`, `trigger_volume_up_double`,
-  `trigger_both_volumes`, `trigger_screen_lock`.
+  `trigger_both_volumes`. Master switch key `enabled`; lock-screen gate key
+  `allow_when_locked` (default true).
 - Per outcome slot, the haptic settings are stored under
   `<slotKey>_haptic` (style), `<slotKey>_haptic_count`, `<slotKey>_haptic_duration_ms`.
   Slot suffixes are `_recording`, `_idle`, `_camera_back`, `_camera_front`,
@@ -236,8 +241,7 @@ Preference keys:
 
 None of these need root; they are normal Android consents/special accesses:
 
-- **Accessibility service** — required to read volume keys globally and to use
-  the lock-screen global action.
+- **Accessibility service** — required to read volume keys globally.
 - **Screenshot accessibility service** — required only for Take screenshot.
 - **Camera / Microphone / Notifications** — runtime permissions for recording
   and photo actions.
@@ -251,8 +255,8 @@ None of these need root; they are normal Android consents/special accesses:
 
 ## Known limitations
 
-- The physical power key is not available; the lock-screen mapping uses the
-  screen turning off instead.
+- Only volume-button chords exist as triggers; the physical power key is not
+  interceptable.
 - Screen recording cannot start fully silently: Android requires MediaProjection
   consent each session, which opens in its own task.
 - Idle still-photo capture uses the CameraX activity in a separate task because
@@ -261,6 +265,6 @@ None of these need root; they are normal Android consents/special accesses:
   state is updated asynchronously by the camera service.
 - Switching camera in Dual mode is a silent no-op (there is no single "other"
   lens).
-- Lockscreen and screen-off delivery, and camera/microphone capture while
-  locked, depend on the device's Android accessibility and foreground-service
-  policies; verify on the target device.
+- Lockscreen key delivery (with Allow while locked on), and camera/microphone
+  capture while locked, depend on the device's Android accessibility and
+  foreground-service policies; verify on the target device.

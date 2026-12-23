@@ -2,11 +2,10 @@ package com.fadcam.triggers;
 
 import android.accessibilityservice.AccessibilityService;
 import android.accessibilityservice.AccessibilityServiceInfo;
-import android.content.BroadcastReceiver;
+import android.app.KeyguardManager;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
-import android.content.IntentFilter;
 import android.os.Build;
 import android.os.SystemClock;
 import android.provider.Settings;
@@ -66,16 +65,6 @@ public class HardwareTriggerService extends AccessibilityService {
 
     private long lastVolumeDownTap = 0L;
     private long lastVolumeUpTap = 0L;
-    private boolean screenReceiverRegistered = false;
-
-    private final BroadcastReceiver screenOffReceiver = new BroadcastReceiver() {
-        @Override
-        public void onReceive(Context context, Intent intent) {
-            if (intent != null && Intent.ACTION_SCREEN_OFF.equals(intent.getAction())) {
-                runMappedAction(HardwareTriggerPrefs.TRIGGER_SCREEN_LOCK);
-            }
-        }
-    };
 
     public static boolean isServiceEnabled(Context context) {
         try {
@@ -105,7 +94,6 @@ public class HardwareTriggerService extends AccessibilityService {
         } catch (Exception e) {
             FLog.w(TAG, "Could not request key filtering", e);
         }
-        registerScreenReceiver();
         FLog.d(TAG, "Global hardware triggers connected");
     }
 
@@ -124,6 +112,11 @@ public class HardwareTriggerService extends AccessibilityService {
         if (event == null || event.getAction() != KeyEvent.ACTION_DOWN
                 || event.getRepeatCount() > 0
                 || !HardwareTriggerPrefs.isEnabled(this)) {
+            return false;
+        }
+        // Optional gate: don't consume volume keys while the keyguard is locked.
+        if (!HardwareTriggerPrefs.isAllowedWhileLocked(this) && isDeviceLocked()) {
+            FLog.d(TAG, "Trigger ignored: device locked and Allow while locked is off");
             return false;
         }
 
@@ -207,8 +200,6 @@ public class HardwareTriggerService extends AccessibilityService {
                 return toggleTorch();
             case HardwareTriggerPrefs.ACTION_SCREENSHOT:
                 return takeScreenshot();
-            case HardwareTriggerPrefs.ACTION_LOCK_SCREEN:
-                return lockScreen();
             case HardwareTriggerPrefs.ACTION_OPEN_APP:
                 launchApp();
                 return OUTCOME_OK;
@@ -444,14 +435,6 @@ public class HardwareTriggerService extends AccessibilityService {
         return OUTCOME_OK;
     }
 
-    private int lockScreen() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P) {
-            return OUTCOME_SILENT;
-        }
-        boolean locked = performGlobalAction(GLOBAL_ACTION_LOCK_SCREEN);
-        return locked ? OUTCOME_OK : OUTCOME_SILENT;
-    }
-
     private void launchApp() {
         Intent intent = new Intent(this, MainActivity.class);
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
@@ -530,24 +513,18 @@ public class HardwareTriggerService extends AccessibilityService {
         }
     }
 
-    // ---------------------------------------------------------------------
-    // Screen-off receiver / lifecycle
-    // ---------------------------------------------------------------------
-
-    private void registerScreenReceiver() {
-        if (screenReceiverRegistered) return;
+    private boolean isDeviceLocked() {
         try {
-            IntentFilter filter = new IntentFilter(Intent.ACTION_SCREEN_OFF);
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                registerReceiver(screenOffReceiver, filter, Context.RECEIVER_EXPORTED);
-            } else {
-                registerReceiver(screenOffReceiver, filter);
-            }
-            screenReceiverRegistered = true;
+            KeyguardManager km = (KeyguardManager) getSystemService(KEYGUARD_SERVICE);
+            return km != null && km.isDeviceLocked();
         } catch (Exception e) {
-            FLog.w(TAG, "Could not register screen receiver", e);
+            return false;
         }
     }
+
+    // ---------------------------------------------------------------------
+    // Haptic outcome mapping
+    // ---------------------------------------------------------------------
 
     private static String slotSuffixForOutcome(int outcome) {
         switch (outcome) {
@@ -574,15 +551,4 @@ public class HardwareTriggerService extends AccessibilityService {
         }
     }
 
-    @Override
-    public void onDestroy() {
-        if (screenReceiverRegistered) {
-            try {
-                unregisterReceiver(screenOffReceiver);
-            } catch (Exception ignored) {
-            }
-            screenReceiverRegistered = false;
-        }
-        super.onDestroy();
-    }
 }

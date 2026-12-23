@@ -24,76 +24,69 @@ public class HardwareTriggersFragment extends BaseFragment {
     private static final String RESULT_VOLUME_DOWN = "hw_trigger_volume_down";
     private static final String RESULT_VOLUME_UP = "hw_trigger_volume_up";
     private static final String RESULT_BOTH = "hw_trigger_both_volumes";
-    private static final String RESULT_SCREEN_LOCK = "hw_trigger_screen_lock";
 
     private static final String RESULT_HAPTIC_VOLUME_DOWN = "hw_haptic_volume_down";
     private static final String RESULT_HAPTIC_VOLUME_UP = "hw_haptic_volume_up";
     private static final String RESULT_HAPTIC_BOTH = "hw_haptic_both_volumes";
-    private static final String RESULT_HAPTIC_SCREEN_LOCK = "hw_haptic_screen_lock";
 
     private static final String RESULT_HAPTIC2_VOLUME_DOWN = "hw_haptic2_volume_down";
     private static final String RESULT_HAPTIC2_VOLUME_UP = "hw_haptic2_volume_up";
     private static final String RESULT_HAPTIC2_BOTH = "hw_haptic2_both_volumes";
-    private static final String RESULT_HAPTIC2_SCREEN_LOCK = "hw_haptic2_screen_lock";
 
     private static final String[] TRIGGER_KEYS = {
             HardwareTriggerPrefs.TRIGGER_VOLUME_DOWN,
             HardwareTriggerPrefs.TRIGGER_VOLUME_UP,
-            HardwareTriggerPrefs.TRIGGER_BOTH_VOLUMES,
-            HardwareTriggerPrefs.TRIGGER_SCREEN_LOCK
+            HardwareTriggerPrefs.TRIGGER_BOTH_VOLUMES
     };
     private static final int[] TRIGGER_TITLE_RES = {
             R.string.hardware_trigger_volume_down_title,
             R.string.hardware_trigger_volume_up_title,
-            R.string.hardware_trigger_both_title,
-            R.string.hardware_trigger_screen_lock_title
+            R.string.hardware_trigger_both_title
     };
     private static final int[] TRIGGER_ROW_IDS = {
             R.id.row_trigger_volume_down,
             R.id.row_trigger_volume_up,
-            R.id.row_trigger_both_volumes,
-            R.id.row_trigger_screen_lock
+            R.id.row_trigger_both_volumes
     };
     private static final int[] TRIGGER_VALUE_IDS = {
             R.id.value_trigger_volume_down,
             R.id.value_trigger_volume_up,
-            R.id.value_trigger_both_volumes,
-            R.id.value_trigger_screen_lock
+            R.id.value_trigger_both_volumes
     };
     private static final String[] ACTION_RESULT_KEYS = {
-            RESULT_VOLUME_DOWN, RESULT_VOLUME_UP, RESULT_BOTH, RESULT_SCREEN_LOCK
+            RESULT_VOLUME_DOWN, RESULT_VOLUME_UP, RESULT_BOTH
     };
     private static final String[] HAPTIC_PRIMARY_RESULT_KEYS = {
             RESULT_HAPTIC_VOLUME_DOWN, RESULT_HAPTIC_VOLUME_UP,
-            RESULT_HAPTIC_BOTH, RESULT_HAPTIC_SCREEN_LOCK
+            RESULT_HAPTIC_BOTH
     };
     private static final String[] HAPTIC_SECONDARY_RESULT_KEYS = {
             RESULT_HAPTIC2_VOLUME_DOWN, RESULT_HAPTIC2_VOLUME_UP,
-            RESULT_HAPTIC2_BOTH, RESULT_HAPTIC2_SCREEN_LOCK
+            RESULT_HAPTIC2_BOTH
     };
     private static final int[] HAPTIC_PRIMARY_ROW_IDS = {
             R.id.row_haptic_volume_down, R.id.row_haptic_volume_up,
-            R.id.row_haptic_both_volumes, R.id.row_haptic_screen_lock
+            R.id.row_haptic_both_volumes
     };
     private static final int[] HAPTIC_SECONDARY_ROW_IDS = {
             R.id.row_haptic2_volume_down, R.id.row_haptic2_volume_up,
-            R.id.row_haptic2_both_volumes, R.id.row_haptic2_screen_lock
+            R.id.row_haptic2_both_volumes
     };
     private static final int[] HAPTIC_PRIMARY_LABEL_IDS = {
             R.id.label_haptic_volume_down, R.id.label_haptic_volume_up,
-            R.id.label_haptic_both_volumes, R.id.label_haptic_screen_lock
+            R.id.label_haptic_both_volumes
     };
     private static final int[] HAPTIC_SECONDARY_LABEL_IDS = {
             R.id.label_haptic2_volume_down, R.id.label_haptic2_volume_up,
-            R.id.label_haptic2_both_volumes, R.id.label_haptic2_screen_lock
+            R.id.label_haptic2_both_volumes
     };
     private static final int[] HAPTIC_PRIMARY_VALUE_IDS = {
             R.id.value_haptic_volume_down, R.id.value_haptic_volume_up,
-            R.id.value_haptic_both_volumes, R.id.value_haptic_screen_lock
+            R.id.value_haptic_both_volumes
     };
     private static final int[] HAPTIC_SECONDARY_VALUE_IDS = {
             R.id.value_haptic2_volume_down, R.id.value_haptic2_volume_up,
-            R.id.value_haptic2_both_volumes, R.id.value_haptic2_screen_lock
+            R.id.value_haptic2_both_volumes
     };
 
     private LensSwitch masterSwitch;
@@ -128,6 +121,15 @@ public class HardwareTriggersFragment extends BaseFragment {
         if (masterRow != null) masterRow.setOnClickListener(v -> masterSwitch.performClick());
         masterSwitch.setOnCheckedChangeListener((buttonView, isChecked) ->
                 HardwareTriggerPrefs.setEnabled(requireContext(), isChecked));
+
+        LensSwitch lockedSwitch = view.findViewById(R.id.switch_hardware_triggers_locked);
+        if (lockedSwitch != null) {
+            lockedSwitch.setChecked(HardwareTriggerPrefs.isAllowedWhileLocked(requireContext()));
+            View lockedRow = view.findViewById(R.id.row_hardware_locked);
+            if (lockedRow != null) lockedRow.setOnClickListener(v -> lockedSwitch.performClick());
+            lockedSwitch.setOnCheckedChangeListener((buttonView, isChecked) ->
+                    HardwareTriggerPrefs.setAllowedWhileLocked(requireContext(), isChecked));
+        }
 
         View accessibilityRow = view.findViewById(R.id.row_hardware_accessibility);
         if (accessibilityRow != null) {
@@ -461,9 +463,6 @@ public class HardwareTriggersFragment extends BaseFragment {
                 HardwareTriggerPrefs.ACTION_SCREENSHOT,
                 getString(R.string.hardware_trigger_action_screenshot)));
         items.add(new com.fadcam.ui.picker.OptionItem(
-                HardwareTriggerPrefs.ACTION_LOCK_SCREEN,
-                getString(R.string.hardware_trigger_action_lock_screen)));
-        items.add(new com.fadcam.ui.picker.OptionItem(
                 HardwareTriggerPrefs.ACTION_OPEN_APP,
                 getString(R.string.hardware_trigger_action_open_app)));
         items.add(new com.fadcam.ui.picker.OptionItem(
@@ -539,8 +538,6 @@ public class HardwareTriggersFragment extends BaseFragment {
                 return getString(R.string.hardware_trigger_action_toggle_torch);
             case HardwareTriggerPrefs.ACTION_SCREENSHOT:
                 return getString(R.string.hardware_trigger_action_screenshot);
-            case HardwareTriggerPrefs.ACTION_LOCK_SCREEN:
-                return getString(R.string.hardware_trigger_action_lock_screen);
             case HardwareTriggerPrefs.ACTION_OPEN_APP:
                 return getString(R.string.hardware_trigger_action_open_app);
             case HardwareTriggerPrefs.ACTION_MUTE:

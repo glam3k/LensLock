@@ -88,6 +88,22 @@
                     </LinearLayout>
                     <TextView android:id="@+id/status_hardware_accessibility" style="@style/SettingsRowStatus" />
                 </LinearLayout>
+                <View style="@style/SettingsDivider" />
+
+                <LinearLayout
+                    android:id="@+id/row_hardware_locked"
+                    style="@style/SettingsGroupRow">
+                    <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_lock" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_triggers_locked_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_triggers_locked_summary" />
+                    </LinearLayout>
+                    <com.fadcam.ui.LensSwitch
+                        android:id="@+id/switch_hardware_triggers_locked"
+                        android:layout_width="52dp"
+                        android:layout_height="32dp"
+                        android:layout_gravity="center_vertical" />
+                </LinearLayout>
             </LinearLayout>
 
             <TextView
@@ -204,40 +220,6 @@
                         <TextView android:id="@+id/label_haptic2_both_volumes" style="@style/SettingsRowSubtitle" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_haptic2_both_volumes" style="@style/SettingsRowStatus" />
-                </LinearLayout>
-                <View style="@style/SettingsDivider" />
-
-                <LinearLayout android:id="@+id/row_trigger_screen_lock" style="@style/SettingsGroupRow">
-                    <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_lock" />
-                    <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_trigger_screen_lock_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_screen_lock_subtitle" />
-                    </LinearLayout>
-                    <TextView android:id="@+id/value_trigger_screen_lock" style="@style/SettingsRowStatus" />
-                </LinearLayout>
-                <LinearLayout
-                    android:id="@+id/row_haptic_screen_lock"
-                    style="@style/SettingsGroupRow"
-                    android:minHeight="36dp"
-                    android:paddingStart="54dp"
-                    android:paddingTop="4dp"
-                    android:paddingBottom="6dp">
-                    <LinearLayout style="@style/SettingsRowText">
-                        <TextView android:id="@+id/label_haptic_screen_lock" style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_haptic_title" />
-                    </LinearLayout>
-                    <TextView android:id="@+id/value_haptic_screen_lock" style="@style/SettingsRowStatus" />
-                </LinearLayout>
-                <LinearLayout
-                    android:id="@+id/row_haptic2_screen_lock"
-                    style="@style/SettingsGroupRow"
-                    android:minHeight="36dp"
-                    android:paddingStart="54dp"
-                    android:paddingTop="4dp"
-                    android:paddingBottom="6dp">
-                    <LinearLayout style="@style/SettingsRowText">
-                        <TextView android:id="@+id/label_haptic2_screen_lock" style="@style/SettingsRowSubtitle" />
-                    </LinearLayout>
-                    <TextView android:id="@+id/value_haptic2_screen_lock" style="@style/SettingsRowStatus" />
                 </LinearLayout>
             </LinearLayout>
 

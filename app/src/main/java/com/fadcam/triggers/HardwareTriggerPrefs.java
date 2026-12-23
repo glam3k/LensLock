@@ -8,11 +8,11 @@ public final class HardwareTriggerPrefs {
 
     public static final String PREFS = "hardware_triggers";
     public static final String KEY_ENABLED = "enabled";
+    public static final String KEY_ALLOW_WHILE_LOCKED = "allow_when_locked";
 
     public static final String TRIGGER_VOLUME_DOWN = "trigger_volume_down_double";
     public static final String TRIGGER_VOLUME_UP = "trigger_volume_up_double";
     public static final String TRIGGER_BOTH_VOLUMES = "trigger_both_volumes";
-    public static final String TRIGGER_SCREEN_LOCK = "trigger_screen_lock";
 
     public static final String ACTION_NONE = "none";
     public static final String ACTION_START_RECORDING = "start_recording";
@@ -22,7 +22,6 @@ public final class HardwareTriggerPrefs {
     public static final String ACTION_SWITCH_CAMERA = "switch_camera";
     public static final String ACTION_TOGGLE_TORCH = "toggle_torch";
     public static final String ACTION_SCREENSHOT = "screenshot";
-    public static final String ACTION_LOCK_SCREEN = "lock_screen";
     public static final String ACTION_OPEN_APP = "open_app";
     public static final String ACTION_MUTE = "mute_audio";
     public static final String ACTION_UNMUTE = "unmute_audio";
@@ -82,6 +81,15 @@ public final class HardwareTriggerPrefs {
 
     public static void setEnabled(Context context, boolean enabled) {
         prefs(context).edit().putBoolean(KEY_ENABLED, enabled).apply();
+    }
+
+    /** Whether volume-key triggers are honored while the keyguard is locked. Default on. */
+    public static boolean isAllowedWhileLocked(Context context) {
+        return prefs(context).getBoolean(KEY_ALLOW_WHILE_LOCKED, true);
+    }
+
+    public static void setAllowedWhileLocked(Context context, boolean allow) {
+        prefs(context).edit().putBoolean(KEY_ALLOW_WHILE_LOCKED, allow).apply();
     }
 
     public static String getAction(Context context, String triggerKey) {
