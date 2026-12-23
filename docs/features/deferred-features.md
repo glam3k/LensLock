@@ -1,6 +1,6 @@
 # Deferred features
 
-LensLock is a stripped-down fork of LensLock. Some upstream features are not shipped
+LensLock is a stripped-down fork of FadCam. Some upstream features are not shipped
 yet. They are intentionally **not surfaced in the UI** so the app stays focused on
 the core private-recording workflow; the dead "Soon" badges and placeholder rows
 have been removed from Settings.
@@ -35,11 +35,6 @@ deferred and no longer listed in Settings:
 
 The sidebar mini-app section lists the same two shipped tools only. The old
 reorder/info/"See all" surface was removed along with the placeholder rows.
-
-## Modes
-
-- **FadMic** (microphone-only recording) is a placeholder mode. The Mic segment is
-  hidden in the mode switcher; only Camera and Screen are exposed.
 
 ## Removed fork-specific features
 

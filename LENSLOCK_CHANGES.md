@@ -13,8 +13,8 @@ the name, logo and product surface are LensLock's.
 
 | Flavor | Contents | Build |
 |--------|----------|-------|
-| `default` | Camera recording only. No screen recording, motion, forensics, editor, or downloadable engines. Downloadable-assets UI is hidden. | `./gradlew assembleDefaultDebug` |
-| `full` | Camera + screen recording (FadRec), motion detection, digital forensics, Faditor, dual camera, downloadable engines/models. | `./gradlew assembleFullDebug` |
+| `default` | Camera recording only. No screen/mic recording, motion, forensics, editor, or downloadable engines. Downloadable-assets UI is hidden. | `./gradlew assembleDefaultDebug` |
+| `full` | Camera + screen recording (FadRec) + microphone mode (FadMic), motion detection, digital forensics, Faditor, dual camera, downloadable engines/models. | `./gradlew assembleFullDebug` |
 
 Debug builds install as `com.lenslock.beta`. Release installs as `com.lenslock`.
 (The Java namespace stays `com.fadcam`; the applicationId is LensLock-owned, so it no
@@ -37,8 +37,9 @@ longer collides with upstream FadCam.)
 
 **Features intentionally not shipped**
 See [`docs/features/deferred-features.md`](docs/features/deferred-features.md):
-Thermal Guardian, Audio Vision, Scheduled Recording, Profiles, FadMic, and the
-unbuilt mini apps (only Torch and QR Scanner ship).
+Thermal Guardian, Audio Vision, Scheduled Recording, Profiles, and the unbuilt mini
+apps (only Torch and QR Scanner ship). Microphone mode is implemented in the full
+flavor.
 
 ---
 
@@ -55,8 +56,8 @@ Root features are scaffolded; they are not wired into the main UI yet.
 
 ## Storage
 
-Recordings use `Downloads/LensLock` (and `LensLock/` under the app-private tree),
-so they no longer mix with upstream FadCam files.
+Recordings use the app-private tree (`Android/data/<package>/files/LensLock/`)
+or a user-selected SAF tree. There is no public `Downloads/LensLock` default.
 
 ---
 
@@ -72,5 +73,5 @@ so they no longer mix with upstream FadCam files.
 
 - No Google Play / F-Droid listing; update checking is removed.
 - No analytics, ads, trackers, or crash reporting.
-- The Android package name (`com.fadcam`) and storage folder (`FadCam`) are
-  internal and intentionally unchanged.
+- The Java namespace (`com.fadcam`) is internal and intentionally unchanged; the
+  storage folder and application ID are LensLock-owned.

@@ -3,8 +3,8 @@
 Central hub for LensLock documentation, guides and development resources.
 
 > **Flavor note:** these docs describe the **full** flavor. The stripped
-> **default** flavor ships camera recording only — no screen recording, motion,
-> forensics, Faditor, streaming or downloadable assets. See
+> **default** flavor ships camera recording only — no screen recording, microphone mode,
+> motion, forensics, Faditor, streaming or downloadable assets. See
 > [`../LENSLOCK_CHANGES.md`](../LENSLOCK_CHANGES.md).
 
 ## Table of Contents
@@ -27,7 +27,7 @@ Central hub for LensLock documentation, guides and development resources.
 ### Video Recording
 - [Dual Camera](architecture/dual-camera.md) — Overview of the dual camera recording system.
 - [Hybrid MP4](architecture/hybrid-mp4.md) — The crash-safe Hybrid MP4 recording pipeline.
-- [Microphone Recording](architecture/mic-recording.md) — Audio-only mode, MediaRecorder service, storage and playback.
+- [Microphone Recording](architecture/mic-recording.md) — Audio-only mode, fragmented AAC/MP4 capture, storage and playback.
 - [Media Index and Filesystem Consistency](architecture/media-index.md) — Recording storage, the Room index, reconciliation, and safe external file automation.
 
 ### Streaming

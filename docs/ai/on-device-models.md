@@ -12,7 +12,7 @@ Related pages:
   forensic evidence capture that consume these detections.
 - [Digital forensics](../features/digital-forensics.md) — what evidence is stored.
 - [Animation components](../architecture/animations.md) — the illustrations used in
-  Motion Lab and onboarding.
+  Motion Lab and settings surfaces.
 
 ## Models in the app
 
