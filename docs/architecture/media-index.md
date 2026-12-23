@@ -35,8 +35,7 @@ tags:
 | Trash mapping | Internal `files/trash_metadata.json` | Yes for trash listing |
 | Durations/thumbnails | Cache and Room columns | No, regenerable |
 
-The root build uses package `com.lenslock.root.beta` and brand directory `LensLockRoot`.
-The non-root build uses its own package and brand directory.
+Debug builds use package `com.lenslock.beta`; the brand directory is `LensLock`.
 
 ## The Room Index
 

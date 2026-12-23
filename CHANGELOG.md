@@ -34,6 +34,4 @@ community and placeholder surfaces.
   license notices are retained.
 
 ### Known gaps
-- Root trigger scaffolding (MagiskRootManager, VolumeDoubleTapService) is wired
-  but not surfaced in the main UI yet.
 - Deferred features are tracked in `docs/features/deferred-features.md`.

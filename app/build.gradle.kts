@@ -251,7 +251,7 @@ dependencies {
     implementation(libs.lifecycle.process)
     implementation(libs.osmdroid.android)
     
-    // Root capabilities
+    // Security / coroutines
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
 

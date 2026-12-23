@@ -23,10 +23,9 @@ No ads, no trackers, no analytics, no crash reporting. Licensed under
 - Faditor video editor and dual-camera recording.
 - Downloadable engines/models (OpenCV, ffmpeg-kit, RF-DETR) via the asset manager.
 
-### Root / hardware triggers (scaffolded)
-- `MagiskRootManager` — `su -c` command execution.
-- `VolumeDoubleTapService` — accessibility service for volume-key triggers.
-- Not yet surfaced in the main UI.
+### Hardware triggers
+- Optional global volume-button shortcuts with per-outcome haptics and a recording reminder pulse.
+- No root required — see [docs/architecture/hardware-triggers.md](docs/architecture/hardware-triggers.md).
 
 ---
 

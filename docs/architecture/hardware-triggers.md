@@ -4,9 +4,8 @@ Optional global shortcuts that run LensLock actions from the hardware volume key
 They work while LensLock is in the background and, by default, on the lock screen
 (configurable with **Allow while locked**). Everything here uses standard Android APIs
 (`AccessibilityService`, foreground services, broadcasts, `Vibrator`) and needs
-**no root**. The root build only adds a convenience button that enables the
-required settings via `su`; the standard build works after enabling things
-manually.
+**no root**. The only setup is enabling the accessibility service and granting the
+normal app permissions.
 
 - Settings screen: **Settings → Hardware Triggers**
 - Related: [Microphone Recording](mic-recording.md), [Media Index](media-index.md)
@@ -25,11 +24,6 @@ manually.
 5. Turn on **Enable hardware triggers** and map the triggers you want.
 6. Choose **Allow while locked** (on by default) to control whether volume-key
    triggers are honored while the keyguard is locked.
-
-The root build also shows **Root access** (status) and **Root setup**, which uses
-`su` to enable both accessibility services, grant app permissions, apply the
-all-files/overlay app-ops and whitelist battery optimization. None of that is
-required for the feature itself; it just replaces the manual steps.
 
 ---
 

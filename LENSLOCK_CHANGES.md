@@ -43,14 +43,11 @@ flavor.
 
 ---
 
-## Root capabilities
+## Hardware triggers
 
-- `MagiskRootManager` / `RootManager` — `su -c` execution with `su` path detection.
-- `VolumeDoubleTapService` (Kotlin) — accessibility service for double-tap volume
-  triggers. The module now applies the Kotlin plugin.
-- Trigger actions map to recording start/stop/camera switch intents.
-
-Root features are scaffolded; they are not wired into the main UI yet.
+Global volume-button shortcuts (Volume Down, Volume Up, both volumes) with
+end-state haptics and a recording reminder pulse are built into every build and
+need no root. See [`docs/architecture/hardware-triggers.md`](docs/architecture/hardware-triggers.md).
 
 ---
 
