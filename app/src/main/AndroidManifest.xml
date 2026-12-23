@@ -183,6 +183,23 @@
             android:resource="@xml/fadrec_screenshot_accessibility_service" />
     </service>
 
+    <!-- Background file operations: save/move to gallery, delete, trash restore, forensics -->
+    <service android:name=".service.FileOperationService" android:exported="false" android:foregroundServiceType="dataSync" />
+    <service android:name=".service.BatchMediaActionService" android:exported="false" android:foregroundServiceType="dataSync" />
+    <service android:name=".service.RecordsDeletionService" android:exported="false" android:foregroundServiceType="dataSync" />
+
+    <!-- Full-flavor only at runtime (classes live in src/full): asset downloads, editor export -->
+    <service android:name=".assets.AssetDownloadService" android:exported="false" android:foregroundServiceType="dataSync" />
+    <service android:name=".ui.faditor.export.ExportService" android:exported="false" android:foregroundServiceType="dataSync" />
+
+    <!-- Background playback handed off from VideoPlayerActivity -->
+    <service android:name=".services.PlaybackService" android:exported="false" android:foregroundServiceType="mediaPlayback">
+        <intent-filter>
+            <action android:name="androidx.media3.session.MediaSessionService" />
+            <action android:name="android.media.browse.MediaBrowserService" />
+        </intent-filter>
+    </service>
+
     <service android:name=".services.RecordingService" android:enabled="true" android:exported="false" android:foregroundServiceType="camera|microphone|location" />
 
     <!-- Quick Settings tile for start/stop recording with camera switch -->
@@ -224,6 +241,11 @@
 
     <!-- Torch Notification Receiver for handling notification actions -->
         <!-- Clock App Widget Provider -->
+    <receiver android:name=".services.MediaButtonReceiver" android:exported="false">
+        <intent-filter>
+            <action android:name="android.intent.action.MEDIA_BUTTON" />
+        </intent-filter>
+    </receiver>
     <receiver android:name=".widgets.ClockWidgetProvider" android:exported="true" android:label="@string/widget_clock_title">
         <intent-filter>
             <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
