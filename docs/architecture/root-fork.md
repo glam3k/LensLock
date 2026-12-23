@@ -13,26 +13,23 @@ distributed fork for rooted devices.
   so both builds can be installed side by side.
 - Never expose root commands over the LAN dashboard or any network API.
 
-## Implemented
+## Implemented on this branch
 
-- Global volume-key triggers while the app is in the background.
-- Root setup grants app permissions and enables both accessibility services.
-- Trigger actions for recording, camera, torch, screenshot, lock, mute and open-app.
-- Mode-aware recording triggers for Camera, Screen and Mic.
-- Silent dispatch: recording, camera switch, torch, mute and in-recording photo
-  actions go straight to their services; they do not launch an activity or bring
-  an existing LensLock task to the foreground.
-- End-state haptics per trigger: each possible outcome has its own pattern
-  (tick or click with a repeat count 1–5, or vibration 10–1000 ms). Stateful
-  actions expose two rows in Settings:
-  - Recording actions: **Recording** / **Not recording**
-  - Switch camera: **Back camera** / **Front camera**
-  - Mute actions: **Muted** / **Unmuted**
-  Single-outcome actions (photo, torch, screenshot, lock, open app) keep one
-  generic success pattern. Previewed while configuring and respects the app-wide
-  Haptics master switch.
+- Separate root build identity: `com.lenslock.root` (debug `com.lenslock.root.beta`),
+  label "LensLock Root", launcher icon and `LensLockRoot` storage slug.
+- `RootManager` with `su` detection and a fixed `id` status check.
+- One-tap Root setup in Settings → Hardware Triggers: enables the hardware-trigger
+  and screenshot accessibility services, grants app permissions, special app-ops
+  and the battery whitelist.
 
-## Trigger semantics
+## Shared with master
+
+- Hardware triggers (service, mappings, silent dispatch, per-outcome end-state
+  haptics) and recording-pulse haptics ship in `master`; every build has them.
+- They use AccessibilityService and Vibrator APIs and need no root. Enabling the
+  accessibility services manually in Android settings works without root.
+
+## Hardware trigger semantics (master feature)
 
 Actions are idempotent (no restarts, no stacked recorders, no error toasts), and
 the haptic reports the **resulting end state**, even when the request was a

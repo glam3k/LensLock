@@ -43,14 +43,17 @@ flavor.
 
 ---
 
-## Root capabilities
+## Hardware triggers
 
-- `RootManager` — `su -c` execution with `su` path detection.
-- `HardwareTriggerService` — accessibility volume/screen-off triggers with mappings
-  for recording, camera, torch, screenshot, lock, mute and open-app.
-- Root setup under Settings → Advanced → Hardware Triggers grants setup permissions
-  and enables the accessibility services.
-- Start/stop/toggle and mute routing follows the active Camera, Screen or Mic mode.
+Hardware triggers and their haptics are general features in `master` and ship in
+every build; they use AccessibilityService and Vibrator APIs and need no root.
+
+## Root capabilities (this branch)
+
+- `RootManager` — `su -c` execution with `su` path detection; the only place `su`
+  is used, powering the root status check and one-tap Root setup.
+- Root setup under Settings → Hardware Triggers grants setup permissions and
+  enables the hardware-trigger and screenshot accessibility services.
 
 Root features remain opt-in; the default app behavior is unchanged when root is absent.
 
