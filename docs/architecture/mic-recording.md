@@ -29,7 +29,7 @@ streaming pipelines.
 - `FullFeatures` — exposes the mic Home fragment; Lite gets `null`.
 - `ModeSwitcherComponent` — enables the `Mic` segment in Full builds.
 - `MainActivity` — adds the `0_fadmic` Home fragment tag and routing.
-- `FastFileScanner` / `RecordsFragment` — index `LensLockRoot/Mic/` as `Category.MIC`.
+- `FastFileScanner` / `RecordsFragment` — index `LensLock/Mic/` as `Category.MIC`.
 - `RecordingStoragePaths.Category.MIC` — creates the Mic directory.
 
 ## Recording
