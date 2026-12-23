@@ -1897,7 +1897,6 @@ public class RecordsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
                     ((Activity) context).runOnUiThread(() -> {
                         applyRenameLocally(videoItem, updatedItem);
                         requestVisibleRecordsRefresh();
-                        Toast.makeText(context, R.string.toast_rename_success, Toast.LENGTH_SHORT).show();
                     });
                 }
             } else if (!renameSuccess) {

@@ -498,6 +498,7 @@ public class SettingsHomeFragment extends BaseFragment {
             });
         }
         bindRow(root, R.id.group_automation, () -> openSubFragment(new AutomationSettingsFragment()));
+        bindRow(root, R.id.group_hardware_triggers, () -> openSubFragment(new HardwareTriggersFragment()));
         bindRow(root, R.id.group_widgets, () -> openSubFragment(new ShortcutsSettingsFragment()));
         bindRow(root, R.id.group_notifications, () -> openSubFragment(new NotificationSettingsFragment()));
         bindRow(root, R.id.group_prefs_backup, () -> {

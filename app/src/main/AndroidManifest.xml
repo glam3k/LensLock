@@ -213,6 +213,19 @@
 
 
     <!-- Services and receivers remain unchanged -->
+    <!-- Optional global hardware trigger accessibility service -->
+    <service
+        android:name=".triggers.HardwareTriggerService"
+        android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+        android:exported="true">
+        <intent-filter>
+            <action android:name="android.accessibilityservice.AccessibilityService" />
+        </intent-filter>
+        <meta-data
+            android:name="android.accessibilityservice"
+            android:resource="@xml/hardware_trigger_service" />
+    </service>
+
     <!-- Optional screenshot accessibility service: no-dialog screenshot shortcut.
          Narrow scope: canTakeScreenshot only, no window-content retrieval. -->
     <service

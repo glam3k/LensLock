@@ -30,6 +30,16 @@ public final class ServiceUtils {
      */
     @SuppressWarnings("deprecation") // getRunningServices only returns own-app services on API 26+, which is what we check
     public static boolean isServiceRunning(@NonNull Context context, @NonNull Class<?> serviceClass) {
+        return isServiceRunning(context, serviceClass.getName());
+    }
+
+    /**
+     * Same as {@link #isServiceRunning(Context, Class)} but for classes that only
+     * exist in the full flavor (for example screen or mic recording services), so
+     * shared code can check them without a compile-time reference.
+     */
+    @SuppressWarnings("deprecation")
+    public static boolean isServiceRunning(@NonNull Context context, @NonNull String className) {
         try {
             ActivityManager activityManager = (ActivityManager) context.getSystemService(Context.ACTIVITY_SERVICE);
             if (activityManager == null) {
@@ -41,9 +51,8 @@ public final class ServiceUtils {
                 return false;
             }
 
-            String targetName = serviceClass.getName();
             for (ActivityManager.RunningServiceInfo service : services) {
-                if (service != null && service.service != null && targetName.equals(service.service.getClassName())) {
+                if (service != null && service.service != null && className.equals(service.service.getClassName())) {
                     return true;
                 }
             }
