@@ -29,28 +29,12 @@ distributed fork for rooted devices.
 - They use AccessibilityService and Vibrator APIs and need no root. Enabling the
   accessibility services manually in Android settings works without root.
 
-## Hardware trigger semantics (master feature)
+## Hardware triggers
 
-Actions are idempotent (no restarts, no stacked recorders, no error toasts), and
-the haptic reports the **resulting end state**, even when the request was a
-no-op. So Start while already recording still plays the Recording pattern, and
-Stop while idle plays the Not-recording pattern.
-
-- Start recording: starts the selected mode only when idle. If any recording is
-  already active it is a safe no-op, ending in the Recording state.
-- Stop recording: stops the selected mode only if it is active. When idle it is
-  a safe no-op: no service is started; end state is Not recording (or Recording
-  if another mode is still active).
-- Toggle recording: stops when the selected mode is active; starts when idle;
-  no-op if a different mode is already recording (Recording state).
-- Switch camera: persists the opposite camera when idle; asks the recording
-  service to swap live while recording. The haptic reflects the resulting
-  lens (Back vs Front). Dual mode has no "other" camera: safe no-op, silent.
-- Mute / unmute: no-op when already in that state; the haptic still reports
-  Muted / Unmuted. Toggle mute always flips it.
-- Screen capture start still needs Android's MediaProjection consent; the
-  transparent consent activity runs in its own task and stays silent.
-  Idle still-photo capture uses a CameraX activity in its own task.
+Hardware triggers, their end-state haptics and the recording pulse are general
+features shared with `master`. See
+[Hardware Triggers](hardware-triggers.md) for triggers, actions, semantics and
+haptic configuration.
 
 ## Safety rules
 
