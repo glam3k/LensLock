@@ -2683,6 +2683,10 @@ Licensed under GPL-3.0</string>
     <string name="hardware_triggers_accessibility_subtitle">Required to read volume keys globally</string>
     <string name="hardware_triggers_locked_title">Allow while locked</string>
     <string name="hardware_triggers_locked_summary">Accept volume-key triggers while the screen is locked</string>
+    <string name="hardware_triggers_external_title">External trigger broadcasts</string>
+    <string name="hardware_triggers_external_summary">Allow automation apps to trigger LensLock actions by broadcast (off by default)</string>
+    <string name="hardware_triggers_external_haptics_section">External broadcast haptics</string>
+    <string name="hardware_trigger_external_title">External broadcast</string>
     <string name="hardware_triggers_section">Trigger mappings</string>
     <string name="hardware_trigger_volume_down_title">Volume Down</string>
     <string name="hardware_trigger_volume_down_subtitle">Double-press Volume Down</string>

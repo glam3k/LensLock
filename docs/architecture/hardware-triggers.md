@@ -155,6 +155,80 @@ Assignment of outcomes:
 
 ---
 
+## External trigger broadcasts
+
+Besides the accessibility volume-key service, LensLock exposes an **opt-in**
+broadcast API so other automation tools can execute the same actions (including
+from a remapper that captures hardware keys itself while the screen is off).
+
+- Enable **Settings → Hardware Triggers → External trigger broadcasts** (off by
+  default). When disabled, the receiver ignores broadcasts.
+- Broadcast action: `com.lenslock.action.TRIGGER`
+- Receiver component (for explicit intents):
+  `com.fadcam.triggers.ExternalTriggerReceiver`
+- Required string extra `trigger_action` — one of:
+  `start_camera_recording`, `stop_camera_recording`, `toggle_camera_recording`,
+  `start_screen_recording`, `stop_screen_recording`, `toggle_screen_recording`,
+  `start_mic_recording`, `stop_mic_recording`, `toggle_mic_recording`,
+  `take_photo`, `switch_camera`, `screenshot`, `open_app`, `mute_audio`,
+  `unmute_audio`, `toggle_mute`.
+- Optional string extra `trigger_profile` — `external_trigger` (default),
+  `trigger_volume_down_double`, `trigger_volume_up_double` or
+  `trigger_both_volumes`. This picks which haptic profile is played after the
+  action resolves.
+
+The same `TriggerActionExecutor` runs accessibility triggers and external
+broadcasts, so safe no-ops, outcome reporting, mode routing and activity/FGS
+dispatch behave identically.
+
+### External broadcast haptics
+
+External broadcasts have their own outcome haptic profile in
+**Settings → Hardware Triggers → External broadcast haptics**:
+
+| Row | Outcome | Used by |
+|---|---|---|
+| **Haptic · Recording** / **Haptic · Not recording** | `RECORDING` / `IDLE` | Camera, Screen and Mic start/stop/toggle actions |
+| **Haptic · Back camera** / **Haptic · Front camera** | `CAMERA_BACK` / `CAMERA_FRONT` | Switch camera |
+| **Haptic · Muted** / **Haptic · Unmuted** | `MUTED` / `UNMUTED` | Mute, unmute, toggle mute |
+| **Haptic feedback** | `OK` | Take photo, Take screenshot, Open LensLock |
+
+Each row is configured identically to hardware trigger feedback: Off / Tick /
+Click / Vibration, repeat count 1–5 for tick/click, duration 10–1000 ms for
+vibration, previews while configuring, all gated by the app-wide Haptics master
+switch. Passing `trigger_profile` lets a caller reuse one of the hardware
+trigger profiles' outcome haptics instead (for example mapping a physical
+volume-down double-press through the same feedback as LensLock's own Volume
+Down trigger).
+
+### Sending a broadcast
+
+```bash
+# Debug package after enabling External trigger broadcasts in Settings
+adb shell am broadcast -a com.lenslock.action.TRIGGER -p com.lenslock.beta \
+  --es trigger_action toggle_camera_recording \
+  --es trigger_profile external_trigger
+
+# Ordered broadcast receives result data: outcome name (e.g. RECORDING, IDLE)
+adb shell am broadcast --ordered -a com.lenslock.action.TRIGGER -p com.lenslock.beta \
+  --es trigger_action switch_camera
+```
+
+Release builds use package `com.lenslock`. Automation apps can use the same
+action/extras through Tasker's Send Intent (target: broadcast receiver),
+MacroDroid, Key Mapper, or a shell/root helper. The caller handles capturing
+the physical keys; LensLock's receiver only executes the action.
+
+> **Execution context:** the receiver runs in the LensLock process. Actions
+> that need to start a foreground service (recording/mic/screen) are subject to
+> Android's background foreground-service start rules. Keep LensLock exempt
+> (for example its accessibility service enabled, battery optimization
+> unrestricted, or overlay permission granted) if starting a recording while
+> the app is in the background is blocked on your device. Preference-only
+> actions such as switch camera and mute state changes work without that.
+
+---
+
 ## Recording pulse (Settings → Haptics)
 
 Separate from trigger feedback, an optional periodic tactile reminder can fire

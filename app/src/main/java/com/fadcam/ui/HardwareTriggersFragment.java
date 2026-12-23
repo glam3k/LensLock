@@ -33,6 +33,45 @@ public class HardwareTriggersFragment extends BaseFragment {
     private static final String RESULT_HAPTIC2_VOLUME_UP = "hw_haptic2_volume_up";
     private static final String RESULT_HAPTIC2_BOTH = "hw_haptic2_both_volumes";
 
+    private static final String RESULT_EXT_HAPTIC_RECORDING = "hw_ext_haptic_recording";
+    private static final String RESULT_EXT_HAPTIC_IDLE = "hw_ext_haptic_idle";
+    private static final String RESULT_EXT_HAPTIC_CAMERA_BACK = "hw_ext_haptic_camera_back";
+    private static final String RESULT_EXT_HAPTIC_CAMERA_FRONT = "hw_ext_haptic_camera_front";
+    private static final String RESULT_EXT_HAPTIC_MUTED = "hw_ext_haptic_muted";
+    private static final String RESULT_EXT_HAPTIC_UNMUTED = "hw_ext_haptic_unmuted";
+    private static final String RESULT_EXT_HAPTIC_GENERIC = "hw_ext_haptic_generic";
+
+    private static final String[] EXT_HAPTIC_RESULT_KEYS = {
+            RESULT_EXT_HAPTIC_RECORDING, RESULT_EXT_HAPTIC_IDLE,
+            RESULT_EXT_HAPTIC_CAMERA_BACK, RESULT_EXT_HAPTIC_CAMERA_FRONT,
+            RESULT_EXT_HAPTIC_MUTED, RESULT_EXT_HAPTIC_UNMUTED,
+            RESULT_EXT_HAPTIC_GENERIC
+    };
+    private static final String[] EXT_HAPTIC_SLOTS = {
+            HardwareTriggerPrefs.SLOT_RECORDING, HardwareTriggerPrefs.SLOT_IDLE,
+            HardwareTriggerPrefs.SLOT_CAMERA_BACK, HardwareTriggerPrefs.SLOT_CAMERA_FRONT,
+            HardwareTriggerPrefs.SLOT_MUTED, HardwareTriggerPrefs.SLOT_UNMUTED,
+            HardwareTriggerPrefs.SLOT_GENERIC
+    };
+    private static final int[] EXT_HAPTIC_ROW_IDS = {
+            R.id.row_ext_haptic_recording, R.id.row_ext_haptic_idle,
+            R.id.row_ext_haptic_camera_back, R.id.row_ext_haptic_camera_front,
+            R.id.row_ext_haptic_muted, R.id.row_ext_haptic_unmuted,
+            R.id.row_ext_haptic_generic
+    };
+    private static final int[] EXT_HAPTIC_LABEL_IDS = {
+            R.id.label_ext_haptic_recording, R.id.label_ext_haptic_idle,
+            R.id.label_ext_haptic_camera_back, R.id.label_ext_haptic_camera_front,
+            R.id.label_ext_haptic_muted, R.id.label_ext_haptic_unmuted,
+            R.id.label_ext_haptic_generic
+    };
+    private static final int[] EXT_HAPTIC_VALUE_IDS = {
+            R.id.value_ext_haptic_recording, R.id.value_ext_haptic_idle,
+            R.id.value_ext_haptic_camera_back, R.id.value_ext_haptic_camera_front,
+            R.id.value_ext_haptic_muted, R.id.value_ext_haptic_unmuted,
+            R.id.value_ext_haptic_generic
+    };
+
     private static final String[] TRIGGER_KEYS = {
             HardwareTriggerPrefs.TRIGGER_VOLUME_DOWN,
             HardwareTriggerPrefs.TRIGGER_VOLUME_UP,
@@ -98,6 +137,7 @@ public class HardwareTriggersFragment extends BaseFragment {
     private final TextView[] hapticSecondaryLabels = new TextView[TRIGGER_KEYS.length];
     private final TextView[] hapticPrimaryValues = new TextView[TRIGGER_KEYS.length];
     private final TextView[] hapticSecondaryValues = new TextView[TRIGGER_KEYS.length];
+    private final TextView[] externalHapticValues = new TextView[EXT_HAPTIC_SLOTS.length];
 
     @Nullable
     @Override
@@ -129,6 +169,15 @@ public class HardwareTriggersFragment extends BaseFragment {
             if (lockedRow != null) lockedRow.setOnClickListener(v -> lockedSwitch.performClick());
             lockedSwitch.setOnCheckedChangeListener((buttonView, isChecked) ->
                     HardwareTriggerPrefs.setAllowedWhileLocked(requireContext(), isChecked));
+        }
+
+        LensSwitch externalSwitch = view.findViewById(R.id.switch_hardware_triggers_external);
+        if (externalSwitch != null) {
+            externalSwitch.setChecked(HardwareTriggerPrefs.isExternalTriggerApiEnabled(requireContext()));
+            View externalRow = view.findViewById(R.id.row_hardware_external);
+            if (externalRow != null) externalRow.setOnClickListener(v -> externalSwitch.performClick());
+            externalSwitch.setOnCheckedChangeListener((buttonView, isChecked) ->
+                    HardwareTriggerPrefs.setExternalTriggerApiEnabled(requireContext(), isChecked));
         }
 
         View accessibilityRow = view.findViewById(R.id.row_hardware_accessibility);
@@ -163,6 +212,21 @@ public class HardwareTriggersFragment extends BaseFragment {
             }
             listenHapticSlot(HAPTIC_PRIMARY_RESULT_KEYS[i], i, true);
             listenHapticSlot(HAPTIC_SECONDARY_RESULT_KEYS[i], i, false);
+        }
+
+        for (int i = 0; i < EXT_HAPTIC_SLOTS.length; i++) {
+            final int index = i;
+            externalHapticValues[i] = view.findViewById(EXT_HAPTIC_VALUE_IDS[i]);
+            TextView label = view.findViewById(EXT_HAPTIC_LABEL_IDS[i]);
+            if (label != null) label.setText(hapticRowLabel(EXT_HAPTIC_SLOTS[i]));
+            String slotKey = extSlotKey(i);
+            String title = extPickerTitle(i);
+            View row = view.findViewById(EXT_HAPTIC_ROW_IDS[i]);
+            if (row != null) {
+                row.setOnClickListener(v -> openHapticStylePicker(
+                        EXT_HAPTIC_RESULT_KEYS[index], slotKey, title));
+            }
+            listenFixedHapticSlot(EXT_HAPTIC_RESULT_KEYS[i], slotKey, title);
         }
 
         refresh();
@@ -274,6 +338,59 @@ public class HardwareTriggersFragment extends BaseFragment {
                 });
     }
 
+    private static String extSlotKey(int index) {
+        return HardwareTriggerPrefs.slotKey(
+                HardwareTriggerPrefs.PROFILE_EXTERNAL, EXT_HAPTIC_SLOTS[index]);
+    }
+
+    private String extPickerTitle(int index) {
+        String base = getString(R.string.hardware_trigger_external_title);
+        int stateRes = stateLabelRes(EXT_HAPTIC_SLOTS[index]);
+        return stateRes == 0 ? base : base + " · " + getString(stateRes);
+    }
+
+    /** Listeners for a haptic row whose profile slot is fixed (external broadcasts). */
+    private void listenFixedHapticSlot(String resultKey, String slotKey, String pickerTitle) {
+        getParentFragmentManager().setFragmentResultListener(resultKey, getViewLifecycleOwner(),
+                (key, bundle) -> {
+                    String style = bundle.getString(
+                            com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SELECTED_ID);
+                    if (style == null) return;
+                    HardwareTriggerPrefs.setHaptic(requireContext(), slotKey, style);
+                    refresh();
+                    if (HardwareTriggerPrefs.HAPTIC_TICK.equals(style)
+                            || HardwareTriggerPrefs.HAPTIC_CLICK.equals(style)) {
+                        openHapticCountPicker(countKey(resultKey), slotKey, pickerTitle);
+                    } else if (HardwareTriggerPrefs.HAPTIC_VIBRATION.equals(style)) {
+                        openHapticDurationPicker(durationKey(resultKey), slotKey, pickerTitle);
+                    }
+                });
+        getParentFragmentManager().setFragmentResultListener(countKey(resultKey),
+                getViewLifecycleOwner(), (key, bundle) -> {
+                    if (!bundle.containsKey(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER)) {
+                        return;
+                    }
+                    HardwareTriggerPrefs.setHapticCount(requireContext(), slotKey,
+                            bundle.getInt(
+                                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER));
+                    previewHaptic(slotKey);
+                    refresh();
+                });
+        getParentFragmentManager().setFragmentResultListener(durationKey(resultKey),
+                getViewLifecycleOwner(), (key, bundle) -> {
+                    if (!bundle.containsKey(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER)) {
+                        return;
+                    }
+                    HardwareTriggerPrefs.setHapticDurationMs(requireContext(), slotKey,
+                            bundle.getInt(
+                                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER));
+                    previewHaptic(slotKey);
+                    refresh();
+                });
+    }
+
     private static String countKey(String baseKey) {
         return baseKey + "_count";
     }
@@ -374,6 +491,9 @@ public class HardwareTriggersFragment extends BaseFragment {
                 String slotKey = HardwareTriggerPrefs.slotKey(TRIGGER_KEYS[i], slots[1]);
                 setHapticValue(hapticSecondaryValues[i], slotKey);
             }
+        }
+        for (int i = 0; i < EXT_HAPTIC_SLOTS.length; i++) {
+            setHapticValue(externalHapticValues[i], extSlotKey(i));
         }
     }
 

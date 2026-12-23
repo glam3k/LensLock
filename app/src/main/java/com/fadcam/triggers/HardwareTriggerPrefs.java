@@ -9,6 +9,10 @@ public final class HardwareTriggerPrefs {
     public static final String PREFS = "hardware_triggers";
     public static final String KEY_ENABLED = "enabled";
     public static final String KEY_ALLOW_WHILE_LOCKED = "allow_when_locked";
+    public static final String KEY_EXTERNAL_TRIGGERS_ENABLED = "external_triggers_enabled";
+
+    /** Synthetic haptic profile used by the external broadcast trigger API. */
+    public static final String PROFILE_EXTERNAL = "external_trigger";
 
     public static final String TRIGGER_VOLUME_DOWN = "trigger_volume_down_double";
     public static final String TRIGGER_VOLUME_UP = "trigger_volume_up_double";
@@ -99,6 +103,23 @@ public final class HardwareTriggerPrefs {
 
     public static void setAllowedWhileLocked(Context context, boolean allow) {
         prefs(context).edit().putBoolean(KEY_ALLOW_WHILE_LOCKED, allow).apply();
+    }
+
+    /** Opt-in external broadcast trigger API (off by default). */
+    public static boolean isExternalTriggerApiEnabled(Context context) {
+        return prefs(context).getBoolean(KEY_EXTERNAL_TRIGGERS_ENABLED, false);
+    }
+
+    public static void setExternalTriggerApiEnabled(Context context, boolean enabled) {
+        prefs(context).edit().putBoolean(KEY_EXTERNAL_TRIGGERS_ENABLED, enabled).apply();
+    }
+
+    /** True for hardware trigger keys and the external broadcast profile. */
+    public static boolean isValidTriggerProfile(String profile) {
+        return TRIGGER_VOLUME_DOWN.equals(profile)
+                || TRIGGER_VOLUME_UP.equals(profile)
+                || TRIGGER_BOTH_VOLUMES.equals(profile)
+                || PROFILE_EXTERNAL.equals(profile);
     }
 
     public static String getAction(Context context, String triggerKey) {

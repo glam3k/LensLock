@@ -104,6 +104,22 @@
                         android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
+                <View style="@style/SettingsDivider" />
+
+                <LinearLayout
+                    android:id="@+id/row_hardware_external"
+                    style="@style/SettingsGroupRow">
+                    <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_settings" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_triggers_external_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_triggers_external_summary" />
+                    </LinearLayout>
+                    <com.fadcam.ui.LensSwitch
+                        android:id="@+id/switch_hardware_triggers_external"
+                        android:layout_width="52dp"
+                        android:layout_height="32dp"
+                        android:layout_gravity="center_vertical" />
+                </LinearLayout>
             </LinearLayout>
 
             <TextView
@@ -220,6 +236,110 @@
                         <TextView android:id="@+id/label_haptic2_both_volumes" style="@style/SettingsRowSubtitle" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_haptic2_both_volumes" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                style="@style/ProDossierHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/hardware_triggers_external_haptics_section" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/settings_group_card_bg">
+
+                <LinearLayout
+                    android:id="@+id/row_ext_haptic_recording"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="36dp"
+                    android:paddingStart="54dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="6dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:id="@+id/label_ext_haptic_recording" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/value_ext_haptic_recording" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/row_ext_haptic_idle"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="36dp"
+                    android:paddingStart="54dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="6dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:id="@+id/label_ext_haptic_idle" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/value_ext_haptic_idle" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout
+                    android:id="@+id/row_ext_haptic_camera_back"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="36dp"
+                    android:paddingStart="54dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="6dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:id="@+id/label_ext_haptic_camera_back" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/value_ext_haptic_camera_back" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/row_ext_haptic_camera_front"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="36dp"
+                    android:paddingStart="54dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="6dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:id="@+id/label_ext_haptic_camera_front" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/value_ext_haptic_camera_front" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout
+                    android:id="@+id/row_ext_haptic_muted"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="36dp"
+                    android:paddingStart="54dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="6dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:id="@+id/label_ext_haptic_muted" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/value_ext_haptic_muted" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/row_ext_haptic_unmuted"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="36dp"
+                    android:paddingStart="54dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="6dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:id="@+id/label_ext_haptic_unmuted" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/value_ext_haptic_unmuted" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+                <LinearLayout
+                    android:id="@+id/row_ext_haptic_generic"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="36dp"
+                    android:paddingStart="54dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="6dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView android:id="@+id/label_ext_haptic_generic" style="@style/SettingsRowSubtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/value_ext_haptic_generic" style="@style/SettingsRowStatus" />
                 </LinearLayout>
             </LinearLayout>
 
