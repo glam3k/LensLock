@@ -59,32 +59,42 @@ Details:
 
 ## Actions available
 
-Each trigger maps to one action:
+Each trigger maps to one action. Recording actions are **explicit per recorder**
+— there are separate action values for Camera, Screen and Mic, so a trigger's
+meaning never depends on the app's currently selected mode.
 
 | Action | What it does |
 |---|---|
 | **None** | Trigger disabled; its haptic rows are hidden |
-| **Start recording** | Starts recording in the currently selected mode: Camera (single or Dual PiP), Screen or Mic. If anything is already recording it is a safe no-op and reports the **Recording** end state |
-| **Stop recording** | Stops the selected mode if active. If nothing is recording it is a safe no-op and reports the **Not recording** end state (or **Recording** if another mode is still recording) |
-| **Toggle recording** | Stops the selected mode when active; starts it when idle; no-op reporting **Recording** if a different mode is active |
+| **Start camera recording** | Starts single or Dual PiP camera recording. Safe no-op reporting **Recording** if any recording is already active |
+| **Stop camera recording** | Stops the camera recorder if active. Safe no-op otherwise; reports **Not recording**, or **Recording** if another recorder is still active |
+| **Toggle camera recording** | Stops camera recording when active, starts it when idle; no-op **Recording** if another recorder is active |
+| **Start screen recording** | Launches Android's MediaProjection consent activity in a separate task; stays silent until recording actually starts. Safe no-op **Recording** if anything is already recording |
+| **Stop screen recording** | Stops `ScreenRecordingService` if active; safe no-op otherwise |
+| **Toggle screen recording** | Stops screen recording when active, otherwise starts the consent flow; no-op **Recording** if another recorder is active |
+| **Start mic recording** | Starts the microphone recorder directly. Safe no-op **Recording** if anything is already recording |
+| **Stop mic recording** | Stops the microphone recorder if active; safe no-op otherwise |
+| **Toggle mic recording** | Stops mic recording when active, starts it when idle; no-op **Recording** if another recorder is active |
 | **Take photo** | While a camera recording is running: asks the recording service to capture a photo. Otherwise captures a still through the CameraX photo activity (runs in its own task so LensLock's existing task is not brought forward) |
 | **Switch camera** | Idle: flips the saved lens between Back and Front for the next recording. Camera recording (single lens): swaps live without stopping the file. Dual camera selected: safe no-op (stays silent) |
 | **Toggle torch** | Toggles the torch via `TorchService` (or routes to the active recording service when LAN streaming is enabled) |
 | **Take screenshot** | Broadcasts to the screenshot accessibility service (`FadRecScreenshotAccessibilityService`). Requires Screenshot access to be enabled too, otherwise silent no-op |
 | **Open LensLock** | Launches the app normally. Does not bypass the lock screen |
-| **Mute microphone** | Sets the selected mode's mute state to muted (idempotent) |
-| **Unmute microphone** | Sets the selected mode's mute state to unmuted (idempotent) |
-| **Toggle microphone mute** | Flips the selected mode's mute state |
+| **Mute microphone** | Sets the target recorder's mute state to muted (idempotent) |
+| **Unmute microphone** | Sets the target recorder's mute state to unmuted (idempotent) |
+| **Toggle microphone mute** | Flips the target recorder's mute state |
 
-### Mode-aware routing
+### Recording targets and mute behaviour
 
-Recording, toggle and mute follow the app's currently selected recording mode:
+| Family | Actions | Service | Mute state | Start behaviour |
+|---|---|---|---|---|
+| **Camera** | Start / Stop / Toggle camera recording | `RecordingService`, or `DualCameraRecordingService` when the selected lens is Dual PiP | audio-muted preference | Starts camera foreground service directly |
+| **Screen** | Start / Stop / Toggle screen recording | `ScreenRecordingService` | screen-recording muted preference | Launches MediaProjection consent in a separate task; silent until granted |
+| **Mic** | Start / Stop / Toggle mic recording | `MicRecordingService` | `MicRecordingState` mute flag | Starts mic foreground service directly |
 
-| Mode | Recording service | Muted state | Start behaviour |
-|---|---|---|---|
-| **Camera** (FadCam) | `RecordingService` or `DualCameraRecordingService` for Dual PiP | audio muted preference | Starts camera foreground service directly |
-| **Screen** (FadRec) | `ScreenRecordingService` | screen-recording muted preference | Launches Android's MediaProjection consent activity in a separate task; stays silent until recording actually starts |
-| **Mic** (FadMic) | `MicRecordingService` | `MicRecordingState` mute flag | Starts mic foreground service directly |
+Mute actions apply to the **active recorder** (Mic → Screen → Camera priority if
+more than one is somehow active), or to the app's selected recording mode when
+nothing is recording.
 
 Other action details:
 
@@ -95,8 +105,8 @@ Other action details:
   latter two run in their own task).
 - **Safe no-ops:** starting while recording never restarts or stacks recorders,
   and stopping while idle never starts a service or shows an error toast.
-- **Toggles:** toggle recording flips start/stop for the current mode; toggle
-  torch flips the torch; toggle mute flips mute.
+- **Toggles:** each Toggle recording action affects only its own recorder; toggle
+  torch flips the torch; toggle mute flips the target recorder's mute.
 
 ---
 
@@ -111,7 +121,7 @@ the request was a no-op.
 
 | Action group | Outcome rows in Settings | Example |
 |---|---|---|
-| Start / Stop / Toggle recording | **Haptic · Recording**, **Haptic · Not recording** | Start while already recording still plays **Recording**; Stop while idle plays **Not recording** |
+| Camera / Screen / Mic Start, Stop or Toggle recording | **Haptic · Recording**, **Haptic · Not recording** | Start while already recording still plays **Recording**; Stop while idle plays **Not recording** |
 | Switch camera | **Haptic · Back camera**, **Haptic · Front camera** | Tells you which lens is selected/active after the switch |
 | Mute / Unmute / Toggle mute | **Haptic · Muted**, **Haptic · Unmuted** | Pressing Mute when already muted confirms **Muted** |
 | Take photo, Toggle torch, Take screenshot, Open LensLock | Single **Haptic feedback** row | Plays on successful dispatch |

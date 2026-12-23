@@ -442,14 +442,32 @@ public class HardwareTriggersFragment extends BaseFragment {
                 HardwareTriggerPrefs.ACTION_NONE,
                 getString(R.string.hardware_trigger_action_none)));
         items.add(new com.fadcam.ui.picker.OptionItem(
-                HardwareTriggerPrefs.ACTION_START_RECORDING,
-                getString(R.string.hardware_trigger_action_start_recording)));
+                HardwareTriggerPrefs.ACTION_START_CAMERA_RECORDING,
+                getString(R.string.hardware_trigger_action_start_camera_recording)));
         items.add(new com.fadcam.ui.picker.OptionItem(
-                HardwareTriggerPrefs.ACTION_STOP_RECORDING,
-                getString(R.string.hardware_trigger_action_stop_recording)));
+                HardwareTriggerPrefs.ACTION_STOP_CAMERA_RECORDING,
+                getString(R.string.hardware_trigger_action_stop_camera_recording)));
         items.add(new com.fadcam.ui.picker.OptionItem(
-                HardwareTriggerPrefs.ACTION_TOGGLE_RECORDING,
-                getString(R.string.hardware_trigger_action_toggle_recording)));
+                HardwareTriggerPrefs.ACTION_TOGGLE_CAMERA_RECORDING,
+                getString(R.string.hardware_trigger_action_toggle_camera_recording)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HardwareTriggerPrefs.ACTION_START_SCREEN_RECORDING,
+                getString(R.string.hardware_trigger_action_start_screen_recording)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HardwareTriggerPrefs.ACTION_STOP_SCREEN_RECORDING,
+                getString(R.string.hardware_trigger_action_stop_screen_recording)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HardwareTriggerPrefs.ACTION_TOGGLE_SCREEN_RECORDING,
+                getString(R.string.hardware_trigger_action_toggle_screen_recording)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HardwareTriggerPrefs.ACTION_START_MIC_RECORDING,
+                getString(R.string.hardware_trigger_action_start_mic_recording)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HardwareTriggerPrefs.ACTION_STOP_MIC_RECORDING,
+                getString(R.string.hardware_trigger_action_stop_mic_recording)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HardwareTriggerPrefs.ACTION_TOGGLE_MIC_RECORDING,
+                getString(R.string.hardware_trigger_action_toggle_mic_recording)));
         items.add(new com.fadcam.ui.picker.OptionItem(
                 HardwareTriggerPrefs.ACTION_TAKE_PHOTO,
                 getString(R.string.hardware_trigger_action_take_photo)));
@@ -524,12 +542,24 @@ public class HardwareTriggersFragment extends BaseFragment {
     private String actionLabel(String action) {
         if (action == null) return getString(R.string.hardware_trigger_action_none);
         switch (action) {
-            case HardwareTriggerPrefs.ACTION_START_RECORDING:
-                return getString(R.string.hardware_trigger_action_start_recording);
-            case HardwareTriggerPrefs.ACTION_STOP_RECORDING:
-                return getString(R.string.hardware_trigger_action_stop_recording);
-            case HardwareTriggerPrefs.ACTION_TOGGLE_RECORDING:
-                return getString(R.string.hardware_trigger_action_toggle_recording);
+            case HardwareTriggerPrefs.ACTION_START_CAMERA_RECORDING:
+                return getString(R.string.hardware_trigger_action_start_camera_recording);
+            case HardwareTriggerPrefs.ACTION_STOP_CAMERA_RECORDING:
+                return getString(R.string.hardware_trigger_action_stop_camera_recording);
+            case HardwareTriggerPrefs.ACTION_TOGGLE_CAMERA_RECORDING:
+                return getString(R.string.hardware_trigger_action_toggle_camera_recording);
+            case HardwareTriggerPrefs.ACTION_START_SCREEN_RECORDING:
+                return getString(R.string.hardware_trigger_action_start_screen_recording);
+            case HardwareTriggerPrefs.ACTION_STOP_SCREEN_RECORDING:
+                return getString(R.string.hardware_trigger_action_stop_screen_recording);
+            case HardwareTriggerPrefs.ACTION_TOGGLE_SCREEN_RECORDING:
+                return getString(R.string.hardware_trigger_action_toggle_screen_recording);
+            case HardwareTriggerPrefs.ACTION_START_MIC_RECORDING:
+                return getString(R.string.hardware_trigger_action_start_mic_recording);
+            case HardwareTriggerPrefs.ACTION_STOP_MIC_RECORDING:
+                return getString(R.string.hardware_trigger_action_stop_mic_recording);
+            case HardwareTriggerPrefs.ACTION_TOGGLE_MIC_RECORDING:
+                return getString(R.string.hardware_trigger_action_toggle_mic_recording);
             case HardwareTriggerPrefs.ACTION_TAKE_PHOTO:
                 return getString(R.string.hardware_trigger_action_take_photo);
             case HardwareTriggerPrefs.ACTION_SWITCH_CAMERA:

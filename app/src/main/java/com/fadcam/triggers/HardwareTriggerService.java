@@ -186,12 +186,24 @@ public class HardwareTriggerService extends AccessibilityService {
 
     private int performAction(String action) {
         switch (action) {
-            case HardwareTriggerPrefs.ACTION_START_RECORDING:
-                return startRecordingForCurrentMode();
-            case HardwareTriggerPrefs.ACTION_STOP_RECORDING:
-                return stopRecordingForCurrentMode();
-            case HardwareTriggerPrefs.ACTION_TOGGLE_RECORDING:
-                return toggleRecordingForCurrentMode();
+            case HardwareTriggerPrefs.ACTION_START_CAMERA_RECORDING:
+                return startRecording(TARGET_CAMERA);
+            case HardwareTriggerPrefs.ACTION_STOP_CAMERA_RECORDING:
+                return stopRecording(TARGET_CAMERA);
+            case HardwareTriggerPrefs.ACTION_TOGGLE_CAMERA_RECORDING:
+                return toggleRecording(TARGET_CAMERA);
+            case HardwareTriggerPrefs.ACTION_START_SCREEN_RECORDING:
+                return startRecording(TARGET_SCREEN);
+            case HardwareTriggerPrefs.ACTION_STOP_SCREEN_RECORDING:
+                return stopRecording(TARGET_SCREEN);
+            case HardwareTriggerPrefs.ACTION_TOGGLE_SCREEN_RECORDING:
+                return toggleRecording(TARGET_SCREEN);
+            case HardwareTriggerPrefs.ACTION_START_MIC_RECORDING:
+                return startRecording(TARGET_MIC);
+            case HardwareTriggerPrefs.ACTION_STOP_MIC_RECORDING:
+                return stopRecording(TARGET_MIC);
+            case HardwareTriggerPrefs.ACTION_TOGGLE_MIC_RECORDING:
+                return toggleRecording(TARGET_MIC);
             case HardwareTriggerPrefs.ACTION_TAKE_PHOTO:
                 return takePhoto();
             case HardwareTriggerPrefs.ACTION_SWITCH_CAMERA:
@@ -213,12 +225,12 @@ public class HardwareTriggerService extends AccessibilityService {
     }
 
     // ---------------------------------------------------------------------
-    // Mode-aware recording controls
+    // Explicit recording controls (Camera / Screen / Mic)
     // ---------------------------------------------------------------------
 
-    private String currentMode() {
-        return SharedPreferencesManager.getInstance(this).getCurrentRecordingMode();
-    }
+    private static final int TARGET_CAMERA = 0;
+    private static final int TARGET_SCREEN = 1;
+    private static final int TARGET_MIC = 2;
 
     private boolean isMicRecordingActive() {
         return MicRecordingState.isActive();
@@ -233,9 +245,9 @@ public class HardwareTriggerService extends AccessibilityService {
         return SharedPreferencesManager.getInstance(this).isRecordingInProgress();
     }
 
-    private boolean isRecordingActive(String mode) {
-        if (Constants.MODE_FADMIC.equals(mode)) return isMicRecordingActive();
-        if (Constants.MODE_FADREC.equals(mode)) return isScreenRecordingActive();
+    private boolean isRecordingActiveForTarget(int target) {
+        if (target == TARGET_MIC) return isMicRecordingActive();
+        if (target == TARGET_SCREEN) return isScreenRecordingActive();
         return isCameraRecordingActive();
     }
 
@@ -243,27 +255,39 @@ public class HardwareTriggerService extends AccessibilityService {
         return isCameraRecordingActive() || isScreenRecordingActive() || isMicRecordingActive();
     }
 
+    private boolean isAnyOtherRecordingActive(int target) {
+        if (target != TARGET_CAMERA && isCameraRecordingActive()) return true;
+        if (target != TARGET_SCREEN && isScreenRecordingActive()) return true;
+        return target != TARGET_MIC && isMicRecordingActive();
+    }
+
+    private static String targetName(int target) {
+        switch (target) {
+            case TARGET_SCREEN: return "screen";
+            case TARGET_MIC: return "mic";
+            default: return "camera";
+        }
+    }
+
     /**
-     * Start recording in the currently selected mode. Starting while a recording
-     * is already active is a safe no-op (no restart, no stacked sessions), and
-     * still reports the RECORDING end state so the configured active pattern
-     * confirms that something is recording.
+     * Start a specific recorder. Starting while any recording is already active
+     * is a safe no-op (no restart, no stacked sessions) and reports the RECORDING
+     * end state so the configured active pattern confirms something is recording.
      */
-    private int startRecordingForCurrentMode() {
-        String mode = currentMode();
-        if (isAnyRecordingActive()) {
-            if (isRecordingActive(mode)) {
-                FLog.d(TAG, "Start ignored: " + mode + " recording already active");
-            } else {
-                FLog.d(TAG, "Start ignored: another recording is active");
-            }
+    private int startRecording(int target) {
+        if (isRecordingActiveForTarget(target)) {
+            FLog.d(TAG, "Start ignored: " + targetName(target) + " recording already active");
             return OUTCOME_RECORDING;
         }
-        if (Constants.MODE_FADMIC.equals(mode)) {
+        if (isAnyRecordingActive()) {
+            FLog.d(TAG, "Start ignored: another recording is active");
+            return OUTCOME_RECORDING;
+        }
+        if (target == TARGET_MIC) {
             return dispatchMic(Constants.INTENT_ACTION_START_MIC_RECORDING)
                     ? OUTCOME_RECORDING : OUTCOME_SILENT;
         }
-        if (Constants.MODE_FADREC.equals(mode)) {
+        if (target == TARGET_SCREEN) {
             return launchScreenCaptureConsent();
         }
         // Camera (single or dual PiP)
@@ -281,26 +305,26 @@ public class HardwareTriggerService extends AccessibilityService {
     }
 
     /**
-     * Stop recording in the currently selected mode. Stopping when nothing is
-     * recording is a safe no-op; the resulting state (IDLE, or RECORDING when a
-     * different mode is still recording) still drives the end-state haptic.
+     * Stop a specific recorder. Stopping when that recorder is inactive is a
+     * safe no-op; the resulting state (IDLE, or RECORDING when another recorder
+     * is still active) still drives the end-state haptic.
      */
-    private int stopRecordingForCurrentMode() {
-        String mode = currentMode();
-        if (!isRecordingActive(mode)) {
-            FLog.d(TAG, "Stop ignored: " + mode + " recording is not active");
+    private int stopRecording(int target) {
+        if (!isRecordingActiveForTarget(target)) {
+            FLog.d(TAG, "Stop ignored: " + targetName(target) + " recording is not active");
             return isAnyRecordingActive() ? OUTCOME_RECORDING : OUTCOME_IDLE;
         }
-        if (Constants.MODE_FADMIC.equals(mode)) {
-            return dispatchMic(Constants.INTENT_ACTION_STOP_MIC_RECORDING)
-                    ? OUTCOME_IDLE : OUTCOME_SILENT;
+        boolean otherActive = isAnyOtherRecordingActive(target);
+        if (target == TARGET_MIC) {
+            if (!dispatchMic(Constants.INTENT_ACTION_STOP_MIC_RECORDING)) return OUTCOME_SILENT;
+            return otherActive ? OUTCOME_RECORDING : OUTCOME_IDLE;
         }
-        if (Constants.MODE_FADREC.equals(mode)) {
+        if (target == TARGET_SCREEN) {
             Intent stop = new Intent();
             stop.setComponent(new ComponentName(getPackageName(), SCREEN_RECORDING_SERVICE));
             stop.setAction(Constants.INTENT_ACTION_STOP_SCREEN_RECORDING);
             ContextCompat.startForegroundService(this, stop);
-            return OUTCOME_IDLE;
+            return otherActive ? OUTCOME_RECORDING : OUTCOME_IDLE;
         }
         SharedPreferencesManager spm = SharedPreferencesManager.getInstance(this);
         boolean dual = ServiceUtils.isServiceRunning(this, DualCameraRecordingService.class)
@@ -311,19 +335,18 @@ public class HardwareTriggerService extends AccessibilityService {
                 ? Constants.INTENT_ACTION_STOP_DUAL_RECORDING
                 : Constants.INTENT_ACTION_STOP_RECORDING);
         ContextCompat.startForegroundService(this, stop);
-        return OUTCOME_IDLE;
+        return otherActive ? OUTCOME_RECORDING : OUTCOME_IDLE;
     }
 
-    private int toggleRecordingForCurrentMode() {
-        String mode = currentMode();
-        if (isRecordingActive(mode)) {
-            return stopRecordingForCurrentMode();
+    private int toggleRecording(int target) {
+        if (isRecordingActiveForTarget(target)) {
+            return stopRecording(target);
         }
         if (isAnyRecordingActive()) {
             FLog.d(TAG, "Toggle ignored: another recording is active");
             return OUTCOME_RECORDING;
         }
-        return startRecordingForCurrentMode();
+        return startRecording(target);
     }
 
     private boolean dispatchMic(String action) {
@@ -445,16 +468,31 @@ public class HardwareTriggerService extends AccessibilityService {
     // Mute controls
     // ---------------------------------------------------------------------
 
-    private boolean isMutedForCurrentMode() {
+    /**
+     * Mute actions target the active recorder (Mic, Screen, Camera priority),
+     * or the app's selected recording mode when idle. They are never tied to a
+     * hard-coded mode.
+     */
+    private int resolveMuteTarget() {
+        if (isMicRecordingActive()) return TARGET_MIC;
+        if (isScreenRecordingActive()) return TARGET_SCREEN;
+        if (isCameraRecordingActive()) return TARGET_CAMERA;
+        String mode = SharedPreferencesManager.getInstance(this).getCurrentRecordingMode();
+        if (Constants.MODE_FADMIC.equals(mode)) return TARGET_MIC;
+        if (Constants.MODE_FADREC.equals(mode)) return TARGET_SCREEN;
+        return TARGET_CAMERA;
+    }
+
+    private boolean isMutedForTarget(int target) {
         SharedPreferencesManager spm = SharedPreferencesManager.getInstance(this);
-        String mode = currentMode();
-        if (Constants.MODE_FADMIC.equals(mode)) return MicRecordingState.isMuted();
-        if (Constants.MODE_FADREC.equals(mode)) return spm.isScreenRecordingMuted();
+        if (target == TARGET_MIC) return MicRecordingState.isMuted();
+        if (target == TARGET_SCREEN) return spm.isScreenRecordingMuted();
         return spm.isAudioMuted();
     }
 
     private int applyMuteAction(String action) {
-        boolean muted = isMutedForCurrentMode();
+        int target = resolveMuteTarget();
+        boolean muted = isMutedForTarget(target);
         boolean desired;
         switch (action) {
             case HardwareTriggerPrefs.ACTION_MUTE:
@@ -471,15 +509,14 @@ public class HardwareTriggerService extends AccessibilityService {
             default:
                 return OUTCOME_SILENT;
         }
-        if (!applyMuted(desired)) return OUTCOME_SILENT;
+        if (!applyMuted(target, desired)) return OUTCOME_SILENT;
         return desired ? OUTCOME_MUTED : OUTCOME_UNMUTED;
     }
 
-    private boolean applyMuted(boolean muted) {
+    private boolean applyMuted(int target, boolean muted) {
         SharedPreferencesManager spm = SharedPreferencesManager.getInstance(this);
-        String mode = currentMode();
         try {
-            if (Constants.MODE_FADMIC.equals(mode)) {
+            if (target == TARGET_MIC) {
                 MicRecordingState.setMuted(muted);
                 if (isMicRecordingActive()) {
                     Intent intent = new Intent(Constants.INTENT_ACTION_SET_MIC_MUTED);
@@ -489,7 +526,7 @@ public class HardwareTriggerService extends AccessibilityService {
                 }
                 return true;
             }
-            if (Constants.MODE_FADREC.equals(mode)) {
+            if (target == TARGET_SCREEN) {
                 spm.setScreenRecordingMuted(muted);
                 if (isScreenRecordingActive()) {
                     Intent intent = new Intent(Constants.INTENT_ACTION_SET_SCREEN_RECORDING_MUTE);

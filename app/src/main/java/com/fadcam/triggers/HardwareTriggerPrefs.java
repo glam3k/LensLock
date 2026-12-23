@@ -15,9 +15,19 @@ public final class HardwareTriggerPrefs {
     public static final String TRIGGER_BOTH_VOLUMES = "trigger_both_volumes";
 
     public static final String ACTION_NONE = "none";
-    public static final String ACTION_START_RECORDING = "start_recording";
-    public static final String ACTION_STOP_RECORDING = "stop_recording";
-    public static final String ACTION_TOGGLE_RECORDING = "toggle_recording";
+
+    public static final String ACTION_START_CAMERA_RECORDING = "start_camera_recording";
+    public static final String ACTION_STOP_CAMERA_RECORDING = "stop_camera_recording";
+    public static final String ACTION_TOGGLE_CAMERA_RECORDING = "toggle_camera_recording";
+
+    public static final String ACTION_START_SCREEN_RECORDING = "start_screen_recording";
+    public static final String ACTION_STOP_SCREEN_RECORDING = "stop_screen_recording";
+    public static final String ACTION_TOGGLE_SCREEN_RECORDING = "toggle_screen_recording";
+
+    public static final String ACTION_START_MIC_RECORDING = "start_mic_recording";
+    public static final String ACTION_STOP_MIC_RECORDING = "stop_mic_recording";
+    public static final String ACTION_TOGGLE_MIC_RECORDING = "toggle_mic_recording";
+
     public static final String ACTION_TAKE_PHOTO = "take_photo";
     public static final String ACTION_SWITCH_CAMERA = "switch_camera";
     public static final String ACTION_TOGGLE_TORCH = "toggle_torch";
@@ -109,9 +119,15 @@ public final class HardwareTriggerPrefs {
         if (action == null || ACTION_NONE.equals(action)) {
             return new String[0];
         }
-        if (ACTION_START_RECORDING.equals(action)
-                || ACTION_STOP_RECORDING.equals(action)
-                || ACTION_TOGGLE_RECORDING.equals(action)) {
+        if (ACTION_START_CAMERA_RECORDING.equals(action)
+                || ACTION_STOP_CAMERA_RECORDING.equals(action)
+                || ACTION_TOGGLE_CAMERA_RECORDING.equals(action)
+                || ACTION_START_SCREEN_RECORDING.equals(action)
+                || ACTION_STOP_SCREEN_RECORDING.equals(action)
+                || ACTION_TOGGLE_SCREEN_RECORDING.equals(action)
+                || ACTION_START_MIC_RECORDING.equals(action)
+                || ACTION_STOP_MIC_RECORDING.equals(action)
+                || ACTION_TOGGLE_MIC_RECORDING.equals(action)) {
             return new String[]{SLOT_RECORDING, SLOT_IDLE};
         }
         if (ACTION_SWITCH_CAMERA.equals(action)) {
