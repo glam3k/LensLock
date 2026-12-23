@@ -1,0 +1,266 @@
+# Hardware Triggers
+
+Optional global shortcuts that run LensLock actions from the hardware volume keys
+or when the screen turns off. They work while LensLock is in the background and,
+by design, on the lock screen. Everything here uses standard Android APIs
+(`AccessibilityService`, foreground services, broadcasts, `Vibrator`) and needs
+**no root**. The root build only adds a convenience button that enables the
+required settings via `su`; the standard build works after enabling things
+manually.
+
+- Settings screen: **Settings → Hardware Triggers**
+- Related: [Microphone Recording](mic-recording.md), [Media Index](media-index.md)
+
+---
+
+## Setup
+
+1. Open **Settings → Hardware Triggers**.
+2. Tap **Accessibility access** and enable **Hardware Triggers** in Android's
+   accessibility settings.
+3. Grant camera/microphone/notifications (and whatever else the actions you use
+   need).
+4. Optional: enable **Screenshot access** in Permissions & Access if you want the
+   Take screenshot trigger.
+5. Turn on **Enable hardware triggers** and map the triggers you want.
+
+The root build also shows **Root access** (status) and **Root setup**, which uses
+`su` to enable both accessibility services, grant app permissions, apply the
+all-files/overlay app-ops and whitelist battery optimization. None of that is
+required for the feature itself; it just replaces the manual steps.
+
+---
+
+## Triggers available
+
+| Trigger | How it fires | Notes |
+|---|---|---|
+| **Volume Down** | Press Volume Down twice within **420 ms** | The first press behaves normally (volume step); the second press is consumed when a mapping is set |
+| **Volume Up** | Press Volume Up twice within **420 ms** | Same as above |
+| **Both volumes** | Press Volume Up and Volume Down within **240 ms** of each other (either order) | Checked before the single-key double-tap match |
+| **Screen lock** | Display turns off (`Intent.ACTION_SCREEN_OFF`) | The physical power key is system-reserved and cannot be intercepted; this fires on screen-off, not on pressing power while the screen is already off |
+
+Details:
+
+- Auto-repeat key events (`repeatCount > 0`) are ignored.
+- A trigger only fires when the master **Enable hardware triggers** switch is on,
+  the accessibility service is enabled and that trigger is mapped to an action
+  other than **None**.
+- The service asks Android for key-event filtering
+  (`FLAG_REQUEST_FILTER_KEY_EVENTS`); the config XML uses
+  `canRequestFilterKeyEvents="true"` and no window-content access.
+
+---
+
+## Actions available
+
+Each trigger maps to one action:
+
+| Action | What it does |
+|---|---|
+| **None** | Trigger disabled; its haptic rows are hidden |
+| **Start recording** | Starts recording in the currently selected mode: Camera (single or Dual PiP), Screen or Mic. If anything is already recording it is a safe no-op and reports the **Recording** end state |
+| **Stop recording** | Stops the selected mode if active. If nothing is recording it is a safe no-op and reports the **Not recording** end state (or **Recording** if another mode is still recording) |
+| **Toggle recording** | Stops the selected mode when active; starts it when idle; no-op reporting **Recording** if a different mode is active |
+| **Take photo** | While a camera recording is running: asks the recording service to capture a photo. Otherwise captures a still through the CameraX photo activity (runs in its own task so LensLock's existing task is not brought forward) |
+| **Switch camera** | Idle: flips the saved lens between Back and Front for the next recording. Camera recording (single lens): swaps live without stopping the file. Dual camera selected: safe no-op (stays silent) |
+| **Toggle torch** | Toggles the torch via `TorchService` (or routes to the active recording service when LAN streaming is enabled) |
+| **Take screenshot** | Broadcasts to the screenshot accessibility service (`FadRecScreenshotAccessibilityService`). Requires Screenshot access to be enabled too, otherwise silent no-op |
+| **Lock device** | `performGlobalAction(GLOBAL_ACTION_LOCK_SCREEN)` (Android 9+); no-op if already locked |
+| **Open LensLock** | Launches the app normally. Does not bypass the lock screen |
+| **Mute microphone** | Sets the selected mode's mute state to muted (idempotent) |
+| **Unmute microphone** | Sets the selected mode's mute state to unmuted (idempotent) |
+| **Toggle microphone mute** | Flips the selected mode's mute state |
+
+### Mode-aware routing
+
+Recording, toggle and mute follow the app's currently selected recording mode:
+
+| Mode | Recording service | Muted state | Start behaviour |
+|---|---|---|---|
+| **Camera** (FadCam) | `RecordingService` or `DualCameraRecordingService` for Dual PiP | audio muted preference | Starts camera foreground service directly |
+| **Screen** (FadRec) | `ScreenRecordingService` | screen-recording muted preference | Launches Android's MediaProjection consent activity in a separate task; stays silent until recording actually starts |
+| **Mic** (FadMic) | `MicRecordingService` | `MicRecordingState` mute flag | Starts mic foreground service directly |
+
+Other action details:
+
+- **No foregrounding:** actions are dispatched directly to services or broadcast
+  receivers; no translucent activity is launched, so an existing LensLock task is
+  not pulled to the front. The only activity launches are Open LensLock (on
+  purpose), the MediaProjection consent flow and idle still-photo capture (the
+  latter two run in their own task).
+- **Safe no-ops:** starting while recording never restarts or stacks recorders,
+  and stopping while idle never starts a service or shows an error toast.
+- **Toggles:** toggle recording flips start/stop for the current mode; toggle
+  torch flips the torch; toggle mute flips mute.
+
+---
+
+## Haptics: end-state feedback
+
+Each trigger row in Settings can play an optional haptic confirmation when its
+action resolves. Haptics are **per resulting end state**, not one generic
+"success" buzz, so the pulse tells you what state the device ended in even when
+the request was a no-op.
+
+### Which outcomes have patterns
+
+| Action group | Outcome rows in Settings | Example |
+|---|---|---|
+| Start / Stop / Toggle recording | **Haptic · Recording**, **Haptic · Not recording** | Start while already recording still plays **Recording**; Stop while idle plays **Not recording** |
+| Switch camera | **Haptic · Back camera**, **Haptic · Front camera** | Tells you which lens is selected/active after the switch |
+| Mute / Unmute / Toggle mute | **Haptic · Muted**, **Haptic · Unmuted** | Pressing Mute when already muted confirms **Muted** |
+| Take photo, Toggle torch, Take screenshot, Lock device, Open LensLock | Single **Haptic feedback** row | Plays on successful dispatch |
+
+Assignment of outcomes:
+
+- Recording actions resolve to **Recording** whenever any recording is active
+  after the call (including already-recording no-ops and another mode still
+  recording), otherwise **Not recording**.
+- Mute actions resolve to the target state after applying the request.
+- Switch camera resolves to the resulting lens. Dual mode cannot switch and
+  stays silent.
+- Single-outcome actions stay silent when they cannot execute (screenshot access
+  disabled, lock action failed, screen-consent flow launched, exception).
+- Changing a trigger's action updates its haptic rows immediately; choosing
+  **None** hides them.
+
+### Pattern choices (per outcome row)
+
+| Pattern | Behaviour |
+|---|---|
+| **Off** | No feedback (default for every slot) |
+| **Tick** | Light predefined tick (`EFFECT_TICK`), repeated **1–5** times |
+| **Click** | Firmer predefined click (`EFFECT_CLICK`), repeated **1–5** times |
+| **Vibration** | One continuous vibration, **10–1000 ms** (default 80 ms) |
+
+- Picking Tick or Click opens a number wheel for the repeat count (1–5). Pulses
+  are spaced 90 ms (tick) or 130 ms (click).
+- Picking Vibration opens a number wheel for duration with a live preview button.
+- After choosing a pattern the configured pattern plays as a preview; the row
+  shows a summary such as `Click × 2` or `Vibration · 80 ms`.
+- Predefined Android `EFFECT_TICK` / `EFFECT_CLICK` effects are used on Android
+  10+; older API levels fall back to short one-shot vibrations.
+- All haptics respect the app-wide **Settings → Haptics** master switch. When that
+  master is off, nothing vibrates.
+- Legacy style values (`double_click`, `short_vibration`, `long_vibration`) are
+  mapped onto the current model on read.
+
+---
+
+## Recording pulse (Settings → Haptics)
+
+Separate from trigger feedback, an optional periodic tactile reminder can fire
+while something is recording. It lives in **Settings → Haptics → While recording**
+with two independent profiles:
+
+| Profile | Applies to |
+|---|---|
+| **Video recordings** | Camera (single + dual) and Screen recording |
+| **Audio recordings** | Microphone recording |
+
+Each profile has a pattern (Off / Tick / Click / Vibration with count or
+duration) and an **Interval** in seconds from **5–600 s** (default **30 s**). The
+interval row is visible only while the profile is enabled.
+
+Timing rules:
+
+- First pulse fires one full interval after recording actually starts (never
+  immediately).
+- Only counts while actively recording. **Pause** suspends the pending pulse;
+  **resume restarts** the interval from zero.
+- **Stop** or service destruction cancels the pending pulse.
+- Preview-only mode and failed starts do not arm the timer.
+- Changing the interval/pattern while recording reschedules from then on.
+- Respects the Haptics master switch. Runs on the recording process's main
+  looper (`Handler.postDelayed`), so no extra service or wake lock is needed.
+
+---
+
+## Lock screen and background
+
+- Enabled accessibility services stay bound across the keyguard, and volume-key
+  filtering receives hardware volume keys without LensLock being in front.
+- Starting recording uses foreground services. Accessibility services are
+  system-bound, so the platform permits background foreground-service starts.
+- The **Screen lock** trigger uses the screen-off broadcast; **Lock device** uses
+  `GLOBAL_ACTION_LOCK_SCREEN`.
+- Secure keyguard rules still apply: no action unlocks the device or bypasses
+  the lock screen, and secure surfaces/screenshots may be restricted by Android.
+- The power key is never delivered to accessibility services.
+
+---
+
+## Architecture and implementation
+
+| Component | Responsibility |
+|---|---|
+| `HardwareTriggerService` (`app/src/main/java/com/fadcam/triggers/`) | AccessibilityService. Filters volume keys in `onKeyEvent`, receives screen-off broadcasts, resolves timing and dispatches actions |
+| `HardwareTriggerPrefs` | `hardware_triggers` SharedPreferences: master switch, per-trigger actions, per-outcome haptic style/count/duration and legacy mapping |
+| `HardwareTriggersFragment` + `fragment_settings_hardware_triggers.xml` | Settings UI, dynamic outcome rows, pickers and previews |
+| `res/xml/hardware_trigger_service.xml` | Accessibility service capability declaration (key-event filtering, no window content) |
+| `HapticFeedbackPlayer` (`com.fadcam.haptics`) | Shared haptic playback (predefined ticks/clicks, repeated sequences, timed vibration), master-switch aware |
+| `RecordingHapticPulse`, `RecordingPulsePrefs` | Recording reminder scheduler and its two profiles |
+| Recording services | `RecordingService`, `DualCameraRecordingService`, `ScreenRecordingService`, `MicRecordingService` call the pulse scheduler on start/pause/resume/stop |
+| `ServiceUtils.isServiceRunning(Context, String)` | Class-name lookup so shared code can check full-flavor services without compile-time references |
+
+Flow:
+
+```
+KeyEvent (volume) ──► HardwareTriggerService.onKeyEvent
+                         ├─ timing / match trigger mapping
+                         └─ performAction(action) ──► outcome (Recording/Idle/…)
+                                                       ├─ dispatch service intent / broadcast / prefs
+                                                       └─ HapticFeedbackPlayer.play(outcome slot)
+
+ACTION_SCREEN_OFF ───► HardwareTriggerService screenOffReceiver
+                         └─ same performAction pipeline
+
+RecordingService / ScreenRecordingService / MicRecordingService
+  └─ start/pause/resume/stop ──► RecordingHapticPulse (interval timer)
+                                     └─ HapticFeedbackPlayer.play(profile slot)
+```
+
+Preference keys:
+
+- Per trigger: `trigger_volume_down_double`, `trigger_volume_up_double`,
+  `trigger_both_volumes`, `trigger_screen_lock`.
+- Per outcome slot, the haptic settings are stored under
+  `<slotKey>_haptic` (style), `<slotKey>_haptic_count`, `<slotKey>_haptic_duration_ms`.
+  Slot suffixes are `_recording`, `_idle`, `_camera_back`, `_camera_front`,
+  `_muted`, `_unmuted`; single-outcome actions use the trigger key itself.
+
+---
+
+## Permissions and special accesses
+
+None of these need root; they are normal Android consents/special accesses:
+
+- **Accessibility service** — required to read volume keys globally and to use
+  the lock-screen global action.
+- **Screenshot accessibility service** — required only for Take screenshot.
+- **Camera / Microphone / Notifications** — runtime permissions for recording
+  and photo actions.
+- **All files access** (`MANAGE_EXTERNAL_STORAGE`) — needed by the app's
+  Save/Move to Gallery destination, not by the trigger itself.
+- **Display over other apps** — needed by overlay-based features such as FadRec
+  annotations.
+- **Battery optimization whitelist** — optional reliability improvement.
+
+---
+
+## Known limitations
+
+- The physical power key is not available; the lock-screen mapping uses the
+  screen turning off instead.
+- Screen recording cannot start fully silently: Android requires MediaProjection
+  consent each session, which opens in its own task.
+- Idle still-photo capture uses the CameraX activity in a separate task because
+  it needs an activity lifecycle.
+- Toggle torch reports one generic success pattern because the actual torch
+  state is updated asynchronously by the camera service.
+- Switching camera in Dual mode is a silent no-op (there is no single "other"
+  lens).
+- Lockscreen and screen-off delivery, and camera/microphone capture while
+  locked, depend on the device's Android accessibility and foreground-service
+  policies; verify on the target device.

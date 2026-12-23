@@ -25,6 +25,7 @@ Central hub for LensLock documentation, guides and development resources.
 - [Animation Components](architecture/animations.md) — Canvas scenes, the shared clock, and reuse rules.
 
 ### Video Recording
+- [Hardware Triggers](architecture/hardware-triggers.md) — Volume-key and screen-off shortcuts, end-state haptics and the recording reminder pulse.
 - [Dual Camera](architecture/dual-camera.md) — Overview of the dual camera recording system.
 - [Hybrid MP4](architecture/hybrid-mp4.md) — The crash-safe Hybrid MP4 recording pipeline.
 - [Microphone Recording](architecture/mic-recording.md) — Audio-only mode, fragmented AAC/MP4 capture, storage and playback.
