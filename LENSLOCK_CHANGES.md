@@ -16,7 +16,7 @@ the name, logo and product surface are LensLock's.
 | `default` | Camera recording only. No screen/mic recording, motion, forensics, editor, or downloadable engines. Downloadable-assets UI is hidden. | `./gradlew assembleDefaultDebug` |
 | `full` | Camera + screen recording (FadRec) + microphone mode (FadMic), motion detection, digital forensics, Faditor, dual camera, downloadable engines/models. | `./gradlew assembleFullDebug` |
 
-Debug builds install as `com.lenslock.beta`. Release installs as `com.lenslock`.
+Root debug builds install as `com.lenslock.root.beta`. Release installs as `com.lenslock.root`.
 (The Java namespace stays `com.fadcam`; the applicationId is LensLock-owned, so it no
 longer collides with upstream FadCam.)
 
@@ -45,18 +45,20 @@ flavor.
 
 ## Root capabilities
 
-- `MagiskRootManager` / `RootManager` — `su -c` execution with `su` path detection.
-- `VolumeDoubleTapService` (Kotlin) — accessibility service for double-tap volume
-  triggers. The module now applies the Kotlin plugin.
-- Trigger actions map to recording start/stop/camera switch intents.
+- `RootManager` — `su -c` execution with `su` path detection.
+- `HardwareTriggerService` — accessibility volume/screen-off triggers with mappings
+  for recording, camera, torch, screenshot, lock, mute and open-app.
+- Root setup under Settings → Advanced → Hardware Triggers grants setup permissions
+  and enables the accessibility services.
+- Start/stop/toggle and mute routing follows the active Camera, Screen or Mic mode.
 
-Root features are scaffolded; they are not wired into the main UI yet.
+Root features remain opt-in; the default app behavior is unchanged when root is absent.
 
 ---
 
 ## Storage
 
-Recordings use the app-private tree (`Android/data/<package>/files/LensLock/`)
+Recordings use the app-private tree (`Android/data/<package>/files/LensLockRoot/`)
 or a user-selected SAF tree. There is no public `Downloads/LensLock` default.
 
 ---
