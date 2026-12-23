@@ -2690,6 +2690,16 @@ Licensed under GPL-3.0</string>
     <string name="hardware_trigger_volume_up_subtitle">Double-press Volume Up</string>
     <string name="hardware_trigger_both_title">Both volumes</string>
     <string name="hardware_trigger_both_subtitle">Press Volume Up and Down together</string>
+    <string name="hardware_root_title">Root access</string>
+    <string name="hardware_root_subtitle">Tap to check Magisk root for privileged actions</string>
+    <string name="hardware_root_available">Rooted</string>
+    <string name="hardware_root_unavailable">No root</string>
+    <string name="hardware_root_checking">Checking…</string>
+    <string name="hardware_root_setup_title">Root setup</string>
+    <string name="hardware_root_setup_subtitle">Enable accessibility and grant setup permissions via Magisk</string>
+    <string name="hardware_root_setup_applying">Applying…</string>
+    <string name="hardware_root_setup_done">Applied</string>
+    <string name="hardware_root_setup_failed">Failed</string>
     <string name="hardware_triggers_footer">Global volume-button shortcuts work while LensLock is in the background. Use Allow while locked to decide whether they also fire on the lock screen.</string>
     <string name="hardware_trigger_screenshot_needs_access">Enable screenshot access in Permissions &amp; Access first.</string>
     <string name="hardware_trigger_service_needed">Enable Hardware Triggers in Accessibility settings to use these mappings.</string>

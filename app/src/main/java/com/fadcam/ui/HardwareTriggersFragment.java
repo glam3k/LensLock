@@ -13,6 +13,7 @@ import androidx.annotation.Nullable;
 
 import com.fadcam.R;
 import com.fadcam.haptics.HapticFeedbackPlayer;
+import com.fadcam.root.RootManager;
 import com.fadcam.triggers.HardwareTriggerPrefs;
 import com.fadcam.triggers.HardwareTriggerService;
 
@@ -91,6 +92,7 @@ public class HardwareTriggersFragment extends BaseFragment {
 
     private LensSwitch masterSwitch;
     private TextView accessibilityStatus;
+    private TextView rootStatus;
     private final TextView[] triggerValues = new TextView[TRIGGER_KEYS.length];
     private final View[] hapticPrimaryRows = new View[TRIGGER_KEYS.length];
     private final View[] hapticSecondaryRows = new View[TRIGGER_KEYS.length];
@@ -115,6 +117,7 @@ public class HardwareTriggersFragment extends BaseFragment {
 
         masterSwitch = view.findViewById(R.id.switch_hardware_triggers);
         accessibilityStatus = view.findViewById(R.id.status_hardware_accessibility);
+        rootStatus = view.findViewById(R.id.status_hardware_root);
 
         masterSwitch.setChecked(HardwareTriggerPrefs.isEnabled(requireContext()));
         View masterRow = view.findViewById(R.id.row_hardware_master);
@@ -135,6 +138,16 @@ public class HardwareTriggersFragment extends BaseFragment {
         if (accessibilityRow != null) {
             accessibilityRow.setOnClickListener(v ->
                     startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
+        }
+
+        View rootRow = view.findViewById(R.id.row_hardware_root);
+        if (rootRow != null) {
+            rootRow.setOnClickListener(v -> checkRoot());
+        }
+
+        View rootSetupRow = view.findViewById(R.id.row_hardware_root_setup);
+        if (rootSetupRow != null) {
+            rootSetupRow.setOnClickListener(v -> runRootSetup());
         }
 
         for (int i = 0; i < TRIGGER_KEYS.length; i++) {
@@ -508,7 +521,7 @@ public class HardwareTriggersFragment extends BaseFragment {
     }
 
     // ---------------------------------------------------------------------
-    // Header / value rendering
+    // Header / root setup / value rendering
     // ---------------------------------------------------------------------
 
     private void refresh() {
@@ -527,6 +540,55 @@ public class HardwareTriggersFragment extends BaseFragment {
                     HardwareTriggerPrefs.getAction(requireContext(), TRIGGER_KEYS[i]));
         }
         refreshHapticRows();
+    }
+
+    private void checkRoot() {
+        if (rootStatus == null) return;
+        rootStatus.setText(R.string.hardware_root_checking);
+        rootStatus.setTextColor(0xFFFFA726);
+        RootManager.getInstance(requireContext()).checkAsync((available, detail) -> {
+            if (!isAdded() || getActivity() == null) return;
+            requireActivity().runOnUiThread(() -> {
+                if (rootStatus == null) return;
+                rootStatus.setText(available
+                        ? R.string.hardware_root_available
+                        : R.string.hardware_root_unavailable);
+                rootStatus.setTextColor(available ? 0xFF4CAF50 : 0xFFFF5252);
+            });
+        });
+    }
+
+    private void runRootSetup() {
+        if (rootStatus == null) return;
+        rootStatus.setText(R.string.hardware_root_setup_applying);
+        rootStatus.setTextColor(0xFFFFA726);
+        String pkg = requireContext().getPackageName();
+        String triggerComponent = pkg + "/com.fadcam.triggers.HardwareTriggerService";
+        String screenshotComponent = pkg + "/com.fadcam.service.FadRecScreenshotAccessibilityService";
+        new Thread(() -> {
+            RootManager root = RootManager.getInstance(requireContext());
+            RootManager.Result triggers = root.enableAccessibilityService(triggerComponent);
+            RootManager.Result screenshots = root.enableAccessibilityService(screenshotComponent);
+            RootManager.Result perms = root.grantSetupPermissions(
+                    pkg,
+                    android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU);
+            boolean ok = triggers.isSuccess() && screenshots.isSuccess()
+                    && perms.stdout != null && perms.stdout.contains("ROOT_SETUP_OK");
+            if (getActivity() == null) return;
+            requireActivity().runOnUiThread(() -> {
+                if (rootStatus == null) return;
+                if (ok) {
+                    rootStatus.setText(R.string.hardware_root_setup_done);
+                    rootStatus.setTextColor(0xFF4CAF50);
+                    if (masterSwitch != null) masterSwitch.setChecked(true);
+                    HardwareTriggerPrefs.setEnabled(requireContext(), true);
+                    refresh();
+                } else {
+                    rootStatus.setText(R.string.hardware_root_setup_failed);
+                    rootStatus.setTextColor(0xFFFF5252);
+                }
+            });
+        }, "root-setup").start();
     }
 
     private void setValue(TextView view, String action) {

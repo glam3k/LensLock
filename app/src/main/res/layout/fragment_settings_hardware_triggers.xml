@@ -104,6 +104,30 @@
                         android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
                 </LinearLayout>
+                <View style="@style/SettingsDivider" />
+
+                <LinearLayout android:id="@+id/row_hardware_root" style="@style/SettingsGroupRow">
+                    <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_lock" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_root_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_root_subtitle" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/status_hardware_root" style="@style/SettingsRowStatus" />
+                </LinearLayout>
+                <View style="@style/SettingsDivider" />
+
+                <LinearLayout android:id="@+id/row_hardware_root_setup" style="@style/SettingsGroupRow">
+                    <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_settings" />
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_root_setup_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_root_setup_subtitle" />
+                    </LinearLayout>
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_arrow_right"
+                        app:tint="@android:color/darker_gray" />
+                </LinearLayout>
             </LinearLayout>
 
             <TextView
