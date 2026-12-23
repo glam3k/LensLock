@@ -9,7 +9,6 @@ public class MotionSettings {
     private final int debounceMs;
     private final int postRollMs;
     private final int preRollSeconds;
-    private final boolean autoTorchEnabled;
 
     public MotionSettings(
         boolean enabled,
@@ -19,8 +18,7 @@ public class MotionSettings {
         int analysisResolution,
         int debounceMs,
         int postRollMs,
-        int preRollSeconds,
-        boolean autoTorchEnabled
+        int preRollSeconds
     ) {
         this.enabled = enabled;
         this.triggerMode = triggerMode;
@@ -30,7 +28,6 @@ public class MotionSettings {
         this.debounceMs = debounceMs;
         this.postRollMs = postRollMs;
         this.preRollSeconds = preRollSeconds;
-        this.autoTorchEnabled = autoTorchEnabled;
     }
 
     public boolean isEnabled() {
@@ -63,9 +60,5 @@ public class MotionSettings {
 
     public int getPreRollSeconds() {
         return preRollSeconds;
-    }
-
-    public boolean isAutoTorchEnabled() {
-        return autoTorchEnabled;
     }
 }

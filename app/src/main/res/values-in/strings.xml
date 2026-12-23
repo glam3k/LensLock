@@ -635,13 +635,6 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="settings_haptics_reset_confirm_message">Kembalikan semua pengaturan getaran ke default?</string>
     <string name="settings_haptics_no_vibrator">Perangkat ini tidak memiliki motor getaran, jadi umpan balik haptik tidak tersedia.</string>
     <string name="settings_haptics_reset_confirm_title">Atur ulang haptik?</string>
-    <string name="settings_haptics_torch_preset_helper">Denyut ganda saat senter menyala/mati — kuat dulu saat menyala, lembut dulu saat mati. Atau pilih panjang denyut kustom.</string>
-    <string name="settings_haptics_torch_custom_footer">Panjang setiap denyut. Default: 90 dan 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">Detak ke-2 (ms)</string>
-    <string name="settings_haptics_torch_beat1">Detak ke-1 (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Panjang denyut senter</string>
-    <string name="settings_haptics_torch_title">Pintasan senter</string>
     <string name="settings_haptics_ui_title">Tombol &amp; kontrol</string>
     <string name="settings_haptics_ui_subtitle">Senter, ganti kamera, jeda/lanjut, tekan lama dan sentuhan kartu</string>
     <string name="settings_haptics_picker_title">Pemilih angka</string>
@@ -714,11 +707,6 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="recording_notification_title">Notifikasi Perekaman</string>
     <string name="notification_video_recording_progress_description">Perekaman sedang berlangsung</string>
     <string name="notification_video_recording_paused_description">Perekaman dijeda</string>
-    <string name="torch_options_title">Opsi Senter</string>
-    <string name="torch_back">Senter Belakang</string>
-    <string name="torch_front">Senter Depan</string>
-    <string name="torch_recording_note">Tidak dapat mengubah senter saat merekam</string>
-    <string name="torch_both">Kedua Senter</string>
     <string name="setting_debug_title">Pencatatan Debug</string>
     <string name="note_debug_detailed">Saat diaktifkan, LensLock menulis file HTML log debug (LensLock_debug.html) ke folder Downloads/ publik. Bagikan file ini saat melaporkan masalah. Matikan untuk menghentikan penulisan di masa mendatang.\nCatatan: Pencatatan debug dapat menambah beban kinerja selama perekaman — biarkan nonaktif kecuali Anda sedang memecahkan masalah.</string>
     <!-- Watermark unified strings -->
@@ -746,9 +734,6 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="watermark_custom_text_empty">Belum diatur</string>
     <string name="helper_watermark_custom_text">Tambahkan baris teks kustom yang akan muncul di bawah stempel waktu dan lokasi (jika diaktifkan) pada tanda air Anda.\n\nContoh: ABC-1234 (dashcam), Kamera #3, Aula Konferensi A</string>
     <!-- End watermark unified strings -->
-    <string name="torch_shortcut_short_label">Senter</string>
-    <string name="torch_shortcut_long_label">Aktifkan/Nonaktifkan Senter</string>
-    <string name="torch_shortcut_disabled">Pengalih senter saat ini tidak tersedia</string>
     <string name="widgets_pin_unsupported">Penyematan widget tidak didukung oleh launcher Anda.</string>
     <string name="widget_clock_title">Widget jam</string>
     <string name="widget_label_clock">Jam</string>
@@ -877,7 +862,6 @@ Tips: Dengan H.265 (HEVC), Anda dapat menggunakan sekitar setengah bitrate H.264
     <string name="shortcut_purpose_start_dual">Pintasan ini memulai perekaman kamera dual (PiP).</string>
     <string name="shortcut_purpose_stop">Pintasan ini menghentikan perekaman saat ini.</string>
     <string name="shortcut_purpose_toggle">Satu pintasan dinamis yang memulai atau menghentikan perekaman dengan kamera default — gunakan pintasan Mulai dan Hentikan terpisah untuk kontrol manual.</string>
-    <string name="shortcut_purpose_torch">Pintasan ini mengaktifkan/menonaktifkan senter.</string>
     <string name="shortcut_purpose_photo">Pintasan ini mengambil foto kamera belakang dan menyimpannya ke lokasi Photos.</string>
     <string name="shortcut_purpose_photo_front">Pintasan ini mengambil foto kamera depan dan menyimpannya ke lokasi Photos.</string>
     <string name="shortcut_purpose_screenshot">Pintasan ini mengambil tangkapan layar dan menyimpannya ke lokasi Photos (Aktifkan izin Aksesibilitas dari Pengaturan > Privasi > Aksesibilitas).</string>
@@ -1707,18 +1691,15 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <string name="fullscreen_focus_on">Fokus: AKTIF</string>
     <string name="fullscreen_focus_off">Fokus: MATI</string>
     <string name="fullscreen_camera_switch">Beralih kamera</string>
-    <string name="fullscreen_torch">Senter</string>
     <string name="fullscreen_focus_toggle">Alihkan fokus ketuk</string>
     <string name="fullscreen_label_switch">Beralih</string>
     <string name="fullscreen_label_mirror">Balik Video</string>
-    <string name="fullscreen_label_torch">Senter</string>
     <string name="fullscreen_label_shot">Foto</string>
     <string name="front_video_mirror_enable">Aktifkan balik video depan</string>
     <string name="front_video_mirror_disable">Nonaktifkan balik video depan</string>
     <string name="preview_dual_not_supported">Pratinjau-saja berfungsi pada kamera depan/belakang saja</string>
     <string name="preview_enable_hint">Tahan untuk membangunkan kamera</string>
     <string name="fadrec_preview_enable_hint">Tahan untuk menampilkan pratinjau</string>
-    <string name="torch_unavailable">Senter tidak tersedia untuk kamera ini</string>
 
     <!-- Motion Lab -->
     <string name="motion_lab_title">Lab Gerakan</string>
@@ -1758,8 +1739,6 @@ Apakah Anda ingin beralih ke H.264 dan mulai merekam?</string>
     <string name="motion_lab_pre_roll_hint">Berapa detik sebelum pemicu yang coba kita sertakan. Contoh: jika seseorang muncul tiba-tiba, pre-roll membantu menyertakan momen tepat sebelum masuk. Pertahankan sekitar 2 d untuk sebagian besar ruangan.</string>
     <string name="motion_lab_set_value_row_title">Atur nilai</string>
     <string name="motion_lab_set_value_row_subtitle">Nilai saat ini: %1$d</string>
-    <string name="motion_lab_auto_torch">Senter Otomatis saat Motion</string>
-    <string name="motion_lab_auto_torch_helper">Menyalakan senter saat perekaman dimulai dari motion, dan mematikan saat perekaman dijeda. Berguna untuk ruangan gelap.</string>
     <string name="motion_lab_debug_title">Monitor Motion Langsung</string>
     <string name="motion_lab_debug_state_placeholder">Status: -</string>
     <string name="motion_lab_debug_score_placeholder">Skor raw/halus: -</string>
@@ -1936,16 +1915,6 @@ Catatan: Setidaknya satu metode keluar harus tetap diaktifkan untuk mencegah ter
     <string name="mini_app_coming_soon_desc">Fitur ini akan tersedia di masa mendatang</string>
 
     <!-- Torch Tool -->
-    <string name="mini_app_torch_title">Senter</string>
-    <string name="mini_app_torch_desc">Senter LED dengan pola</string>
-    <string name="mini_app_torch_patterns_title">Pola Flash</string>
-    <string name="torch_pattern_steady">Stabil</string>
-    <string name="torch_pattern_strobe">Strobo</string>
-    <string name="torch_status_on">AKTIF</string>
-    <string name="torch_status_off">Mati</string>
-    <string name="torch_tap_to_enable">Ketuk untuk menyalakan</string>
-    <string name="torch_screen_light_label">Cahaya Layar</string>
-    <string name="torch_screen_light_desc">Overlay putih layar penuh</string>
 
     <!-- Compass Tool -->
     <string name="mini_app_compass_title">Kompas</string>
@@ -1972,7 +1941,6 @@ Catatan: Setidaknya satu metode keluar harus tetap diaktifkan untuk mencegah ter
     <string name="button_close">Tutup</string>
     <string name="button_copy">Salin</string>
     <string name="button_scan_again">Pindai Lagi</string>
-    <string name="button_torch">Senter</string>
     <string name="button_gallery">Jelajahi Galeri</string>
     <string name="button_share">Bagikan</string>
     <string name="qr_result_scanned_label">Dipindai</string>
@@ -1984,37 +1952,8 @@ Catatan: Setidaknya satu metode keluar harus tetap diaktifkan untuk mencegah ter
     <string name="pattern_sos_desc">Pola kode Morse SOS: 3 pendek + 3 panjang + 3 flash pendek</string>
 
     <!-- Torch Auto-off Timer -->
-    <string name="torch_timer_label">Timer Mati Otomatis</string>
-    <string name="torch_timer_desc">Senter mati otomatis setelah waktu yang ditetapkan</string>
-    <string name="torch_timer_off">Mati</string>
-    <string name="torch_timer_picker_helper">Timer hanya dimulai saat senter menyala</string>
-    <string name="torch_timer_cancel">Batalkan Timer</string>
-    <string name="torch_timer_30s">30 detik</string>
-    <string name="torch_timer_1m">1 menit</string>
-    <string name="torch_timer_2m">2 menit</string>
-    <string name="torch_timer_5m">5 menit</string>
-    <string name="torch_timer_10m">10 menit</string>
-    <string name="torch_timer_15m">15 menit</string>
-    <string name="torch_timer_30m">30 menit</string>
-    <string name="torch_timer_1h">1 jam</string>
 
     <!-- Torch Custom Timer -->
-    <string name="torch_timer_custom_title">Atur Timer Kustom</string>
-    <string name="torch_timer_custom_unit_helper">Pilih unit waktu</string>
-    <string name="torch_timer_custom_hint">Masukkan durasi</string>
-    <string name="torch_timer_custom_minutes_example">mis., 5 untuk 5 menit</string>
-    <string name="torch_timer_custom_hours_example">mis., 2 untuk 2 jam</string>
-    <string name="torch_timer_custom_apply">Terapkan</string>
-    <string name="torch_timer_custom_error_positive">Durasi harus lebih dari 0</string>
-    <string name="torch_timer_custom_error_invalid">Angka tidak valid</string>
-    <string name="torch_timer_custom_duration">Durasi Kustom</string>
-    <string name="torch_custom_unit_seconds">Detik</string>
-    <string name="torch_custom_unit_minutes">Menit</string>
-    <string name="torch_custom_unit_hours">Jam</string>
-    <string name="torch_notification_channel_name">Senter Aktif</string>
-    <string name="torch_notification_channel_desc">Notifikasi saat senter menyala</string>
-    <string name="torch_notification_title">Senter menyala</string>
-    <string name="torch_notification_text">Ketuk untuk mematikan</string>
     <string name="qr_scanner_hint">Arahkan kamera ke QR atau barcode</string>
     <string name="qr_scanner_camera_permission_required">Izin kamera diperlukan</string>
     <string name="qr_scanner_copied">Disalin ke clipboard</string>
@@ -2066,7 +2005,6 @@ Dukungan otomasi berbasis intent (Tasker, MacroDroid, dll.) untuk memicu Aplikas
 
     <string name="remote_init_segment">Segmen Inisialisasi</string>
 
-    <string name="remote_torch_toggle">Alihkan Senter</string>
 
     <string name="remote_post_requests_remote_control">Permintaan POST (Kontrol Jarak Jauh)</string>
 
@@ -2680,8 +2618,6 @@ Milikmu selamanya.</string>
     <string name="onboarding_cred_open">Sumber terbuka</string>
     <string name="onboarding_cred_ads">Tanpa iklan</string>
     <string name="onboarding_cred_track">Tanpa pelacak</string>
-    <string name="onboarding_mini_torch">Senter</string>
-    <string name="onboarding_mini_torch_desc">Senter, strobo, dan mode SOS.</string>
     <string name="onboarding_mini_qr">Pemindai QR</string>
     <string name="onboarding_mini_qr_desc">Pindai kode QR dan simpan hasil pindai ke Rekaman.</string>
     <string name="onboarding_permissions_kicker">AKSES // DIPERLUKAN</string>

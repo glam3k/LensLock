@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Quick-action plate (default / fullscreen).
      Deliberately the same construction as control_button_bg, the plate used by the
-     torch / camera-switch row directly below. Those buttons already sit correctly on
+     camera-switch row directly below. Those buttons already sit correctly on
      the black preview, so sharing the recipe is what makes the two rows read as one
      control family instead of two different paint jobs:
 

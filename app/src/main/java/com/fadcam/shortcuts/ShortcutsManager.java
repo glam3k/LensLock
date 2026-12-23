@@ -21,7 +21,6 @@ import java.util.List;
  */
 public class ShortcutsManager {
 
-    public static final String ID_TORCH = "torch_toggle";
     public static final String ID_TOGGLE = "record_toggle";
     public static final String ID_START = "record_start";
     public static final String ID_START_FRONT = "record_start_front";
@@ -287,18 +286,6 @@ public class ShortcutsManager {
                 ctx.getString(com.fadcam.R.string.shortcut_camera_switch_long)
             )
         );
-        // Torch
-        list.add(
-            buildShortcut(
-                ID_TORCH,
-                new Intent(Intent.ACTION_VIEW).setClassName(
-                    ctx,
-                    "com.fadcam.TorchToggleActivity"
-                ),
-                com.fadcam.R.drawable.flashlight_shortcut,
-                ctx.getString(com.fadcam.R.string.torch_shortcut_short_label)
-            )
-        );
         // Photo
         list.add(
             buildShortcut(
@@ -383,20 +370,6 @@ public class ShortcutsManager {
                         com.fadcam.R.drawable.toggle_recording_shortcut,
                         ctx.getString(
                             com.fadcam.R.string.shortcut_toggle_recording
-                        )
-                    )
-                );
-
-                pinned.add(
-                    buildShortcutForPin(
-                        ID_TORCH,
-                        new Intent(Intent.ACTION_VIEW).setClassName(
-                            ctx,
-                            "com.fadcam.TorchToggleActivity"
-                        ),
-                        com.fadcam.R.drawable.flashlight_shortcut,
-                        ctx.getString(
-                            com.fadcam.R.string.torch_shortcut_short_label
                         )
                     )
                 );

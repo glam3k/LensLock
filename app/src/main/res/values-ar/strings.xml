@@ -287,7 +287,6 @@ Licensed under GPL-3.0</string>
     <string name="auto_delete_never">أبدًا (حذف يدوي)</string>
     <string name="auto_delete_save_setting">حفظ</string>
     <string name="trash_select_all">تحديد الكل</string>
-    <string name="torch_options_title">خيارات الفلاش</string>
     <string name="notification_preset_default">الافتراضي (تسجيل)</string>
     <string name="notification_preset_system_update">تحديث النظام</string>
     <string name="notification_preset_downloading">جاري التنزيل</string>
@@ -1314,13 +1313,6 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">استعادة كل إعدادات الاهتزاز إلى الافتراضي؟</string>
     <string name="settings_haptics_no_vibrator">هذا الجهاز لا يحتوي على محرك اهتزاز، لذا التغذية اللمسية غير متاحة.</string>
     <string name="settings_haptics_reset_confirm_title">إعادة ضبط الاهتزازات؟</string>
-    <string name="settings_haptics_torch_preset_helper">نبضتان عند تشغيل الفلاش أو إيقافه — قوية أولاً عند التشغيل، ناعمة أولاً عند الإيقاف. أو اختر طول نبضة مخصصاً.</string>
-    <string name="settings_haptics_torch_custom_footer">طول كل نبضة. الافتراضي: 90 و 70 مللي ثانية.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d مللي ثانية</string>
-    <string name="settings_haptics_torch_beat2">النبضة الثانية (مللي ثانية)</string>
-    <string name="settings_haptics_torch_beat1">النبضة الأولى (مللي ثانية)</string>
-    <string name="settings_haptics_torch_custom_title">أطوال نبض الفلاش</string>
-    <string name="settings_haptics_torch_title">اختصار الفلاش</string>
     <string name="settings_haptics_ui_title">الأزرار وعناصر التحكم</string>
     <string name="settings_haptics_ui_subtitle">الفلاش، تبديل الكاميرا، إيقاف مؤقت/استئناف، ضغط مطوّل ولمسات البطاقات</string>
     <string name="settings_haptics_picker_title">منتقي الأرقام</string>
@@ -1405,15 +1397,11 @@ Licensed under GPL-3.0</string>
     <string name="switched_rear_camera">تم التبديل إلى الكاميرا الخلفية</string>
 
 
-    <string name="torch_back">فلاش خلفي</string>
-
-    <string name="torch_front">فلاش أمامي</string>
 
 
 
-    <string name="torch_recording_note">لا يمكن تغيير الفلاش أثناء التسجيل</string>
 
-    <string name="torch_both">كلا الفلاشين</string>
+
 
     <string name="note_debug_detailed">عند التمكين، يكتب LensLock ملف سجل تصحيح HTML (LensLock_debug.html) في مجلد التنزيلات العام/LensLock/. شارك هذا الملف عند الإبلاغ عن مشاكل. أوقف لإيقاف الكتابات المستقبلية.\nملاحظة: قد يضيف تسجيل التصحيح عبئًا على الأداء أثناء التسجيل — أبقه معطلًا إلا إذا كنت تستكشف مشكلة.</string>
 
@@ -1468,11 +1456,8 @@ Licensed under GPL-3.0</string>
     <string name="helper_watermark_custom_text">أضف سطر نص مخصص سيظهر أسفل الطابع الزمني والموقع (إذا مفعّل) في علامتك المائية.\n\nأمثلة: ABC-1234 (كاميرا سيارة)، كاميرا #3، قاعة المؤتمرات A</string>
 
 
-    <string name="torch_shortcut_short_label">الفلاش</string>
 
-    <string name="torch_shortcut_long_label">تبديل الفلاش</string>
 
-    <string name="torch_shortcut_disabled">تبديل الفلاش غير متاح حاليًا</string>
 
 
     <string name="widgets_pin_unsupported">تثبيت الأدوات غير مدعوم من مشغل التطبيقات.</string>
@@ -1722,7 +1707,6 @@ Licensed under GPL-3.0</string>
 
     <string name="shortcut_purpose_toggle">اختصار ديناميكي واحد يبدأ أو يوقف التسجيل باستخدام الكاميرا الافتراضية — استخدم اختصاري البدء والإيقاف المنفصلين للتحكم اليدوي.</string>
 
-    <string name="shortcut_purpose_torch">يبدّل هذا الاختصار الفلاش.</string>
 
     <string name="shortcut_purpose_photo">يلتقط هذا الاختصار صورة بالكاميرا الخلفية ويحفظها في موقع Photos.</string>
 
@@ -2978,7 +2962,6 @@ Licensed under GPL-3.0</string>
 
     <string name="fullscreen_camera_switch">تبديل الكاميرا</string>
 
-    <string name="fullscreen_torch">الفلاش</string>
 
     <string name="fullscreen_focus_toggle">تبديل التركيز بالنقر</string>
 
@@ -2986,7 +2969,6 @@ Licensed under GPL-3.0</string>
 
     <string name="fullscreen_label_mirror">قلب الفيديو</string>
 
-    <string name="fullscreen_label_torch">الفلاش</string>
 
     <string name="fullscreen_label_shot">لقطة</string>
 
@@ -3005,7 +2987,6 @@ Licensed under GPL-3.0</string>
     <string name="fadrec_preview_enable_hint">اضغط مطولاً لإظهار المعاينة</string>
 
 
-    <string name="torch_unavailable">الفلاش غير متاح لهذه الكاميرا</string>
 
     <string name="motion_lab_title">مختبر الحركة</string>
 
@@ -3076,9 +3057,7 @@ Licensed under GPL-3.0</string>
 
     <string name="motion_lab_set_value_row_subtitle">القيمة الحالية: %1$d</string>
 
-    <string name="motion_lab_auto_torch">فلاش تلقائي عند الحركة</string>
 
-    <string name="motion_lab_auto_torch_helper">يشغل الفلاش عند بدء التسجيل من الحركة، ويطفئه عند إيقاف التسجيل مؤقتًا. مفيد للغرف المظلمة.</string>
 
     <string name="motion_lab_debug_title">مراقب الحركة المباشر</string>
 
@@ -3357,9 +3336,6 @@ Licensed under GPL-3.0</string>
     <string name="mini_apps_reorder_footer">اضغط مع الاستمرار على المقبض واسحب لإعادة الترتيب. استخدم −/+ لاختيار عدد التطبيقات المعروضة في الشريط الجانبي الرئيسي. تُطبَّق التغييرات فورًا.</string>
     <string name="mini_app_coming_soon_desc">ستتوفر هذه الميزة في المستقبل</string>
 
-    <string name="mini_app_torch_title">الفلاش</string>
-
-    <string name="mini_app_torch_desc">مصباح LED مع أنماط</string>
 
 
 
@@ -3368,26 +3344,19 @@ Licensed under GPL-3.0</string>
 
 
 
-    <string name="mini_app_torch_patterns_title">أنماط الومض</string>
 
 
 
 
-    <string name="torch_pattern_steady">ثابت</string>
-
-    <string name="torch_pattern_strobe">ومض</string>
 
 
 
-    <string name="torch_status_on">مفعّل</string>
 
-    <string name="torch_status_off">إيقاف</string>
 
-    <string name="torch_tap_to_enable">اضغط للتشغيل</string>
 
-    <string name="torch_screen_light_label">ضوء الشاشة</string>
 
-    <string name="torch_screen_light_desc">تراكب أبيض بملء الشاشة</string>
+
+
 
     <string name="mini_app_compass_title">البوصلة</string>
 
@@ -3426,7 +3395,6 @@ Licensed under GPL-3.0</string>
 
     <string name="button_scan_again">مسح مرة أخرى</string>
 
-    <string name="button_torch">الفلاش</string>
 
     <string name="button_gallery">تصفح المعرض</string>
 
@@ -3463,14 +3431,6 @@ Licensed under GPL-3.0</string>
 
 
 
-    <string name="torch_timer_custom_duration">مدة مخصصة</string>
-    <string name="torch_custom_unit_seconds">ثوانٍ</string>
-    <string name="torch_custom_unit_minutes">دقائق</string>
-    <string name="torch_custom_unit_hours">ساعات</string>
-    <string name="torch_notification_channel_name">المصباح نشط</string>
-    <string name="torch_notification_channel_desc">إشعار عند تشغيل المصباح</string>
-    <string name="torch_notification_title">المصباح قيد التشغيل</string>
-    <string name="torch_notification_text">اضغط لإيقاف التشغيل</string>
     <string name="qr_scanner_hint">وجّه الكاميرا نحو رمز QR أو الباركود</string>
     <string name="qr_scanner_camera_permission_required">إذن الكاميرا مطلوب</string>
     <string name="qr_scanner_copied">تم النسخ إلى الحافظة</string>
@@ -3535,7 +3495,6 @@ Licensed under GPL-3.0</string>
 
     <string name="remote_init_segment">تهيئة المقطع</string>
 
-    <string name="remote_torch_toggle">تشغيل/إطفاء الكشاف</string>
 
     <string name="remote_post_requests_remote_control">طلبات POST (التحكم عن بُعد)</string>
 
@@ -4157,8 +4116,6 @@ Licensed under GPL-3.0</string>
     <string name="onboarding_cred_open">مفتوح المصدر</string>
     <string name="onboarding_cred_ads">بلا إعلانات</string>
     <string name="onboarding_cred_track">بلا متتبعات</string>
-    <string name="onboarding_mini_torch">المصباح</string>
-    <string name="onboarding_mini_torch_desc">المصباح والوميض وأوضاع SOS.</string>
     <string name="onboarding_mini_qr">ماسح QR</string>
     <string name="onboarding_mini_qr_desc">امسح رموز QR واحفظ عمليات المسح في التسجيلات.</string>
     <string name="onboarding_permissions_kicker">الوصول // مطلوب</string>
@@ -4379,27 +4336,6 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_camera_switch">تبديل</string>
     <string name="shortcut_camera_switch_long">تبديل الكاميرا الأمامية/الخلفية</string>
     <string name="shortcut_purpose_camera_switch">يبدّل هذا الاختصار بين الكاميرا الأمامية والخلفية — مباشرة أثناء التسجيل، أو ككاميرا محفوظة للتسجيل التالي.</string>
-    <string name="torch_timer_1m">دقيقة</string>
-    <string name="torch_timer_2m">2 دقائق</string>
-    <string name="torch_timer_5m">5 دقائق</string>
-    <string name="torch_timer_10m">10 دقائق</string>
-    <string name="torch_timer_15m">15 دقائق</string>
-    <string name="torch_timer_30m">30 دقائق</string>
-    <string name="torch_timer_1h">ساعة</string>
-    <string name="torch_timer_30s">30 ثانية</string>
-    <string name="torch_timer_off">إيقاف</string>
-    <string name="torch_timer_cancel">إلغاء</string>
-    <string name="torch_timer_custom_apply">تطبيق</string>
-    <string name="torch_timer_custom_hint">أدخل</string>
-    <string name="torch_timer_custom_error_invalid">رقم غير صالح</string>
-    <string name="torch_timer_custom_error_positive">يجب أن تكون المدة أكبر من 0</string>
-    <string name="torch_timer_custom_unit_helper">اختر وحدة الوقت</string>
-    <string name="torch_timer_custom_title">تعيين مؤقت مخصص</string>
-    <string name="torch_timer_custom_minutes_example">مثال: 5 يعني 5 دقائق</string>
-    <string name="torch_timer_custom_hours_example">مثال: 2 يعني ساعتين</string>
-    <string name="torch_timer_label">مؤقت إيقاف تلقائي</string>
-    <string name="torch_timer_desc">تُطفأ الكشاف تلقائيًا بعد الوقت المحدد</string>
-    <string name="torch_timer_picker_helper">يبدأ المؤقت فقط عندما تكون الكشاف قيد التشغيل</string>
     <string name="faditor_export_quality">الجودة</string>
     <string name="faditor_export_quality_high">عالية</string>
     <string name="faditor_export_quality_medium">متوسطة</string>

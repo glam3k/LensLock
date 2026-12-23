@@ -30,7 +30,6 @@ public final class HardwareTriggerPrefs {
 
     public static final String ACTION_TAKE_PHOTO = "take_photo";
     public static final String ACTION_SWITCH_CAMERA = "switch_camera";
-    public static final String ACTION_TOGGLE_TORCH = "toggle_torch";
     public static final String ACTION_SCREENSHOT = "screenshot";
     public static final String ACTION_OPEN_APP = "open_app";
     public static final String ACTION_MUTE = "mute_audio";

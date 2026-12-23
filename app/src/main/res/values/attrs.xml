@@ -59,7 +59,7 @@
     </declare-styleable>
 
     <!-- Reusable icon button with a tiny ON/OFF-style label in the corner.
-         Used by the torch, mirror and FadRec mute controls so they share one
+         Used by the mirror and FadRec mute controls so they share one
          measurement/label implementation instead of three duplicated layouts. -->
     <declare-styleable name="StatusControlButton">
         <attr name="scb_icon" format="reference" />

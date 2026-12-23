@@ -80,7 +80,6 @@ public class RemoteStreamManager {
     private final StreamQuality streamQuality = new StreamQuality();
     private long appStartBatteryLevel = -1; // Battery level when app started
     private long streamStartBatteryLevel = -1; // Battery level when streaming started
-    private boolean torchState = false; // Current torch on/off state
     private int mediaVolume = 15; // Device media volume level (0-15)
     private int maxMediaVolume = 15; // Maximum media volume (initialized from AudioManager)
     
@@ -847,7 +846,6 @@ public class RemoteStreamManager {
                 "\"zoomRatio\": %.2f, \"zoomRatioMin\": %.2f, \"zoomRatioMax\": %.2f, \"panX\": %.3f, \"panY\": %.3f, " +
                 "\"exposureCompensation\": %d, \"exposureCompensationDisplay\": %.2f, \"exposureCompensationMin\": %d, \"exposureCompensationMax\": %d, \"exposureCompensationStep\": %.2f, " +
                 "\"mirrorEnabled\": %s, \"aeLockEnabled\": %s, " +
-                "\"torchState\": %s, " +
                 "\"volume\": %d, \"maxVolume\": %d, \"volumePercentage\": %.1f, " +
                 "\"authEnabled\": %s, \"authTimeoutMs\": %d, \"authSessionsCount\": %d, \"authSessionsCleared\": %s, " +
                 "\"events\": %s, " +
@@ -896,7 +894,6 @@ public class RemoteStreamManager {
                 exposureCompensationStep,
                 mirrorEnabled,
                 aeLockEnabled,
-                isTorchOn(),  // Read from SharedPreferences to get current actual state
                 mediaVolume,
                 maxMediaVolume,
                 volumePercentage,
@@ -977,32 +974,6 @@ public class RemoteStreamManager {
         return streamingEnabled;
     }
 
-    /**
-     * Get torch state (on/off).
-     * Reads from SharedPreferences to always get the actual current state
-     * set by TorchService or RecordingService.
-     */
-    public boolean isTorchOn() {
-        if (context != null) {
-            try {
-                android.content.SharedPreferences prefs = context.getSharedPreferences(
-                        com.fadcam.Constants.PREFS_NAME, android.content.Context.MODE_PRIVATE);
-                boolean torchStateFromPrefs = prefs.getBoolean(com.fadcam.Constants.PREF_TORCH_STATE, false);
-                return torchStateFromPrefs;
-            } catch (Exception e) {
-                FLog.e(TAG, "Error reading torch state from SharedPreferences", e);
-                return torchState; // Fallback to cached value
-            }
-        }
-        return torchState; // Fallback when context is not set
-    }
-
-    /**
-     * Set torch state.
-     */
-    public void setTorchState(boolean state) {
-        this.torchState = state;
-    }
     
     /**
      * Get current media volume level (0-15).

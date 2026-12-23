@@ -633,13 +633,6 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">¿Restaurar todos los ajustes de vibración a sus valores predeterminados?</string>
     <string name="settings_haptics_no_vibrator">Este dispositivo no tiene motor de vibración, por lo que la retroalimentación háptica no está disponible.</string>
     <string name="settings_haptics_reset_confirm_title">¿Restablecer hápticos?</string>
-    <string name="settings_haptics_torch_preset_helper">Doble pulso al encender/apagar la linterna — fuerte primero al encender, suave primero al apagar. O elige una duración personalizada.</string>
-    <string name="settings_haptics_torch_custom_footer">Longitud de cada pulso. Predeterminado: 90 y 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">2º latido (ms)</string>
-    <string name="settings_haptics_torch_beat1">1er latido (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Duraciones del pulso de la linterna</string>
-    <string name="settings_haptics_torch_title">Acceso directo de linterna</string>
     <string name="settings_haptics_ui_title">Botones y controles</string>
     <string name="settings_haptics_ui_subtitle">Linterna, cambio de cámara, pausa/reanudar, pulsaciones largas y toques en tarjetas</string>
     <string name="settings_haptics_picker_title">Selector de números</string>
@@ -712,11 +705,6 @@ Licensed under GPL-3.0</string>
     <string name="recording_notification_title">Notificación de grabación</string>
     <string name="notification_video_recording_progress_description">La grabación está en progreso</string>
     <string name="notification_video_recording_paused_description">La grabación está pausada</string>
-    <string name="torch_options_title">Opciones de linterna</string>
-    <string name="torch_back">Linterna trasera</string>
-    <string name="torch_front">Linterna frontal</string>
-    <string name="torch_recording_note">No se puede cambiar la linterna durante la grabación</string>
-    <string name="torch_both">Ambas linternas</string>
     <string name="setting_debug_title">Registro de depuración</string>
     <string name="note_debug_detailed">Cuando está habilitado, LensLock escribe un archivo HTML de registro de depuración (LensLock_debug.html) en la carpeta pública Downloads/. Comparte este archivo al reportar problemas. Desactívalo para detener escrituras futuras.\nNota: El registro de depuración puede agregar sobrecarga de rendimiento durante la grabación — mantenlo desactivado a menos que estés solucionando problemas.</string>
     <!-- Watermark unified strings -->
@@ -744,9 +732,6 @@ Licensed under GPL-3.0</string>
     <string name="watermark_custom_text_empty">No establecido</string>
     <string name="helper_watermark_custom_text">Agrega una línea de texto personalizada que aparecerá debajo de la marca de tiempo y ubicación (si están habilitadas) en tu marca de agua.\n\nEjemplos: ABC-1234 (cámara de auto), Cámara #3, Sala de Conferencias A</string>
     <!-- End watermark unified strings -->
-    <string name="torch_shortcut_short_label">Linterna</string>
-    <string name="torch_shortcut_long_label">Alternar linterna</string>
-    <string name="torch_shortcut_disabled">El alternado de linterna no está disponible actualmente</string>
     <string name="widgets_pin_unsupported">Fijar widgets no es compatible con tu launcher.</string>
     <string name="widget_clock_title">Widget de reloj</string>
     <string name="widget_label_clock">Reloj</string>
@@ -875,7 +860,6 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_purpose_start_dual">Este acceso directo inicia grabación de cámara dual (PiP).</string>
     <string name="shortcut_purpose_stop">Este acceso directo detiene la grabación actual.</string>
     <string name="shortcut_purpose_toggle">Un único acceso directo dinámico que inicia o detiene la grabación con la cámara predeterminada — usa los accesos directos Iniciar y Detener por separado para control manual.</string>
-    <string name="shortcut_purpose_torch">Este acceso directo alterna la linterna.</string>
     <string name="shortcut_purpose_photo">Este acceso directo captura una foto con la cámara trasera y la guarda en la ubicación Photos.</string>
     <string name="shortcut_purpose_photo_front">Este acceso directo captura una foto con la cámara frontal y la guarda en la ubicación Photos.</string>
     <string name="shortcut_purpose_screenshot">Este acceso directo captura una captura de pantalla y la guarda en la ubicación Photos (Habilita el permiso de Accesibilidad desde Ajustes > Privacidad > Accesibilidad).</string>
@@ -1662,18 +1646,15 @@ Licensed under GPL-3.0</string>
     <string name="fullscreen_focus_on">Enfoque: ACTIVADO</string>
     <string name="fullscreen_focus_off">Enfoque: DESACTIVADO</string>
     <string name="fullscreen_camera_switch">Cambiar cámara</string>
-    <string name="fullscreen_torch">Linterna</string>
     <string name="fullscreen_focus_toggle">Alternar toque de enfoque</string>
     <string name="fullscreen_label_switch">Cambiar</string>
     <string name="fullscreen_label_mirror">Voltear video</string>
-    <string name="fullscreen_label_torch">Linterna</string>
     <string name="fullscreen_label_shot">Foto</string>
     <string name="front_video_mirror_enable">Habilitar volteo de video frontal</string>
     <string name="front_video_mirror_disable">Desactivar volteo de video frontal</string>
     <string name="preview_dual_not_supported">La vista previa solo funciona en cámaras frontal/trasera</string>
     <string name="preview_enable_hint">Mantén presionado para activar la cámara</string>
     <string name="fadrec_preview_enable_hint">Mantén presionado para mostrar vista previa</string>
-    <string name="torch_unavailable">Linterna no disponible para esta cámara</string>
     <!-- Motion Lab -->
     <string name="motion_lab_title">Laboratorio de Movimiento</string>
     <string name="motion_lab_row_subtitle">Grabación inteligente de eventos para uso estilo CCTV</string>
@@ -1712,8 +1693,6 @@ Licensed under GPL-3.0</string>
     <string name="motion_lab_pre_roll_hint">Cuántos segundos antes del activador intentamos incluir. Ejemplo: si alguien aparece de repente, el pre-roll ayuda a incluir el momento justo antes de la entrada. Mantén alrededor de 2 s para la mayoría de habitaciones.</string>
     <string name="motion_lab_set_value_row_title">Establecer valor</string>
     <string name="motion_lab_set_value_row_subtitle">Valor actual: %1$d</string>
-    <string name="motion_lab_auto_torch">Linterna automática por motion</string>
-    <string name="motion_lab_auto_torch_helper">Enciende la linterna cuando la grabación inicia por motion, y la apaga cuando la grabación se pausa. Útil para habitaciones oscuras.</string>
     <string name="motion_lab_debug_title">Monitor de motion en vivo</string>
     <string name="motion_lab_debug_state_placeholder">Estado: -</string>
     <string name="motion_lab_debug_score_placeholder">Puntaje crudo/suavizado: -</string>
@@ -1857,16 +1836,6 @@ Licensed under GPL-3.0</string>
     <string name="mini_app_coming_soon_desc">Esta función estará disponible en el futuro</string>
 
     <!-- Torch Tool -->
-    <string name="mini_app_torch_title">Linterna</string>
-    <string name="mini_app_torch_desc">Linterna LED con patrones</string>
-    <string name="mini_app_torch_patterns_title">Patrones de flash</string>
-    <string name="torch_pattern_steady">Fijo</string>
-    <string name="torch_pattern_strobe">Estroboscópico</string>
-    <string name="torch_status_on">ENCENDIDO</string>
-    <string name="torch_status_off">Apagado</string>
-    <string name="torch_tap_to_enable">Toca para encender</string>
-    <string name="torch_screen_light_label">Luz de pantalla</string>
-    <string name="torch_screen_light_desc">Superposición blanca de pantalla completa</string>
 
     <!-- Compass Tool -->
     <string name="mini_app_compass_title">Brújula</string>
@@ -1893,7 +1862,6 @@ Licensed under GPL-3.0</string>
     <string name="button_close">Cerrar</string>
     <string name="button_copy">Copiar</string>
     <string name="button_scan_again">Escanear de nuevo</string>
-    <string name="button_torch">Linterna</string>
     <string name="button_gallery">Explorar galería</string>
     <string name="button_share">Compartir</string>
     <string name="qr_result_scanned_label">Escaneado</string>
@@ -1905,37 +1873,8 @@ Licensed under GPL-3.0</string>
     <string name="pattern_sos_desc">Patrón SOS en código Morse: 3 cortos + 3 largos + 3 cortos flashes</string>
 
     <!-- Torch Auto-off Timer -->
-    <string name="torch_timer_label">Temporizador de apagado</string>
-    <string name="torch_timer_desc">La linterna se apaga automáticamente tras el tiempo definido</string>
-    <string name="torch_timer_off">Desactivado</string>
-    <string name="torch_timer_picker_helper">El temporizador solo se inicia cuando la linterna está encendida</string>
-    <string name="torch_timer_cancel">Cancelar</string>
-    <string name="torch_timer_30s">30 segundos</string>
-    <string name="torch_timer_1m">1 minuto</string>
-    <string name="torch_timer_2m">2 minutos</string>
-    <string name="torch_timer_5m">5 minutos</string>
-    <string name="torch_timer_10m">10 minutos</string>
-    <string name="torch_timer_15m">15 minutos</string>
-    <string name="torch_timer_30m">30 minutos</string>
-    <string name="torch_timer_1h">1 hora</string>
 
     <!-- Torch Custom Timer -->
-    <string name="torch_timer_custom_title">Definir temporizador</string>
-    <string name="torch_timer_custom_unit_helper">Elige la unidad de tiempo</string>
-    <string name="torch_timer_custom_hint">Introduce la duración</string>
-    <string name="torch_timer_custom_minutes_example">Ejemplo: 5 para 5 minutos</string>
-    <string name="torch_timer_custom_hours_example">Ejemplo: 2 para 2 horas</string>
-    <string name="torch_timer_custom_apply">Aplicar</string>
-    <string name="torch_timer_custom_error_positive">La duración debe ser mayor que 0</string>
-    <string name="torch_timer_custom_error_invalid">Número no válido</string>
-    <string name="torch_timer_custom_duration">Duración personalizada</string>
-    <string name="torch_custom_unit_seconds">Segundos</string>
-    <string name="torch_custom_unit_minutes">Minutos</string>
-    <string name="torch_custom_unit_hours">Horas</string>
-    <string name="torch_notification_channel_name">Linterna activa</string>
-    <string name="torch_notification_channel_desc">Notificación cuando la linterna está encendida</string>
-    <string name="torch_notification_title">La linterna está encendida</string>
-    <string name="torch_notification_text">Toca para apagar</string>
     <string name="qr_scanner_hint">Apunta la cámara a un código QR o código de barras</string>
     <string name="qr_scanner_camera_permission_required">Permiso de cámara requerido</string>
     <string name="qr_scanner_copied">Copiado al portapapeles</string>
@@ -1980,7 +1919,6 @@ Licensed under GPL-3.0</string>
     <!-- Remote API -->
     <string name="remote_status_api">API de estado</string>
     <string name="remote_init_segment">Segmento init</string>
-    <string name="remote_torch_toggle">Alternar linterna</string>
     <string name="remote_post_requests_remote_control">Solicitudes POST (Control remoto)</string>
 
     <!-- Remote Network -->
@@ -2532,8 +2470,6 @@ Tuyas para siempre.</string>
     <string name="onboarding_cred_open">Código abierto</string>
     <string name="onboarding_cred_ads">Sin anuncios</string>
     <string name="onboarding_cred_track">Sin rastreadores</string>
-    <string name="onboarding_mini_torch">Linterna</string>
-    <string name="onboarding_mini_torch_desc">Linterna, estroboscopio y modos SOS.</string>
     <string name="onboarding_mini_qr">Escáner QR</string>
     <string name="onboarding_mini_qr_desc">Escanea códigos QR y guarda los escaneos en Grabaciones.</string>
     <string name="onboarding_permissions_kicker">ACCESO // REQUERIDO</string>

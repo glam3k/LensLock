@@ -631,13 +631,6 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">Taastada kõik vibratsiooniseaded vaikeväärtustele?</string>
     <string name="settings_haptics_no_vibrator">Sellel seadmel puudub vibratsioonimootor, seega haptiline tagasiside pole saadaval.</string>
     <string name="settings_haptics_reset_confirm_title">Lähtestada haptika?</string>
-    <string name="settings_haptics_torch_preset_helper">Topeltimpulss taskulambi sisse-/väljalülitamisel — sisselülitamisel esmalt tugev, väljalülitamisel esmalt pehme. Või valige oma impulsi pikkus.</string>
-    <string name="settings_haptics_torch_custom_footer">Iga impulsi pikkus. Vaikimisi: 90 ja 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">2. impulss (ms)</string>
-    <string name="settings_haptics_torch_beat1">1. impulss (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Taskulambi impulsi pikkused</string>
-    <string name="settings_haptics_torch_title">Taskulambi otsetee</string>
     <string name="settings_haptics_ui_title">Nupud ja juhtelemendid</string>
     <string name="settings_haptics_ui_subtitle">Taskulamp, kaamera vahetamine, paus/jätkamine, pikad vajutused ja kaardi puudutused</string>
     <string name="settings_haptics_picker_title">Numbriratas</string>
@@ -710,11 +703,6 @@ Licensed under GPL-3.0</string>
     <string name="recording_notification_title">Salvestusteade</string>
     <string name="notification_video_recording_progress_description">Salvestamine on pooleli</string>
     <string name="notification_video_recording_paused_description">Salvestamine on peatatud</string>
-    <string name="torch_options_title">Taskulambi valikud</string>
-    <string name="torch_back">Taga taskulamp</string>
-    <string name="torch_front">Esi taskulamp</string>
-    <string name="torch_recording_note">Salvestamise ajal ei saa taskulampi muuta</string>
-    <string name="torch_both">Mõlemad taskulambid</string>
     <string name="setting_debug_title">Silumislogi</string>
     <string name="note_debug_detailed">Kui lubatud, kirjutab LensLock silumislogi HTML-faili (LensLock_debug.html) avalikku Allalaadimised/LensLock/ kausta. Jaga seda faili probleemidest teatamisel. Lülita välja, et lõpetada tulevased kirjutamised.\nMärkus: Silumislogi võib salvestamise ajal lisada jõudluskulu — hoia see välja, kui sa ei tõrkeotsi.</string>
     <string name="watermark_preview_heading">Eelvaade</string>
@@ -740,9 +728,6 @@ Licensed under GPL-3.0</string>
     <string name="watermark_custom_text_hint">Sisesta kohandatud tekst</string>
     <string name="watermark_custom_text_empty">Pole määratud</string>
     <string name="helper_watermark_custom_text">Lisa kohandatud tekstirida, mis kuvatakse ajatempli ja asukoha all (kui lubatud) sinu vesimärgil.\n\nNäited: ABC-1234 (armatuurlauakaamera), Kaamera nr 3, Konverentsisaal A</string>
-    <string name="torch_shortcut_short_label">Taskulamp</string>
-    <string name="torch_shortcut_long_label">Lülita taskulamp</string>
-    <string name="torch_shortcut_disabled">Taskulambi lüliti ei ole hetkel saadaval</string>
     <string name="widgets_pin_unsupported">Vidinate kinnitamine ei ole sinu käivitaja poolt toetatud.</string>
     <string name="widget_clock_title">Kella vidin</string>
     <string name="widget_label_clock">Kell</string>
@@ -856,7 +841,6 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_purpose_start_dual">See otsetee alustab duaalkaamera salvestamist (PiP).</string>
     <string name="shortcut_purpose_stop">See otsetee peatab praeguse salvestamise.</string>
     <string name="shortcut_purpose_toggle">Üks dünaamiline otsetee, mis alustab või peatab salvestuse vaikekaameraga — käsitsi juhtimiseks kasuta eraldi Salvesta ja Peata otseteid.</string>
-    <string name="shortcut_purpose_torch">See otsetee lülitab taskulampi.</string>
     <string name="shortcut_purpose_photo">See otsetee jäädvustab tagakaamera foto ja salvestab selle Photos asukohta.</string>
     <string name="shortcut_purpose_photo_front">See otsetee jäädvustab esikaamera foto ja salvestab selle Photos asukohta.</string>
     <string name="shortcut_purpose_screenshot">See otsetee jäädvustab ekraanipildi ja salvestab selle Photos asukohta (luba juurdepääsetavuse luba seadetes > Privaatsus > Juurdepääsetavus).</string>
@@ -1539,18 +1523,15 @@ Licensed under GPL-3.0</string>
     <string name="fullscreen_focus_on">Teravus: SEES</string>
     <string name="fullscreen_focus_off">Teravus: VÄLJAS</string>
     <string name="fullscreen_camera_switch">Vaheta kaamerat</string>
-    <string name="fullscreen_torch">Taskulamp</string>
     <string name="fullscreen_focus_toggle">Puuduta teravustuse lüliti</string>
     <string name="fullscreen_label_switch">Vaheta</string>
     <string name="fullscreen_label_mirror">Pööra video</string>
-    <string name="fullscreen_label_torch">Taskulamp</string>
     <string name="fullscreen_label_shot">Pilt</string>
     <string name="front_video_mirror_enable">Luba esikaamera video peegeldamine</string>
     <string name="front_video_mirror_disable">Keela esikaamera video peegeldamine</string>
     <string name="preview_dual_not_supported">Ainult eelvaade töötab ainult esi/taga kaameratega</string>
     <string name="preview_enable_hint">Hoia all kaamera ärkamiseks</string>
     <string name="fadrec_preview_enable_hint">Hoia all eelvaate kuvamiseks</string>
-    <string name="torch_unavailable">Taskulamp ei ole selle kaamera jaoks saadaval</string>
     <string name="motion_lab_title">Liikumislabor</string>
     <string name="motion_lab_row_subtitle">Tark sündmuse salvestamine CCTV-stiilis kasutamiseks</string>
     <string name="automation_title">Automaatika</string>
@@ -1588,8 +1569,6 @@ Licensed under GPL-3.0</string>
     <string name="motion_lab_pre_roll_hint">Mitu sekundit enne päästikut püüame kaasata. Näide: kui keegi ilmub äkki, eelsalvestus aitab kaasata hetke vahetult enne sisenemist. Hoia umbes 2 s enamiku ruumide jaoks.</string>
     <string name="motion_lab_set_value_row_title">Määra väärtus</string>
     <string name="motion_lab_set_value_row_subtitle">Praegune väärtus: %1$d</string>
-    <string name="motion_lab_auto_torch">Automaatne taskulamp liikumisel</string>
-    <string name="motion_lab_auto_torch_helper">Lülitab taskulambi SISSE, kui salvestamine liikumisest algab, ja VÄLJA, kui salvestamine peatub. Kasulik pimedate ruumide jaoks.</string>
     <string name="motion_lab_debug_title">Otse liikumise monitor</string>
     <string name="motion_lab_debug_state_placeholder">Olek: -</string>
     <string name="motion_lab_debug_score_placeholder">Skoor toore/silutud: -</string>
@@ -1717,16 +1696,6 @@ Licensed under GPL-3.0</string>
     <string name="desc_mini_apps_drag">Lohista ümberjärjestamiseks</string>
     <string name="mini_apps_reorder_footer">Hoia käepidemest kinni ja lohista ümberjärjestamiseks. Kasuta −/+ valimaks, mitu rakendust avakülje külgribal kuvatakse. Muudatused rakenduvad kohe.</string>
     <string name="mini_app_coming_soon_desc">See funktsioon on saadaval tulevikus</string>
-    <string name="mini_app_torch_title">Taskulamp</string>
-    <string name="mini_app_torch_desc">LED-taskulamp mustritega</string>
-    <string name="mini_app_torch_patterns_title">Välgumustrid</string>
-    <string name="torch_pattern_steady">Püsiv</string>
-    <string name="torch_pattern_strobe">Strobo</string>
-    <string name="torch_status_on">SEES</string>
-    <string name="torch_status_off">Väljas</string>
-    <string name="torch_tap_to_enable">Puuduta sisselülitamiseks</string>
-    <string name="torch_screen_light_label">Ekraani valgus</string>
-    <string name="torch_screen_light_desc">Täisekraani valge ülekate</string>
     <string name="mini_app_compass_title">Kompass</string>
     <string name="mini_app_compass_desc">Digitaalne kompass suuna kuvamise ja navigeerimisfunktsioonidega</string>
     <string name="mini_app_compass_feature_bearing">Reaalajas suund (0-360°)</string>
@@ -1745,7 +1714,6 @@ Licensed under GPL-3.0</string>
     <string name="button_close">Sulge</string>
     <string name="button_copy">Kopeeri</string>
     <string name="button_scan_again">Skanni uuesti</string>
-    <string name="button_torch">Taskulamp</string>
     <string name="button_gallery">Sirvi galeriid</string>
     <string name="button_share">Jaga</string>
     <string name="qr_result_scanned_label">Skannitud</string>
@@ -1753,35 +1721,6 @@ Licensed under GPL-3.0</string>
     <string name="pattern_steady_desc">Pidev püsiv valgus normaalse taskulambi kasutamise jaoks</string>
     <string name="pattern_strobe_desc">Kiire sisse-välja vilkumise muster hädaolukorra signaalimiseks</string>
     <string name="pattern_sos_desc">SOS Morse koodi muster: 3 lühikest + 3 pikka + 3 lühikest välku</string>
-    <string name="torch_timer_label">Automaatse väljalülituse taimer</string>
-    <string name="torch_timer_desc">Taskulamp lülitub automaatselt välja pärast määratud aega</string>
-    <string name="torch_timer_off">Väljas</string>
-    <string name="torch_timer_picker_helper">Taimer käivitub ainult siis, kui taskulamp on sees</string>
-    <string name="torch_timer_cancel">Tühista taimer</string>
-    <string name="torch_timer_30s">30 sekundit</string>
-    <string name="torch_timer_1m">1 minut</string>
-    <string name="torch_timer_2m">2 minutit</string>
-    <string name="torch_timer_5m">5 minutit</string>
-    <string name="torch_timer_10m">10 minutit</string>
-    <string name="torch_timer_15m">15 minutit</string>
-    <string name="torch_timer_30m">30 minutit</string>
-    <string name="torch_timer_1h">1 tund</string>
-    <string name="torch_timer_custom_title">Määra kohandatud taimer</string>
-    <string name="torch_timer_custom_unit_helper">Vali ajaühik</string>
-    <string name="torch_timer_custom_hint">Sisesta kestus</string>
-    <string name="torch_timer_custom_minutes_example">nt 5, 5 minuti jaoks</string>
-    <string name="torch_timer_custom_hours_example">nt 2, 2 tunni jaoks</string>
-    <string name="torch_timer_custom_apply">Rakenda</string>
-    <string name="torch_timer_custom_error_positive">Kestus peab olema suurem kui 0</string>
-    <string name="torch_timer_custom_error_invalid">Vigane number</string>
-    <string name="torch_timer_custom_duration">Kohandatud kestus</string>
-    <string name="torch_custom_unit_seconds">Sekundid</string>
-    <string name="torch_custom_unit_minutes">Minutid</string>
-    <string name="torch_custom_unit_hours">Tunnid</string>
-    <string name="torch_notification_channel_name">Taskulamp aktiivne</string>
-    <string name="torch_notification_channel_desc">Teavitus, kui taskulamp põleb</string>
-    <string name="torch_notification_title">Taskulamp põleb</string>
-    <string name="torch_notification_text">Vajuta väljalülitamiseks</string>
     <string name="qr_scanner_hint">Suuna kaamera QR- või vöötkoodile</string>
     <string name="qr_scanner_camera_permission_required">Kaamera luba on vajalik</string>
     <string name="qr_scanner_copied">Kopeeritud lõikelauale</string>
@@ -1827,7 +1766,6 @@ Licensed under GPL-3.0</string>
 
     <string name="remote_init_segment">Algsegment</string>
 
-    <string name="remote_torch_toggle">Taskulambi lüliti</string>
 
     <string name="remote_post_requests_remote_control">POST-päringud (Kaugjuhtimine)</string>
 
@@ -2444,8 +2382,6 @@ Igavesti sinu.</string>
     <string name="onboarding_cred_open">Avatud lähtekood</string>
     <string name="onboarding_cred_ads">Reklaamideta</string>
     <string name="onboarding_cred_track">Jälitajateta</string>
-    <string name="onboarding_mini_torch">Taskulamp</string>
-    <string name="onboarding_mini_torch_desc">Taskulamp, stroboskoop ja SOS-režiimid.</string>
     <string name="onboarding_mini_qr">QR-skanner</string>
     <string name="onboarding_mini_qr_desc">Skaneeri QR-koode ja salvesta skaneeringud salvestistesse.</string>
     <string name="onboarding_permissions_kicker">JUURDEPÄÄS // NÕUTAV</string>

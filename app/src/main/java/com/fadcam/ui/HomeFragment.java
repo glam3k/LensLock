@@ -92,7 +92,6 @@ import com.fadcam.SharedPreferencesManager;
 import com.fadcam.Utils;
 import com.fadcam.VideoCodec;
 import com.fadcam.services.RecordingService;
-import com.fadcam.services.TorchService;
 import com.fadcam.dualcam.service.DualCameraRecordingService;
 import com.fadcam.ui.helpers.HomeFragmentHelper;
 import com.fadcam.ui.components.ModeSwitcherComponent;
@@ -284,8 +283,6 @@ public class HomeFragment extends BaseFragment {
     protected MaterialButton buttonStartStop;
     protected MaterialButton buttonPauseResume;
     protected Button buttonCamSwitch;
-    protected MaterialButton buttonTorchSwitch;
-    private TextView torchStatusLabel;
     private TextView mirrorStatusLabel;
     protected MaterialButton buttonMirrorSwitch;
     
@@ -513,22 +510,10 @@ public class HomeFragment extends BaseFragment {
     private boolean hasRequiredRecordingHardware = true;
     private boolean isHardwareSupportToastShown = false;
 
-    // buttonTorchSwitch declaration moved to line 195 (changed to protected)
-
     private CameraManager cameraManager;
     private String cameraId;
-    private boolean isTorchOn = false;
     /** Service-reported: the current PAUSED session keeps the live stream running. */
     private boolean pausedWithLiveView = false;
-    /**
-     * Hardware torch callback. {@link Constants#PREF_TORCH_STATE} is only a cache:
-     * the torch can be turned off by the system tile, another app, or the camera
-     * being closed, so the button must follow the device, not a stale preference.
-     */
-    private CameraManager.TorchCallback homeTorchCallback;
-    private boolean homeTorchCallbackRegistered = false;
-
-    private BroadcastReceiver torchReceiver;
     private GpsProviderReceiver gpsProviderReceiver;
 
     private Surface textureViewSurface; // To hold the Surface from TextureView
@@ -1568,12 +1553,6 @@ public class HomeFragment extends BaseFragment {
             buttonCamSwitch.setAlpha(1.0f);
         }
 
-        // Re-enable torch button (may have been disabled during WAITING_FOR_CAMERA)
-        if (buttonTorchSwitch != null) {
-            buttonTorchSwitch.setEnabled(true);
-            buttonTorchSwitch.setAlpha(1.0f);
-        }
-
         // Restore preview visibility — respect the user's saved preference.
         // Do NOT force-enable: if the user explicitly disabled preview before pausing,
         // it should remain disabled after resuming.
@@ -1717,7 +1696,7 @@ public class HomeFragment extends BaseFragment {
     // Inside HomeFragment.java
 
     /**
-     * Safely resets the main control buttons (Start, Pause, CamSwitch, Torch)
+     * Safely resets the main control buttons (Start, Pause, CamSwitch)
      * and related UI elements (like preview) to their default IDLE state.
      * This means recording is stopped and the user can initiate a new one.
      * Should only be called when the fragment is attached and view is available.
@@ -1774,10 +1753,6 @@ public class HomeFragment extends BaseFragment {
                 buttonCamSwitch.setEnabled(true);
                 animateControlButtonScale(buttonCamSwitch, true, null);
                 buttonCamSwitch.setAlpha(1f);
-            }
-            if (buttonTorchSwitch != null) {
-                buttonTorchSwitch.setEnabled(true);
-                buttonTorchSwitch.setAlpha(1f);
             }
             updateStartButtonAvailability();
             FLog.d(
@@ -1860,46 +1835,6 @@ public class HomeFragment extends BaseFragment {
             getString(R.string.watch_recording_hardware_not_supported),
             Toast.LENGTH_LONG
         ).show();
-    }
-
-    /**
-     * Helper for resetUIButtonsToIdleState to check flash without throwing checked
-     * exception
-     */
-    private String getCameraWithFlashQuietly() {
-        // Ensure cameraManager is initialized (e.g., in onViewCreated or onAttach)
-        if (cameraManager == null) {
-            try {
-                cameraManager =
-                    (CameraManager) requireContext().getSystemService(
-                        Context.CAMERA_SERVICE
-                    );
-            } catch (Exception e) {
-                FLog.e(
-                    TAG,
-                    "Failed to get CameraManager in getCameraWithFlashQuietly",
-                    e
-                );
-                return null;
-            }
-        }
-        if (cameraManager == null) return null; // Check again if getSystemService failed
-
-        try {
-            // Assuming getCameraWithFlash is defined elsewhere and throws
-            // CameraAccessException
-            return getCameraWithFlash();
-        } catch (CameraAccessException e) {
-            FLog.w(
-                TAG,
-                "CameraAccessException checking flash quietly: " +
-                e.getMessage()
-            ); // Changed to warning
-            return null;
-        } catch (Exception e) {
-            FLog.e(TAG, "Unexpected error checking flash quietly", e);
-            return null;
-        }
     }
 
     @Override
@@ -2047,8 +1982,6 @@ public class HomeFragment extends BaseFragment {
         // Trash could leave the old free-space/time-left values on screen indefinitely.
         StorageInfoCache.clearCache();
         updateStorageInfo();
-        ensureHomeTorchCallback();
-        reconcileTorchStateWithHardware();
         updateMirrorButtonVisibilityAndState(false); // instant on resume
         if (isRecordingOrPaused() || isPreviewOnlyActive) {
             pushFrontMirrorToService(sharedPreferencesManager.isFrontVideoMirrorEnabled());
@@ -2094,13 +2027,11 @@ public class HomeFragment extends BaseFragment {
     // initial sync
     // private BroadcastReceiver recordingCompleteReceiver; // Handles stats update
     // after processing
-    // private BroadcastReceiver torchReceiver;
 
     // --- Registration Flags (Optional but recommended for robust unregistering)
     // ---
     private boolean isStateReceiversRegistered = false;
     private boolean isCompletionReceiverRegistered = false; // Renamed from isStatsReceiverRegistered
-    private boolean isTorchReceiverRegistered = false;
     private boolean isRecordingFailedReceiverRegistered = false; // Guard for double registration
     // Receiver for recording failure broadcasts
     private android.content.BroadcastReceiver recordingFailedReceiver;
@@ -2127,7 +2058,6 @@ public class HomeFragment extends BaseFragment {
         // Initialize if they are null (first time or after unregistration)
         initializeRecordingStateReceivers(); // Initializes all state-related receivers
         initializeRecordingCompleteReceiver();
-        initializeTorchReceiver();
         initializeSegmentCompleteStatsReceiver();
 
         initializeCameraResourceAvailabilityReceiver();
@@ -2143,7 +2073,6 @@ public class HomeFragment extends BaseFragment {
         // The home card's file count and used-space values then stayed stale until the
         // tab was re-entered or the app restarted.
         registerRecordingCompleteReceiver(context);
-        registerTorchReceiver(context);
         registerSegmentCompleteStatsReceiver(context); // Register the new one
         // Register recording failed receiver
         registerRecordingFailedReceiver(context);
@@ -2164,7 +2093,6 @@ public class HomeFragment extends BaseFragment {
         // method(registerBroadcastReceivers_update_isStateReceiversRegistered_flag_logic)-----
         // isCompletionReceiverRegistered is managed by
         // registerRecordingCompleteReceiver
-        // isTorchReceiverRegistered is managed by registerTorchReceiver
         // OPTIMIZATION: Removed generic completion log (reduced from 2x/sec to 0 during recording)
         //     TAG,
         //     "All HomeFragment broadcast receivers registration attempt finished."
@@ -2723,11 +2651,6 @@ public class HomeFragment extends BaseFragment {
             if (buttonCamSwitch != null) {
                 buttonCamSwitch.setEnabled(true);
             }
-            if (buttonTorchSwitch != null) {
-                boolean hasFlash = getCameraWithFlashQuietly() != null;
-                buttonTorchSwitch.setEnabled(hasFlash);
-                buttonTorchSwitch.setAlpha(hasFlash ? 1.0f : 0.5f);
-            }
 
             // Manage preview and timers
             updatePreviewVisibility();
@@ -2742,7 +2665,7 @@ public class HomeFragment extends BaseFragment {
     private void setUIForRecordingPaused() {
         if (!isAdded() || getContext() == null) return;
         try {
-            // Set buttons for Paused state (Stop ON, Resume(Play) ON, Switch OFF, Torch
+            // Set buttons for Paused state (Stop ON, Resume(Play) ON, Switch OFF
             // OFF)
             applyButtonTransition(buttonStartStop, getString(R.string.button_stop),
                     AppCompatResources.getDrawable(requireContext(), R.drawable.stop_rounded), () -> {
@@ -2767,11 +2690,6 @@ public class HomeFragment extends BaseFragment {
             // Even during pause, allow camera switch to resume recording
             if (buttonCamSwitch != null) {
                 buttonCamSwitch.setEnabled(true);
-            }
-            if (buttonTorchSwitch != null) {
-                boolean hasFlash = getCameraWithFlashQuietly() != null;
-                buttonTorchSwitch.setEnabled(hasFlash);
-                buttonTorchSwitch.setAlpha(hasFlash ? 1.0f : 0.5f);
             }
 
             // Manage preview and timers
@@ -2813,11 +2731,6 @@ public class HomeFragment extends BaseFragment {
             if (buttonCamSwitch != null) {
                 buttonCamSwitch.setEnabled(false);
                 buttonCamSwitch.setAlpha(0.5f);
-            }
-            // Disable torch (camera not available)
-            if (buttonTorchSwitch != null) {
-                buttonTorchSwitch.setEnabled(false);
-                buttonTorchSwitch.setAlpha(0.5f);
             }
 
             // Keep updating timer since recording is still ongoing (black frames)
@@ -2886,39 +2799,6 @@ public class HomeFragment extends BaseFragment {
                 }
             };
             FLog.d(TAG, "Initialized recordingCompleteReceiver");
-        }
-    }
-
-    /** Initializes the BroadcastReceiver for Torch State Changes */
-    private void initializeTorchReceiver() {
-        if (torchReceiver == null) {
-            torchReceiver = new BroadcastReceiver() {
-                @Override
-                public void onReceive(Context context, Intent intent) {
-                    if (
-                        !isAdded() ||
-                        getActivity() == null ||
-                        intent == null ||
-                        intent.getAction() == null
-                    ) return;
-                    if (
-                        Constants.BROADCAST_ON_TORCH_STATE_CHANGED.equals(
-                            intent.getAction()
-                        )
-                    ) {
-                        isTorchOn = intent.getBooleanExtra(
-                            Constants.INTENT_EXTRA_TORCH_STATE,
-                            false
-                        );
-                        FLog.d(
-                            "TorchDebug",
-                            "Received state update via Broadcast: " + isTorchOn
-                        );
-                        updateTorchUI(isTorchOn); // Update button visuals
-                    }
-                }
-            };
-            FLog.d(TAG, "Initialized torchReceiver");
         }
     }
 
@@ -3107,37 +2987,6 @@ public class HomeFragment extends BaseFragment {
                 FLog.w(TAG, "Error registering ACTION_RECORDING_COMPLETE receiver: " + e.getMessage());
                 isCompletionReceiverRegistered = false;
             }
-        }
-    }
-
-    /** Helper to register the Torch receiver */
-    @SuppressLint("UnspecifiedRegisterReceiverFlag")
-    private void registerTorchReceiver(Context context) {
-        if (isTorchReceiverRegistered) return;
-        if (torchReceiver == null) {
-            initializeTorchReceiver();
-            if (torchReceiver == null) {
-                FLog.e(TAG, "Cannot register: Failed init torch receiver");
-                return;
-            }
-        }
-        IntentFilter filter = new IntentFilter(
-            Constants.BROADCAST_ON_TORCH_STATE_CHANGED
-        );
-        try {
-            // method(registerTorchReceiver_add_export_flag_for_Tiramisu)-----
-            androidx.core.content.ContextCompat.registerReceiver(
-                    context,
-                    torchReceiver,
-                    filter,
-                    androidx.core.content.ContextCompat.RECEIVER_NOT_EXPORTED
-            );
-            // method(registerTorchReceiver_add_export_flag_for_Tiramisu)-----
-            isTorchReceiverRegistered = true; // Use specific flag
-            FLog.d(TAG, "Torch receiver registered.");
-        } catch (Exception e) {
-            FLog.e(TAG, "Error registering Torch Receiver", e);
-            isTorchReceiverRegistered = false;
         }
     }
 
@@ -3393,21 +3242,6 @@ public class HomeFragment extends BaseFragment {
             isCompletionReceiverRegistered = false;
         }
 
-        if (isTorchReceiverRegistered) {
-            try {
-                if (torchReceiver != null) context.unregisterReceiver(
-                    torchReceiver
-                );
-                FLog.i(TAG, "Unregistered torchReceiver.");
-            } catch (IllegalArgumentException e) {
-                FLog.w(
-                    TAG,
-                    "Error unregistering torchReceiver: " + e.getMessage()
-                );
-            }
-            isTorchReceiverRegistered = false;
-        }
-
         // Unregister camera switch receivers
         unregisterCameraSwitchReceivers(context);
 
@@ -3475,19 +3309,6 @@ public class HomeFragment extends BaseFragment {
         }
         // locationHelper.stopLocationUpdates();
 
-        // Only unregister torch receiver if it was actually registered and flag is set
-        // This prevents IllegalArgumentException crashes from double-unregistration
-        if (isTorchReceiverRegistered && torchReceiver != null) {
-            try {
-                requireContext().unregisterReceiver(torchReceiver);
-                isTorchReceiverRegistered = false;
-                FLog.d(TAG, "Unregistered torchReceiver in onPause");
-            } catch (IllegalArgumentException e) {
-                FLog.w(TAG, "Receiver was not registered: " + e.getMessage());
-                isTorchReceiverRegistered = false;
-            }
-        }
-        
         // Pause update handlers to save battery when app is backgrounded
         pauseUpdateHandlers();
     }
@@ -4130,7 +3951,7 @@ public class HomeFragment extends BaseFragment {
                             );
                         }
                         // Lock/unlock status icon in the corner (in place of a text label),
-                        // with the same torch-style pop animation as the zoom/EV labels.
+                        // with the same pop animation as the zoom/EV labels.
                         if (tileAfStatusIcon != null) {
                             boolean afOn =
                                 afMode == android.hardware.camera2.CaptureRequest.CONTROL_AF_MODE_CONTINUOUS_VIDEO;
@@ -4363,32 +4184,6 @@ public class HomeFragment extends BaseFragment {
         // styling -----
 
         vibrator = androidx.core.content.ContextCompat.getSystemService(requireActivity(), Vibrator.class);
-        TorchService.setHomeFragment(this);
-
-        // Add this debug code
-        try {
-            Drawable onIcon = AppCompatResources.getDrawable(
-                requireContext(),
-                R.drawable.ic_flashlight_on
-            );
-            Drawable offIcon = AppCompatResources.getDrawable(
-                requireContext(),
-                R.drawable.ic_flashlight_on
-            );
-            FLog.d(
-                "TorchDebug",
-                "Icon resources loaded - ON: " +
-                (onIcon != null) +
-                ", OFF: " +
-                (offIcon != null)
-            );
-        } catch (Exception e) {
-            FLog.e(
-                "TorchDebug",
-                "Error checking icon resources: " + e.getMessage()
-            );
-        }
-
         tips = requireActivity()
             .getResources()
             .getStringArray(R.array.tips_widget);
@@ -4437,19 +4232,11 @@ public class HomeFragment extends BaseFragment {
         setupLongPressListener(); // Re-enabled for preview toggle during recording
         updatePreviewVisibility(); // CRUCIAL: Update visibility based on the loaded state
 
-        buttonTorchSwitch = view.findViewById(R.id.buttonTorchSwitch);
-        initializeTorch();
-        setupTorchButton();
-
         // Setup the small recording tiles row and listeners
         setupRecordingTiles(view);
 
         // Setup lifecycle observer for background/foreground handling
         setupLifecycleObserver();
-        // NOTE: torch flash detection is done once in initializeTorch() above —
-        // the duplicate block that animated the wrapper here was removed (it
-        // caused the control row to re-center with a slide on cold start).
-
         // (Get Pro button removed — LensLock has no Pro upsell)
 
         // -----
@@ -5357,14 +5144,6 @@ public class HomeFragment extends BaseFragment {
         Intent serviceIntent = new Intent(getContext(), RecordingService.class);
         serviceIntent.setAction(Constants.INTENT_ACTION_START_RECORDING);
 
-        // Pass current torch state (from HomeFragment's perspective) to the service
-        // The service will use this to set the initial FLASH_MODE in its CaptureRequest
-        // if it starts successfully.
-        serviceIntent.putExtra(
-            Constants.INTENT_EXTRA_INITIAL_TORCH_STATE,
-            isTorchOn
-        );
-
         // Pass the surface if preview is enabled and surface is valid
         if (
             isPreviewEnabled &&
@@ -5557,14 +5336,6 @@ public class HomeFragment extends BaseFragment {
         Intent serviceIntent = new Intent(getContext(), RecordingService.class);
         serviceIntent.setAction(Constants.INTENT_ACTION_START_RECORDING);
 
-        // Pass current torch state (from HomeFragment's perspective) to the service
-        // The service will use this to set the initial FLASH_MODE in its CaptureRequest
-        // if it starts successfully.
-        serviceIntent.putExtra(
-            Constants.INTENT_EXTRA_INITIAL_TORCH_STATE,
-            isTorchOn
-        );
-
         // Pass the surface if preview is enabled and surface is valid
         if (
             isPreviewEnabled &&
@@ -5630,11 +5401,6 @@ public class HomeFragment extends BaseFragment {
                 "buttonCamSwitch is null in disableInteractionButtons"
             );
 
-            // if (buttonTorchSwitch != null) {
-            // buttonTorchSwitch.setEnabled(false); // Also disable torch during these
-            // states
-            // // log removed
-            // } else FLog.w(TAG,"buttonTorchSwitch is null in disableInteractionButtons");
 
             // log removed
         } catch (Exception e) {
@@ -8790,9 +8556,9 @@ public class HomeFragment extends BaseFragment {
     }
 
     /**
-     * Torch-style status label for the zoom tile: shows the live zoom level
+     * Status label for the zoom tile: shows the live zoom level
      * (e.g. "1.0x", "2.5x") bottom-right, with the same scale/fade animation
-     * as the torch ON/OFF label. Orange when zoomed, default color otherwise.
+     * as the ON/OFF label. Orange when zoomed, default color otherwise.
      *
      * Edge cases:
      *  - During an active pinch/pan the text is updated IN PLACE (no scale/fade
@@ -8821,9 +8587,9 @@ public class HomeFragment extends BaseFragment {
     }
 
     /**
-     * Torch-style status label for the exposure tile: shows the EV value
+     * Status label for the exposure tile: shows the EV value
      * (e.g. "+0.0", "-0.7") bottom-right, with the same scale/fade animation
-     * as the torch ON/OFF label. Orange when AE locked or compensated.
+     * as the ON/OFF label. Orange when AE locked or compensated.
      * Unchanged values (broadcast echoes) only sync the color — no re-animation.
      */
     private void updateExposureTileLabel(int evIndex) {
@@ -8850,7 +8616,7 @@ public class HomeFragment extends BaseFragment {
         return android.graphics.Color.WHITE;
     }
 
-    /** Scale/fade/overshoot animation for the tile status labels (torch-style). */
+    /** Scale/fade/overshoot animation for the tile status labels. */
     private void animateTileLabel(TextView label, String text, boolean active) {
         label.setText(text);
         label.setTextColor(tileLabelColor(active));
@@ -9249,99 +9015,8 @@ public class HomeFragment extends BaseFragment {
     // }
     // }
 
-    /** Starts observing the real torch state of the device. Idempotent. */
-    private void ensureHomeTorchCallback() {
-        if (homeTorchCallbackRegistered) {
-            return;
-        }
-        if (cameraManager == null) {
-            try {
-                cameraManager = (CameraManager) requireContext()
-                        .getSystemService(Context.CAMERA_SERVICE);
-            } catch (Exception e) {
-                return;
-            }
-        }
-        if (cameraManager == null) {
-            return;
-        }
-        // Provisional value until the callback reports the hardware state (the
-        // registration delivers the current state, so a stale preference is
-        // corrected immediately).
-        isTorchOn = sharedPreferencesManager.sharedPreferences
-                .getBoolean(Constants.PREF_TORCH_STATE, false);
-        try {
-            homeTorchCallback = new CameraManager.TorchCallback() {
-                @Override
-                public void onTorchModeChanged(@NonNull String cameraId, boolean enabled) {
-                    if (!isAdded()) {
-                        return;
-                    }
-                    isTorchOn = enabled;
-                    sharedPreferencesManager.sharedPreferences
-                            .edit()
-                            .putBoolean(Constants.PREF_TORCH_STATE, enabled)
-                            .apply();
-                    updateTorchUI(enabled);
-                }
-
-                @Override
-                public void onTorchModeUnavailable(@NonNull String cameraId) {
-                    if (!isAdded() || !isTorchOn) {
-                        return;
-                    }
-                    // While recording, the RecordingService owns the torch; a camera
-                    // becoming unavailable there is transient and must not clear it.
-                    if (isRecordingOrPaused() || isPreviewOnlyActive) {
-                        return;
-                    }
-                    // Camera closed (recording stopped, app switched): the torch is
-                    // off in reality even though the preference still says on.
-                    isTorchOn = false;
-                    sharedPreferencesManager.sharedPreferences
-                            .edit()
-                            .putBoolean(Constants.PREF_TORCH_STATE, false)
-                            .apply();
-                    updateTorchUI(false);
-                }
-            };
-            cameraManager.registerTorchCallback(homeTorchCallback, null);
-            homeTorchCallbackRegistered = true;
-        } catch (Exception e) {
-            FLog.w(TAG, "Torch callback registration failed: " + e.getMessage());
-        }
-    }
-
-    /**
-     * Reads the ACTUAL torch state from the device for every flash-capable camera
-     * and updates the button. Used on resume so a torch left on by a previous run
-     * (or switched off externally) is shown correctly.
-     */
-    private void reconcileTorchStateWithHardware() {
-        // Nothing to compute from a capability; the callback delivers the truth.
-        // This method exists so resume has one explicit entry point that paints the
-        // current value instead of trusting a preference read.
-
-        // The callback has already corrected the value if any torch is lit. Do not
-        // fabricate a state here; just paint what we believe.
-        updateTorchUI(isTorchOn);
-    }
-
-    private void teardownHomeTorchCallback() {
-        if (!homeTorchCallbackRegistered || cameraManager == null || homeTorchCallback == null) {
-            return;
-        }
-        try {
-            cameraManager.unregisterTorchCallback(homeTorchCallback);
-        } catch (Exception ignored) {
-        }
-        homeTorchCallbackRegistered = false;
-        homeTorchCallback = null;
-    }
-
     @Override
     public void onDestroyView() {
-        teardownHomeTorchCallback();
         // Clean up preview avatar animators
         stopBubbleRotation(); // calls stopHomeBlinkLoop + breathing + floating
         stopHeaderBlinkLoop(); // clean up header logo blink loop
@@ -9355,20 +9030,6 @@ public class HomeFragment extends BaseFragment {
         }
         
         super.onDestroyView();
-        TorchService.setHomeFragment(null);
-
-        // Safely unregister the torch receiver
-        if (torchReceiver != null) {
-            try {
-                requireContext().unregisterReceiver(torchReceiver);
-            } catch (IllegalArgumentException e) {
-                FLog.w(
-                    TAG,
-                    "Torch receiver was not registered or already unregistered"
-                );
-            }
-            torchReceiver = null;
-        }
 
         // Clean up executor service
         if (executorService != null && !executorService.isShutdown()) {
@@ -9415,658 +9076,6 @@ public class HomeFragment extends BaseFragment {
      */
     private boolean isPausedWithLiveView() {
         return recordingState.equals(RecordingState.PAUSED) && pausedWithLiveView;
-    }
-
-    private void initializeTorch() {
-        cameraManager = (CameraManager) requireContext().getSystemService(
-            Context.CAMERA_SERVICE
-        );
-        View wrapper = getView() != null ? getView().findViewById(R.id.torch_btn_wrapper) : null;
-        try {
-            cameraId = getCameraWithFlash();
-            if (cameraId == null) {
-                buttonTorchSwitch.setEnabled(false);
-                // INSTANT visibility at init — animating here (or hiding at all)
-                // re-centers the whole control row on the first frames, which the
-                // user sees as the buttons appearing LEFT then jumping to their
-                // real position. Keep the wrapper visible, just disabled.
-                if (wrapper != null) {
-                    wrapper.setVisibility(View.VISIBLE);
-                    wrapper.setAlpha(1f);
-                    wrapper.setTranslationX(0f);
-                }
-            } else {
-                buttonTorchSwitch.setEnabled(true);
-                if (wrapper != null) {
-                    wrapper.setVisibility(View.VISIBLE);
-                    wrapper.setAlpha(1f);
-                    wrapper.setTranslationX(0f);
-                }
-            }
-        } catch (CameraAccessException e) {
-            FLog.e(TAG, "Camera access error: " + e.getMessage());
-            e.printStackTrace();
-            buttonTorchSwitch.setEnabled(false);
-            if (wrapper != null) {
-                wrapper.setVisibility(View.VISIBLE);
-                wrapper.setAlpha(1f);
-                wrapper.setTranslationX(0f);
-            }
-        }
-    }
-
-    @SuppressLint("UnspecifiedRegisterReceiverFlag")
-    private void setupTorchButton() {
-        if (buttonTorchSwitch == null) {
-            FLog.e(TAG, "buttonTorchSwitch is null, cannot set up listener.");
-            return;
-        }
-
-        // Pill-style tap animation for the torch control.
-        // Torch: its status label scales in sync with the button.
-        Utils.attachPressScaleWithCompanions(buttonTorchSwitch, 1.06f, torchStatusLabel);
-
-        // Initial state update
-        // updateTorchButtonState(isTorchOn); // This might be called too early,
-        // consider moving or ensuring isTorchOn is accurate
-
-        buttonTorchSwitch.setOnClickListener(v -> {
-            if (!isAdded() || getContext() == null) {
-                FLog.w(
-                    TAG,
-                    "Torch button clicked, but fragment not fully ready."
-                );
-                return;
-            }
-
-            if (isRecordingOrPaused() || isPreviewOnlyActive) {
-                boolean dualRunning = isMyServiceRunning(DualCameraRecordingService.class);
-                FLog.d(
-                    TAG,
-                    "Recording active. Sending toggle intent. dualRunning=" + dualRunning + ", isTorchOn=" +
-                    isTorchOn
-                );
-                Intent serviceIntent = new Intent(
-                    getContext(),
-                    dualRunning ? DualCameraRecordingService.class : RecordingService.class
-                );
-                serviceIntent.setAction(
-                    Constants.INTENT_ACTION_TOGGLE_RECORDING_TORCH
-                );
-                try {
-                    ServiceStartPolicy.startRecordingAction(requireContext(), serviceIntent);
-                } catch (Exception e) {
-                    FLog.e(
-                        TAG,
-                        "Error starting RecordingService for torch toggle",
-                        e
-                    );
-                }
-            } else {
-                FLog.d(
-                    TAG,
-                    "Not recording. Toggling torch directly. Current isTorchOn: " +
-                    isTorchOn
-                );
-                // Assuming toggleTorch() correctly handles CameraManager.setTorchMode,
-                // updates isTorchOn field, and calls updateTorchUI().
-                toggleTorch();
-            }
-        });
-
-        // Long press opens torch options dialog
-        buttonTorchSwitch.setOnLongClickListener(v -> {
-            if (!isAdded() || getContext() == null) return false;
-            performHapticFeedback();
-            showTorchOptionsDialog();
-            return true;
-        });
-
-        // Initialize and register the broadcast receiver for torch state changes from
-        // the service
-        // This is important for when the service toggles the torch (e.g., during
-        // recording)
-        // and the UI needs to reflect that change.
-        if (torchReceiver == null) {
-            // Ensure it's initialized only once
-            initializeTorchReceiver();
-        }
-        if (getContext() != null && !isTorchReceiverRegistered) {
-            // Check context and registration status
-            // method(setupTorchButton_correct_torch_receiver_registration)-----
-            IntentFilter filter = new IntentFilter(
-                Constants.BROADCAST_ON_TORCH_STATE_CHANGED
-            );
-            androidx.core.content.ContextCompat.registerReceiver(
-                    requireContext(),
-                    torchReceiver,
-                    filter,
-                    androidx.core.content.ContextCompat.RECEIVER_NOT_EXPORTED
-            );
-            // method(setupTorchButton_correct_torch_receiver_registration)-----
-            isTorchReceiverRegistered = true;
-            FLog.d(
-                TAG,
-                "Torch state change receiver registered in setupTorchButton."
-            );
-        }
-        // Fetch initial torch state and update UI (if not already handled by
-        // onResume/onStart)
-        // This part might need careful placement depending on overall lifecycle
-        // management
-        // For now, assuming 'isTorchOn' is correctly initialized elsewhere (e.g.
-        // initializeTorch())
-        // and 'updateTorchUI' correctly updates the button.
-        // updateTorchUI(isTorchOn); // This updates the button drawable
-    }
-
-    // Ensure toggleTorch method exists and correctly uses
-    // CameraManager.setTorchMode
-    // and updates the local isTorchOn variable and calls updateTorchUI.
-    private void toggleTorch() {
-        if (cameraManager == null) {
-            FLog.e(TAG, "CameraManager not available to toggle torch.");
-            return;
-        }
-
-        // Read torch source preferences
-        android.content.SharedPreferences torchPrefs =
-                getContext().getSharedPreferences(com.fadcam.Constants.PREFS_NAME, android.content.Context.MODE_PRIVATE);
-        String torchSource = torchPrefs.getString(Constants.PREF_SELECTED_TORCH_SOURCE, null);
-        boolean bothTorches = torchPrefs.getBoolean(Constants.PREF_BOTH_TORCHES_ENABLED, false);
-
-        // If "both torches" is selected, toggle both cameras' torches
-        if (bothTorches) {
-            toggleBothTorches(torchSource);
-            return;
-        }
-
-        // Otherwise use the selected torch source, or fall back to current camera
-        String targetCameraId = null;
-        if ("back".equals(torchSource)) {
-            targetCameraId = getBackCameraIdWithFlash();
-        } else if ("front".equals(torchSource)) {
-            targetCameraId = getFrontCameraIdWithFlash();
-        }
-
-        // If no torch source was configured or not found, fall back to current camera
-        if (targetCameraId == null) {
-            targetCameraId = getCameraIdForTorch();
-        }
-
-        if (targetCameraId == null) {
-            FLog.e(TAG, "No valid camera ID found for torch.");
-            return;
-        }
-
-        try {
-            isTorchOn = !isTorchOn;
-            cameraManager.setTorchMode(targetCameraId, isTorchOn);
-
-            // Update SharedPreferences so RemoteStreamManager can read current torch state
-            android.content.SharedPreferences prefs = getContext().getSharedPreferences(com.fadcam.Constants.PREFS_NAME, android.content.Context.MODE_PRIVATE);
-            prefs.edit()
-                .putBoolean(Constants.PREF_TORCH_STATE, isTorchOn)
-                .apply();
-
-            // Same heartbeat haptic as the torch shortcut intent, for consistency.
-            try {
-                if (isAdded() && getContext() != null) {
-                    com.fadcam.Utils.vibrateTorchShortcut(requireContext(), isTorchOn);
-                }
-            } catch (Exception ignored) {
-            }
-
-            FLog.d(
-                TAG,
-                "Torch toggled directly via CameraManager. New state: " +
-                isTorchOn +
-                " for camera " +
-                targetCameraId
-            );
-            updateTorchUI(isTorchOn); // Update button appearance and any other UI
-        } catch (CameraAccessException e) {
-            FLog.e(TAG, "Failed to toggle torch directly", e);
-            isTorchOn = !isTorchOn; // Revert state on error
-            updateTorchUI(isTorchOn); // Update UI back
-            Utils.showQuickToast(getContext(), "Error toggling torch.");
-        } catch (IllegalArgumentException e) {
-            FLog.e(
-                TAG,
-                "Failed to toggle torch: Camera device " +
-                targetCameraId +
-                " is no longer connected or available.",
-                e
-            );
-            // This can happen if the camera is closed or in use by another app.
-            // Reset torch state and UI.
-            isTorchOn = false;
-            updateTorchUI(false);
-            Utils.showQuickToast(getContext(), "Torch unavailable.");
-        }
-    }
-
-    /** Toggles both back and front torches simultaneously. */
-    private void toggleBothTorches(String preferredSource) {
-        String backId = getBackCameraIdWithFlash();
-        String frontId = getFrontCameraIdWithFlash();
-
-        if (backId == null && frontId == null) {
-            FLog.e(TAG, "No torch cameras available for both-torch toggle.");
-            return;
-        }
-
-        try {
-            isTorchOn = !isTorchOn;
-            if (backId != null) {
-                cameraManager.setTorchMode(backId, isTorchOn);
-            }
-            if (frontId != null) {
-                cameraManager.setTorchMode(frontId, isTorchOn);
-            }
-
-            android.content.SharedPreferences prefs = getContext().getSharedPreferences(com.fadcam.Constants.PREFS_NAME, android.content.Context.MODE_PRIVATE);
-            prefs.edit()
-                .putBoolean(Constants.PREF_TORCH_STATE, isTorchOn)
-                .apply();
-
-            // Same heartbeat haptic as the torch shortcut intent, for consistency.
-            try {
-                if (isAdded() && getContext() != null) {
-                    com.fadcam.Utils.vibrateTorchShortcut(requireContext(), isTorchOn);
-                }
-            } catch (Exception ignored) {
-            }
-
-            FLog.d(TAG, "Both torches toggled. New state: " + isTorchOn);
-            updateTorchUI(isTorchOn);
-        } catch (CameraAccessException e) {
-            FLog.e(TAG, "Failed to toggle both torches", e);
-            isTorchOn = !isTorchOn;
-            updateTorchUI(isTorchOn);
-            Utils.showQuickToast(getContext(), "Error toggling torches.");
-        }
-    }
-
-    private String getBackCameraIdWithFlash() {
-        try {
-            if (cameraManager == null) return null;
-            // First try the user's selected back camera
-            String preferredId = sharedPreferencesManager.getSelectedBackCameraId();
-            if (preferredId != null) {
-                CameraCharacteristics chars = cameraManager.getCameraCharacteristics(preferredId);
-                Boolean flash = chars.get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
-                Integer facing = chars.get(CameraCharacteristics.LENS_FACING);
-                if (Boolean.TRUE.equals(flash) && facing != null && facing == CameraCharacteristics.LENS_FACING_BACK) {
-                    return preferredId;
-                }
-            }
-            // Fallback: find any back camera with flash
-            for (String id : cameraManager.getCameraIdList()) {
-                CameraCharacteristics chars = cameraManager.getCameraCharacteristics(id);
-                Boolean flash = chars.get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
-                Integer facing = chars.get(CameraCharacteristics.LENS_FACING);
-                if (Boolean.TRUE.equals(flash) && facing != null && facing == CameraCharacteristics.LENS_FACING_BACK) {
-                    return id;
-                }
-            }
-        } catch (CameraAccessException e) {
-            FLog.w(TAG, "Error finding back camera with flash", e);
-        }
-        return null;
-    }
-
-    private String getFrontCameraIdWithFlash() {
-        try {
-            if (cameraManager == null) return null;
-            for (String id : cameraManager.getCameraIdList()) {
-                CameraCharacteristics chars = cameraManager.getCameraCharacteristics(id);
-                Boolean flash = chars.get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
-                Integer facing = chars.get(CameraCharacteristics.LENS_FACING);
-                if (Boolean.TRUE.equals(flash) && facing != null && facing == CameraCharacteristics.LENS_FACING_FRONT) {
-                    return id;
-                }
-            }
-        } catch (CameraAccessException e) {
-            FLog.w(TAG, "Error finding front camera with flash", e);
-        }
-        return null;
-    }
-
-    private String getCameraIdForTorch() {
-        // This method should return the ID of the camera that HomeFragment
-        // is currently configured to use for its general operations (like preview if it
-        // had one, or torch).
-        // It might be based on SharedPreferencesManager.getCameraSelection() and
-        // SharedPreferencesManager.getSelectedBackCameraId()
-        // This is a simplified placeholder. You need to ensure this returns the
-        // correct, active camera ID.
-        if (this.cameraId != null) return this.cameraId; // If HomeFragment already has a determined primary camera ID
-
-        // Fallback or more complex logic to determine the appropriate camera ID:
-        try {
-            if (cameraManager == null && getContext() != null) {
-                cameraManager = (CameraManager) getContext().getSystemService(
-                    Context.CAMERA_SERVICE
-                );
-            }
-            if (cameraManager == null) return null;
-
-            CameraType selectedType =
-                sharedPreferencesManager.getCameraSelection();
-            if (selectedType == CameraType.FRONT) {
-                for (String id : cameraManager.getCameraIdList()) {
-                    CameraCharacteristics characteristics =
-                        cameraManager.getCameraCharacteristics(id);
-                    Integer facing = characteristics.get(
-                        CameraCharacteristics.LENS_FACING
-                    );
-                    Boolean flashAvailable = characteristics.get(
-                        CameraCharacteristics.FLASH_INFO_AVAILABLE
-                    );
-                    if (
-                        facing != null &&
-                        facing == CameraCharacteristics.LENS_FACING_FRONT &&
-                        flashAvailable != null &&
-                        flashAvailable
-                    ) {
-                        return id;
-                    }
-                }
-            } else {
-                // BACK
-                String preferredBackId =
-                    sharedPreferencesManager.getSelectedBackCameraId();
-                if (preferredBackId != null) {
-                    CameraCharacteristics characteristics =
-                        cameraManager.getCameraCharacteristics(preferredBackId);
-                    Integer facing = characteristics.get(
-                        CameraCharacteristics.LENS_FACING
-                    );
-                    Boolean flashAvailable = characteristics.get(
-                        CameraCharacteristics.FLASH_INFO_AVAILABLE
-                    );
-                    if (
-                        facing != null &&
-                        facing == CameraCharacteristics.LENS_FACING_BACK &&
-                        flashAvailable != null &&
-                        flashAvailable
-                    ) {
-                        return preferredBackId;
-                    }
-                }
-                // Fallback to default back camera if preferred is not suitable or not found
-                for (String id : cameraManager.getCameraIdList()) {
-                    CameraCharacteristics characteristics =
-                        cameraManager.getCameraCharacteristics(id);
-                    Integer facing = characteristics.get(
-                        CameraCharacteristics.LENS_FACING
-                    );
-                    Boolean flashAvailable = characteristics.get(
-                        CameraCharacteristics.FLASH_INFO_AVAILABLE
-                    );
-                    if (
-                        facing != null &&
-                        facing == CameraCharacteristics.LENS_FACING_BACK &&
-                        flashAvailable != null &&
-                        flashAvailable
-                    ) {
-                        return id; // Return first available back camera with flash
-                    }
-                }
-            }
-        } catch (CameraAccessException e) {
-            FLog.e(TAG, "Error accessing camera for torch ID", e);
-        }
-        return null; // No suitable camera found
-    }
-
-    private void updateTorchButtonState(boolean isOn) {
-        if (buttonTorchSwitch != null) {
-            buttonTorchSwitch.setIcon(
-                AppCompatResources.getDrawable(
-                    requireContext(),
-                    R.drawable.ic_flashlight_on
-                )
-            );
-            buttonTorchSwitch.setEnabled(true);
-        }
-    }
-
-    // ── Torch options bottom sheet (uses same picker pattern as settings) ──
-
-    private void showTorchOptionsDialog() {
-        if (!isAdded() || getActivity() == null) return;
-
-        if (isRecordingInProgress()) {
-            Toast.makeText(requireContext(), R.string.torch_recording_note, Toast.LENGTH_SHORT).show();
-            return;
-        }
-
-        android.content.SharedPreferences prefs = requireContext().getSharedPreferences(com.fadcam.Constants.PREFS_NAME, android.content.Context.MODE_PRIVATE);
-        String currentSource = prefs.getString(Constants.PREF_SELECTED_TORCH_SOURCE, null);
-        boolean bothEnabled = prefs.getBoolean(Constants.PREF_BOTH_TORCHES_ENABLED, false);
-
-        // Detect available torch sources
-        CameraManager cameraManager = (CameraManager) requireContext().getSystemService(Context.CAMERA_SERVICE);
-        if (cameraManager == null) return;
-
-        try {
-            String backCameraId = null;
-            String frontCameraId = null;
-            boolean hasBackTorch = false;
-            boolean hasFrontTorch = false;
-
-            for (String cameraId : cameraManager.getCameraIdList()) {
-                CameraCharacteristics characteristics = cameraManager.getCameraCharacteristics(cameraId);
-                Boolean hasFlash = characteristics.get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
-                Integer facing = characteristics.get(CameraCharacteristics.LENS_FACING);
-                if (hasFlash != null && hasFlash) {
-                    if (facing != null && facing == CameraCharacteristics.LENS_FACING_BACK) {
-                        backCameraId = cameraId;
-                        hasBackTorch = true;
-                    } else if (facing != null && facing == CameraCharacteristics.LENS_FACING_FRONT) {
-                        frontCameraId = cameraId;
-                        hasFrontTorch = true;
-                    }
-                }
-            }
-
-            ArrayList<com.fadcam.ui.picker.OptionItem> items = new ArrayList<>();
-            if (hasBackTorch) {
-                items.add(new com.fadcam.ui.picker.OptionItem("back", getString(R.string.torch_back)));
-            }
-            if (hasFrontTorch) {
-                items.add(new com.fadcam.ui.picker.OptionItem("front", getString(R.string.torch_front)));
-            }
-            if (hasBackTorch && hasFrontTorch) {
-                items.add(new com.fadcam.ui.picker.OptionItem("both", getString(R.string.torch_both)));
-            }
-
-            String currentId;
-            if (bothEnabled) {
-                currentId = "both";
-            } else if (currentSource != null) {
-                // Convert saved camera ID back to label ("back"/"front") for picker display
-                if (currentSource.equals(backCameraId)) {
-                    currentId = "back";
-                } else if (currentSource.equals(frontCameraId)) {
-                    currentId = "front";
-                } else {
-                    currentId = null;  // Invalid saved ID, use fallback
-                }
-            } else {
-                currentId = null;
-            }
-            
-            // If no valid currentId, default to first available
-            if (currentId == null) {
-                currentId = hasBackTorch ? "back" : (hasFrontTorch ? "front" : null);
-            }
-
-            if (currentId == null) {
-                Toast.makeText(requireContext(), getString(R.string.home_no_torch), Toast.LENGTH_SHORT).show();
-                return;
-            }
-
-            final String fBackId = backCameraId;
-            final String fFrontId = frontCameraId;
-            final boolean fHasBack = hasBackTorch;
-            final boolean fHasFront = hasFrontTorch;
-
-            final String resultKey = "picker_result_torch";
-            getParentFragmentManager().setFragmentResultListener(resultKey, getViewLifecycleOwner(), (key, bundle) -> {
-                String sel = bundle.getString(com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SELECTED_ID);
-                if (sel == null) return;
-
-                android.content.SharedPreferences.Editor editor = prefs.edit();
-                editor.putBoolean(Constants.PREF_BOTH_TORCHES_ENABLED, "both".equals(sel));
-                // Map descriptive labels back to actual camera IDs for CameraManager.setTorchMode()
-                String torchIdToSave;
-                if ("back".equals(sel)) {
-                    torchIdToSave = fBackId;    // e.g. "0"
-                } else if ("front".equals(sel)) {
-                    torchIdToSave = fFrontId;   // e.g. "2"
-                } else {
-                    torchIdToSave = null;        // "both" mode — TorchService iterates all
-                }
-                editor.putString(Constants.PREF_SELECTED_TORCH_SOURCE, torchIdToSave);
-                editor.apply();
-
-                FLog.d(TAG, "Saved torch settings - Both: " + "both".equals(sel) + ", Source: " + sel + ", CameraId: " + torchIdToSave);
-            });
-
-            com.fadcam.ui.picker.PickerBottomSheetFragment sheet =
-                    com.fadcam.ui.picker.PickerBottomSheetFragment.newInstance(
-                            getString(R.string.torch_options_title), items, currentId, resultKey,
-                            "Choose which torch to use. Applies to both idle and recording torch toggle.");
-            sheet.show(getParentFragmentManager(), "torch_options_picker");
-        } catch (CameraAccessException e) {
-            FLog.e(TAG, "Error accessing camera for torch options: " + e.getMessage());
-        }
-    }
-
-    private String getCameraWithFlash() throws CameraAccessException {
-        for (String id : cameraManager.getCameraIdList()) {
-            CameraCharacteristics characteristics =
-                cameraManager.getCameraCharacteristics(id);
-            Boolean flashAvailable = characteristics.get(
-                CameraCharacteristics.FLASH_INFO_AVAILABLE
-            );
-            if (flashAvailable != null && flashAvailable) {
-                return id;
-            }
-        }
-        return null;
-    }
-
-    @SuppressWarnings("deprecation") // getRunningServices only returns own-app services on API 26+, which is exactly what we check
-    private boolean isRecordingInProgress() {
-        ActivityManager manager =
-            (ActivityManager) requireContext().getSystemService(
-                Context.ACTIVITY_SERVICE
-            );
-        for (ActivityManager.RunningServiceInfo service : manager.getRunningServices(
-            Integer.MAX_VALUE
-        )) {
-            if (
-                RecordingService.class.getName().equals(
-                    service.service.getClassName()
-                )
-                || DualCameraRecordingService.class.getName().equals(
-                    service.service.getClassName()
-                )
-            ) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public void updateTorchUI(boolean isOn) {
-        if (isAdded() && getActivity() != null) {
-            getActivity().runOnUiThread(() -> {
-                    try {
-                        // Ensure buttonTorchSwitch is not null
-                        if (buttonTorchSwitch == null) {
-                            FLog.w(
-                                "TorchDebug",
-                                "updateTorchUI: buttonTorchSwitch is null, cannot update."
-                            );
-                            return;
-                        }
-
-                        buttonTorchSwitch.setIcon(
-                            AppCompatResources.getDrawable(
-                                requireContext(),
-                                R.drawable.ic_flashlight_on // Icon itself might not need to change, selector handles tint
-                            )
-                        );
-                        buttonTorchSwitch.setSelected(isOn); // This controls the visual feedback (e.g., tint)
-                        // Yellow border when the torch is ON.
-                        buttonTorchSwitch.setBackgroundResource(isOn
-                                ? R.drawable.control_button_bg_yellow
-                                : R.drawable.control_button_bg);
-
-                        // ON/OFF label — same green/red + scale/fade/overshoot
-                        // animation as the custom LensSwitch status label.
-                        if (torchStatusLabel != null) {
-                            torchStatusLabel.setText(isOn ? "ON" : "OFF");
-                            // Neutral palette matching the cam-switch button (white on / gray off).
-                            torchStatusLabel.setTextColor(isOn ? 0xFFFFFFFF : 0xFFB0BEC5);
-                            torchStatusLabel.animate().cancel();
-                            torchStatusLabel.setAlpha(0f);
-                            torchStatusLabel.setScaleX(0.4f);
-                            torchStatusLabel.setScaleY(0.4f);
-                            torchStatusLabel.animate()
-                                    .alpha(1f).scaleX(1f).scaleY(1f)
-                                    .setDuration(220)
-                                    .setInterpolator(new android.view.animation.OvershootInterpolator(1.2f))
-                                    .start();
-                        }
-
-                        // Store the torch state
-                        isTorchOn = isOn;
-
-                        // Check if we're in Snow Veil theme and reapply special tinting
-                        String currentTheme =
-                            sharedPreferencesManager.sharedPreferences.getString(
-                                com.fadcam.Constants.PREF_APP_THEME,
-                                Constants.DEFAULT_APP_THEME
-                            );
-                        if ("Snow Veil".equals(currentTheme)) {
-                            // For Snow Veil theme, we need to manually handle the icon tint
-                            if (isOn) {
-                                // Use yellow/amber color for ON state
-                                buttonTorchSwitch.setIconTint(
-                                    ColorStateList.valueOf(
-                                        Color.parseColor("#FFC107")
-                                    )
-                                );
-                            } else {
-                                // Use black for OFF state
-                                buttonTorchSwitch.setIconTint(
-                                    ColorStateList.valueOf(Color.BLACK)
-                                );
-                            }
-                        }
-
-                        // DO NOT set enabled state here; it's handled by recording state UI methods.
-                        FLog.d(
-                            "TorchDebug",
-                            "Torch UI updated (selected state): " +
-                            isOn +
-                            ", Enabled: " +
-                            buttonTorchSwitch.isEnabled()
-                        );
-                    } catch (Exception e) {
-                        FLog.e(
-                            "TorchDebug",
-                            "Error updating torch UI: " + e.getMessage()
-                        );
-                    }
-                });
-        }
     }
 
     private void setupAppLogoLongPressListener(View view) {
@@ -10387,8 +9396,7 @@ public class HomeFragment extends BaseFragment {
         // re-lays out — animate those position changes so the remaining buttons
         // SLIDE horizontally to make space instead of teleporting. The appearing/
         // disappearing button itself animates via animateControlButtonScale().
-        // (Safe at cold start now: the torch wrapper never hides/shows at init,
-        // so no startup slide is triggered.)
+        
         try {
             View controlsRow = view.findViewById(R.id.layoutControls);
             if (controlsRow instanceof android.widget.LinearLayout) {
@@ -10417,7 +9425,6 @@ public class HomeFragment extends BaseFragment {
         // Strip the tint so the colored-glass backgrounds render as designed.
         try {
             com.google.android.material.button.MaterialButton[] glassButtons = {
-                (com.google.android.material.button.MaterialButton) view.findViewById(R.id.buttonTorchSwitch),
                 (com.google.android.material.button.MaterialButton) view.findViewById(R.id.buttonStartStop),
                 (com.google.android.material.button.MaterialButton) view.findViewById(R.id.buttonPauseResume),
                 (com.google.android.material.button.MaterialButton) view.findViewById(R.id.buttonFadRecMute),
@@ -10514,10 +9521,6 @@ public class HomeFragment extends BaseFragment {
         applyCardRailFoldedState(false);
         setupCardRailToggle();
 
-        // Torch button (already initialized elsewhere, but good to have it
-        // consistently)
-        buttonTorchSwitch = view.findViewById(R.id.buttonTorchSwitch);
-        torchStatusLabel = view.findViewById(R.id.torch_status_label);
         mirrorStatusLabel = view.findViewById(R.id.mirror_status_label);
         updateMirrorButtonVisibilityAndState(false); // instant on cold start
 
@@ -12560,24 +11563,6 @@ public class HomeFragment extends BaseFragment {
         if (buttonPauseResume != null) {
             buttonPauseResume.setTextColor(Color.BLACK);
             buttonPauseResume.setIconTint(ColorStateList.valueOf(Color.BLACK));
-        }
-
-        // Torch switch button - special handling for on/off state
-        if (buttonTorchSwitch != null) {
-            buttonTorchSwitch.setTextColor(Color.BLACK);
-
-            // Only set black icon tint if torch is OFF
-            // For ON state, preserve the yellow color by not setting a black tint
-            if (!isTorchOn) {
-                buttonTorchSwitch.setIconTint(
-                    ColorStateList.valueOf(Color.BLACK)
-                );
-            } else {
-                // Use yellow/amber color for the torch when it's ON
-                buttonTorchSwitch.setIconTint(
-                    ColorStateList.valueOf(Color.parseColor("#FFC107"))
-                );
-            }
         }
 
         // Camera switch button

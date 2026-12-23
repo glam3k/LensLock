@@ -632,13 +632,6 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">Ripristinare tutte le impostazioni di vibrazione ai valori predefiniti?</string>
     <string name="settings_haptics_no_vibrator">Questo dispositivo non ha un motore di vibrazione, quindi il feedback tattile non è disponibile.</string>
     <string name="settings_haptics_reset_confirm_title">Reimpostare gli haptics?</string>
-    <string name="settings_haptics_torch_preset_helper">Doppio impulso all\'accensione/spegnimento della torcia — prima forte all\'accensione, prima morbido allo spegnimento. Oppure scegli una durata personalizzata.</string>
-    <string name="settings_haptics_torch_custom_footer">Lunghezza di ogni impulso. Predefinito: 90 e 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">2° battito (ms)</string>
-    <string name="settings_haptics_torch_beat1">1° battito (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Durate impulso torcia</string>
-    <string name="settings_haptics_torch_title">Scorciatoia torcia</string>
     <string name="settings_haptics_ui_title">Pulsanti e controlli</string>
     <string name="settings_haptics_ui_subtitle">Torcia, cambio fotocamera, pausa/riprendi, pressioni lunghe e tocchi sulle card</string>
     <string name="settings_haptics_picker_title">Selettore numerico</string>
@@ -711,11 +704,6 @@ Licensed under GPL-3.0</string>
     <string name="recording_notification_title">Notifica registrazione</string>
     <string name="notification_video_recording_progress_description">Registrazione in corso</string>
     <string name="notification_video_recording_paused_description">Registrazione in pausa</string>
-    <string name="torch_options_title">Opzioni torcia</string>
-    <string name="torch_back">Torcia posteriore</string>
-    <string name="torch_front">Torcia frontale</string>
-    <string name="torch_recording_note">Impossibile cambiare torcia durante la registrazione</string>
-    <string name="torch_both">Entrambe le torce</string>
     <string name="setting_debug_title">Logging debug</string>
     <string name="note_debug_detailed">Quando abilitato, LensLock scrive un file log debug HTML (LensLock_debug.html) nella cartella pubblica Downloads/. Condividi questo file per aiutare a diagnosticare i bug. La registrazione dettagliata aggiunge overhead quindi tienilo spento se non stai affrontando un problema.</string>
     <string name="watermark_preview_heading">Anteprima</string>
@@ -741,9 +729,6 @@ Licensed under GPL-3.0</string>
     <string name="watermark_custom_text_hint">Inserisci testo personalizzato</string>
     <string name="watermark_custom_text_empty">Non impostato</string>
     <string name="helper_watermark_custom_text">Aggiungi una riga di testo personalizzata che apparirà sotto il timestamp e la posizione (se abilitata) nella tua filigrana.</string>
-    <string name="torch_shortcut_short_label">Torcia</string>
-    <string name="torch_shortcut_long_label">Attiva/disattiva torcia</string>
-    <string name="torch_shortcut_disabled">L\'attivazione della torcia non è al momento disponibile</string>
     <string name="widgets_pin_unsupported">L\'appunto dei widget non è supportato dal tuo launcher.</string>
     <string name="widget_clock_title">Widget orologio</string>
     <string name="widget_label_clock">Orologio</string>
@@ -861,7 +846,6 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_purpose_start_dual">Avvia doppia</string>
     <string name="shortcut_purpose_stop">Ferma</string>
     <string name="shortcut_purpose_toggle">Una singola scorciatoia dinamica che avvia o ferma la registrazione usando la fotocamera predefinita — usa le scorciatoie Avvia e Ferma separate per il controllo manuale.</string>
-    <string name="shortcut_purpose_torch">Torcia</string>
     <string name="shortcut_purpose_photo">Scatta foto</string>
     <string name="shortcut_purpose_photo_front">Scatta selfie</string>
     <string name="shortcut_purpose_screenshot">Screenshot</string>
@@ -1545,18 +1529,15 @@ Licensed under GPL-3.0</string>
     <string name="fullscreen_focus_on">AF attivo</string>
     <string name="fullscreen_focus_off">AF spento</string>
     <string name="fullscreen_camera_switch">Cambia fotocamera</string>
-    <string name="fullscreen_torch">Torcia</string>
     <string name="fullscreen_focus_toggle">AF on/off</string>
     <string name="fullscreen_label_switch">Cambia</string>
     <string name="fullscreen_label_mirror">Specchio</string>
-    <string name="fullscreen_label_torch">Torcia</string>
     <string name="fullscreen_label_shot">Scatta</string>
     <string name="front_video_mirror_enable">Specchio attivo</string>
     <string name="front_video_mirror_disable">Specchio spento</string>
     <string name="preview_dual_not_supported">Doppia non supportata</string>
     <string name="preview_enable_hint">Tocca per abilitare anteprima</string>
     <string name="fadrec_preview_enable_hint">Tocca per abilitare</string>
-    <string name="torch_unavailable">Torcia non disponibile</string>
     <string name="motion_lab_title">Laboratorio Movimento</string>
     <string name="motion_lab_row_subtitle">Rilevamento movimento con AI</string>
     <string name="automation_title">Automazione</string>
@@ -1594,8 +1575,6 @@ Licensed under GPL-3.0</string>
     <string name="motion_lab_pre_roll_hint">Secondi prima del movimento</string>
     <string name="motion_lab_set_value_row_title">Imposta valore</string>
     <string name="motion_lab_set_value_row_subtitle">Valore attuale: %1$d</string>
-    <string name="motion_lab_auto_torch">Torcia automatica</string>
-    <string name="motion_lab_auto_torch_helper">Accende la torcia al rilevamento</string>
     <string name="motion_lab_debug_title">Debug Motion Lab</string>
     <string name="motion_lab_debug_state_placeholder">Stato: -</string>
     <string name="motion_lab_debug_score_placeholder">Punteggio grezzo/levigato: -</string>
@@ -1723,16 +1702,6 @@ Licensed under GPL-3.0</string>
     <string name="desc_mini_apps_drag">Trascina per riordinare</string>
     <string name="mini_apps_reorder_footer">Tieni premuta la maniglia e trascina per riordinare. Usa −/+ per scegliere quante app mostrare nella barra laterale della home. Le modifiche si applicano all\'istante.</string>
     <string name="mini_app_coming_soon_desc">Disponibile in un aggiornamento future.</string>
-    <string name="mini_app_torch_title">Torcia</string>
-    <string name="mini_app_torch_desc">Torcia LED e schermo</string>
-    <string name="mini_app_torch_patterns_title">Schemi</string>
-    <string name="torch_pattern_steady">Fisso</string>
-    <string name="torch_pattern_strobe">Stroboscopico</string>
-    <string name="torch_status_on">Accesa</string>
-    <string name="torch_status_off">Spenta</string>
-    <string name="torch_tap_to_enable">Tocca per accendere</string>
-    <string name="torch_screen_light_label">Luce schermo</string>
-    <string name="torch_screen_light_desc">Usa schermo come torcia</string>
     <string name="mini_app_compass_title">Bussola</string>
     <string name="mini_app_compass_desc">Bussola digitale</string>
     <string name="mini_app_compass_feature_bearing">Direzione</string>
@@ -1751,7 +1720,6 @@ Licensed under GPL-3.0</string>
     <string name="button_close">Chiudi</string>
     <string name="button_copy">Copia</string>
     <string name="button_scan_again">Scansiona ancora</string>
-    <string name="button_torch">Torcia</string>
     <string name="button_gallery">Galleria</string>
     <string name="button_share">Condividi</string>
     <string name="qr_result_scanned_label">Risultato scansione</string>
@@ -1759,35 +1727,6 @@ Licensed under GPL-3.0</string>
     <string name="pattern_steady_desc">Luce fissa continua</string>
     <string name="pattern_strobe_desc">Lampeggio rapido</string>
     <string name="pattern_sos_desc">Sequenza SOS</string>
-    <string name="torch_timer_label">Timer di spegnimento</string>
-    <string name="torch_timer_desc">La torcia si spegne automaticamente dopo il tempo impostato</string>
-    <string name="torch_timer_off">Disattivato</string>
-    <string name="torch_timer_picker_helper">Il timer parte solo quando la torcia è accesa</string>
-    <string name="torch_timer_cancel">Annulla</string>
-    <string name="torch_timer_30s">30 secondi</string>
-    <string name="torch_timer_1m">1 minuto</string>
-    <string name="torch_timer_2m">2 minuti</string>
-    <string name="torch_timer_5m">5 minuti</string>
-    <string name="torch_timer_10m">10 minuti</string>
-    <string name="torch_timer_15m">15 minuti</string>
-    <string name="torch_timer_30m">30 minuti</string>
-    <string name="torch_timer_1h">1 ora</string>
-    <string name="torch_timer_custom_title">Imposta timer personalizzato</string>
-    <string name="torch_timer_custom_unit_helper">Scegli l\'unità di tempo</string>
-    <string name="torch_timer_custom_hint">Inserisci la durata</string>
-    <string name="torch_timer_custom_minutes_example">Esempio: 5 per 5 minuti</string>
-    <string name="torch_timer_custom_hours_example">Esempio: 2 per 2 ore</string>
-    <string name="torch_timer_custom_apply">Applica</string>
-    <string name="torch_timer_custom_error_positive">La durata deve essere maggiore di 0</string>
-    <string name="torch_timer_custom_error_invalid">Numero non valido</string>
-    <string name="torch_timer_custom_duration">Durata personalizzata</string>
-    <string name="torch_custom_unit_seconds">Secondi</string>
-    <string name="torch_custom_unit_minutes">Minuti</string>
-    <string name="torch_custom_unit_hours">Ore</string>
-    <string name="torch_notification_channel_name">Torcia attiva</string>
-    <string name="torch_notification_channel_desc">Notifica quando la torcia è accesa</string>
-    <string name="torch_notification_title">La torcia è accesa</string>
-    <string name="torch_notification_text">Tocca per spegnere</string>
     <string name="qr_scanner_hint">Inquadra un codice QR o codice a barre</string>
     <string name="qr_scanner_camera_permission_required">Autorizzazione fotocamera richiesta</string>
     <string name="qr_scanner_copied">Copiato negli appunti</string>
@@ -1834,7 +1773,6 @@ Licensed under GPL-3.0</string>
 
     <string name="remote_init_segment">Segmento iniziale</string>
 
-    <string name="remote_torch_toggle">Attiva/disattiva torcia</string>
 
     <string name="remote_post_requests_remote_control">Richieste POST (Controllo remoto)</string>
 
@@ -2449,8 +2387,6 @@ Tue per sempre.</string>
     <string name="onboarding_cred_open">Open source</string>
     <string name="onboarding_cred_ads">Nessuna pubblicità</string>
     <string name="onboarding_cred_track">Nessun tracker</string>
-    <string name="onboarding_mini_torch">Torcia</string>
-    <string name="onboarding_mini_torch_desc">Torcia, strobo e modalità SOS.</string>
     <string name="onboarding_mini_qr">Scanner QR</string>
     <string name="onboarding_mini_qr_desc">Scansiona codici QR e salva le scansioni in Registrazioni.</string>
     <string name="onboarding_permissions_kicker">ACCESSO // RICHIESTO</string>

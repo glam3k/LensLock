@@ -118,9 +118,6 @@ class ServerStatus {
         // Segments/buffer info
         this.hasInitSegment = data.hasInitSegment || false;
 
-        // Torch state
-        this.torchOn = data.torchState || false;
-
         // Camera selection (back / front)
         this.cameraType = (data.cameraType || 'back').toLowerCase();
 

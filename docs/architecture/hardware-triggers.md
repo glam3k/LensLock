@@ -77,7 +77,6 @@ meaning never depends on the app's currently selected mode.
 | **Toggle mic recording** | Stops mic recording when active, starts it when idle; no-op **Recording** if another recorder is active |
 | **Take photo** | While a camera recording is running: asks the recording service to capture a photo. Otherwise captures a still through the CameraX photo activity (runs in its own task so LensLock's existing task is not brought forward) |
 | **Switch camera** | Idle: flips the saved lens between Back and Front for the next recording. Camera recording (single lens): swaps live without stopping the file. Dual camera selected: safe no-op (stays silent) |
-| **Toggle torch** | Toggles the torch via `TorchService` (or routes to the active recording service when LAN streaming is enabled) |
 | **Take screenshot** | Broadcasts to the screenshot accessibility service (`FadRecScreenshotAccessibilityService`). Requires Screenshot access to be enabled too, otherwise silent no-op |
 | **Open LensLock** | Launches the app normally. Does not bypass the lock screen |
 | **Mute microphone** | Sets the target recorder's mute state to muted (idempotent) |
@@ -106,7 +105,7 @@ Other action details:
 - **Safe no-ops:** starting while recording never restarts or stacks recorders,
   and stopping while idle never starts a service or shows an error toast.
 - **Toggles:** each Toggle recording action affects only its own recorder; toggle
-  torch flips the torch; toggle mute flips the target recorder's mute.
+  mute flips the target recorder's mute.
 
 ---
 
@@ -124,7 +123,7 @@ the request was a no-op.
 | Camera / Screen / Mic Start, Stop or Toggle recording | **Haptic · Recording**, **Haptic · Not recording** | Start while already recording still plays **Recording**; Stop while idle plays **Not recording** |
 | Switch camera | **Haptic · Back camera**, **Haptic · Front camera** | Tells you which lens is selected/active after the switch |
 | Mute / Unmute / Toggle mute | **Haptic · Muted**, **Haptic · Unmuted** | Pressing Mute when already muted confirms **Muted** |
-| Take photo, Toggle torch, Take screenshot, Open LensLock | Single **Haptic feedback** row | Plays on successful dispatch |
+| Take photo, Take screenshot, Open LensLock | Single **Haptic feedback** row | Plays on successful dispatch |
 
 Assignment of outcomes:
 
@@ -271,8 +270,6 @@ None of these need root; they are normal Android consents/special accesses:
   consent each session, which opens in its own task.
 - Idle still-photo capture uses the CameraX activity in a separate task because
   it needs an activity lifecycle.
-- Toggle torch reports one generic success pattern because the actual torch
-  state is updated asynchronously by the camera service.
 - Switching camera in Dual mode is a silent no-op (there is no single "other"
   lens).
 - Lockscreen key delivery (with Allow while locked on), and camera/microphone

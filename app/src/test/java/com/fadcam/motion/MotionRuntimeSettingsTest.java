@@ -52,7 +52,6 @@ public class MotionRuntimeSettingsTest {
         assertEquals(220, runtime.getDebounceMs());
         assertEquals(10_000, runtime.getPostRollMs());
         assertEquals(2, runtime.getPreRollSeconds());
-        assertFalse(runtime.isAutoTorchEnabled());
         assertFalse(runtime.isEnabled());
     }
 
@@ -93,12 +92,6 @@ public class MotionRuntimeSettingsTest {
     public void preRollAppliesImmediately() {
         prefs.edit().putInt(Constants.PREF_MOTION_PRE_ROLL_SECONDS, 6).commit();
         assertEquals(6, runtime.getPreRollSeconds());
-    }
-
-    @Test
-    public void autoTorchAppliesImmediately() {
-        prefs.edit().putBoolean(Constants.PREF_MOTION_AUTO_TORCH_ENABLED, true).commit();
-        assertTrue(runtime.isAutoTorchEnabled());
     }
 
     @Test

@@ -102,8 +102,8 @@
 /* Also apply not-allowed cursor to ALL children inside disabled controls */
 .controls-disabled *,
 .controls-disabled .card-clickable,
-.controls-disabled .torch-card-inner,
-.controls-disabled .torch-content,
+.controls-disabled .control-card-inner,
+.controls-disabled .control-content,
 .controls-disabled .card-ios-content,
 .controls-disabled .volume-button-group,
 .controls-disabled .battery-card-display,
@@ -113,7 +113,7 @@
 
 /* Hover state for disabled controls - override ALL hover effects */
 .controls-disabled:hover,
-.controls-disabled.torch-card:hover,
+.controls-disabled.control-card:hover,
 .controls-disabled.recording-card:hover,
 .controls-disabled.volume-card:hover,
 .controls-disabled.volume-btn:hover,
@@ -123,7 +123,7 @@
 .controls-disabled.card-network-ios:hover,
 .controls-disabled.card-battery-ios:hover,
 .card-sm.controls-disabled:hover,
-.torch-card.controls-disabled:hover {
+.control-card.controls-disabled:hover {
     cursor: not-allowed !important;
     opacity: 0.4 !important;
     transform: none !important;
@@ -2129,9 +2129,9 @@ video {
     font-weight: 600 !important;
 }
 
-/* -------- TORCH CARD (STANDALONE) -------- */
+/* -------- REMOTE CONTROL CARDS -------- */
 
-.torch-card {
+.control-card {
     background: #171717;
     border: 1px solid #2d3439;
     border-radius: 8px;
@@ -2142,11 +2142,11 @@ video {
     transition: border-color 200ms ease;
 }
 
-.torch-card:hover {
+.control-card:hover {
     border-color: #3d4349;
 }
 
-.torch-card-inner {
+.control-card-inner {
     position: relative;
     padding: 10px 12px;
     overflow: hidden;
@@ -2156,7 +2156,7 @@ video {
 }
 
 /* Background Fill - Yellow when ON */
-.torch-fill {
+.control-fill {
     position: absolute;
     left: 0;
     top: 0;
@@ -2168,12 +2168,12 @@ video {
     z-index: 1;
 }
 
-.torch-card.on .torch-fill {
+.control-card.on .control-fill {
     opacity: 1;
 }
 
 /* Content Layer */
-.torch-content {
+.control-content {
     position: relative;
     z-index: 10;
     display: flex;
@@ -2184,25 +2184,8 @@ video {
     min-width: 0;
 }
 
-/* Icon Container – proportional to card height */
-.torch-icon-fa {
-    width: 24px;
-    height: 24px;
-    font-size: 24px;
-    flex-shrink: 0;
-    color: #8b949e;
-    transition: color 300ms ease;
-    line-height: 24px;
-    text-align: center;
-}
-
-.torch-card.on .torch-icon-fa {
-    color: #ffffff;
-    text-shadow: 0 0 8px rgba(255, 215, 0, 0.8), 0 0 4px rgba(255, 215, 0, 0.6);
-}
-
 /* Text Container – ensure text doesn't wrap */
-.torch-text {
+.control-text {
     display: flex;
     flex-direction: column;
     gap: 2px;
@@ -2210,14 +2193,14 @@ video {
     min-width: 0;
 }
 
-.torch-label {
+.control-label {
     font-size: 12px;
     font-weight: 600;
     color: #ffffff;
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
-.torch-value {
+.control-value {
     font-size: 12px;
     font-weight: 700;
     color: #8b949e;
@@ -2226,8 +2209,8 @@ video {
 }
 
 /* PAUSED card is amber: use dark text for readable contrast. */
-.recording-card.paused .torch-label,
-.recording-card.paused .torch-value,
+.recording-card.paused .control-label,
+.recording-card.paused .control-value,
 .recording-card.paused .recording-info {
     color: #1f1f1f;
     text-shadow: none;
@@ -2240,22 +2223,22 @@ video {
     cursor: pointer;
 } 
 
-.torch-card .recording-info:hover,
-.torch-card .recording-info:active {
+.control-card .recording-info:hover,
+.control-card .recording-info:active {
     opacity: 1;
 }
 
-.torch-card.on .torch-value {
+.control-card.on .control-value {
     color: #ffffff;
 }
 
-/* Torch card press effect */
-.torch-card {
+/* Control card press effect */
+.control-card {
     transition: transform 100ms ease, border-color 200ms ease;
     cursor: pointer;
 }
 
-.torch-card:active {
+.control-card:active {
     transform: scale(0.97);
 }
 
@@ -2434,7 +2417,7 @@ video {
 }
 
 /* Value text */
-.camera-card.front .torch-value {
+.camera-card.front .control-value {
     color: #ffffff;
 }
 
@@ -2683,8 +2666,8 @@ video {
 }
 
 /* -------- PRESS/CLICK EFFECTS FOR ALL SIDEBAR BUTTONS -------- */
-/* Torch card press effect */
-.torch-card:active {
+/* Control card press effect */
+.control-card:active {
     transform: scale(0.96);
     transition: transform 100ms ease;
 }

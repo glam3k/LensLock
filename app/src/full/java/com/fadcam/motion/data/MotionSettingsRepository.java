@@ -14,5 +14,4 @@ public interface MotionSettingsRepository {
     void setDebounceMs(int debounceMs);
     void setPostRollMs(int postRollMs);
     void setPreRollSeconds(int seconds);
-    void setAutoTorchEnabled(boolean enabled);
 }

@@ -17,7 +17,6 @@ import androidx.core.content.ContextCompat;
 import com.fadcam.CameraType;
 import com.fadcam.Constants;
 import com.fadcam.FLog;
-import com.fadcam.FeatureRegistry;
 import com.fadcam.MainActivity;
 import com.fadcam.PhotoCaptureActivity;
 import com.fadcam.SharedPreferencesManager;
@@ -25,14 +24,13 @@ import com.fadcam.dualcam.service.DualCameraRecordingService;
 import com.fadcam.mic.MicRecordingState;
 import com.fadcam.service.FadRecScreenshotAccessibilityService;
 import com.fadcam.services.RecordingService;
-import com.fadcam.services.TorchService;
 import com.fadcam.utils.ServiceUtils;
 
 /**
  * Optional global hardware triggers. Only volume keys and screen-off events are
  * delivered by Android accessibility; the physical power key is system-reserved.
  *
- * Actions are dispatched directly to the recording/torch services as long as the
+ * Actions are dispatched directly to the recording services as long as the
  * target is a service. Only actions that genuinely need a UI (opening the app,
  * screen-capture consent, or an idle still-photo capture whose CameraX session
  * needs an activity lifecycle) start an activity.
@@ -208,8 +206,6 @@ public class HardwareTriggerService extends AccessibilityService {
                 return takePhoto();
             case HardwareTriggerPrefs.ACTION_SWITCH_CAMERA:
                 return switchCamera();
-            case HardwareTriggerPrefs.ACTION_TOGGLE_TORCH:
-                return toggleTorch();
             case HardwareTriggerPrefs.ACTION_SCREENSHOT:
                 return takeScreenshot();
             case HardwareTriggerPrefs.ACTION_OPEN_APP:
@@ -410,22 +406,6 @@ public class HardwareTriggerService extends AccessibilityService {
                     .apply();
         }
         return target == CameraType.FRONT ? OUTCOME_CAMERA_FRONT : OUTCOME_CAMERA_BACK;
-    }
-
-    private int toggleTorch() {
-        SharedPreferencesManager spm = SharedPreferencesManager.getInstance(this);
-        Intent intent;
-        if (FeatureRegistry.streaming().isStreamingEnabled()) {
-            boolean dualRunning = ServiceUtils.isServiceRunning(this, DualCameraRecordingService.class)
-                    || (spm.getCameraSelection() != null && spm.getCameraSelection().isDual());
-            intent = new Intent(this, dualRunning ? DualCameraRecordingService.class : RecordingService.class);
-            intent.setAction(Constants.INTENT_ACTION_TOGGLE_RECORDING_TORCH);
-        } else {
-            intent = new Intent(this, TorchService.class);
-            intent.setAction(Constants.INTENT_ACTION_TOGGLE_TORCH);
-        }
-        ContextCompat.startForegroundService(this, intent);
-        return OUTCOME_OK;
     }
 
     private int takePhoto() {

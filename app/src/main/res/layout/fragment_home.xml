@@ -849,23 +849,6 @@
 
     <LinearLayout android:id="@+id/layoutControls" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/home_controls_margin_top" android:layout_marginBottom="@dimen/home_controls_bottom_margin" android:paddingTop="@dimen/home_controls_padding_v" android:paddingBottom="@dimen/home_controls_padding_v" android:gravity="center" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
 
-        <com.fadcam.ui.widgets.StatusControlButton
-            android:id="@+id/torch_btn_wrapper"
-            android:layout_width="@dimen/home_control_btn_size"
-            android:layout_height="@dimen/home_control_btn_size"
-            android:layout_marginEnd="@dimen/home_control_gap"
-            app:scb_background="@drawable/control_button_bg"
-            app:scb_buttonId="@+id/buttonTorchSwitch"
-            app:scb_icon="@drawable/ic_flashlight_on"
-            app:scb_iconSize="@dimen/home_control_icon_torch"
-            app:scb_iconTint="@color/button_icon_tint_selector"
-            app:scb_nextFocusDown="@+id/buttonStartStop"
-            app:scb_nextFocusUp="@+id/cardElapsedHero"
-            app:scb_statusId="@+id/torch_status_label"
-            app:scb_statusText="OFF"
-            app:scb_statusTextColor="#E43C3C" />
-
-
         <com.fadcam.ui.utils.AnimatedMaterialButton
             android:id="@+id/buttonStartStop"
             android:layout_width="wrap_content"

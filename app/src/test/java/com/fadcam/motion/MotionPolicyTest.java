@@ -19,7 +19,7 @@ public class MotionPolicyTest {
 
     private static MotionSettings settings(int sensitivity, MotionTriggerMode mode) {
         return new MotionSettings(
-                true, mode, sensitivity, 10, 720, 220, 10_000, 2, false);
+                true, mode, sensitivity, 10, 720, 220, 10_000, 2);
     }
 
     private static MotionSignal signal(long ts, float score, boolean person) {

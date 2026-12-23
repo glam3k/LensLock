@@ -280,27 +280,6 @@ class DashboardViewModel {
     }
     
     /**
-     * Toggle torch (flashlight)
-     */
-    async toggleTorch() {
-        try {
-            const result = await apiService.toggleTorch();
-            console.log('[DashboardViewModel] Torch toggled:', result);
-            
-            // Emit event
-            eventBus.emit('torch-toggled', result);
-            
-            // Force status update to get new state
-            await this.updateStatus();
-            
-            return result;
-        } catch (error) {
-            console.error('[DashboardViewModel] Failed to toggle torch:', error);
-            throw error;
-        }
-    }
-
-    /**
      * Toggle recording on/off
      */
     async toggleRecording() {
@@ -565,6 +544,5 @@ class DashboardViewModel {
     destroy() {
         this.stopPolling();
         eventBus.clear('status-updated');
-        eventBus.clear('torch-toggled');
     }
 }

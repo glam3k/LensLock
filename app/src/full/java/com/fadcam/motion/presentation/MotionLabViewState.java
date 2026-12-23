@@ -11,7 +11,6 @@ public class MotionLabViewState {
     public final int debounceMs;
     public final int postRollMs;
     public final int preRollSeconds;
-    public final boolean autoTorchEnabled;
 
     public MotionLabViewState(
         boolean enabled,
@@ -21,8 +20,7 @@ public class MotionLabViewState {
         int analysisResolution,
         int debounceMs,
         int postRollMs,
-        int preRollSeconds,
-        boolean autoTorchEnabled
+        int preRollSeconds
     ) {
         this.enabled = enabled;
         this.triggerMode = triggerMode;
@@ -32,6 +30,5 @@ public class MotionLabViewState {
         this.debounceMs = debounceMs;
         this.postRollMs = postRollMs;
         this.preRollSeconds = preRollSeconds;
-        this.autoTorchEnabled = autoTorchEnabled;
     }
 }

@@ -8,7 +8,6 @@ const CONFIG = {
     // API Endpoints
     ENDPOINTS: {
         STATUS: '/status',
-        TORCH_TOGGLE: '/torch/toggle',
         HLS: '/live.m3u8'
     },
     

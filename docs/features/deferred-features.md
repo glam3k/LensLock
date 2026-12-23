@@ -20,8 +20,8 @@ switch between them instantly. Not implemented.
 
 ## Mini apps
 
-Only two mini apps are shipped: **Torch** and **QR Scanner**. The rest are
-deferred and no longer listed in Settings:
+Only one mini app is shipped: **QR Scanner**. The rest are deferred and no
+longer listed in Settings:
 
 - Compass
 - Sound Meter

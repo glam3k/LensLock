@@ -144,11 +144,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="recording_notification_title">Notification d\'enregistrement</string>
     <string name="notification_video_recording_paused_description">Enregistrement en pause</string>
     <string name="notification_video_recording_progress_description">Enregistrement en cours</string>
-    <string name="torch_options_title">Options de la lampe torche</string>
-    <string name="torch_back">Lampe torche arrière</string>
-    <string name="torch_front">Lampe torche avant</string>
-    <string name="torch_recording_note">Impossible de changer les options de la lampe torche pendant l\'enregistrement</string>
-    <string name="torch_both">Les deux lampes torches</string>
     <string name="back">Arrière</string>
     <string name="setting_codec_title">Codec Vidéo</string>
     <string name="more_options">Plus d\'Options</string>
@@ -1280,13 +1275,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="settings_haptics_reset_confirm_message">Restaurer tous les réglages de vibration par défaut ?</string>
     <string name="settings_haptics_no_vibrator">Cet appareil n\'a pas de moteur de vibration, le retour haptique n\'est donc pas disponible.</string>
     <string name="settings_haptics_reset_confirm_title">Réinitialiser les haptiques ?</string>
-    <string name="settings_haptics_torch_preset_helper">Double impulsion à l\'allumage/extinction de la lampe — forte d\'abord à l\'allumage, douce d\'abord à l\'extinction. Ou choisissez une durée personnalisée.</string>
-    <string name="settings_haptics_torch_custom_footer">Longueur de chaque impulsion. Par défaut : 90 et 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">2e battement (ms)</string>
-    <string name="settings_haptics_torch_beat1">1er battement (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Durées d\'impulsion de la lampe</string>
-    <string name="settings_haptics_torch_title">Raccourci lampe torche</string>
     <string name="settings_haptics_ui_title">Boutons et commandes</string>
     <string name="settings_haptics_ui_subtitle">Lampe torche, changement de caméra, pause/reprise, appuis longs et touches de cartes</string>
     <string name="settings_haptics_picker_title">Sélecteur de nombres</string>
@@ -1419,11 +1407,8 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="helper_watermark_custom_text">Ajoutez une ligne de texte personnalisée qui apparaîtra sous l\'horodatage et la localisation (si activée)</string>
 
 
-    <string name="torch_shortcut_short_label">Lampe</string>
 
-    <string name="torch_shortcut_long_label">Basculer la lampe</string>
 
-    <string name="torch_shortcut_disabled">La bascule de la lampe est actuellement indisponible</string>
 
 
     <string name="widgets_pin_unsupported">Votre lanceur ne prend pas en charge l\'épinglage des widgets.</string>
@@ -1669,7 +1654,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
 <string name="shortcut_purpose_toggle">Un raccourci dynamique unique qui démarre ou arrête l’enregistrement avec la caméra par défaut — utilisez les raccourcis Démarrer et Arrêter séparés pour un contrôle manuel.</string>
 
-    <string name="shortcut_purpose_torch">Ce raccourci active ou désactive la lampe.</string>
 
     <string name="shortcut_purpose_photo">Ce raccourci prend une photo avec la caméra arrière et l\'enregistre dans le dossier Photos.</string>
 
@@ -2909,7 +2893,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="fullscreen_camera_switch">Changer de caméra</string>
 
-    <string name="fullscreen_torch">Lampe</string>
 
     <string name="fullscreen_focus_toggle">Basculer la mise au point</string>
 
@@ -2917,7 +2900,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="fullscreen_label_mirror">Retourner la vidéo</string>
 
-    <string name="fullscreen_label_torch">Lampe</string>
 
     <string name="fullscreen_label_shot">Photo</string>
 
@@ -2936,7 +2918,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="fadrec_preview_enable_hint">Maintenez pour afficher l\'aperçu</string>
 
 
-    <string name="torch_unavailable">Lampe indisponible pour cette caméra</string>
 
 <string name="motion_lab_title">Laboratoire de mouvement</string>
 
@@ -3004,9 +2985,7 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
     <string name="motion_lab_set_value_row_subtitle">Valeur actuelle : %1$d</string>
 
-    <string name="motion_lab_auto_torch">Lampe automatique sur mouvement</string>
 
-    <string name="motion_lab_auto_torch_helper">Allume la lampe lorsque l\'enregistrement démarre sur un mouvement, et l\'éteint lorsque l\'enregistrement est en pause. Utile pour les pièces sombres.</string>
 
     <string name="motion_lab_debug_title">Moniteur de mouvement en direct</string>
 
@@ -3287,9 +3266,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 <string name="mini_apps_reorder_footer">Maintenez la poignée et faites glisser pour réorganiser. Utilisez −/+ pour choisir combien d\'applications apparaissent dans la barre latérale d\'accueil. Les modifications s\'appliquent instantanément.</string>
 <string name="mini_app_coming_soon_desc">Cette fonctionnalité sera disponible prochainement</string>
 
-<string name="mini_app_torch_title">Lampe torche</string>
-
-<string name="mini_app_torch_desc">Lampe LED avec motifs</string>
 
 
 
@@ -3298,26 +3274,19 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
 
 
-<string name="mini_app_torch_patterns_title">Motifs de flash</string>
 
 
 
 
-<string name="torch_pattern_steady">Continu</string>
-
-<string name="torch_pattern_strobe">Stroboscope</string>
 
 
 
-<string name="torch_status_on">ALLUMÉ</string>
 
-<string name="torch_status_off">Éteint</string>
 
-<string name="torch_tap_to_enable">Appuyez pour allumer</string>
 
-<string name="torch_screen_light_label">Lumière d\'écran</string>
 
-<string name="torch_screen_light_desc">Superposition blanche plein écran</string>
+
+
 
 <string name="mini_app_compass_title">Boussole</string>
 
@@ -3356,7 +3325,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
 <string name="button_scan_again">Scanner à nouveau</string>
 
-<string name="button_torch">Lampe torche</string>
 
 <string name="button_gallery">Parcourir la galerie</string>
 
@@ -3373,55 +3341,26 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 <string name="pattern_sos_desc">Code Morse SOS : 3 courts + 3 longs + 3 courts éclairs</string>
 
 
-<string name="torch_timer_label">Minuterie d\'extinction</string>
 
-<string name="torch_timer_desc">La lampe s\'éteint automatiquement après le délai défini</string>
 
-<string name="torch_timer_off">Désactivé</string>
 
-<string name="torch_timer_picker_helper">La minuterie démarre uniquement quand la lampe est allumée</string>
 
-<string name="torch_timer_cancel">Annuler la minuterie</string>
 
-<string name="torch_timer_30s">30 secondes</string>
 
-    <string name="torch_timer_1m">1 minute</string>
 
-    <string name="torch_timer_2m">2 minutes</string>
 
-    <string name="torch_timer_5m">5 minutes</string>
 
-    <string name="torch_timer_10m">10 minutes</string>
 
-    <string name="torch_timer_15m">15 minutes</string>
 
-    <string name="torch_timer_30m">30 minutes</string>
 
-<string name="torch_timer_1h">1 heure</string>
 
-<string name="torch_timer_custom_title">Définir une minuterie personnalisée</string>
 
-<string name="torch_timer_custom_unit_helper">Choisissez l\'unité de temps</string>
 
-<string name="torch_timer_custom_hint">Entrez la durée</string>
 
-<string name="torch_timer_custom_minutes_example">ex. 5 pour 5 minutes</string>
 
-<string name="torch_timer_custom_hours_example">ex. 2 pour 2 heures</string>
 
-<string name="torch_timer_custom_apply">Appliquer</string>
 
-<string name="torch_timer_custom_error_positive">La durée doit être supérieure à 0</string>
 
-<string name="torch_timer_custom_error_invalid">Nombre invalide</string>
-<string name="torch_timer_custom_duration">Durée personnalisée</string>
-<string name="torch_custom_unit_seconds">Secondes</string>
-    <string name="torch_custom_unit_minutes">Minutes</string>
-<string name="torch_custom_unit_hours">Heures</string>
-<string name="torch_notification_channel_name">Lampe torche active</string>
-<string name="torch_notification_channel_desc">Notification lorsque la lampe torche est allumée</string>
-<string name="torch_notification_title">La lampe torche est allumée</string>
-<string name="torch_notification_text">Appuyez pour éteindre</string>
 <string name="qr_scanner_hint">Placez l\'appareil devant un QR code ou un code-barres</string>
 <string name="qr_scanner_camera_permission_required">Autorisation de la caméra requise</string>
 <string name="qr_scanner_copied">Copié dans le presse-papier</string>
@@ -3488,7 +3427,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
 
 <string name="remote_init_segment">Segment d\'initialisation</string>
 
-<string name="remote_torch_toggle">Interrupteur torche</string>
 
 <string name="remote_post_requests_remote_control">Requêtes POST (Contrôle à distance)</string>
 
@@ -4102,8 +4040,6 @@ Astuce : Avec H.265 (HEVC), vous pouvez utiliser environ la moitié du débit de
     <string name="onboarding_cred_open">Open source</string>
     <string name="onboarding_cred_ads">Sans publicité</string>
     <string name="onboarding_cred_track">Sans traqueurs</string>
-    <string name="onboarding_mini_torch">Lampe torche</string>
-    <string name="onboarding_mini_torch_desc">Lampe torche, stroboscope et modes SOS.</string>
     <string name="onboarding_mini_qr">Scanner QR</string>
     <string name="onboarding_mini_qr_desc">Scannez des QR codes et enregistrez les scans dans les enregistrements.</string>
     <string name="onboarding_permissions_kicker">ACCÈS // REQUIS</string>

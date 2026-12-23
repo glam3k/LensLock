@@ -353,7 +353,7 @@ public class FadRecHomeFragment extends HomeFragment {
     }
         /**
      * Override parent's method to handle button reset for screen recording mode.
-     * In FadRec mode, we don't have camera switch or torch, and pause is always enabled.
+     * In FadRec mode, we don't have camera switch and pause is always enabled.
      * IMPORTANT: Only reset to idle if truly idle - preserve recording state.
      */
     @Override
@@ -426,12 +426,6 @@ public class FadRecHomeFragment extends HomeFragment {
             if (buttonCamSwitch != null) {
                 animateControlButtonScale(buttonCamSwitch, false, null);
             }
-            if (buttonTorchSwitch != null) {
-                buttonTorchSwitch.setVisibility(View.GONE);
-            }
-            View torchWrapperGone = getView() != null ? getView().findViewById(com.fadcam.R.id.torch_btn_wrapper) : null;
-            if (torchWrapperGone != null) torchWrapperGone.setVisibility(View.GONE);
-            
             FLog.d(TAG, "FadRec: UI elements reset complete (screen recording mode, state: " + currentState + ")");
         } catch (Exception e) {
             FLog.e(TAG, "Error in resetUIButtonsToIdleState", e);
@@ -489,17 +483,6 @@ public class FadRecHomeFragment extends HomeFragment {
         if (camSwitchBtn != null) {
             camSwitchBtn.setVisibility(View.GONE);
             FLog.d(TAG, "Camera switch button hidden");
-        }
-        
-        // Hide torch button (wrapper + label together, no ghost label left)
-        View torchBtn = rootView.findViewById(com.fadcam.R.id.buttonTorchSwitch);
-        if (torchBtn != null) {
-            torchBtn.setVisibility(View.GONE);
-        }
-        View torchWrapper = rootView.findViewById(com.fadcam.R.id.torch_btn_wrapper);
-        if (torchWrapper != null) {
-            torchWrapper.setVisibility(View.GONE);
-            FLog.d(TAG, "Torch button hidden");
         }
         
         // Update camera info card to show screen recording info instead
@@ -2683,14 +2666,12 @@ public class FadRecHomeFragment extends HomeFragment {
 
         View rootView = getView();
         View camSwitchBtn = rootView.findViewById(com.fadcam.R.id.buttonCamSwitch);
-        View torchBtn = rootView.findViewById(com.fadcam.R.id.buttonTorchSwitch);
         View tileAfToggle = rootView.findViewById(com.fadcam.R.id.tile_af_toggle);
         View tileExp = rootView.findViewById(com.fadcam.R.id.tile_exp);
         View tileZoom = rootView.findViewById(com.fadcam.R.id.tile_zoom);
         View tvRecordingControlsTitle = rootView.findViewById(com.fadcam.R.id.tv_recording_controls_title);
 
         if (camSwitchBtn != null) camSwitchBtn.setVisibility(View.GONE);
-        if (torchBtn != null) torchBtn.setVisibility(View.GONE);
         if (tileAfToggle != null) tileAfToggle.setVisibility(View.GONE);
         if (tileExp != null) tileExp.setVisibility(View.GONE);
         if (tileZoom != null) tileZoom.setVisibility(View.GONE);

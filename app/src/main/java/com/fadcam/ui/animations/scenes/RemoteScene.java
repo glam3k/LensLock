@@ -14,7 +14,7 @@ import com.fadcam.ui.animations.parts.PhoneShell;
 
 /**
  * Remote CCTV: a phone streaming the lounge, a signal link and a dashboard with
- * torch, D-pad and record controls. The phone and dashboard share the exact
+ * D-pad and record controls. The phone and dashboard share the exact
  * same {@link LoungeRoom} scene.
  */
 public final class RemoteScene implements Scene {
@@ -90,16 +90,11 @@ public final class RemoteScene implements Scene {
         lounge.draw(kit, canvas, frame, 85f, 17f, 155f, 47f, true, 2f);
         kit.frameRound(canvas, 85f, 17f, 155f, 47f, 2f, style.line, 0.5f);
 
-        // Lower grid: torch, D-pad, record.
+        // Lower grid: D-pad, record.
         paint.setStyle(Paint.Style.STROKE);
         paint.setStrokeWidth(0.4f);
         paint.setColor(0x22FFFFFF);
         canvas.drawLine(85f, 50f, 155f, 50f, paint);
-
-        paint.setColor(AnimationMath.withAlpha(style.accentDeep, 0x99));
-        paint.setStrokeWidth(0.7f);
-        canvas.drawCircle(97f, 61f, 5f, paint);
-        kit.icon(canvas, "flashlight_on", 97f, 61f, 7.5f, style.accent);
 
         paint.setColor(AnimationMath.withAlpha(style.accentDeep, 0x66));
         canvas.drawCircle(120f, 61f, 7.5f, paint);

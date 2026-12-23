@@ -60,7 +60,6 @@ public class MotionLabSettingsFragment extends Fragment {
     private com.fadcam.ui.animations.AnimationView animationMotionDebug;
     private View buttonDebugCopy;
     private LensSwitch switchMotionEnabled;
-    private LensSwitch switchMotionAutoTorch;
     private String latestDebugSnapshot = "";
     private boolean motionDebugReceiverRegistered = false;
     private final BroadcastReceiver motionDebugReceiver = new BroadcastReceiver() {
@@ -180,7 +179,6 @@ public class MotionLabSettingsFragment extends Fragment {
         }
         buttonDebugCopy = view.findViewById(R.id.button_motion_debug_copy);
         switchMotionEnabled = view.findViewById(R.id.switch_motion_enabled);
-        switchMotionAutoTorch = view.findViewById(R.id.switch_motion_auto_torch);
     }
 
     private void setupClickListeners(@NonNull View view) {
@@ -190,10 +188,8 @@ public class MotionLabSettingsFragment extends Fragment {
         }
 
         switchMotionEnabled.setOnCheckedChangeListener((buttonView, isChecked) -> viewModel.onEnabledChanged(isChecked));
-        switchMotionAutoTorch.setOnCheckedChangeListener((buttonView, isChecked) -> viewModel.onAutoTorchChanged(isChecked));
         // Row click listeners — tapping anywhere on the row triggers the respective toggle.
         view.findViewById(R.id.row_motion_enabled).setOnClickListener(v -> switchMotionEnabled.performClick());
-        view.findViewById(R.id.row_motion_auto_torch).setOnClickListener(v -> switchMotionAutoTorch.performClick());
 
         view.findViewById(R.id.row_motion_trigger_mode).setOnClickListener(v -> showTriggerModePicker());
         view.findViewById(R.id.row_motion_sensitivity).setOnClickListener(v -> showSensitivityInput());
@@ -223,10 +219,6 @@ public class MotionLabSettingsFragment extends Fragment {
         switchMotionEnabled.setOnCheckedChangeListener(null);
         switchMotionEnabled.setChecked(state.enabled);
         switchMotionEnabled.setOnCheckedChangeListener((buttonView, isChecked) -> viewModel.onEnabledChanged(isChecked));
-
-        switchMotionAutoTorch.setOnCheckedChangeListener(null);
-        switchMotionAutoTorch.setChecked(state.autoTorchEnabled);
-        switchMotionAutoTorch.setOnCheckedChangeListener((buttonView, isChecked) -> viewModel.onAutoTorchChanged(isChecked));
 
         valueMotionStatus.setText(state.enabled
             ? getString(R.string.motion_lab_status_enabled)

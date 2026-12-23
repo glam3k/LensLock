@@ -230,53 +230,6 @@
                         />
                     </LinearLayout>
                     <LinearLayout
-                        android:id="@+id/cell_torch"
-                        android:foreground="@drawable/shortcut_cell_feedback"
-                        android:clickable="true"
-                        android:focusable="true"
-                        android:layout_width="@dimen/shortcut_cell_width"
-                        android:layout_height="@dimen/shortcut_cell_height"
-                        android:orientation="vertical"
-                        android:gravity="center_horizontal"
-                        android:padding="@dimen/shortcut_cell_pad"
-                    >
-                        <ImageView
-                            android:id="@+id/icon_torch"
-                            android:layout_width="@dimen/shortcut_cell_icon"
-                            android:layout_height="@dimen/shortcut_cell_icon"
-                            android:src="@drawable/flashlight_shortcut"
-                        />
-                        <TextView
-                            android:id="@+id/title_torch"
-                            android:layout_width="match_parent"
-                            android:layout_height="0dp"
-                            android:layout_weight="1"
-                            android:layout_marginTop="@dimen/shortcut_cell_title_margin_top"
-                            android:textColor="@android:color/white"
-                            android:gravity="center"
-                            android:textSize="@dimen/shortcut_cell_title_size"
-                            android:text="@string/torch_shortcut_short_label"
-                        />
-                        <TextView
-                            android:id="@+id/subtitle_torch"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:textColor="@android:color/black"
-                            android:gravity="center"
-                            android:maxLines="1"
-                            app:autoSizeTextType="uniform"
-                            app:autoSizeMinTextSize="@dimen/shortcut_badge_min_size"
-                            app:autoSizeMaxTextSize="@dimen/shortcut_cell_badge_size"
-                            android:textSize="@dimen/shortcut_cell_badge_size"
-                            android:layout_marginTop="@dimen/shortcut_cell_badge_margin_top"
-                            android:paddingStart="8dp"
-                            android:paddingEnd="8dp"
-                            android:paddingTop="2dp"
-                            android:paddingBottom="2dp"
-                            android:visibility="gone"
-                        />
-                    </LinearLayout>
-                    <LinearLayout
                         android:id="@+id/cell_start_front"
                         android:foreground="@drawable/shortcut_cell_feedback"
                         android:clickable="true"
@@ -468,7 +421,7 @@
                         android:id="@+id/shortcut_flow_video"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        app:constraint_referenced_ids="cell_toggle,cell_start,cell_stop,cell_torch,cell_start_front,cell_start_current,cell_start_dual,cell_camera_switch"
+                        app:constraint_referenced_ids="cell_toggle,cell_start,cell_stop,cell_start_front,cell_start_current,cell_start_dual,cell_camera_switch"
                         app:flow_maxElementsWrap="@integer/shortcut_grid_columns"
                         app:flow_wrapMode="chain"
                         app:flow_horizontalStyle="packed"

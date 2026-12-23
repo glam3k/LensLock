@@ -53,7 +53,6 @@ costs no GPU time at all.
 | Debounce | ms | How long a condition must hold before the state changes. |
 | Post-roll | ms | How long recording continues after motion stops. |
 | Pre-roll | seconds | Footage kept from before the trigger, so the start of the event is not lost. |
-| Auto torch | on / off | Turns the light on while motion recording is active. |
 
 The whole field of view is always analysed; only the sampling grid changes with the
 resolution setting.

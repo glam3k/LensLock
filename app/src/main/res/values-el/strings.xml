@@ -597,13 +597,6 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">Επαναφορά όλων των ρυθμίσεων δόνησης στις προεπιλογές;</string>
     <string name="settings_haptics_no_vibrator">Αυτή η συσκευή δεν έχει μοτέρ δόνησης, οπότε η απτική ανάδραση δεν είναι διαθέσιμη.</string>
     <string name="settings_haptics_reset_confirm_title">Επαναφορά απτικής;</string>
-    <string name="settings_haptics_torch_preset_helper">Διπλός παλμός όταν ανάβει/σβήνει ο φακός — πρώτα δυνατά όταν ανάβει, πρώτα απαλά όταν σβήνει. Ή επιλέξτε δική σας διάρκεια παλμού.</string>
-    <string name="settings_haptics_torch_custom_footer">Μήκος κάθε παλμού. Προεπιλογή: 90 και 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">2ος παλμός (ms)</string>
-    <string name="settings_haptics_torch_beat1">1ος παλμός (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Διάρκειες παλμού φακού</string>
-    <string name="settings_haptics_torch_title">Συντόμευση φακού</string>
     <string name="settings_haptics_ui_title">Κουμπιά και χειριστήρια</string>
     <string name="settings_haptics_ui_subtitle">Φακός, εναλλαγή κάμερας, παύση/συνέχιση, μακρά πατήματα και πάτημα καρτών</string>
     <string name="settings_haptics_picker_title">Επιλογέας αριθμών</string>
@@ -676,11 +669,6 @@ Licensed under GPL-3.0</string>
     <string name="recording_notification_title">Ειδοποίηση εγγραφής</string>
     <string name="notification_video_recording_progress_description">Η εγγραφή είναι σε εξέλιξη</string>
     <string name="notification_video_recording_paused_description">Η εγγραφή είναι σε παύση</string>
-    <string name="torch_options_title">Επιλογές Φακού</string>
-    <string name="torch_back">Πίσω Φακός</string>
-    <string name="torch_front">Μπροστινός Φακός</string>
-    <string name="torch_recording_note">Δεν είναι δυνατή η αλλαγή φακού κατά την εγγραφή</string>
-    <string name="torch_both">Και οι δύο Φακοί</string>
     <string name="setting_debug_title">Αποσφαλμάτωση</string>
     <string name="note_debug_detailed">Όταν είναι ενεργοποιημένο, το LensLock γράφει ένα αρχείο καταγραφής αποσφαλμάτωσης HTML (LensLock_debug.html) στον φάκελο Downloads/. Μοιραστείτε αυτό το αρχείο όταν αναφέρετε προβλήματα. Απενεργοποιήστε το για να σταματήσετε μελλοντικές εγγραφές.
 Σημείωση: Η καταγραφή αποσφαλμάτωσης μπορεί να επιβαρύνει την απόδοση κατά την εγγραφή — κρατήστε την απενεργοποιημένη εκτός αν αντιμετωπίζετε πρόβλημα.</string>
@@ -712,9 +700,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
 
 Παραδείγματα: ΑΒΓ-1234 (dashcam), Κάμερα #3, Αίθουσα Συνεδρίων Α</string>
     <!-- End watermark unified strings -->
-    <string name="torch_shortcut_short_label">Φακός</string>
-    <string name="torch_shortcut_long_label">Εναλλαγή Φακού</string>
-    <string name="torch_shortcut_disabled">Η εναλλαγή φακού δεν είναι διαθέσιμη αυτήν τη στιγμή</string>
     <string name="widgets_pin_unsupported">Η καρφίτσωμα widget δεν υποστηρίζεται από τον εκκινητή σας.</string>
     <string name="widget_clock_title">Widget Ρολογιού</string>
     <string name="widget_label_clock">Ρολόι</string>
@@ -838,7 +823,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="shortcut_purpose_start_dual">Αυτή η συντόμευση ξεκινά εγγραφή dual κάμερας (PiP).</string>
     <string name="shortcut_purpose_stop">Αυτή η συντόμευση σταματά την τρέχουσα εγγραφή.</string>
     <string name="shortcut_purpose_toggle">Ένα δυναμικό συντόμευση που ξεκινάει ή σταματάει την εγγραφή με την προεπιλεγμένη κάμερα — χρησιμοποιήστε τις ξεχωριστές συντομεύσεις Έναρξης και Διακοπής για χειροκίνητο έλεγχο.</string>
-    <string name="shortcut_purpose_torch">Αυτή η συντόμευση ενεργοποιεί/απενεργοποιεί τον φακό.</string>
     <string name="shortcut_purpose_photo">Αυτή η συντόμευση τραβά μια φωτογραφία με την πίσω κάμερα.</string>
     <string name="shortcut_purpose_photo_front">Αυτή η συντόμευση τραβά μια φωτογραφία με την μπροστινή κάμερα.</string>
     <string name="shortcut_purpose_screenshot">Αυτή η συντόμευση τραβά ένα στιγμιότυπο οθόνης.</string>
@@ -1592,18 +1576,15 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="fullscreen_focus_on">Εστίαση: ON</string>
     <string name="fullscreen_focus_off">Εστίαση: OFF</string>
     <string name="fullscreen_camera_switch">Εναλλαγή κάμερας</string>
-    <string name="fullscreen_torch">Φακός</string>
     <string name="fullscreen_focus_toggle">Εναλλαγή εστίασης</string>
     <string name="fullscreen_label_switch">Εναλλαγή</string>
     <string name="fullscreen_label_mirror">Αναστροφή Βίντεο</string>
-    <string name="fullscreen_label_torch">Φακός</string>
     <string name="fullscreen_label_shot">Λήψη</string>
     <string name="front_video_mirror_enable">Ενεργοποίηση αναστροφής μπροστινού βίντεο</string>
     <string name="front_video_mirror_disable">Απενεργοποίηση αναστροφής μπροστινού βίντεο</string>
     <string name="preview_dual_not_supported">Η προεπισκόπηση λειτουργεί μόνο σε μπροστινές/πίσω κάμερες</string>
     <string name="preview_enable_hint">Κρατήστε για ενεργοποίηση κάμερας</string>
     <string name="fadrec_preview_enable_hint">Κρατήστε για εμφάνιση προεπισκόπησης</string>
-    <string name="torch_unavailable">Ο φακός δεν είναι διαθέσιμος για αυτήν την κάμερα</string>
     <!-- Motion Lab -->
     <string name="motion_lab_title">Εργαστήριο Κίνησης</string>
     <string name="motion_lab_row_subtitle">Έξυπνη εγγραφή συμβάντων για χρήση CCTV</string>
@@ -1642,8 +1623,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="motion_lab_pre_roll_hint">Πόσα δευτερόλεπτα πριν την ενεργοποίηση προσπαθούμε να συμπεριλάβουμε.</string>
     <string name="motion_lab_set_value_row_title">Ορισμός τιμής</string>
     <string name="motion_lab_set_value_row_subtitle">Τρέχουσα τιμή: %1$d</string>
-    <string name="motion_lab_auto_torch">Αυτόματος Φακός σε Κίνηση</string>
-    <string name="motion_lab_auto_torch_helper">Ανάβει τον φακό όταν ξεκινά εγγραφή από κίνηση.</string>
     <string name="motion_lab_debug_title">Ζωντανή Παρακολούθηση Κίνησης</string>
     <string name="motion_lab_debug_state_placeholder">Κατάσταση: -</string>
     <string name="motion_lab_debug_score_placeholder">Βαθμολογία raw/smoothed: -</string>
@@ -1790,16 +1769,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="mini_apps_reorder_footer">Κρατήστε τη λαβή και σύρετε για αναδιάταξη. Χρησιμοποιήστε −/+ για να επιλέξετε πόσες εφαρμογές εμφανίζονται στην αρχική πλαϊνή γραμμή. Οι αλλαγές εφαρμόζονται άμεσα.</string>
     <string name="mini_app_coming_soon_desc">Αυτή η λειτουργία θα είναι διαθέσιμη στο μέλλον</string>
     <!-- Torch Tool -->
-    <string name="mini_app_torch_title">Φακός</string>
-    <string name="mini_app_torch_desc">Φακός LED με μοτίβα</string>
-    <string name="mini_app_torch_patterns_title">Μοτίβα Φλας</string>
-    <string name="torch_pattern_steady">Σταθερό</string>
-    <string name="torch_pattern_strobe">Στροβοσκοπικό</string>
-    <string name="torch_status_on">Ενεργοποιημένο</string>
-    <string name="torch_status_off">Απενεργοποιημένο</string>
-    <string name="torch_tap_to_enable">Πατήστε για ενεργοποίηση</string>
-    <string name="torch_screen_light_label">Φως Οθόνης</string>
-    <string name="torch_screen_light_desc">Λευκή επικάλυψη πλήρους οθόνης</string>
     <!-- Compass Tool -->
     <string name="mini_app_compass_title">Πυξίδα</string>
     <string name="mini_app_compass_desc">Ψηφιακή πυξίδα με ένδειξη κατεύθυνσης</string>
@@ -1822,7 +1791,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="button_close">Κλείσιμο</string>
     <string name="button_copy">Αντιγραφή</string>
     <string name="button_scan_again">Εκ νέου Σάρωση</string>
-    <string name="button_torch">Φακός</string>
     <string name="button_gallery">Περιήγηση Συλλογής</string>
     <string name="button_share">Κοινή Χρήση</string>
     <string name="qr_result_scanned_label">Σαρώθηκε</string>
@@ -1832,36 +1800,7 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="pattern_strobe_desc">Γρήγορο αναβοσβήσιμο για σήμανση έκτακτης ανάγκης</string>
     <string name="pattern_sos_desc">Μοτίβο SOS: 3 σύντομες + 3 μεγάλες + 3 σύντομες αναλαμπές</string>
     <!-- Torch Auto-off Timer -->
-    <string name="torch_timer_label">Χρονοδιακόπτης Αυτόματης Απενεργοποίησης</string>
-    <string name="torch_timer_desc">Ο φακός απενεργοποιείται αυτόματα μετά τον ορισμένο χρόνο</string>
-    <string name="torch_timer_off">Απενεργοποιημένο</string>
-    <string name="torch_timer_picker_helper">Ο χρονοδιακόπτης ξεκινά μόνο όταν ο φακός είναι αναμμένος</string>
-    <string name="torch_timer_cancel">Ακύρωση Χρονοδιακόπτη</string>
-    <string name="torch_timer_30s">30 δευτερόλεπτα</string>
-    <string name="torch_timer_1m">1 λεπτό</string>
-    <string name="torch_timer_2m">2 λεπτά</string>
-    <string name="torch_timer_5m">5 λεπτά</string>
-    <string name="torch_timer_10m">10 λεπτά</string>
-    <string name="torch_timer_15m">15 λεπτά</string>
-    <string name="torch_timer_30m">30 λεπτά</string>
-    <string name="torch_timer_1h">1 ώρα</string>
     <!-- Torch Custom Timer -->
-    <string name="torch_timer_custom_title">Ορισμός Προσαρμοσμένου Χρονοδιακόπτη</string>
-    <string name="torch_timer_custom_unit_helper">Επιλέξτε τη μονάδα χρόνου</string>
-    <string name="torch_timer_custom_hint">Εισαγάγετε διάρκεια</string>
-    <string name="torch_timer_custom_minutes_example">π.χ. 5 για 5 λεπτά</string>
-    <string name="torch_timer_custom_hours_example">π.χ. 2 για 2 ώρες</string>
-    <string name="torch_timer_custom_apply">Εφαρμογή</string>
-    <string name="torch_timer_custom_error_positive">Η διάρκεια πρέπει να είναι μεγαλύτερη από 0</string>
-    <string name="torch_timer_custom_error_invalid">Μη έγκυρος αριθμός</string>
-    <string name="torch_timer_custom_duration">Προσαρμοσμένη διάρκεια</string>
-    <string name="torch_custom_unit_seconds">Δευτερόλεπτα</string>
-    <string name="torch_custom_unit_minutes">Λεπτά</string>
-    <string name="torch_custom_unit_hours">Ώρες</string>
-    <string name="torch_notification_channel_name">Φακός Ενεργός</string>
-    <string name="torch_notification_channel_desc">Ειδοποίηση όταν ο φακός είναι αναμμένος</string>
-    <string name="torch_notification_title">Ο φακός είναι αναμμένος</string>
-    <string name="torch_notification_text">Πατήστε για απενεργοποίηση</string>
     <string name="qr_scanner_hint">Στρέψτε την κάμερα σε QR ή barcode</string>
     <string name="qr_scanner_camera_permission_required">Απαιτείται άδεια κάμερας</string>
     <string name="qr_scanner_copied">Αντιγράφηκε στο πρόχειρο</string>
@@ -1908,7 +1847,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
 
     <string name="remote_init_segment">Αρχικό Τμήμα</string>
 
-    <string name="remote_torch_toggle">Εναλλαγή Φακού</string>
 
     <string name="remote_post_requests_remote_control">Αιτήματα POST (Τηλεχειρισμός)</string>
 
@@ -2525,8 +2463,6 @@ Fun fact: 10/Ιουλ/2024 04:47 ΜΜ είναι όταν κυκλοφόρησε
     <string name="onboarding_cred_open">Ανοιχτός κώδικας</string>
     <string name="onboarding_cred_ads">Χωρίς διαφημίσεις</string>
     <string name="onboarding_cred_track">Χωρίς ιχνηλάτες</string>
-    <string name="onboarding_mini_torch">Φακός</string>
-    <string name="onboarding_mini_torch_desc">Φακός, στροβοσκόπιο και λειτουργίες SOS.</string>
     <string name="onboarding_mini_qr">Σαρωτής QR</string>
     <string name="onboarding_mini_qr_desc">Σαρώστε κωδικούς QR και αποθηκεύστε τις σαρώσεις στις Εγγραφές.</string>
     <string name="onboarding_permissions_kicker">ΠΡΟΣΒΑΣΗ // ΑΠΑΙΤΕΙΤΑΙ</string>

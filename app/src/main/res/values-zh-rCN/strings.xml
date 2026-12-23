@@ -270,7 +270,6 @@ Licensed under GPL-3.0</string>
     <string name="auto_delete_never">永不（手动删除）</string>
     <string name="auto_delete_save_setting">保存</string>
     <string name="trash_select_all">全选</string>
-    <string name="torch_options_title">手电筒选项</string>
     <string name="notification_preset_default">默认（录制）</string>
     <string name="notification_preset_system_update">系统更新</string>
     <string name="notification_preset_downloading">下载中</string>
@@ -385,13 +384,6 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">将所有振动设置恢复为默认值？</string>
     <string name="settings_haptics_no_vibrator">此设备没有振动马达，因此触觉反馈不可用。</string>
     <string name="settings_haptics_reset_confirm_title">重置触觉反馈？</string>
-    <string name="settings_haptics_torch_preset_helper">手电筒开启/关闭时的双脉冲——开启时先强后弱，关闭时先弱后强。也可选择自定义脉冲长度。</string>
-    <string name="settings_haptics_torch_custom_footer">每个脉冲的长度。默认：90 和 70 毫秒。</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d 毫秒</string>
-    <string name="settings_haptics_torch_beat2">第 2 拍（毫秒）</string>
-    <string name="settings_haptics_torch_beat1">第 1 拍（毫秒）</string>
-    <string name="settings_haptics_torch_custom_title">手电筒脉冲长度</string>
-    <string name="settings_haptics_torch_title">手电筒快捷方式</string>
     <string name="settings_haptics_ui_title">按钮与控制</string>
     <string name="settings_haptics_ui_subtitle">手电筒、切换相机、暂停/继续、长按与卡片触摸</string>
     <string name="settings_haptics_picker_title">数字选择器</string>
@@ -454,10 +446,6 @@ Licensed under GPL-3.0</string>
     <string name="raw_audio_banner">此设备无法提供完全原始的音频</string>
     <string name="settings_location_watermark_title">位置水印</string>
     <string name="delete_single_video_subtitle">删除此文件</string>
-    <string name="torch_back">后置手电筒</string>
-    <string name="torch_front">前置手电筒</string>
-    <string name="torch_recording_note">录制过程中无法切换手电筒</string>
-    <string name="torch_both">前后手电筒同时开启</string>
     <string name="note_debug_detailed">启用后，我们会在您的“Downloads/”目录中生成调试日志文件 (LensLock_debug.html)。当您需要报告问题时，请分享此文件以协助我们排查。关闭本选项将不再记录。\n请注意：开启调试日志可能会在录制时拖慢应用。如非必要，请保持关闭。</string>
     <string name="watermark_preview_heading">预览</string>
     <string name="watermark_options_heading">选项</string>
@@ -472,9 +460,6 @@ Licensed under GPL-3.0</string>
     <string name="helper_location_overlay_short">在水印下方添加大致坐标。</string>
     <string name="helper_theme_option">选择主题 (即时生效)</string>
     <string name="helper_language_option">选择应用语言</string>
-    <string name="torch_shortcut_short_label">手电筒</string>
-    <string name="torch_shortcut_long_label">切换手电筒</string>
-    <string name="torch_shortcut_disabled">手电筒切换功能当前不可用</string>
     <string name="widgets_pin_unsupported">您的启动器不支持固定小组件</string>
     <string name="widget_clock_title">时钟小组件</string>
     <string name="widget_label_clock">时钟</string>
@@ -579,7 +564,6 @@ Licensed under GPL-3.0</string>
     <string name="shortcuts_rename_action_title">重命名</string>
     <string name="shortcuts_rename_action_subtitle">点击重命名</string>
     <string name="shortcut_purpose_toggle">一个单一的动态快捷方式，使用默认相机开始或停止录制 — 手动控制请使用单独的“开始”和“停止”快捷方式。</string>
-    <string name="shortcut_purpose_torch">此快捷方式可切换手电筒。</string>
     <string name="widget_customize_action_label">自定义</string>
     <string name="widget_customize_action_subtitle">时间、日期与主题选项</string>
     <string name="shortcut_purpose_stop">此快捷方式用于停止当前录制。</string>
@@ -892,7 +876,6 @@ Licensed under GPL-3.0</string>
 <string name="button_share">分享</string>
 
 <!-- button_torch -->
-<string name="button_torch">手电筒</string>
 
 <!-- camera_permission_denied -->
 <string name="camera_permission_denied">摄像头权限被拒绝。</string>
@@ -1905,7 +1888,6 @@ Licensed under GPL-3.0</string>
 <string name="fullscreen_label_switch">切换</string>
 
 <!-- fullscreen_label_torch -->
-<string name="fullscreen_label_torch">手电筒</string>
 
 <!-- fullscreen_label_zoom -->
 
@@ -1920,7 +1902,6 @@ Licensed under GPL-3.0</string>
 
 
 <!-- fullscreen_torch -->
-<string name="fullscreen_torch">手电筒</string>
 
 <!-- helper_location_format -->
 <string name="helper_location_format">选择位置在水印中的显示方式：精确坐标，或通过逆地理编码（缩放级别18，建筑物级精度）获取完整地址。</string>
@@ -2406,7 +2387,6 @@ Licensed under GPL-3.0</string>
 <string name="mini_app_speedometer_title">速度计</string>
 
 <!-- mini_app_torch_desc -->
-<string name="mini_app_torch_desc">带模式的LED手电筒</string>
 
 
 
@@ -2414,12 +2394,10 @@ Licensed under GPL-3.0</string>
 
 
 <!-- mini_app_torch_patterns_title -->
-<string name="mini_app_torch_patterns_title">闪光模式</string>
 
 
 
 <!-- mini_app_torch_title -->
-<string name="mini_app_torch_title">手电筒</string>
 
 <!-- mini_apps_planned_shortcuts_desc -->
 <string name="mini_apps_planned_shortcuts_desc">主屏幕快捷方式，无需先打开LensLock即可即时访问任何迷你应用。
@@ -2443,10 +2421,8 @@ Licensed under GPL-3.0</string>
 <string name="motion_lab_analysis_helper">AI每秒检查场景的频率。更多检查响应更快，但也更耗电并可能导致手机发热。对于EfficientDet多类检测，日常使用保持在6帧/秒左右（5-8是可靠区间）。</string>
 
 <!-- motion_lab_auto_torch -->
-<string name="motion_lab_auto_torch">运动时自动开启手电筒</string>
 
 <!-- motion_lab_auto_torch_helper -->
-<string name="motion_lab_auto_torch_helper">运动触发录制时开启手电筒，录制暂停时关闭。适用于黑暗房间。</string>
 
 <!-- motion_lab_debounce -->
 <string name="motion_lab_debounce">防抖延迟</string>
@@ -3367,67 +3343,41 @@ Licensed under GPL-3.0</string>
 <!-- torch_pattern_sos -->
 
 <!-- torch_pattern_steady -->
-<string name="torch_pattern_steady">常亮</string>
 
 <!-- torch_pattern_strobe -->
-<string name="torch_pattern_strobe">频闪</string>
 
 
 <!-- torch_screen_light_desc -->
-<string name="torch_screen_light_desc">全屏白色叠加层</string>
 
 <!-- torch_screen_light_label -->
-<string name="torch_screen_light_label">屏幕灯光</string>
 
 <!-- torch_status_off -->
-<string name="torch_status_off">关</string>
 
 <!-- torch_status_on -->
-<string name="torch_status_on">开</string>
 
 <!-- torch_tap_to_enable -->
-<string name="torch_tap_to_enable">点击开启</string>
 
 <!-- torch_timer_10m -->
-<string name="torch_timer_10m">10分钟</string>
 
 <!-- torch_timer_15m -->
-<string name="torch_timer_15m">15分钟</string>
 
 <!-- torch_timer_1h -->
-<string name="torch_timer_1h">1小时</string>
 
 <!-- torch_timer_1m -->
-<string name="torch_timer_1m">1分钟</string>
 
 <!-- torch_timer_2m -->
-<string name="torch_timer_2m">2分钟</string>
 
 <!-- torch_timer_30m -->
-<string name="torch_timer_30m">30分钟</string>
 
 <!-- torch_timer_30s -->
-<string name="torch_timer_30s">30秒</string>
 
 <!-- torch_timer_5m -->
-<string name="torch_timer_5m">5分钟</string>
 
 <!-- torch_timer_cancel -->
-<string name="torch_timer_cancel">取消定时器</string>
 
 <!-- torch_timer_custom_apply -->
-<string name="torch_timer_custom_apply">应用</string>
 
 <!-- torch_timer_custom_error_invalid -->
-<string name="torch_timer_custom_error_invalid">无效数字</string>
-<string name="torch_timer_custom_duration">自定义时长</string>
-<string name="torch_custom_unit_seconds">秒</string>
-<string name="torch_custom_unit_minutes">分钟</string>
-<string name="torch_custom_unit_hours">小时</string>
-<string name="torch_notification_channel_name">手电筒已开启</string>
-<string name="torch_notification_channel_desc">手电筒开启时显示的通知</string>
-<string name="torch_notification_title">手电筒已开启</string>
-<string name="torch_notification_text">点击关闭</string>
 <string name="qr_scanner_hint">将相机对准二维码或条形码</string>
 <string name="qr_scanner_camera_permission_required">需要相机权限</string>
 <string name="qr_scanner_copied">已复制到剪贴板</string>
@@ -3436,37 +3386,26 @@ Licensed under GPL-3.0</string>
 <string name="qr_scanner_failed_process">处理图片失败</string>
 
 <!-- torch_timer_custom_error_positive -->
-<string name="torch_timer_custom_error_positive">时长必须大于0</string>
 
 <!-- torch_timer_custom_hint -->
-<string name="torch_timer_custom_hint">输入时长</string>
 
 <!-- torch_timer_custom_hours_example -->
-<string name="torch_timer_custom_hours_example">例如 2 表示2小时</string>
 
 <!-- torch_timer_custom_minutes_example -->
-<string name="torch_timer_custom_minutes_example">例如 5 表示5分钟</string>
 
 <!-- torch_timer_custom_title -->
-<string name="torch_timer_custom_title">设置自定义定时器</string>
 
 <!-- torch_timer_custom_unit_helper -->
-<string name="torch_timer_custom_unit_helper">选择时间单位</string>
 
 <!-- torch_timer_desc -->
-<string name="torch_timer_desc">手电筒在设定时间后自动关闭</string>
 
 <!-- torch_timer_label -->
-<string name="torch_timer_label">自动关闭定时器</string>
 
 <!-- torch_timer_off -->
-<string name="torch_timer_off">关</string>
 
 <!-- torch_timer_picker_helper -->
-<string name="torch_timer_picker_helper">定时器仅在手电筒开启时启动</string>
 
 <!-- torch_unavailable -->
-<string name="torch_unavailable">此摄像头不支持手电筒</string>
 
 <!-- trash_item_thumbnail_desc -->
 <string name="trash_item_thumbnail_desc">已删除项目的缩略图</string>
@@ -3745,7 +3684,6 @@ Licensed under GPL-3.0</string>
     <string name="remote_live_stream">实时流</string>
     <string name="remote_status_api">状态 API</string>
     <string name="remote_init_segment">初始片段</string>
-    <string name="remote_torch_toggle">手电筒开关</string>
     <string name="remote_post_requests_remote_control">POST 请求（远程控制）</string>
     <string name="remote_network_health">网络健康</string>
     <string name="remote_status">状态</string>
@@ -4268,8 +4206,6 @@ Licensed under GPL-3.0</string>
     <string name="onboarding_cred_open">开源</string>
     <string name="onboarding_cred_ads">无广告</string>
     <string name="onboarding_cred_track">无追踪器</string>
-    <string name="onboarding_mini_torch">手电筒</string>
-    <string name="onboarding_mini_torch_desc">手电筒、频闪和 SOS 模式。</string>
     <string name="onboarding_mini_qr">二维码扫描器</string>
     <string name="onboarding_mini_qr_desc">扫描二维码并将扫描结果保存到录像。</string>
     <string name="onboarding_permissions_kicker">访问 // 必需</string>

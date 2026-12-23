@@ -4,7 +4,7 @@
     
     This config allows cleartext HTTP traffic only to localhost,
     which is required for CloudStatusManager to call the local
-    LiveM3U8Server for command execution (e.g., /torch/toggle).
+    LiveM3U8Server for command execution (e.g., /recording/toggle).
     
     All other domains require HTTPS (default secure behavior).
 -->

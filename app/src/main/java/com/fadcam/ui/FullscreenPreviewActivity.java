@@ -68,7 +68,7 @@ import java.util.List;
 /**
  * Full-screen immersive camera preview.
  * <p>
- * Camera controls (AF / Exposure / Zoom), torch, and camera switch use the
+ * Camera controls (AF / Exposure / Zoom) and camera switch use the
  * <b>exact same</b> {@link PickerBottomSheetFragment} pickers and
  * {@link RecordingControlIntents} as {@link HomeFragment} — no duplicated logic.
  * <p>
@@ -107,7 +107,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
     private TextureView textureView;
     private View topBar;
     private View bottomBar;
-    private MaterialButton btnFullscreenTorch;
     private MaterialButton btnFullscreenCamSwitch;
     private MaterialButton btnFullscreenMirror;
     private MaterialButton btnFullscreenPauseResume;
@@ -151,7 +150,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
     private SharedPreferencesManager prefs;
     private CameraManager cameraManager;
     private boolean controlsVisible = true;
-    private boolean isTorchOn = false;
     private boolean isRecordingPaused = false;
     private com.google.android.material.button.MaterialButton btnFullscreenStop;
     private android.view.View wrapperFullscreenStop;
@@ -195,17 +193,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
     private ObjectAnimator fullscreenFloatingZAnim1;
     private ObjectAnimator fullscreenFloatingZAnim2;
     private ObjectAnimator fullscreenFloatingZAnim3;
-    private boolean torchReceiverRegistered = false;
-    private final BroadcastReceiver torchReceiver = new BroadcastReceiver() {
-        @Override
-        public void onReceive(Context context, Intent intent) {
-            if (intent == null || intent.getAction() == null) return;
-            if (Constants.BROADCAST_ON_TORCH_STATE_CHANGED.equals(intent.getAction())) {
-                isTorchOn = intent.getBooleanExtra(Constants.INTENT_EXTRA_TORCH_STATE, false);
-                updateTorchIcon();
-            }
-        }
-    };
 
     private boolean recordingStateReceiverRegistered = false;
     private final BroadcastReceiver recordingStateReceiver = new BroadcastReceiver() {
@@ -341,7 +328,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
         setupTapFocusToggle();
         setupTouchHandling();
         setupCloseButton();
-        setupTorchButton();
         setupCamSwitchButton();
         setupMirrorButton();
         setupPauseResumeButton();
@@ -352,7 +338,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
         updatePreviewHintVisibility();
         // Initialize avatar to sleeping state (shows zzz badge by default)
         applyFullscreenAvatarState(false, false);
-        registerTorchReceiver();
         registerRecordingStateReceiver();
         requestRecordingStateSync();
         scheduleAutoHide();
@@ -364,8 +349,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
         enforceTabLock();
         enterImmersiveMode();
         updateMirrorButtonVisibilityAndState();
-        isTorchOn = prefs.sharedPreferences.getBoolean(Constants.PREF_TORCH_STATE, false);
-        updateTorchIcon();
         syncZoomUiStateFromPrefs(false);
         updatePreviewHintVisibility();
         requestRecordingStateSync();
@@ -391,7 +374,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
     protected void onDestroy() {
         super.onDestroy();
         autoHideHandler.removeCallbacks(autoHideRunnable);
-        unregisterTorchReceiver();
         unregisterRecordingStateReceiver();
         // Release local surface only — do NOT send null to service.
         // HomeFragment will immediately push its own surface when it resumes,
@@ -451,7 +433,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
         textureView = findViewById(R.id.fullscreenTextureView);
         topBar = findViewById(R.id.topBar);
         bottomBar = findViewById(R.id.bottomBar);
-        btnFullscreenTorch = findViewById(R.id.btnFullscreenTorch);
         btnFullscreenCamSwitch = findViewById(R.id.btnFullscreenCamSwitch);
         btnFullscreenMirror = findViewById(R.id.btnFullscreenMirror);
         btnFullscreenPauseResume = findViewById(R.id.btnFullscreenPauseResume);
@@ -913,97 +894,6 @@ public class FullscreenPreviewActivity extends AppCompatActivity {
             return insets;
         });
         ViewCompat.requestApplyInsets(rootLayout);
-    }
-
-    // ─────────────────────────────────────────────────────────────────────────
-    // Torch button — same logic as HomeFragment
-    // ─────────────────────────────────────────────────────────────────────────
-
-    private void setupTorchButton() {
-        if (btnFullscreenTorch == null) return;
-
-        // Restore current torch state from prefs
-        isTorchOn = prefs.sharedPreferences.getBoolean(Constants.PREF_TORCH_STATE, false);
-        updateTorchIcon();
-
-        btnFullscreenTorch.setOnClickListener(v -> {
-            if (isRecordingActive || isRecordingPaused || isPreviewOnlyActive) {
-                Intent intent = new Intent(this, getTargetServiceClass());
-                intent.setAction(Constants.INTENT_ACTION_TOGGLE_RECORDING_TORCH);
-                try {
-                    startService(intent);
-                } catch (Exception e) {
-                    FLog.e(TAG, "Torch toggle failed", e);
-                }
-            } else {
-                toggleTorchIdle();
-            }
-        });
-    }
-
-    private void toggleTorchIdle() {
-        try {
-            CameraType selected = prefs.getCameraSelection();
-            String targetId = getCameraIdForType(selected);
-            if (targetId == null || cameraManager == null) {
-                Toast.makeText(this, R.string.torch_unavailable, Toast.LENGTH_SHORT).show();
-                return;
-            }
-            CameraCharacteristics cc = cameraManager.getCameraCharacteristics(targetId);
-            Boolean hasFlash = cc.get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
-            if (hasFlash == null || !hasFlash) {
-                Toast.makeText(this, R.string.torch_unavailable, Toast.LENGTH_SHORT).show();
-                return;
-            }
-            isTorchOn = !isTorchOn;
-            cameraManager.setTorchMode(targetId, isTorchOn);
-            prefs.sharedPreferences.edit()
-                    .putBoolean(Constants.PREF_TORCH_STATE, isTorchOn)
-                    .apply();
-            Intent stateIntent = new Intent(Constants.BROADCAST_ON_TORCH_STATE_CHANGED);
-            stateIntent.putExtra(Constants.INTENT_EXTRA_TORCH_STATE, isTorchOn);
-            stateIntent.setPackage(getPackageName());
-            sendBroadcast(stateIntent);
-            updateTorchIcon();
-        } catch (Exception e) {
-            FLog.e(TAG, "Idle torch toggle failed", e);
-            Toast.makeText(this, R.string.torch_unavailable, Toast.LENGTH_SHORT).show();
-        }
-    }
-
-    private void updateTorchIcon() {
-        if (btnFullscreenTorch == null) return;
-        btnFullscreenTorch.setIconResource(R.drawable.ic_flashlight_on);
-        btnFullscreenTorch.setIconTint(android.content.res.ColorStateList.valueOf(
-                isTorchOn ? 0xFFFFC107 : 0xFFFFFFFF));
-        btnFullscreenTorch.setStrokeColor(android.content.res.ColorStateList.valueOf(
-                isTorchOn ? 0x66FFC107 : 0x2AFFFFFF));
-        btnFullscreenTorch.setBackgroundTintList(android.content.res.ColorStateList.valueOf(
-                isTorchOn ? 0x40210F00 : 0x5A0D1015));
-    }
-
-    private void registerTorchReceiver() {
-        if (torchReceiverRegistered) return;
-        IntentFilter filter = new IntentFilter(Constants.BROADCAST_ON_TORCH_STATE_CHANGED);
-        try {
-            androidx.core.content.ContextCompat.registerReceiver(
-                    this,
-                    torchReceiver,
-                    filter,
-                    androidx.core.content.ContextCompat.RECEIVER_NOT_EXPORTED
-            );
-            torchReceiverRegistered = true;
-        } catch (Exception e) {
-            FLog.e(TAG, "Error registering torch receiver", e);
-        }
-    }
-
-    private void unregisterTorchReceiver() {
-        if (!torchReceiverRegistered) return;
-        try {
-            unregisterReceiver(torchReceiver);
-        } catch (Exception ignored) { }
-        torchReceiverRegistered = false;
     }
 
     private void registerRecordingStateReceiver() {

@@ -174,7 +174,6 @@ public class RecordingService extends Service {
     private volatile boolean previewSessionConfigInFlight = false;
     private AtomicInteger ffmpegProcessingTaskCount = new AtomicInteger(0);
 
-    private boolean isRecordingTorchEnabled = false;
 
     private CameraManager cameraManager; // Primary camera manager
     private Handler backgroundHandler; // For camera operations
@@ -1911,8 +1910,6 @@ public class RecordingService extends Service {
                         : RecordingStoragePaths.CameraSource.BACK;
                 configureMotionLabForSession();
 
-                // Set initial torch state
-                isRecordingTorchEnabled = intent.getBooleanExtra(Constants.INTENT_EXTRA_INITIAL_TORCH_STATE, false);
 
                 // Set up preview surface if provided
                 setupSurfaceTexture(intent);
@@ -2047,31 +2044,6 @@ public class RecordingService extends Service {
             if (!isWorkingInProgress()) {
                 stopSelf();
             }
-            return START_STICKY;
-        } else if (Constants.INTENT_ACTION_TOGGLE_RECORDING_TORCH.equals(action)) {
-            // Handle torch toggle requests
-            // If service was started via startForegroundService(), we MUST call startForeground()
-            // within 5 seconds to avoid crash
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !isWorkingInProgress()) {
-                // Service is not recording, so start a minimal foreground notification
-                try {
-                    NotificationCompat.Builder minimalBuilder = new NotificationCompat.Builder(this, CHANNEL_ID)
-                            .setContentTitle(getString(R.string.app_name))
-                            .setContentText("Torch toggled")
-                            .setSmallIcon(R.drawable.ic_notification_icon);
-                    // Explicit subset: never claim the optional location type for a torch
-                    // notification, so it works without location permission. ServiceCompat
-                    // applies the type only from Q onward, so no version check is needed --
-                    // and type 0 (NONE) is prohibited from API 34.
-                    androidx.core.app.ServiceCompat.startForeground(this, NOTIFICATION_ID,
-                            minimalBuilder.build(), ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA);
-                    // Stop the service immediately after torch toggle since we're not recording
-                    new Handler(Looper.getMainLooper()).postDelayed(this::stopSelf, 100);
-                } catch (Exception e) {
-                    FLog.e(TAG, "Error starting foreground for torch toggle", e);
-                }
-            }
-            toggleRecordingTorch();
             return START_STICKY;
         } else if (Constants.INTENT_ACTION_SET_EXPOSURE_COMPENSATION.equals(action)) {
             // Set exposure compensation index while recording
@@ -3973,8 +3945,7 @@ public class RecordingService extends Service {
                             : sharedPreferencesManager.getMotionAnalysisResolution(),
                     runtime != null ? runtime.getDebounceMs() : sharedPreferencesManager.getMotionDebounceMs(),
                     runtime != null ? runtime.getPostRollMs() : sharedPreferencesManager.getMotionPostRollMs(),
-                    runtime != null ? runtime.getPreRollSeconds() : sharedPreferencesManager.getMotionPreRollSeconds(),
-                    runtime != null ? runtime.isAutoTorchEnabled() : sharedPreferencesManager.isMotionAutoTorchEnabled());
+                    runtime != null ? runtime.getPreRollSeconds() : sharedPreferencesManager.getMotionPreRollSeconds());
             float startThreshold = motionPolicy.startThresholdFromSensitivity(settings.getSensitivity());
             com.fadcam.motion.domain.state.MotionStateMachine.TransitionAction action =
                     motionStateMachine.onSignal(settings, new com.fadcam.motion.domain.model.MotionSignal(
@@ -4145,13 +4116,6 @@ public class RecordingService extends Service {
                     Intent resumeIntent = new Intent(getApplicationContext(), RecordingService.class);
                     resumeIntent.setAction(Constants.INTENT_ACTION_RESUME_RECORDING);
                     ServiceStartPolicy.startRecordingAction(getApplicationContext(), resumeIntent);
-                    com.fadcam.motion.domain.model.MotionRuntimeSettings rt = motionRuntime;
-                    boolean autoTorch = rt != null ? rt.isAutoTorchEnabled()
-                            : (sharedPreferencesManager != null
-                                && sharedPreferencesManager.isMotionAutoTorchEnabled());
-                    if (autoTorch) {
-                        setMotionTorchState(true);
-                    }
                 }
                 return;
             }
@@ -4165,13 +4129,6 @@ public class RecordingService extends Service {
                     Intent pauseIntent = new Intent(getApplicationContext(), RecordingService.class);
                     pauseIntent.setAction(Constants.INTENT_ACTION_PAUSE_RECORDING);
                     ServiceStartPolicy.startRecordingAction(getApplicationContext(), pauseIntent);
-                    com.fadcam.motion.domain.model.MotionRuntimeSettings rt2 = motionRuntime;
-                    boolean autoTorch2 = rt2 != null ? rt2.isAutoTorchEnabled()
-                            : (sharedPreferencesManager != null
-                                && sharedPreferencesManager.isMotionAutoTorchEnabled());
-                    if (autoTorch2) {
-                        setMotionTorchState(false);
-                    }
                 }
             }
         });
@@ -4324,17 +4281,6 @@ public class RecordingService extends Service {
 
     private float clampBox(float value) {
         return Math.max(0.02f, Math.min(0.90f, value));
-    }
-
-    private void setMotionTorchState(boolean shouldBeOn) {
-        if (recordingState != RecordingState.IN_PROGRESS && recordingState != RecordingState.PAUSED) {
-            return;
-        }
-        if (isRecordingTorchEnabled == shouldBeOn) {
-            return;
-        }
-        FLog.d(TAG, "MotionLab torch auto-control: target=" + shouldBeOn + ", current=" + isRecordingTorchEnabled);
-        toggleRecordingTorch();
     }
 
     private void maybeBroadcastMotionDebug(
@@ -5625,9 +5571,6 @@ public class RecordingService extends Service {
                     FLog.w(TAG, "Failed to re-apply camera prefs in callback: " + e.getMessage());
                 }
 
-                // Set torch/flash mode
-                captureRequestBuilder.set(CaptureRequest.FLASH_MODE,
-                        isRecordingTorchEnabled ? CaptureRequest.FLASH_MODE_TORCH : CaptureRequest.FLASH_MODE_OFF);
                 // Defensive: check session state before using
                 if (captureSession == null || cameraDevice == null
                         || (recordingState == RecordingState.NONE && !previewOnlyActive)) {
@@ -6634,75 +6577,6 @@ public class RecordingService extends Service {
     }
     // --- End Toast Helpers ---
 
-    // --- Torch Logic ---
-
-    private void toggleRecordingTorch() {
-        if (captureRequestBuilder != null && captureSession != null && cameraDevice != null) {
-            if (recordingState == RecordingState.IN_PROGRESS
-                    || recordingState == RecordingState.PAUSED
-                    || previewOnlyActive) {
-                try {
-                    isRecordingTorchEnabled = !isRecordingTorchEnabled;
-                    // Check if current camera supports flash; fall back to back camera if not
-                    boolean currentHasFlash = currentCameraCharacteristics != null
-                            && currentCameraCharacteristics.get(CameraCharacteristics.FLASH_INFO_AVAILABLE) != null
-                            && currentCameraCharacteristics.get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
-
-                    if (currentHasFlash) {
-                        captureRequestBuilder.set(CaptureRequest.FLASH_MODE,
-                                isRecordingTorchEnabled ? CaptureRequest.FLASH_MODE_TORCH : CaptureRequest.FLASH_MODE_OFF);
-                        captureSession.setRepeatingRequest(captureRequestBuilder.build(), null, backgroundHandler);
-                    } else {
-                        // Front camera without flash — use system-level torch on back camera
-                        try {
-                            String backId = getBackCameraId();
-                            if (backId != null) {
-                                cameraManager.setTorchMode(backId, isRecordingTorchEnabled);
-                                FLog.d(TAG, "Front camera has no flash — using back camera torch: " + isRecordingTorchEnabled);
-                            }
-                        } catch (Exception camEx) {
-                            FLog.e(TAG, "Failed to use back camera torch fallback", camEx);
-                            isRecordingTorchEnabled = !isRecordingTorchEnabled;
-                        }
-                    }
-
-                    // Broadcast state change TO THE UI so it can update its torch button
-                    Intent intent = new Intent(Constants.BROADCAST_ON_TORCH_STATE_CHANGED);
-                    intent.putExtra(Constants.INTENT_EXTRA_TORCH_STATE, isRecordingTorchEnabled);
-                    intent.setPackage(getPackageName());
-                    sendBroadcast(intent);
-                    
-                    // Update SharedPreferences so RemoteStreamManager can read current torch state
-                    android.content.SharedPreferences prefs = getSharedPreferences(com.fadcam.Constants.PREFS_NAME, android.content.Context.MODE_PRIVATE);
-                    prefs.edit()
-                        .putBoolean(Constants.PREF_TORCH_STATE, isRecordingTorchEnabled)
-                        .apply();
-
-                    // Same heartbeat haptic as the torch shortcut intent, for consistency.
-                    try {
-                        com.fadcam.Utils.vibrateTorchShortcut(this, isRecordingTorchEnabled);
-                    } catch (Exception ignored) {
-                    }
-
-                } catch (CameraAccessException e) {
-                    FLog.e(TAG, "Could not toggle recording torch via CaptureRequest: " + e.getMessage());
-                    isRecordingTorchEnabled = !isRecordingTorchEnabled; // Revert state on error
-                } catch (IllegalStateException e) {
-                    FLog.e(TAG, "Could not toggle recording torch via CaptureRequest - session/camera closed?", e);
-                    isRecordingTorchEnabled = !isRecordingTorchEnabled; // Revert state on error
-                }
-            } else {
-                FLog.w(TAG, "Cannot toggle recording torch via CaptureRequest - not IN_PROGRESS or PAUSED. State: "
-                        + recordingState);
-                // If not recording, HomeFragment should handle torch directly via
-                // CameraManager.setTorchMode()
-            }
-        } else {
-            FLog.w(TAG,
-                    "Cannot toggle recording torch via CaptureRequest - session, request builder, or camera device is null.");
-        }
-    }
-
     /** Returns the first back-facing camera ID that supports flash, or any back camera. */
     @Nullable
     private String getBackCameraId() {
@@ -7144,13 +7018,6 @@ public class RecordingService extends Service {
             // Apply zoom settings for back camera
             applyZoomSettings(captureRequestBuilder, cameraType);
 
-            // Set torch mode if enabled
-            if (isRecordingTorchEnabled) {
-                captureRequestBuilder.set(CaptureRequest.FLASH_MODE, CaptureRequest.FLASH_MODE_TORCH);
-            } else {
-                captureRequestBuilder.set(CaptureRequest.FLASH_MODE, CaptureRequest.FLASH_MODE_OFF);
-            }
-
             // Create the constrained high-speed session
             cameraDevice.createConstrainedHighSpeedCaptureSession(
                     surfaces,
@@ -7203,13 +7070,6 @@ public class RecordingService extends Service {
 
             // Apply zoom settings for back camera
             applyZoomSettings(captureRequestBuilder, cameraType);
-
-            // Set torch mode if enabled
-            if (isRecordingTorchEnabled) {
-                captureRequestBuilder.set(CaptureRequest.FLASH_MODE, CaptureRequest.FLASH_MODE_TORCH);
-            } else {
-                captureRequestBuilder.set(CaptureRequest.FLASH_MODE, CaptureRequest.FLASH_MODE_OFF);
-            }
 
             // Create the session
             if (previewOnlyActive) {
@@ -7661,9 +7521,6 @@ public class RecordingService extends Service {
                     FLog.i(TAG, "MotionLab armed: entering paused state until trigger");
                     motionAutoPaused = true;
                     pauseRecording();
-                    if (sharedPreferencesManager != null && sharedPreferencesManager.isMotionAutoTorchEnabled()) {
-                        setMotionTorchState(false);
-                    }
                 }
             } catch (Exception e) {
                 FLog.e(TAG, "Failed to start recording", e);

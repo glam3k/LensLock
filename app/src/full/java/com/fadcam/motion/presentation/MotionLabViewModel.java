@@ -32,8 +32,7 @@ public class MotionLabViewModel extends ViewModel {
             s.getAnalysisResolution(),
             s.getDebounceMs(),
             s.getPostRollMs(),
-            s.getPreRollSeconds(),
-            s.isAutoTorchEnabled()
+            s.getPreRollSeconds()
         ));
     }
 
@@ -74,11 +73,6 @@ public class MotionLabViewModel extends ViewModel {
 
     public void onPreRollSecondsChanged(int seconds) {
         repository.setPreRollSeconds(seconds);
-        load();
-    }
-
-    public void onAutoTorchChanged(boolean enabled) {
-        repository.setAutoTorchEnabled(enabled);
         load();
     }
 }

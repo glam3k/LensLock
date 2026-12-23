@@ -61,7 +61,7 @@ public class MaterialNumberPickerBottomSheetFragment extends BottomSheetDialogFr
     public static final String ARG_SHOW_RESET = "show_reset";
     public static final String ARG_ENABLE_TIMER_CALC = "enable_timer_calc";
     public static final String ARG_SHOW_PREVIEW = "show_preview";
-    // ── Two-value (MB|GB, torch beats…) configuration ─────────────────────
+    // ── Two-value (MB|GB…) configuration ────────────────────────────────
     public static final String ARG_TWO_LABEL1 = "two_label1";
     public static final String ARG_TWO_LABEL2 = "two_label2";
     public static final String ARG_TWO_MIN1 = "two_min1";
@@ -72,7 +72,7 @@ public class MaterialNumberPickerBottomSheetFragment extends BottomSheetDialogFr
     public static final String ARG_TWO_VALUE2 = "two_value2";
     public static final String ARG_TWO_SEPARATE_FORMAT = "two_separate_format";
     /** When true, the FIRST value's column is moved to the LEFT (GB/MB layout
-     *  keeps GB first by default; torch pulses put beat 1 on the left). */
+     *  keeps GB first by default). */
     public static final String ARG_TWO_SWAP_ORDER = "two_swap_order";
 
     public static final String RESULT_NUMBER = "number_value";
@@ -127,34 +127,6 @@ public class MaterialNumberPickerBottomSheetFragment extends BottomSheetDialogFr
         b.putString(ARG_TITLE, title);
         b.putInt(ARG_VALUE, Math.max(0, initialTotalMb));
         b.putString(ARG_RESULT_KEY, resultKey);
-        f.setArguments(b);
-        return f;
-    }
-
-    // ── Generic two-wheel factory (torch heartbeat pulses…) ─────────────
-    /** Both values are editable together; results arrive as {@link #RESULT_VALUE_A}
-     *  and {@link #RESULT_VALUE_B} (RESULT_NUMBER keeps the MB/GB combination). */
-    public static MaterialNumberPickerBottomSheetFragment newTwoValueInstance(
-            String title, String label1, String label2,
-            int value1, int min1, int max1,
-            int value2, int min2, int max2,
-            String resultKey) {
-        MaterialNumberPickerBottomSheetFragment f =
-                new MaterialNumberPickerBottomSheetFragment();
-        Bundle b = new Bundle();
-        b.putInt(ARG_MODE, MODE_MBGB);
-        b.putString(ARG_TITLE, title);
-        b.putString(ARG_RESULT_KEY, resultKey);
-        b.putString(ARG_TWO_LABEL1, label1);
-        b.putString(ARG_TWO_LABEL2, label2);
-        b.putInt(ARG_TWO_MIN1, min1);
-        b.putInt(ARG_TWO_MAX1, max1);
-        b.putInt(ARG_TWO_MIN2, min2);
-        b.putInt(ARG_TWO_MAX2, max2);
-        b.putInt(ARG_TWO_VALUE1, value1);
-        b.putInt(ARG_TWO_VALUE2, value2);
-        b.putBoolean(ARG_TWO_SEPARATE_FORMAT, true);
-        b.putBoolean(ARG_TWO_SWAP_ORDER, true);
         f.setArguments(b);
         return f;
     }
@@ -442,7 +414,7 @@ public class MaterialNumberPickerBottomSheetFragment extends BottomSheetDialogFr
             if (labelView2 != null) labelView2.setText(label2);
 
             // Optional column order swap: the caller can request the FIRST
-            // value's column on the LEFT (torch: beat 1 | beat 2), while the
+            // value's column on the LEFT, while the
             // default layout keeps GB | MB for the video-split sheet.
             if (getArguments() != null
                     && getArguments().getBoolean(ARG_TWO_SWAP_ORDER, false)) {
@@ -465,39 +437,11 @@ public class MaterialNumberPickerBottomSheetFragment extends BottomSheetDialogFr
             }
             updateMbGbSummary();
 
-            // Optional live preview: play the REAL heartbeat with the currently
-            // selected pulse lengths (1st beat = left wheel, 2nd = right).
+            // Optional live preview is only supported for INT mode (timed
+            // duration preview); the MB/GB wheels have no preview button.
             View previewBtn = view.findViewById(R.id.btn_picker_preview);
             if (previewBtn != null) {
-                if (showPreview) {
-                    previewBtn.setVisibility(View.VISIBLE);
-                    previewBtn.setOnClickListener(v -> {
-                        int strong;
-                        int soft;
-                        try {
-                            com.fadcam.SharedPreferencesManager prefs =
-                                    com.fadcam.SharedPreferencesManager.getInstance(requireContext());
-                            String preset = prefs.getHapticTorchPreset();
-                            if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_SOFT.equals(preset)) {
-                                strong = 96;
-                                soft = 48;
-                            } else if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_STRONG.equals(preset)) {
-                                strong = 255;
-                                soft = 128;
-                            } else {
-                                strong = 192;
-                                soft = 96;
-                            }
-                        } catch (Exception e) {
-                            strong = 192;
-                            soft = 96;
-                        }
-                        com.fadcam.Utils.vibrateTorchPulses(
-                                requireContext(), npMb.getValue(), npGb.getValue(), true, strong, soft);
-                    });
-                } else {
-                    previewBtn.setVisibility(View.GONE);
-                }
+                previewBtn.setVisibility(View.GONE);
             }
 
             // Reset → ARG_DEFAULT_VALUE (MB/GB: e.g. 2048 MB = 2 GB) or, in

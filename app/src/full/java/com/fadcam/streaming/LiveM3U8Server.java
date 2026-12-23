@@ -156,8 +156,6 @@ import fi.iki.elonen.NanoHTTPD;
                 response = handleLogout(session);
             } else if ("/auth/changePassword".equals(uri)) {
                 response = handleChangePassword(session);
-            } else if ("/torch/toggle".equals(uri)) {
-                response = toggleTorch();
             } else if ("/recording/toggle".equals(uri)) {
                 response = toggleRecording();
             } else if ("/recording/pause".equals(uri)) {
@@ -492,44 +490,6 @@ import fi.iki.elonen.NanoHTTPD;
     }
     
     /**
-     * Handle torch toggle request from web interface.
-     * Mirrors TorchToggleActivity logic: checks if recording is active and routes appropriately.
-     */
-    @NonNull
-    private Response toggleTorch() {
-        try {
-            FLog.i(TAG, "🔦 Torch toggle requested via web interface");
-
-            // Toggle state in RemoteStreamManager
-            RemoteStreamManager manager = RemoteStreamManager.getInstance();
-            boolean newState = !manager.isTorchOn();
-            manager.setTorchState(newState);
-
-            // Always delegate to TorchService.
-            // TorchService internally routes to RecordingService (CaptureRequest) if recording
-            // is active, and falls back to CameraManager.setTorchMode() otherwise.
-            // Sending TOGGLE_RECORDING_TORCH directly to RecordingService fails when there is
-            // no active capture session (e.g. stream_only mode without recording).
-            android.content.Intent intent = new android.content.Intent(
-                    context, com.fadcam.services.TorchService.class);
-            intent.setAction(com.fadcam.Constants.INTENT_ACTION_TOGGLE_TORCH);
-            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
-                androidx.core.content.ContextCompat.startForegroundService(context, intent);
-            } else {
-                context.startService(intent);
-            }
-
-            FLog.i(TAG, "✅ Torch toggle intent sent to TorchService. New state: " + newState);
-            
-            String responseJson = String.format(java.util.Locale.US, "{\"status\": \"success\", \"torch_state\": %s}", newState);
-            return jsonResponse(Response.Status.OK, responseJson);
-        } catch (Exception e) {
-            FLog.e(TAG, "Error toggling torch", e);
-            return jsonResponse(Response.Status.INTERNAL_ERROR, "{\"status\": \"error\", \"message\": \"" + e.getMessage() + "\"}");
-        }
-    }
-
-    /**
      * Handle GET /audio/volume - Get current device volume level
      */
     @NonNull
@@ -647,7 +607,7 @@ import fi.iki.elonen.NanoHTTPD;
 
     /**
      * Handle POST /recording/toggle - Start/Stop recording based on current state.
-     * Mirrors torch pattern: checks if recording is already in progress.
+     * Checks if recording is already in progress.
      */
     @NonNull
     private Response toggleRecording() {

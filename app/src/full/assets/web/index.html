@@ -308,43 +308,25 @@
             <!-- Remote Control Section -->
             <div class="section-heading" style="color: #f85149;">Remote Control</div>
 
-            <!-- Torch & Volume Row -->
+            <!-- Remote Control Row -->
             <div class="cards-grid">
-                <!-- Torch Card - Standalone Custom Card -->
-                <div class="torch-card" onclick="toggleTorch()">
-                    <div class="torch-card-inner">
-                        <!-- Background Fill -->
-                        <div class="torch-fill" id="torchFill"></div>
-                        <!-- Content -->
-                        <div class="torch-content">
-                            <!-- Torch Icon -->
-                            <svg class="ll-icon torch-icon-fa" id="torchIcon"><use href="#ll-lightbulb"></use></svg>
-                            <!-- Text -->
-                            <div class="torch-text">
-                                <div class="torch-label">Torch</div>
-                                <div class="torch-value" id="torchState">OFF</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
                 <!-- Recording Card - Standalone Custom Card -->
-                <div class="torch-card recording-card" onclick="toggleRecording()">
-                    <div class="torch-card-inner">
+                <div class="control-card recording-card" onclick="toggleRecording()">
+                    <div class="control-card-inner">
                         <!-- Background Fill -->
-                        <div class="torch-fill recording-fill" id="recordingFill"></div>
+                        <div class="control-fill recording-fill" id="recordingFill"></div>
                         <!-- Content -->
-                        <div class="torch-content">
+                        <div class="control-content">
                             <!-- Recording Icon -->
                             <svg class="ll-icon recording-icon-fa" id="recordingIcon"><use href="#ll-circle"></use></svg>
                             <!-- Text -->
-                            <div class="torch-text">
-                                <div class="torch-label">Recording
+                            <div class="control-text">
+                                <div class="control-label">Recording
                                     <svg class="ll-icon recording-info" id="recordingInfo"
                                        onclick="event.stopPropagation(); showRecordingInfo();"
                                        title="Live view and motion status"><use href="#ll-info-circle"></use></svg>
                                 </div>
-                                <div class="torch-value" id="recordingState">STOPPED</div>
+                                <div class="control-value" id="recordingState">STOPPED</div>
                             </div>
                             <!-- Pause/Resume Button (always visible, disabled when not recording) -->
                             <button class="recording-pause-btn" id="recordingPauseBtn" onclick="event.stopPropagation(); togglePauseRecording();" disabled title="Pause recording">
@@ -1872,34 +1854,6 @@
             }
         }
 
-        async function toggleTorch() {
-            console.log('[Torch] Toggle requested');
-            const oldState = currentStatus?.torchOn;
-            const newState = !oldState;
-            
-            // Show "Executing..." overlay on torch card
-            executingState.start('torchOn', newState, '.torch-card');
-            
-            try {
-                // Send the API call
-                const result = await dashboardViewModel.toggleTorch();
-                
-                // If server returned actual state, use it (local mode)
-                if (currentStatus && result && result.torch_state !== undefined) {
-                    const actualState = result.torch_state;
-                    executingState.stop('torchOn');
-                    currentStatus.torchOn = actualState;
-                    console.log('[Torch] Server confirmed:', actualState);
-                    updateUI(currentStatus);
-                }
-                // executingState will check and update when status poll returns matching value
-            } catch (error) {
-                console.error('[Torch] Failed to toggle:', error);
-                executingState.stop('torchOn');
-                showToast('Failed to toggle torch');
-            }
-        }
-
         /**
          * Toggle camera (BACK ↔ FRONT).
          * Mirrors how HomeFragment.switchCamera() works:
@@ -2351,7 +2305,7 @@
                 const result = await dashboardViewModel.toggleAeLock();
                 
                 // If server returned actual state in response, use it immediately (avoids 8s timeout)
-                // This matches how toggleTorch works - no need to wait for status poll
+                // No need to wait for status poll
                 if (result && result.aeLockEnabled !== undefined) {
                     const actualState = result.aeLockEnabled;
                     executingState.stop('aeLockEnabled');
@@ -2602,8 +2556,7 @@
             // VERIFIED: These selectors match the actual HTML class names
             const controlSelectors = [
                 // Remote Control cards
-                '.torch-card',              // Torch card (has onclick)
-                '.recording-card',          // Recording card (has onclick) - NOTE: also has torch-card class
+                '.recording-card',          // Recording card (has onclick) - NOTE: also has control-card class
                 '.volume-card',             // Volume card (card-sm.volume-card)
                 '.volume-btn',              // Volume +/- buttons
                 
@@ -2742,15 +2695,6 @@
             const streamQualityEl = document.getElementById('streamQualityValue');
             if (streamQualityEl) streamQualityEl.textContent = '--';
             
-            // Torch - reset to OFF state when offline
-            const torchState = document.getElementById('torchState');
-            const torchCard = document.querySelector('.torch-card');
-            if (torchState) torchState.textContent = 'OFF';
-            if (torchCard) {
-                torchCard.classList.remove('on');
-                torchCard.classList.add('off');
-            }
-            
             // Recording - reset to STOPPED state when offline
             const recordingState = document.getElementById('recordingState');
             const recordingCard = document.querySelector('.recording-card');
@@ -2790,17 +2734,10 @@
             // Detect state changes and show notifications
             if (previousStatus) {
                 // Only show notifications if status actually changed
-                const torchChanged = previousStatus.torchOn !== status.torchOn;
                 const volumeChanged = status.volumePercentage !== undefined && previousStatus.volumePercentage !== undefined && Math.abs(previousStatus.volumePercentage - status.volumePercentage) > 5;
                 const recordingChanged = previousStatus.isRecording !== status.isRecording;
                 const qualityChanged = previousStatus.qualityPreset !== status.qualityPreset;
                 const modeChanged = previousStatus.mode !== status.mode;
-                
-                // Torch state change
-                if (torchChanged) {
-                    console.log('[Toast] Torch state changed:', previousStatus.torchOn, '→', status.torchOn);
-                    showToast(status.torchOn ? '🔦 Torch turned ON' : '🔦 Torch turned OFF', 2000);
-                }
                 
                 // Volume change (only notify if significant change > 5%)
                 if (volumeChanged) {
@@ -2832,7 +2769,6 @@
             
             // Store current status as previous for next comparison (shallow copy sufficient)
             previousStatus = {
-                torchOn: status.torchOn,
                 volumePercentage: status.volumePercentage,
                 isRecording: status.isRecording,
                 qualityPreset: status.qualityPreset,
@@ -2847,11 +2783,6 @@
                     console.log('[Status] Volume CONFIRMED by server poll - updating UI');
                 }
                 // Either confirmed (overlay removed) or still waiting - don't block UI update
-            }
-            if (executingState.isExecuting('torchOn')) {
-                if (executingState.checkConfirmation('torchOn', status.torchOn)) {
-                    console.log('[Status] Torch CONFIRMED by server poll - updating UI');
-                }
             }
             if (executingState.isExecuting('isRecording')) {
                 if (executingState.checkConfirmation('isRecording', status.isRecording)) {
@@ -3204,30 +3135,6 @@
                 const streamQualityEl = document.getElementById('streamQualityValue');
                 if (streamQualityEl) streamQualityEl.textContent = status.qualityPreset ? status.qualityPreset.charAt(0).toUpperCase() + status.qualityPreset.slice(1) : '—';
             
-                // Update torch display (only when online)
-                const torchState = document.getElementById('torchState');
-                const torchCard = document.querySelector('.torch-card');
-                const torchIcon = document.getElementById('torchIcon');
-                const torchFill = document.getElementById('torchFill');
-                
-                if (torchState && torchCard) {
-                    torchCard.classList.remove('on', 'off');
-                    
-                    if (status.torchOn) {
-                        torchState.textContent = 'ON';
-                        torchCard.classList.add('on');
-                        if (torchIcon) {
-                            setIconHref(torchIcon, '#ll-lightbulb');
-                        }
-                    } else {
-                        torchState.textContent = 'OFF';
-                        torchCard.classList.add('off');
-                        if (torchIcon) {
-                            setIconHref(torchIcon, '#ll-lightbulb');
-                        }
-                    }
-                }
-                
                 // Update recording state display (only when online)
                 const recordingState = document.getElementById('recordingState');
                 const recordingCard = document.querySelector('.recording-card');
@@ -3683,13 +3590,12 @@
             
             const endpoints = [
                 // GET Endpoints
-                { method: 'GET', path: '/status', desc: 'Server status, metrics, battery, network, torch, volume, recording mode, stream quality' },
+                { method: 'GET', path: '/status', desc: 'Server status, metrics, battery, network, volume, recording mode, stream quality' },
                 { method: 'GET', path: '/live.m3u8', desc: 'HLS stream playlist for video playback. Use this link to play stream in other software like VLC.' },
                 { method: 'GET', path: '/init.mp4', desc: 'CMAF init segment for video playback' },
                 { method: 'GET', path: '/audio/volume', desc: 'Get current device volume level and percentage' },
                 
                 // POST Endpoints
-                { method: 'POST', path: '/torch/toggle', desc: 'Toggle flashlight on/off' },
                 { method: 'POST', path: '/recording/toggle', desc: 'Toggle recording on/off' },
                 { method: 'POST', path: '/config/recordingMode', desc: 'Set recording mode: stream_only, stream_and_save' },
                 { method: 'POST', path: '/config/streamQuality', desc: 'Set stream quality: low, medium, high, ultra' },

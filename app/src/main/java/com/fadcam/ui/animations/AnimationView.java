@@ -29,7 +29,6 @@ public class AnimationView extends View implements AnimationClock.FrameListener 
     public static final int TYPE_EDITOR = Scenes.EDITOR;
     public static final int TYPE_MOTION = Scenes.MOTION;
     public static final int TYPE_REMOTE = Scenes.REMOTE;
-    public static final int TYPE_FLASHLIGHT = Scenes.FLASHLIGHT;
     public static final int TYPE_QR = Scenes.QR;
     public static final int TYPE_BODYCAM_SOLO = Scenes.BODYCAM;
     public static final int TYPE_DASHCAM = Scenes.DASHCAM;

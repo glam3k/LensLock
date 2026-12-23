@@ -53,7 +53,7 @@ public class MotionSettingsContractTest {
     @Test
     public void zeroSensitivityNeverTriggersOnOrdinaryMotion() {
         MotionSettings strict = new MotionSettings(
-                true, MotionTriggerMode.ANY_MOTION, 0, 10, 720, 220, 10_000, 2, false);
+                true, MotionTriggerMode.ANY_MOTION, 0, 10, 720, 220, 10_000, 2);
         // 0.5 is a strong-but-ordinary motion score.
         assertTrue(!policy.isTriggerSatisfied(strict,
                 new MotionSignal(0, 0.5f, false), MotionSessionState.IDLE));
@@ -67,9 +67,9 @@ public class MotionSettingsContractTest {
         // Two settings that touch different phases must not be coupled: changing
         // post-roll must not change the start threshold (and vice versa).
         MotionSettings shortPost = new MotionSettings(
-                true, MotionTriggerMode.ANY_MOTION, 80, 10, 720, 220, 1_000, 2, false);
+                true, MotionTriggerMode.ANY_MOTION, 80, 10, 720, 220, 1_000, 2);
         MotionSettings longPost = new MotionSettings(
-                true, MotionTriggerMode.ANY_MOTION, 80, 10, 720, 220, 60_000, 2, false);
+                true, MotionTriggerMode.ANY_MOTION, 80, 10, 720, 220, 60_000, 2);
         assertEquals(policy.startThresholdFromSensitivity(shortPost.getSensitivity()),
                 policy.startThresholdFromSensitivity(longPost.getSensitivity()), 1e-6f);
     }

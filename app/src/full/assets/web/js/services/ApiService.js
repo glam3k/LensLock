@@ -313,32 +313,6 @@ class ApiService {
     // =========================================================================
     
     /**
-     * POST /torch/toggle - Toggle flashlight
-     * @returns {Promise<Object>} Response data
-     */
-    async toggleTorch() {
-        if (this.isCloudMode()) {
-            return this._sendCloudCommand('torch/toggle', {});
-        }
-        
-        try {
-            const response = await fetch(`${this.localBaseUrl}/torch/toggle`, {
-                method: 'POST',
-                headers: this.getHeaders()
-            });
-            
-            if (!response.ok) {
-                throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-            }
-            
-            return await this._parseJsonResponse(response, 'torch/toggle');
-        } catch (error) {
-            console.error('Failed to toggle torch:', error);
-            throw error;
-        }
-    }
-    
-    /**
      * POST /recording/pause - Pause active recording
      * @returns {Promise<Object>} Response data with {status, action, isRecording, isPaused}
      */
@@ -554,7 +528,6 @@ class ApiService {
             recording: false,
             uptime: 0,
             totalConnectedClients: 1,
-            torch: false,
             camera: 'back',
             quality: 'HD',
             cloudMode: true,
@@ -570,7 +543,6 @@ class ApiService {
             recording: false,
             uptime: 0,
             totalConnectedClients: 0,
-            torch: false,
             camera: 'back',
             quality: 'HD',
             cloudMode: true,

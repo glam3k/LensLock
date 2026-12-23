@@ -41,7 +41,7 @@ public class ClientMetrics {
     }
     
     /**
-     * Increment POST request count (for API calls like /torch/toggle, /audio/volume).
+     * Increment POST request count (for API calls like /audio/volume).
      */
     public void incrementPostRequests() {
         this.postRequestsCount++;

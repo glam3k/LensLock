@@ -30,7 +30,6 @@ public final class MotionRuntimeSettings {
     private volatile int debounceMs;
     private volatile int postRollMs;
     private volatile int preRollSeconds;
-    private volatile boolean autoTorchEnabled;
     private volatile String triggerMode;
 
     public MotionRuntimeSettings(@NonNull SharedPreferencesManager manager) {
@@ -46,7 +45,6 @@ public final class MotionRuntimeSettings {
                     || Constants.PREF_MOTION_DEBOUNCE_MS.equals(key)
                     || Constants.PREF_MOTION_POST_ROLL_MS.equals(key)
                     || Constants.PREF_MOTION_PRE_ROLL_SECONDS.equals(key)
-                    || Constants.PREF_MOTION_AUTO_TORCH_ENABLED.equals(key)
                     || Constants.PREF_MOTION_TRIGGER_MODE.equals(key)) {
                 reload();
             }
@@ -67,7 +65,6 @@ public final class MotionRuntimeSettings {
         postRollMs = Math.max(0, prefs.getInt(Constants.PREF_MOTION_POST_ROLL_MS, 10000));
         preRollSeconds = Math.max(0, Math.min(10,
                 prefs.getInt(Constants.PREF_MOTION_PRE_ROLL_SECONDS, 2)));
-        autoTorchEnabled = prefs.getBoolean(Constants.PREF_MOTION_AUTO_TORCH_ENABLED, false);
         triggerMode = prefs.getString(Constants.PREF_MOTION_TRIGGER_MODE, "any_motion");
     }
 
@@ -93,10 +90,6 @@ public final class MotionRuntimeSettings {
 
     public int getPreRollSeconds() {
         return preRollSeconds;
-    }
-
-    public boolean isAutoTorchEnabled() {
-        return autoTorchEnabled;
     }
 
     public String getTriggerMode() {

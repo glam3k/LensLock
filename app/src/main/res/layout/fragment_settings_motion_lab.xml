@@ -590,50 +590,6 @@
                         app:tint="@android:color/darker_gray" />
                 </LinearLayout>
 
-                <View style="@style/SettingsDivider" />
-
-                <LinearLayout
-                    android:id="@+id/row_motion_auto_torch"
-                    style="@style/SettingsGroupRow"
-                    android:paddingStart="16dp"
-                    android:paddingEnd="16dp">
-
-                    <ImageView
-                        android:layout_width="24dp"
-                        android:layout_height="24dp"
-                        android:layout_marginEnd="16dp"
-                        android:src="@drawable/ic_flashlight_on"
-                        app:tint="@android:color/darker_gray" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/motion_lab_auto_torch"
-                            android:textColor="?attr/colorHeading"
-                            android:textSize="15sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:id="@+id/value_motion_auto_torch_desc"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/motion_lab_auto_torch_helper"
-                            android:textColor="@android:color/darker_gray"
-                            android:textSize="12sp" />
-                    </LinearLayout>
-
-                    <com.fadcam.ui.LensSwitch
-                        android:id="@+id/switch_motion_auto_torch"
-                        android:layout_width="52dp"
-                        android:layout_height="32dp"
-                        android:layout_gravity="center_vertical" />
-                </LinearLayout>
             </LinearLayout>
 
             <TextView

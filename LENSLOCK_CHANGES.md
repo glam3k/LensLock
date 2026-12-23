@@ -38,7 +38,7 @@ longer collides with upstream FadCam.)
 **Features intentionally not shipped**
 See [`docs/features/deferred-features.md`](docs/features/deferred-features.md):
 Thermal Guardian, Audio Vision, Scheduled Recording, Profiles, and the unbuilt mini
-apps (only Torch and QR Scanner ship). Microphone mode is implemented in the full
+apps (only QR Scanner ships). Microphone mode is implemented in the full
 flavor.
 
 ---

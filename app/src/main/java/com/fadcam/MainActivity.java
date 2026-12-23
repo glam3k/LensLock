@@ -723,7 +723,7 @@ public class MainActivity extends AppCompatActivity {
         org.osmdroid.config.Configuration.getInstance().setOsmdroidBasePath(osmdroidBasePath);
         org.osmdroid.config.Configuration.getInstance().setOsmdroidTileCache(osmdroidTileCache);
 
-        // Add dynamic shortcut for torch
+        // Add dynamic shortcuts
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N_MR1) {
             createDynamicShortcuts();
         }

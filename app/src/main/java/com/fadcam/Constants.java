@@ -58,11 +58,6 @@ public abstract class Constants {
     public static final String PREF_HOME_CLOCK_HOUR_FORMAT = "pref_home_clock_hour_format";
     public static final String PREF_HOME_CARD_RAIL_FOLDED = "pref_home_card_rail_folded";
     public static final String PREF_FLOATING_CONTROLS_ENABLED = "floating_controls_enabled"; // Enable floating quick menu for FadRec
-    public static final String PREF_BOTH_TORCHES_ENABLED =
-        "pref_both_torches_enabled";
-    public static final String PREF_SELECTED_TORCH_SOURCE =
-        "pref_selected_torch_source";
-    public static final String PREF_TORCH_STATE = "pref_torch_state";
     public static final String PREF_VOLUME_SHUTTER_ENABLED = "pref_volume_shutter_enabled"; // Volume keys as camera shutter (long press = record, click = FadShot)
     public static final String PREF_LOCATION_DATA = "location_data";
     public static final String PREF_EMBED_LOCATION_DATA = "embed_location_data";
@@ -167,10 +162,6 @@ public abstract class Constants {
      */
     public static final String BROADCAST_ON_CAMERA_SWITCH_FAILED =
         "ON_CAMERA_SWITCH_FAILED";
-    public static final String BROADCAST_ON_TORCH_STATE_CHANGED =
-        "com.fadcam.ON_TORCH_STATE_CHANGED";
-    public static final String BROADCAST_ON_TORCH_STATE_REQUEST =
-        "ON_TORCH_STATE_REQUEST";
     /** Sent via LocalBroadcastManager when mirror state changes (from web or RecordingService). */
     public static final String BROADCAST_ON_MIRROR_CHANGED =
         "com.fadcam.ON_MIRROR_CHANGED";
@@ -463,15 +454,13 @@ public abstract class Constants {
     public static final String PREF_SIDEBAR_MINI_APPS_COUNT = "sidebar_mini_apps_count_v2";
     public static final int DEFAULT_SIDEBAR_MINI_APPS_COUNT = 3;
     public static final String DEFAULT_SIDEBAR_MINI_APPS_ORDER =
-        "torch|qr_scanner|compass|sound_meter|sensor_dashboard|speedometer|clinometer|pedometer|metal_detector|parking_marker|qr_generator";
+        "qr_scanner|compass|sound_meter|sensor_dashboard|speedometer|clinometer|pedometer|metal_detector|parking_marker|qr_generator";
     /** Pan offset Y for zoom: float -1.0 (full top) to +1.0 (full bottom), 0.0 = centre */
     public static final String EXTRA_PAN_Y = "com.fadcam.EXTRA_PAN_Y"; // float
     public static final String INTENT_ACTION_PAUSE_RECORDING =
         "ACTION_PAUSE_RECORDING";
     public static final String INTENT_ACTION_START_RECORDING =
         "ACTION_START_RECORDING";
-    public static final String INTENT_ACTION_TOGGLE_TORCH =
-        "ACTION_TOGGLE_TORCH";
     /**
      * Intent action to switch cameras during active recording.
      * Expected extra: INTENT_EXTRA_CAMERA_TYPE_SWITCH (CameraType enum value)
@@ -493,11 +482,6 @@ public abstract class Constants {
      */
     public static final String INTENT_EXTRA_RECORDING_LIVE_VIEW_ACTIVE =
         "RECORDING_LIVE_VIEW_ACTIVE";
-    public static final String INTENT_EXTRA_TORCH_STATE = "torch_state";
-    public static final String INTENT_EXTRA_TORCH_STATE_CHANGED =
-        "TORCH_STATE_CHANGED";
-    public static final String INTENT_EXTRA_INITIAL_TORCH_STATE =
-        "com.fadcam.EXTRA_INITIAL_TORCH_STATE";
     /**
      * Extra for INTENT_ACTION_SWITCH_CAMERA: the target CameraType enum value as string.
      * Example: CameraType.FRONT.toString() or CameraType.BACK.toString()
@@ -551,8 +535,6 @@ public abstract class Constants {
     public static final int DEFAULT_VIDEO_BITRATE = 8_000_000; // 8 Mbps default
     // class(Constants_video_bitrate_defaults)-----------
 
-    public static final String INTENT_ACTION_TOGGLE_RECORDING_TORCH =
-        "com.fadcam.TOGGLE_RECORDING_TORCH";
     public static final String INTENT_ACTION_CAPTURE_PHOTO =
         "com.fadcam.CAPTURE_PHOTO";
     // ── Mic recording mode ────────────────────────────────────────────────
@@ -754,7 +736,6 @@ public abstract class Constants {
     public static final String PREF_MOTION_POST_ROLL_MS = "pref_motion_post_roll_ms";
     public static final String PREF_MOTION_PRE_ROLL_SECONDS = "pref_motion_pre_roll_seconds";
     public static final String PREF_MOTION_ZONES_JSON = "pref_motion_zones_json";
-    public static final String PREF_MOTION_AUTO_TORCH_ENABLED = "pref_motion_auto_torch_enabled";
     public static final String PREF_MOTION_DEBUG_UI_ACTIVE = "pref_motion_debug_ui_active";
     // Digital Forensics (advanced) preferences
     public static final String PREF_DF_ENABLED = "pref_df_enabled";

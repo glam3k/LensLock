@@ -6,7 +6,6 @@ import com.fadcam.ui.animations.scenes.BackgroundScene;
 import com.fadcam.ui.animations.scenes.BodycamScene;
 import com.fadcam.ui.animations.scenes.DashcamScene;
 import com.fadcam.ui.animations.scenes.EditorScene;
-import com.fadcam.ui.animations.scenes.FlashlightScene;
 import com.fadcam.ui.animations.scenes.ForensicScene;
 import com.fadcam.ui.animations.scenes.MotionScene;
 import com.fadcam.ui.animations.scenes.QrScene;
@@ -27,7 +26,6 @@ public final class Scenes {
     public static final int EDITOR = 2;
     public static final int MOTION = 3;
     public static final int REMOTE = 4;
-    public static final int FLASHLIGHT = 6;
     public static final int QR = 7;
     public static final int BODYCAM = 8;
     public static final int DASHCAM = 9;
@@ -53,8 +51,6 @@ public final class Scenes {
                 return new BodycamScene();
             case DASHCAM:
                 return new DashcamScene();
-            case FLASHLIGHT:
-                return new FlashlightScene(context);
             case QR:
                 return new QrScene(context);
             case BACKGROUND:

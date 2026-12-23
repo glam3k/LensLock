@@ -24,7 +24,7 @@ import com.google.android.material.button.MaterialButton;
  * optional centre icon, and a tiny ON/OFF-style status label in the corner.
  *
  * <p>The label keeps a consistent bottom-right inset so short labels such as
- * "ON" do not hug the rounded edge. This is shared by the torch, mirror and
+ * "ON" do not hug the rounded edge. This is shared by the mirror and
  * FadRec mute buttons instead of three copies of the same FrameLayout +
  * TextView + MaterialButton stack.
  */

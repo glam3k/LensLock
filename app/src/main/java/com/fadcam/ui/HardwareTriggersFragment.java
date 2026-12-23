@@ -475,9 +475,6 @@ public class HardwareTriggersFragment extends BaseFragment {
                 HardwareTriggerPrefs.ACTION_SWITCH_CAMERA,
                 getString(R.string.hardware_trigger_action_switch_camera)));
         items.add(new com.fadcam.ui.picker.OptionItem(
-                HardwareTriggerPrefs.ACTION_TOGGLE_TORCH,
-                getString(R.string.hardware_trigger_action_toggle_torch)));
-        items.add(new com.fadcam.ui.picker.OptionItem(
                 HardwareTriggerPrefs.ACTION_SCREENSHOT,
                 getString(R.string.hardware_trigger_action_screenshot)));
         items.add(new com.fadcam.ui.picker.OptionItem(
@@ -564,8 +561,6 @@ public class HardwareTriggersFragment extends BaseFragment {
                 return getString(R.string.hardware_trigger_action_take_photo);
             case HardwareTriggerPrefs.ACTION_SWITCH_CAMERA:
                 return getString(R.string.hardware_trigger_action_switch_camera);
-            case HardwareTriggerPrefs.ACTION_TOGGLE_TORCH:
-                return getString(R.string.hardware_trigger_action_toggle_torch);
             case HardwareTriggerPrefs.ACTION_SCREENSHOT:
                 return getString(R.string.hardware_trigger_action_screenshot);
             case HardwareTriggerPrefs.ACTION_OPEN_APP:

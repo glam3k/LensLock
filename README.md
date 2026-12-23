@@ -14,7 +14,7 @@ No ads, no trackers, no analytics, no crash reporting. Licensed under
 - Camera video recording (front/back), photos, and screen-shortcut capture.
 - Crash-safe Hybrid MP4 pipeline — recordings stay playable through crashes.
 - Watermark, storage location, theme and notification settings.
-- Torch and QR Scanner mini apps.
+- QR Scanner mini app.
 - Tab lock / privacy features.
 
 ### Full flavor additions

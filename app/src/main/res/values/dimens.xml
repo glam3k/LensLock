@@ -76,7 +76,6 @@
     <dimen name="home_quick_label_size">7sp</dimen>
     <dimen name="home_quick_value_size">6.5sp</dimen>
     <dimen name="home_quick_mute_icon">18sp</dimen>
-    <dimen name="home_control_icon_torch">18dp</dimen>
     <dimen name="home_control_icon_start">11dp</dimen>
     <dimen name="home_control_icon_pause">12dp</dimen>
     <dimen name="home_control_icon_cam">28dp</dimen>

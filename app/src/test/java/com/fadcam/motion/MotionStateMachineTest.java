@@ -26,7 +26,7 @@ public class MotionStateMachineTest {
     private static MotionSettings settings(int debounceMs, int postRollMs) {
         return new MotionSettings(
                 true, MotionTriggerMode.ANY_MOTION, 90, 10, 720,
-                debounceMs, postRollMs, 2, false);
+                debounceMs, postRollMs, 2);
     }
 
     /** Feeds a steady signal covering [fromMs, toMs) at 100 ms steps. */

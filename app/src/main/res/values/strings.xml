@@ -687,15 +687,8 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">Restore all vibration settings to their defaults?</string>
     <string name="settings_haptics_no_vibrator">This device does not have a vibration motor, so haptic feedback is not available.</string>
     <string name="settings_haptics_reset_confirm_title">Reset haptics?</string>
-    <string name="settings_haptics_torch_preset_helper">Double pulse when the torch turns on or off — strong first when turning on, soft first when turning off. Or pick a custom pulse length.</string>
-    <string name="settings_haptics_torch_custom_footer">Length of each beat. Defaults: 90 ms and 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d ms · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">2nd beat (ms)</string>
-    <string name="settings_haptics_torch_beat1">1st beat (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Torch pulse lengths</string>
-    <string name="settings_haptics_torch_title">Torch shortcut</string>
     <string name="settings_haptics_ui_title">Buttons &amp; controls</string>
-    <string name="settings_haptics_ui_subtitle">Torch, camera switch, pause/resume, long-presses and card touches</string>
+    <string name="settings_haptics_ui_subtitle">Camera switch, pause/resume, long-presses and card touches</string>
     <string name="settings_haptics_picker_title">Number picker</string>
     <string name="settings_haptics_picker_subtitle">Ticks when you scroll a number wheel and confirm a value</string>
     <string name="settings_haptics_reset">Reset to defaults</string>
@@ -792,11 +785,6 @@ Licensed under GPL-3.0</string>
     <string name="notification_video_recording_progress_description">Recording is in progress</string>
     <string name="notification_video_recording_paused_description">Recording is paused</string>
     <string name="recording_notification_title">Recording Notification</string>
-    <string name="torch_options_title">Torch Options</string>
-    <string name="torch_back">Back Torch</string>
-    <string name="torch_front">Front Torch</string>
-    <string name="torch_recording_note">Cannot change torch while recording</string>
-    <string name="torch_both">Both Torches</string>
     <string name="setting_debug_title">Debug Logging</string>
     <string name="note_debug_detailed">When enabled, LensLock writes a debug log HTML file (LensLock_debug.html) into the public Downloads/ folder. Share this file when reporting issues. Turn off to stop future writes.\nNote: Debug logging may add performance overhead during recording — keep it off unless you are troubleshooting.</string>
     <!-- Watermark unified strings -->
@@ -836,9 +824,6 @@ Licensed under GPL-3.0</string>
     <string name="helper_watermark_custom_text">Add a custom line of text that will appear below the timestamp and location (if enabled) in your watermark.\n\nExamples: ABC-1234 (dashcam), Camera #3, Conference Hall A</string>
     <string name="helper_app_icon_option">The title is the name of each app icon; the badge is its internal codename.\n\nThe black icon intentionally has no name \u2014 on a dark wallpaper it blends in and the icon becomes nearly invisible, which is useful for privacy.</string>
     <!-- End watermark unified strings -->
-    <string name="torch_shortcut_short_label">Torch</string>
-    <string name="torch_shortcut_long_label">Toggle Torch</string>
-    <string name="torch_shortcut_disabled">Torch toggle is currently unavailable</string>
     <string name="widgets_pin_unsupported">Pinning widgets is not supported by your launcher.</string>
     <string name="widget_clock_title">Clock widget</string>
     <string name="widget_label_clock">Clock</string>
@@ -976,14 +961,12 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_purpose_camera_switch">This shortcut flips between the front and back camera — live during a recording, or as the saved camera for the next one.</string>
     <string name="shortcut_purpose_stop">This shortcut stops the current recording.</string>
     <string name="shortcut_purpose_toggle">A single dynamic shortcut that starts or stops the recording using the default camera — use the separate Start and Stop shortcuts for manual control.</string>
-    <string name="shortcut_purpose_torch">This shortcut toggles the torch.</string>
     <string name="shortcut_purpose_photo">This shortcut captures a back camera photo and saves it to the Photos location.</string>
     <string name="shortcut_purpose_photo_front">This shortcut captures a front camera photo and saves it to the Photos location.</string>
     <string name="shortcut_purpose_screenshot">This shortcut captures a screen shot and saves it to the Photos location (Enable the Accessibility permission from Settings > Privacy > Accessibility).</string>
     <!-- Widget sheet action labels (avoid hardcoded) -->
     <string name="widget_customize_action_label">Customize</string>
     <string name="widget_customize_action_subtitle">Time, date, theme options</string>
-    <!-- Torch Error Messages -->
     <string name="more_options">More Options</string>
     <string name="records_options_title">Records Options</string>
     <string name="setting_theme_title">App Theme</string>
@@ -1626,7 +1609,7 @@ Licensed under GPL-3.0</string>
     <string name="report_subtitle">Opens the issue tracker</string>
     <string name="review_dialog_title">Write a Review</string>
     <string name="report_dialog_title">Report a Bug / Request a Feature</string>
-    <string name="shortcuts_pin_to_home">Pin Start/Stop/Torch to Home</string>
+    <string name="shortcuts_pin_to_home">Pin Start/Stop to Home</string>
     <string name="storage_sheet_title">Storage Location</string>
     <string name="storage_option_use_internal">Use Internal Storage</string>
     <string name="storage_option_switch_internal">Switch to Internal Storage</string>
@@ -1652,8 +1635,6 @@ Licensed under GPL-3.0</string>
     <string name="onboarding_cred_open">Open source</string>
     <string name="onboarding_cred_ads">No ads</string>
     <string name="onboarding_cred_track">No trackers</string>
-    <string name="onboarding_mini_torch">Flashlight</string>
-    <string name="onboarding_mini_torch_desc">Flashlight, strobe, and SOS modes.</string>
     <string name="onboarding_mini_qr">QR scanner</string>
     <string name="onboarding_mini_qr_desc">Scan QR codes and save scans to Records.</string>
     <string name="onboarding_permissions_kicker">ACCESS // REQUIRED</string>
@@ -2000,11 +1981,9 @@ Licensed under GPL-3.0</string>
     <string name="fullscreen_focus_on">Focus: ON</string>
     <string name="fullscreen_focus_off">Focus: OFF</string>
     <string name="fullscreen_camera_switch">Switch camera</string>
-    <string name="fullscreen_torch">Torch</string>
     <string name="fullscreen_focus_toggle">Tap focus toggle</string>
     <string name="fullscreen_label_switch">Switch</string>
     <string name="fullscreen_label_mirror">Flip Video</string>
-    <string name="fullscreen_label_torch">Torch</string>
     <string name="fullscreen_label_shot">Shot</string>
     <string name="fullscreen_label_af" translatable="false">AF</string>
     <string name="fullscreen_label_exposure" translatable="false">EV</string>
@@ -2014,7 +1993,6 @@ Licensed under GPL-3.0</string>
     <string name="preview_dual_not_supported">Preview-only works on front/back cameras only</string>
     <string name="preview_enable_hint">Hold to wake up the camera</string>
     <string name="fadrec_preview_enable_hint">Hold to show preview</string>
-    <string name="torch_unavailable">Torch unavailable for this camera</string>
 
     <!-- Motion Lab -->
     <string name="motion_lab_title">Motion Lab</string>
@@ -2097,8 +2075,6 @@ Licensed under GPL-3.0</string>
     <string name="motion_lab_pre_roll_hint">How many seconds before the trigger we try to include. Example: if someone appears suddenly, pre-roll helps include the moment right before entry. Keep around 2 s for most rooms.</string>
     <string name="motion_lab_set_value_row_title">Set value</string>
     <string name="motion_lab_set_value_row_subtitle">Current value: %1$d</string>
-    <string name="motion_lab_auto_torch">Auto Torch on Motion</string>
-    <string name="motion_lab_auto_torch_helper">Turns flashlight ON when recording starts from motion, and OFF when recording pauses. Useful for dark rooms.</string>
     <string name="motion_lab_debug_title">Live Motion Monitor</string>
     <string name="motion_lab_debug_state_placeholder">State: -</string>
     <string name="motion_lab_debug_score_placeholder">Score raw/smoothed: -</string>
@@ -2121,7 +2097,7 @@ Licensed under GPL-3.0</string>
     <string name="motion_lab_debug_metrics_value">Area %1$.3f, Strong %2$.3f, Mean %3$.3f, BG %4$.3f, Max %5$.3f, Global %6$s</string>
     <string name="motion_lab_info_cd">Motion Lab info</string>
     <string name="motion_lab_info_title">Auto Record on Motion</string>
-    <string name="motion_lab_info_body">This is LensLock\'s Auto Record on Motion feature.\n\nHow it works in simple words:\n- Your camera stays active and analyzes frames on-device in real time.\n- The on-device machine learning model and motion logic look for movement.\n- When valid motion is detected, recording starts/resumes.\n- Recording keeps going while motion continues.\n- After motion stops, Post-roll keeps recording for your selected extra seconds.\n- Then recording pauses and waits for the next motion event.\n\nWhen recording is paused, the app is still analyzing frames in memory, but it is not writing new video data until motion is detected again.\n\nHow to use (most users):\n- Keep all options at default values.\n- Turn ON Motion Sensor on this screen.\n- Go to Home tab and start recording normally.\n- Motion-based auto record will run automatically.\n\nEasy test from far distance:\n- Turn ON Auto Torch on this screen.\n- Start recording from Home tab.\n- Place the phone tilted on a table or shelf facing the room.\n- Leave the room, then enter and walk in.\n- Torch turning ON helps you instantly notice from far away that recording started.\n- Recording will continue for your selected Post-roll duration after motion stops.\n\nTip: This feature runs continuously, so very high advanced values can increase heat and can reduce device health over time. For long sessions, keep defaults unless you have a specific reason.</string>
+    <string name="motion_lab_info_body">This is LensLock\'s Auto Record on Motion feature.\n\nHow it works in simple words:\n- Your camera stays active and analyzes frames on-device in real time.\n- The on-device machine learning model and motion logic look for movement.\n- When valid motion is detected, recording starts/resumes.\n- Recording keeps going while motion continues.\n- After motion stops, Post-roll keeps recording for your selected extra seconds.\n- Then recording pauses and waits for the next motion event.\n\nWhen recording is paused, the app is still analyzing frames in memory, but it is not writing new video data until motion is detected again.\n\nHow to use (most users):\n- Keep all options at default values.\n- Turn ON Motion Sensor on this screen.\n- Go to Home tab and start recording normally.\n- Motion-based auto record will run automatically.\n\nTip: This feature runs continuously, so very high advanced values can increase heat and can reduce device health over time. For long sessions, keep defaults unless you have a specific reason.</string>
     <string name="motion_lab_percent_value" translatable="false">%1$d%%</string>
     <string name="motion_lab_fps_value" translatable="false">%1$d fps</string>
     <string name="motion_lab_ms_value" translatable="false">%1$d ms</string>
@@ -2273,18 +2249,6 @@ Licensed under GPL-3.0</string>
     <string name="desc_mini_apps_drag">Drag to reorder</string>
     <string name="mini_apps_reorder_footer">Hold the handle and drag to reorder. Use −/+ to choose how many apps appear in the home sidebar. Changes apply instantly.</string>
 
-    <!-- Torch Tool -->
-    <string name="mini_app_torch_title">Torch</string>
-    <string name="mini_app_torch_desc">LED flashlight with patterns</string>
-    <string name="mini_app_torch_patterns_title">Flash Patterns</string>
-    <string name="torch_pattern_steady">Steady</string>
-    <string name="torch_pattern_strobe">Strobe</string>
-    <string name="torch_pattern_sos" translatable="false">SOS</string>
-    <string name="torch_status_on">ON</string>
-    <string name="torch_status_off">Off</string>
-    <string name="torch_tap_to_enable">Tap to turn on</string>
-    <string name="torch_screen_light_label">Screen Light</string>
-    <string name="torch_screen_light_desc">Fullscreen white overlay</string>
 
     <!-- Compass Tool -->
     <string name="mini_app_compass_title">Compass</string>
@@ -2312,51 +2276,17 @@ Licensed under GPL-3.0</string>
     <string name="button_info" translatable="false">Info</string>
     <string name="button_copy">Copy</string>
     <string name="button_scan_again">Scan Again</string>
-    <string name="button_torch">Torch</string>
     <string name="button_gallery">Browse Gallery</string>
     <string name="button_share">Share</string>
     <string name="qr_result_scanned_label">Scanned</string>
     <string name="qr_info_banner_text">Scanned codes are saved to Records tab automatically</string>
 
     <!-- Pattern Descriptions -->
-    <string name="pattern_steady_desc">Continuous steady light for normal flashlight use</string>
     <string name="pattern_strobe_desc">Rapid on-off flashing pattern for emergency signaling</string>
     <string name="pattern_sos_desc">SOS Morse code pattern: 3 short + 3 long + 3 short flashes</string>
 
-    <!-- Torch Auto-off Timer -->
-    <string name="torch_timer_label">Auto-off Timer</string>
-    <string name="torch_timer_desc">Torch turns off automatically after the set time</string>
-    <string name="torch_timer_off">Off</string>
-    <string name="torch_timer_picker_helper">Timer only starts when the torch is on</string>
-    <string name="torch_timer_cancel">Cancel Timer</string>
-    <string name="torch_timer_30s">30 seconds</string>
-    <string name="torch_timer_1m">1 minute</string>
-    <string name="torch_timer_2m">2 minutes</string>
-    <string name="torch_timer_5m">5 minutes</string>
-    <string name="torch_timer_10m">10 minutes</string>
-    <string name="torch_timer_15m">15 minutes</string>
-    <string name="torch_timer_30m">30 minutes</string>
-    <string name="torch_timer_1h">1 hour</string>
 
-    <!-- Torch Custom Timer -->
-    <string name="torch_timer_custom_title">Set Custom Timer</string>
-    <string name="torch_timer_custom_unit_helper">Choose the time unit</string>
-    <string name="torch_timer_custom_hint">Enter duration</string>
-    <string name="torch_timer_custom_minutes_example">e.g., 5 for 5 minutes</string>
-    <string name="torch_timer_custom_hours_example">e.g., 2 for 2 hours</string>
-    <string name="torch_timer_custom_apply">Apply</string>
-    <string name="torch_timer_custom_error_positive">Duration must be greater than 0</string>
-    <string name="torch_timer_custom_error_invalid">Invalid number</string>
-    <string name="torch_timer_custom_duration">Custom Duration</string>
-    <string name="torch_custom_unit_seconds">Seconds</string>
-    <string name="torch_custom_unit_minutes">Minutes</string>
-    <string name="torch_custom_unit_hours">Hours</string>
 
-    <!-- Torch Notification -->
-    <string name="torch_notification_channel_name">Torch Active</string>
-    <string name="torch_notification_channel_desc">Notification shown when torch is on</string>
-    <string name="torch_notification_title">Torch is On</string>
-    <string name="torch_notification_text">Tap to turn off</string>
 
 
     <string name="watermark_utm_title">UTM Coordinates</string>
@@ -2387,7 +2317,6 @@ Licensed under GPL-3.0</string>
 
     <!-- Mini Apps Info Sheet -->
     <string name="mini_apps_planned_shortcuts_title">Planned: Shortcuts &amp; Automation</string>
-    <string name="mini_apps_planned_shortcuts_desc">Home screen shortcuts for instant access to any Mini App without opening LensLock first.\n\nIntent-based automation support (Tasker, MacroDroid, etc.) for triggering Mini Apps programmatically — use QR scanning, torch, and more from your automated workflows.</string>
 
     <!-- Lab Tab -->
     <string name="export_center">Export Center</string>
@@ -2403,7 +2332,6 @@ Licensed under GPL-3.0</string>
     <string name="remote_live_stream">Live Stream</string>
     <string name="remote_status_api">Status API</string>
     <string name="remote_init_segment">Init Segment</string>
-    <string name="remote_torch_toggle">Torch Toggle</string>
     <string name="remote_post_requests_remote_control">POST Requests (Remote Control)</string>
     <string name="remote_network_health">Network Health</string>
     <string name="remote_status">Status</string>
@@ -2777,7 +2705,6 @@ Licensed under GPL-3.0</string>
     <string name="hardware_trigger_action_toggle_mic_recording">Toggle mic recording</string>
     <string name="hardware_trigger_action_take_photo">Take photo</string>
     <string name="hardware_trigger_action_switch_camera">Switch camera</string>
-    <string name="hardware_trigger_action_toggle_torch">Toggle torch</string>
     <string name="hardware_trigger_action_screenshot">Take screenshot</string>
     <string name="hardware_trigger_action_open_app">Open LensLock</string>
     <string name="hardware_trigger_action_mute">Mute microphone</string>
@@ -2991,7 +2918,6 @@ Licensed under GPL-3.0</string>
     <string name="pro_showcase_weather_row2">Wind</string>
     <string name="pro_showcase_weather_row2_value" translatable="false">8 km/h</string>
     <string name="pro_showcase_restart">Restart</string>
-    <string name="pro_showcase_torch" translatable="false">Torch</string>
     <string name="pro_showcase_access_title">Camera &amp; Microphone</string>
     <string name="pro_showcase_access_body">The Weather app is using your camera and microphone in this preview. It is a product demo of LensLock\'s discreet notifications — nothing is actually recorded.</string>
     <string name="pro_showcase_access_ok">Got it</string>
@@ -3262,7 +3188,6 @@ Licensed under GPL-3.0</string>
     <string name="mini_app_info_stay_tuned">Stay tuned for updates</string>
     <string name="mini_app_info_discord">Follow us on Discord for the latest news and feature releases.</string>
     <string name="mini_apps_info_intro">Mini Apps are small utility applications within LensLock that provide useful tools and features for quick access.</string>
-    <string name="mini_apps_info_features">\u2022 Torch: A modernized flashlight tool with custom patterns.\n\u2022 QR Scanner: Scan QR codes and barcodes instantly.</string>
     <string name="mini_apps_info_qr_details">When you scan a code, LensLock automatically saves the captured frame image along with its raw data metadata to your records. This ensures you have a permanent reference and never lose scanned information.</string>
 
     <string name="remote_data_served">Data Served</string>
@@ -3322,8 +3247,6 @@ Licensed under GPL-3.0</string>
     <string name="home_error_trash_container">Error opening trash (container not found).</string>
     <string name="home_error_trash">Error opening trash.</string>
     <string name="home_preview_failed">Preview could not start. Try long-press again.</string>
-    <string name="home_no_torch">No torch available</string>
-    <string name="home_torch_set">Torch: %1$s</string>
     <string name="home_switching_to_camera">Switching to %1$s camera\u2026</string>
     <string name="camera_front">front</string>
     <string name="camera_rear">rear</string>

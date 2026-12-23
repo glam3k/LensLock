@@ -178,45 +178,6 @@ public class HapticsSettingsFragment extends Fragment {
             pickerRow.setOnClickListener(v -> pickerToggle.performClick());
         }
 
-        // ── Torch shortcut: intensity presets (double pulse) ───────────────
-        final String torchPresetKey = PRESET_RESULT_PREFIX + "torch";
-        getParentFragmentManager().setFragmentResultListener(torchPresetKey, this, (key, result) -> {
-            String selected = result.getString(
-                    com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SELECTED_ID);
-            if (selected == null) return;
-            if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_CUSTOM.equals(selected)) {
-                openTorchCustomMsSheet();
-                return;
-            }
-            prefs.setHapticTorchPreset(selected);
-            refreshValues(view);
-            previewTorch();
-        });
-        // Torch custom pulse lengths result (two wheels: 1st + 2nd beat).
-        getParentFragmentManager().setFragmentResultListener(
-                CUSTOM_RESULT_PREFIX + "torch", this, (key, result) -> {
-                    if (result.containsKey(
-                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_VALUE_A)) {
-                        prefs.setHapticTorchPulse1Ms(result.getInt(
-                                com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_VALUE_A));
-                        prefs.setHapticTorchPulse2Ms(result.getInt(
-                                com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_VALUE_B));
-                        prefs.setHapticTorchPreset(
-                                com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_CUSTOM);
-                        refreshValues(view);
-                        previewTorch();
-                    }
-                });
-        view.findViewById(R.id.row_haptics_torch).setOnClickListener(v -> {
-            if (!prefs.isHapticFeedbackEnabled()) return;
-            openTorchPresetSheet();
-        });
-        View previewTorchBtn = view.findViewById(R.id.btn_preview_torch);
-        if (previewTorchBtn != null) {
-            previewTorchBtn.setOnClickListener(v -> previewTorch());
-        }
-
-        // ── Reset to defaults (with confirmation) ──────────────────────────
         // ── While recording: periodic tactile reminder (Video / Audio) ─────
         setupRecordingPulse(view, RecordingPulsePrefs.Profile.VIDEO, "video",
                 R.id.row_pulse_video, R.id.row_pulse_video_interval,
@@ -254,7 +215,7 @@ public class HapticsSettingsFragment extends Fragment {
     private void applyMasterState(View view, boolean enabled) {
         float alpha = enabled ? 1.0f : 0.45f;
         int[] rowIds = {R.id.row_haptics_start, R.id.row_haptics_stop,
-                R.id.row_haptics_ui, R.id.row_haptics_picker, R.id.row_haptics_torch,
+                R.id.row_haptics_ui, R.id.row_haptics_picker,
                 R.id.row_pulse_video, R.id.row_pulse_video_interval,
                 R.id.row_pulse_audio, R.id.row_pulse_audio_interval};
         for (int id : rowIds) {
@@ -282,10 +243,6 @@ public class HapticsSettingsFragment extends Fragment {
         if (stopValue != null) {
             stopValue.setText(describeEvent(prefs.getHapticStopPreset(),
                     prefs.getHapticStopDurationMs()));
-        }
-        TextView torchValue = view.findViewById(R.id.torch_value);
-        if (torchValue != null) {
-            torchValue.setText(describeTorch(prefs.getHapticTorchPreset()));
         }
         refreshPulseValues(view);
     }
@@ -495,23 +452,6 @@ public class HapticsSettingsFragment extends Fragment {
         return getString(R.string.settings_haptics_pulse_off);
     }
 
-    private String describeTorch(String preset) {
-        if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_OFF.equals(preset)) {
-            return getString(R.string.settings_haptics_preset_off);
-        }
-        if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_SOFT.equals(preset)) {
-            return getString(R.string.settings_haptics_preset_soft);
-        }
-        if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_STRONG.equals(preset)) {
-            return getString(R.string.settings_haptics_preset_strong);
-        }
-        if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_CUSTOM.equals(preset)) {
-            return getString(R.string.settings_haptics_torch_custom_value,
-                    prefs.getHapticTorchPulse1Ms(), prefs.getHapticTorchPulse2Ms());
-        }
-        return getString(R.string.settings_haptics_preset_default);
-    }
-
     private String describeEvent(String preset, long ms) {
         String presetLabel;
         if (com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_OFF.equals(preset)) {
@@ -559,33 +499,6 @@ public class HapticsSettingsFragment extends Fragment {
         sheet.show(getParentFragmentManager(), resultKey);
     }
 
-    /** Torch shortcut: intensity presets (double pulse). */
-    private void openTorchPresetSheet() {
-        String title = getString(R.string.settings_haptics_torch_title);
-        String resultKey = PRESET_RESULT_PREFIX + "torch";
-        java.util.ArrayList<com.fadcam.ui.picker.OptionItem> items = new java.util.ArrayList<>();
-        items.add(com.fadcam.ui.picker.OptionItem.withLigature(
-                com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_OFF,
-                getString(R.string.settings_haptics_preset_off), "block"));
-        items.add(com.fadcam.ui.picker.OptionItem.withLigature(
-                com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_SOFT,
-                getString(R.string.settings_haptics_preset_soft), "graphic_eq"));
-        items.add(com.fadcam.ui.picker.OptionItem.withLigature(
-                com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_DEFAULT,
-                getString(R.string.settings_haptics_preset_default), "equalizer"));
-        items.add(com.fadcam.ui.picker.OptionItem.withLigature(
-                com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_STRONG,
-                getString(R.string.settings_haptics_preset_strong), "surround_sound"));
-        items.add(com.fadcam.ui.picker.OptionItem.withLigature(
-                com.fadcam.SharedPreferencesManager.HAPTIC_PRESET_CUSTOM,
-                getString(R.string.settings_haptics_preset_custom), "tune"));
-        com.fadcam.ui.picker.PickerBottomSheetFragment sheet =
-                com.fadcam.ui.picker.PickerBottomSheetFragment.newInstance(
-                        title, items, prefs.getHapticTorchPreset(), resultKey,
-                        getString(R.string.settings_haptics_torch_preset_helper));
-        sheet.show(getParentFragmentManager(), resultKey);
-    }
-
     /** Custom millisecond input via the app's number picker (with live preview). */
     private void openCustomMsSheet(boolean isStart) {
         final String resultKey = CUSTOM_RESULT_PREFIX + (isStart ? "start" : "stop");
@@ -609,41 +522,6 @@ public class HapticsSettingsFragment extends Fragment {
                             : R.string.settings_haptics_custom_stop_footer));
             // Live preview inside the sheet: the play button vibrates the typed
             // value so the user never has to close the sheet to try it.
-            sheet.getArguments().putBoolean(
-                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.ARG_SHOW_PREVIEW, true);
-        }
-        sheet.show(getParentFragmentManager(), resultKey);
-    }
-
-    /** Replays the current torch double-pulse so the user feels the selection. */
-    private void previewTorch() {
-        com.fadcam.Utils.vibrateTorchShortcut(requireContext(), true);
-    }
-
-    /**
-     * Custom pulse lengths for the torch heartbeat — a two-wheel sheet
-     * (1st beat | 2nd beat) so both values are edited together.
-     */
-    private void openTorchCustomMsSheet() {
-        final String resultKey = CUSTOM_RESULT_PREFIX + "torch";
-        com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment sheet =
-                com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.newTwoValueInstance(
-                        getString(R.string.settings_haptics_torch_custom_title),
-                        getString(R.string.settings_haptics_torch_beat1),
-                        getString(R.string.settings_haptics_torch_beat2),
-                        prefs.getHapticTorchPulse1Ms(), 0, 10000,
-                        prefs.getHapticTorchPulse2Ms(), 0, 10000,
-                        resultKey);
-        if (sheet.getArguments() != null) {
-            sheet.getArguments().putBoolean(
-                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.ARG_SHOW_RESET, true);
-            sheet.getArguments().putInt(
-                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.ARG_DEFAULT_VALUE, 90);
-            sheet.getArguments().putInt(
-                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.ARG_DEFAULT_VALUE_2, 70);
-            sheet.getArguments().putString(
-                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.ARG_FOOTER,
-                    getString(R.string.settings_haptics_torch_custom_footer));
             sheet.getArguments().putBoolean(
                     com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.ARG_SHOW_PREVIEW, true);
         }

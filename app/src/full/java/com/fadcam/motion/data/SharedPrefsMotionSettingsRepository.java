@@ -22,8 +22,7 @@ public class SharedPrefsMotionSettingsRepository implements MotionSettingsReposi
             prefs.getMotionAnalysisResolution(),
             prefs.getMotionDebounceMs(),
             prefs.getMotionPostRollMs(),
-            prefs.getMotionPreRollSeconds(),
-            prefs.isMotionAutoTorchEnabled()
+            prefs.getMotionPreRollSeconds()
         );
     }
 
@@ -65,10 +64,5 @@ public class SharedPrefsMotionSettingsRepository implements MotionSettingsReposi
     @Override
     public void setPreRollSeconds(int seconds) {
         prefs.setMotionPreRollSeconds(seconds);
-    }
-
-    @Override
-    public void setAutoTorchEnabled(boolean enabled) {
-        prefs.setMotionAutoTorchEnabled(enabled);
     }
 }

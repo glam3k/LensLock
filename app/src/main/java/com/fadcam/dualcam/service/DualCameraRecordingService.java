@@ -107,8 +107,6 @@ public class DualCameraRecordingService extends Service {
     private String frontCameraId;
     private String backCameraId;
 
-    /** Current torch state for the primary camera. */
-    private boolean isTorchOn = false;
 
     // ── Pipeline ───────────────────────────────────────────────────────
 
@@ -226,10 +224,6 @@ public class DualCameraRecordingService extends Service {
 
             case Constants.INTENT_ACTION_CHANGE_SURFACE:
                 handleChangeSurface(intent);
-                break;
-
-            case Constants.INTENT_ACTION_TOGGLE_RECORDING_TORCH:
-                handleToggleTorch();
                 break;
 
             case Constants.INTENT_ACTION_SET_FRONT_VIDEO_MIRROR:
@@ -606,62 +600,8 @@ public class DualCameraRecordingService extends Service {
     }
 
     // ════════════════════════════════════════════════════════════════════
-    // RUNTIME CAMERA CONTROLS (torch, zoom, exposure, AF)
+    // RUNTIME CAMERA CONTROLS (zoom, exposure, AF)
     // ════════════════════════════════════════════════════════════════════
-
-    /**
-     * Toggles the torch on whichever running camera supports flash.
-     * When the primary camera (e.g. front) lacks hardware flash, the secondary
-     * (back) camera's session is used instead so torch always works.
-     */
-    private void handleToggleTorch() {
-        if (primaryRequestBuilder == null || primarySession == null) {
-            FLog.w(TAG, "handleToggleTorch: no active primary session");
-            return;
-        }
-        isTorchOn = !isTorchOn;
-
-        // Determine which camera session supports torch
-        CameraCaptureSession torchSession = primarySession;
-        CaptureRequest.Builder torchBuilder = primaryRequestBuilder;
-        boolean primaryHasFlash = false;
-        try {
-            String primaryId = (config.getPrimaryCamera() == DualCameraConfig.PrimaryCamera.BACK)
-                    ? backCameraId : frontCameraId;
-            CameraCharacteristics chars = cameraManager.getCameraCharacteristics(primaryId);
-            Boolean flashAvail = chars.get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
-            primaryHasFlash = (flashAvail != null && flashAvail);
-        } catch (Exception e) {
-            FLog.w(TAG, "Could not check flash availability for primary camera", e);
-        }
-
-        if (!primaryHasFlash && secondarySession != null && secondaryRequestBuilder != null) {
-            torchSession = secondarySession;
-            torchBuilder = secondaryRequestBuilder;
-            FLog.d(TAG, "Primary camera has no flash — using secondary camera torch");
-        }
-
-        torchBuilder.set(CaptureRequest.FLASH_MODE,
-                isTorchOn ? CaptureRequest.FLASH_MODE_TORCH
-                          : CaptureRequest.FLASH_MODE_OFF);
-
-        try {
-            torchSession.setRepeatingRequest(torchBuilder.build(), null, backgroundHandler);
-            FLog.d(TAG, "Torch toggled: " + (isTorchOn ? "ON" : "OFF")
-                    + " (using " + (torchSession == primarySession ? "primary" : "secondary") + " session)");
-        } catch (CameraAccessException e) {
-            FLog.e(TAG, "Failed to toggle torch", e);
-            isTorchOn = !isTorchOn;
-            return;
-        }
-
-        prefs.sharedPreferences.edit()
-                .putBoolean(Constants.PREF_TORCH_STATE, isTorchOn).apply();
-        Intent broadcast = new Intent(Constants.BROADCAST_ON_TORCH_STATE_CHANGED);
-        broadcast.putExtra(Constants.INTENT_EXTRA_TORCH_STATE, isTorchOn);
-        broadcast.setPackage(getPackageName());
-        sendBroadcast(broadcast);
-    }
 
     private void handleSetFrontVideoMirror(Intent intent) {
         boolean enabled = intent.getBooleanExtra(

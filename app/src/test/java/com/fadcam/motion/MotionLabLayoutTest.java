@@ -38,7 +38,6 @@ public class MotionLabLayoutTest {
             "row_motion_debounce",
             "row_motion_post_roll",
             "row_motion_pre_roll",
-            "row_motion_auto_torch",
     };
 
     private static final String[] REQUIRED_VALUE_IDS = {

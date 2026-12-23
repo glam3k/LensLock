@@ -367,7 +367,6 @@ Yadona: da H.265 (HEVC) sara, taso kawalai shai da H.264 pa nisbatan neema bitra
     <string name="button_scan_again">Bya scan ka</string>
     <string name="button_settings_cam_dual">Duwe (PiP)</string>
     <string name="button_share">Share Ka</string>
-    <string name="button_torch">Tsiragh</string>
     <string name="camera_error_device">Da camera device ghalati</string>
     <string name="camera_error_disabled">Camera band da</string>
     <string name="camera_error_in_use">Camera bal app karawi</string>
@@ -733,11 +732,9 @@ Da video-linked items dapara, photo viewer ke evidence details istemal ka che so
     <string name="fullscreen_label_mirror">Aina Ka Video</string>
     <string name="fullscreen_label_shot">Tasweer</string>
     <string name="fullscreen_label_switch">Badal</string>
-    <string name="fullscreen_label_torch">Batthi</string>
     <string name="fullscreen_preview_close">Fullscreen band ka</string>
     <string name="fullscreen_preview_enter">LensLock Namoona</string>
     <string name="fullscreen_preview_not_recording">Recording shuru ka first to use fullscreen preview</string>
-    <string name="fullscreen_torch">Batthi</string>
     <string name="general">Aam</string>
     <string name="help_section">Madad</string>
     <string name="helper_audio_bitrate_detail">Tawsia shwi: 192000 bps da high-quality stereo dapara. Kam qimato file size kam kai kho clarity kamulai shi. Range 64000-384000 bps.</string>
@@ -892,16 +889,12 @@ Fun fact: 10/Jul/2024 04:47 PM wakht ke LensLock v1.0 first shipped.</string>
     <string name="mini_app_sensor_dashboard_title">Sensor Dashbord</string>
     <string name="mini_app_sound_meter_title">Da Shor Meter</string>
     <string name="mini_app_speedometer_title">Suraat Paima</string>
-    <string name="mini_app_torch_patterns_title">Flash Pattern</string>
-    <string name="mini_app_torch_title">Tsiragh</string>
     <string name="mini_apps_planned_shortcuts_desc">Da Kor screen shortcuts da har Mini App ta osani rasai dapara LensLock pehla khola na.
 
 Intent-based automation support (Tasker, MacroDroid, etc.) da Mini Apps programmatically trigger kolo dapara — QR scanning, torch, aw nor automated workflows ke istemal ka.</string>
     <string name="mini_apps_title">Mini Appuna</string>
     <string name="motion_lab_analysis_fps">Tahlil FPS</string>
     <string name="motion_lab_analysis_helper">AI har second ke scene tso wari check kai. Zeati checks zarz react kai, kho zeati battery aw phone garm kawalai shi. Da EfficientDet multi-class detection dapara, 6 fps daily use dapara sawa ka (5-8 reliable zone de).</string>
-    <string name="motion_lab_auto_torch">Motion pa khabar ke Auto Torch</string>
-    <string name="motion_lab_auto_torch_helper">Flashlight ON kai kala che recording da motion na shuru shi, aw OFF kai kala che recording waqfa kai. Da tiyar kayo dapara mufeed de.</string>
     
     <string name="motion_lab_debounce">Tasdiqi Waqfa</string>
     <string name="motion_lab_debounce_hint">Recording shuru kolo na pesh yao lag tasdiq dair. Da agha shan de che yao lag lamza intizar kae che movement asli de. Kam qimat zarz shuru kai, zeati qimat false starts na kai. 220 ms aksar kayo dapara sawa ka.</string>
@@ -1277,13 +1270,6 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="settings_haptics_reset_confirm_message">Tol vibration tanzimaat default qimatuno ta berta rawgarkhawai?</string>
     <string name="settings_haptics_no_vibrator">Da device vibration motor nishta, no haptic feedback nishta.</string>
     <string name="settings_haptics_reset_confirm_title">Haptics berta tanzim kri?</string>
-    <string name="settings_haptics_torch_preset_helper">Kala che tsiragh bal ya band shi, dwa wara pulse — pa balidalo ke lomri qawi, pa bandedo ke lomri narm. Ya khpala pulse wakht wutakai.</string>
-    <string name="settings_haptics_torch_custom_footer">Da har pulse oogdawalai. Default: 90 aw 70 ms.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d ms</string>
-    <string name="settings_haptics_torch_beat2">Dwam pulse (ms)</string>
-    <string name="settings_haptics_torch_beat1">Lomri pulse (ms)</string>
-    <string name="settings_haptics_torch_custom_title">Da Tsiragh Pulse Oogdawalai</string>
-    <string name="settings_haptics_torch_title">Da Tsiragh Shortcut</string>
     <string name="settings_haptics_ui_title">Tani aw Controls</string>
     <string name="settings_haptics_ui_subtitle">Tsiragh, camera badalol, pause/resume, long press aw card lams</string>
     <string name="settings_haptics_picker_title">Number Picker</string>
@@ -1323,7 +1309,6 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="shortcut_purpose_start_front">Da shortcut da mukhi camera sara recording pail kwi.</string>
     <string name="shortcut_purpose_stop">Da shortcut da aawri recording band kwi.</string>
     <string name="shortcut_purpose_toggle">Ya shortuct che rekording pila kawi ya wadar kawi de ḍḍṉ cameral sara — de manual control pa khpaṉya Pila aw Wadar shortucts wakaṛ.</string>
-    <string name="shortcut_purpose_torch">Da shortcut da torch jalbawal aw band kwi.</string>
     <string name="shortcut_start_back">Back pail kri</string>
     <string name="shortcut_start_current">Current pail kri</string>
     <string name="shortcut_toggle_recording">Pila / Wadar</string>
@@ -1439,53 +1424,12 @@ Yadona: La na yao exit method faal pati shi che bended na shi!</string>
     <string name="tips_subtitle">Ganm tawr tips</string>
     <string name="tips_title">Nasihatuna</string>
     <string name="toast_default_playback_speed_set">Default playback suraat %1$s ta tanzim sho</string>
-    <string name="torch_back">Shaata Torch</string>
-    <string name="torch_both">Torchana dawa</string>
-    <string name="torch_front">Makhki Torch</string>
-    <string name="torch_options_title">Torch Intikhabuna</string>
-    <string name="torch_pattern_steady">Sawab</string>
-    <string name="torch_pattern_strobe">Taiz Ronai</string>
-    <string name="torch_recording_note">Pa recording wakht ke torch badlolai na shi</string>
-    <string name="torch_screen_light_label">Screen light</string>
-    <string name="torch_shortcut_disabled">Torch toggle os waqt mojood nadi</string>
-    <string name="torch_shortcut_long_label">Tsiragh badal ka</string>
-    <string name="torch_shortcut_short_label">Tsiragh</string>
-    <string name="torch_status_off">Band</string>
-    <string name="torch_status_on">Faal</string>
-    <string name="torch_tap_to_enable">Chalolo lapa tap ka</string>
-    <string name="torch_timer_10m">10 daqiqe</string>
-    <string name="torch_timer_15m">15 daqiqe</string>
-    <string name="torch_timer_1h">1 sahat</string>
-    <string name="torch_timer_1m">1 daqiqa</string>
-    <string name="torch_timer_2m">2 daqiqe</string>
-    <string name="torch_timer_30m">30 daqiqe</string>
-    <string name="torch_timer_30s">30 saniye</string>
-    <string name="torch_timer_5m">5 daqiqe</string>
-    <string name="torch_timer_cancel">Laghwa Ka Timer</string>
-    <string name="torch_timer_custom_apply">Tatbiq Ka</string>
-    <string name="torch_timer_custom_error_invalid">Ghalat shmira</string>
-    <string name="torch_timer_custom_duration">Khas Wakh</string>
-    <string name="torch_custom_unit_seconds">Saniye</string>
-    <string name="torch_custom_unit_minutes">Daqiqe</string>
-    <string name="torch_custom_unit_hours">Saata</string>
-    <string name="torch_notification_channel_name">Torch Faal De</string>
-    <string name="torch_notification_channel_desc">Kala che torch faal wi notification dari kegi</string>
-    <string name="torch_notification_title">Torch Faal De</string>
-    <string name="torch_notification_text">Band kawalo la para tap ka</string>
     <string name="qr_scanner_hint">Camera QR ya barcode pa lara nisawa</string>
     <string name="qr_scanner_camera_permission_required">Camera ijaazat dar kar de</string>
     <string name="qr_scanner_copied">Clipboard ta copy shu</string>
     <string name="qr_scanner_could_not_load">Aks load kawalo na shu</string>
     <string name="qr_scanner_no_barcode">Aks ke barcode wa najda shu</string>
     <string name="qr_scanner_failed_process">Aks process kawalo ke na kaamyaab shu</string>
-    <string name="torch_timer_custom_error_positive">Wakh must be greater than 0</string>
-    <string name="torch_timer_custom_hint">Wakht liap kri</string>
-    <string name="torch_timer_custom_hours_example">lapa 2 da 2 saata lapa</string>
-    <string name="torch_timer_custom_title">Khpal timer muqarrar kri</string>
-    <string name="torch_timer_custom_unit_helper">Intikhab Ka the time unit</string>
-    <string name="torch_timer_label">Khpala Band Kawalo Timer</string>
-    <string name="torch_timer_off">Band</string>
-    <string name="torch_unavailable">Da camera lapa torch nishta</string>
     <string name="trash_auto_delete_picker_helper">Intikhab ka che Trash ke items pa khpala delete kegi.</string>
     <string name="universal_back">Wapas</string>
     <string name="universal_close">Band kri</string>
@@ -1678,7 +1622,6 @@ How to read: "Zone 42N — 372,684m E, 3,512,334m N" = Zone 42 pa Northern hemis
 
     <string name="remote_init_segment">Pail Segment</string>
 
-    <string name="remote_torch_toggle">Da Torch Badal</string>
 
     <string name="remote_post_requests_remote_control">POST Ghoshtuna (Remote Control)</string>
 
@@ -2311,8 +2254,6 @@ Da tase da hamisha paara.</string>
     <string name="onboarding_cred_open">Open Source</string>
     <string name="onboarding_cred_ads">No Ads</string>
     <string name="onboarding_cred_track">No Trackers</string>
-    <string name="onboarding_mini_torch">Tsiragh</string>
-    <string name="onboarding_mini_torch_desc">Flashlight, strobe aw SOS modes.</string>
     <string name="onboarding_mini_qr">QR Scanner</string>
     <string name="onboarding_mini_qr_desc">QR codes scan ka aw scans Records ke save ka.</string>
     <string name="onboarding_permissions_kicker">ACCESS // ZAROORI</string>
@@ -2633,7 +2574,6 @@ Da tase da hamisha paara.</string>
     <string name="motion_lab_ai_interval_auto">Khpal sari</string>
     <string name="motion_lab_info_title">Pa Harkat Khpal Sari Recording</string>
     <string name="mini_app_coming_soon_desc">Da feature ba mustaqbil ke dastiyab wi</string>
-    <string name="mini_app_torch_desc">LED flashlight patterns sara</string>
     <string name="mini_app_compass_desc">Digital compass bearing display aw navigation features sara</string>
     <string name="mini_app_compass_feature_bearing">Zhwandai lor (0-360°)</string>
     <string name="mini_app_compass_feature_cardinal">Asli samtuna (N, S, E, W)</string>
@@ -2680,10 +2620,6 @@ Da tase da hamisha paara.</string>
     <string name="duration_picker_reset_minutes">Daqiqe reset kri</string>
     <string name="duration_picker_reset_seconds">Saniye reset kri</string>
     <string name="timer_custom_title">Khpal background timer</string>
-    <string name="torch_timer_desc">Torch da muqarrar wakht warwasta khpal zhwand band kigi</string>
-    <string name="torch_timer_picker_helper">Timer yawazi pail kigi ka torch chal wi</string>
-    <string name="torch_timer_custom_minutes_example">lapa 5 da 5 daqiqe lapa</string>
-    <string name="torch_screen_light_desc">Fullscreen speen overlay</string>
     <string name="qr_info_banner_text">Scan shwe codes khpal zhwand da Records tab ta zakhira kigi</string>
     <string name="pattern_steady_desc">Da normal flashlight lapa pawast light</string>
     <string name="pattern_strobe_desc">Da emergency signal lapa taiz on-off flashing</string>

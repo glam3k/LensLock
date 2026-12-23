@@ -308,13 +308,6 @@ Licensed under GPL-3.0</string>
     <string name="settings_haptics_reset_confirm_message">Восстановить все настройки вибрации по умолчанию?</string>
     <string name="settings_haptics_no_vibrator">На этом устройстве нет вибромотора, поэтому тактильная обратная связь недоступна.</string>
     <string name="settings_haptics_reset_confirm_title">Сбросить тактильные настройки?</string>
-    <string name="settings_haptics_torch_preset_helper">Двойной импульс при включении/выключении фонарика — сначала сильный при включении, сначала мягкий при выключении. Или выберите свою длину импульса.</string>
-    <string name="settings_haptics_torch_custom_footer">Длина каждого импульса. По умолчанию: 90 и 70 мс.</string>
-    <string name="settings_haptics_torch_custom_value">%1$d · %2$d мс</string>
-    <string name="settings_haptics_torch_beat2">2-й импульс (мс)</string>
-    <string name="settings_haptics_torch_beat1">1-й импульс (мс)</string>
-    <string name="settings_haptics_torch_custom_title">Длины импульса фонарика</string>
-    <string name="settings_haptics_torch_title">Быстрая команда фонарика</string>
     <string name="settings_haptics_ui_title">Кнопки и элементы управления</string>
     <string name="settings_haptics_ui_subtitle">Фонарик, переключение камеры, пауза/продолжение, долгие нажатия и касания карточек</string>
     <string name="settings_haptics_picker_title">Числовой барабан</string>
@@ -387,11 +380,6 @@ Licensed under GPL-3.0</string>
     <string name="recording_notification_title">Уведомление о записи</string>
     <string name="notification_video_recording_progress_description">Запись в процессе</string>
     <string name="notification_video_recording_paused_description">Запись приостановлена</string>
-    <string name="torch_options_title">Параметры фонарика</string>
-    <string name="torch_back">Задний фонарик</string>
-    <string name="torch_front">Фронтальный фонарик</string>
-    <string name="torch_recording_note">Невозможно изменить фонарик во время записи</string>
-    <string name="torch_both">Оба фонарика</string>
     <string name="setting_debug_title">Отладочное логирование</string>
     <string name="note_debug_detailed">При включении LensLock записывает файл отладочного журнала HTML (LensLock_debug.html) в общедоступную папку Downloads/. Поделитесь этим файлом при сообщении о проблемах. Выключите, чтобы остановить будущие записи.\nПримечание: Отладочное логирование может добавить накладные расходы на производительность во время записи — держите выключенным, если не устраняете неисправности.</string>
     <!-- Watermark unified strings -->
@@ -413,9 +401,6 @@ Licensed under GPL-3.0</string>
     <string name="watermark_custom_text_empty">Не установлено</string>
     <string name="helper_watermark_custom_text">Добавьте пользовательскую строку текста, которая будет отображаться ниже временной метки и местоположения (если включено) в вашем водяном знаке.\n\nПримеры: ABC-1234 (видеорегистратор), Камера №3, Конференц-зал A</string>
     <!-- End watermark unified strings -->
-    <string name="torch_shortcut_short_label">Фонарик</string>
-    <string name="torch_shortcut_long_label">Переключить фонарик</string>
-    <string name="torch_shortcut_disabled">Переключение фонарика сейчас недоступно</string>
     <string name="widgets_pin_unsupported">Закрепление виджетов не поддерживается вашим лаунчером.</string>
     <string name="widget_clock_title">Виджет часов</string>
     <string name="widget_label_clock">Часы</string>
@@ -541,7 +526,6 @@ Licensed under GPL-3.0</string>
     <string name="shortcut_purpose_start">Этот ярлык начинает запись с задней камеры.</string>
     <string name="shortcut_purpose_stop">Этот ярлык останавливает текущую запись.</string>
     <string name="shortcut_purpose_toggle">Один динамический ярлык-экция запускает или останавливает запись с камерой по умолчанию — для ручного управления используйте отдельные ярлыки Начать и Остановить.</string>
-    <string name="shortcut_purpose_torch">Этот ярлык переключает фонарик.</string>
     <!-- Widget sheet action labels (avoid hardcoded) -->
     <string name="widget_customize_action_label">Настроить</string>
     <string name="widget_customize_action_subtitle">Время, дата, параметры темы</string>
@@ -2145,7 +2129,6 @@ Licensed under GPL-3.0</string>
     <string name="button_gallery">Обзор галереи</string>
     <string name="button_scan_again">Сканировать снова</string>
     <string name="button_share">Поделиться</string>
-    <string name="button_torch">Фонарик</string>
 
     <!-- Cloud Account -->
     <string name="cloud_account_connecting">Подключение…</string>
@@ -2258,11 +2241,9 @@ Licensed under GPL-3.0</string>
     <string name="fullscreen_label_mirror">Отразить видео</string>
     <string name="fullscreen_label_shot">Кадр</string>
     <string name="fullscreen_label_switch">Переключить</string>
-    <string name="fullscreen_label_torch">Фонарик</string>
     <string name="fullscreen_preview_close">Закрыть полноэкранный режим</string>
     <string name="fullscreen_preview_enter">Превью LensLock</string>
     <string name="fullscreen_preview_not_recording">Сначала начните запись для использования полноэкранного предпросмотра</string>
-    <string name="fullscreen_torch">Фонарик</string>
 
     <!-- Home Sidebar -->
     <string name="home_sidebar_discord_sub">Присоединяйтесь к сообществу</string>
@@ -2294,9 +2275,6 @@ Licensed under GPL-3.0</string>
     <string name="desc_mini_apps_drag">Перетащите для изменения порядка</string>
     <string name="mini_apps_reorder_footer">Удерживайте ручку и перетаскивайте для изменения порядка. Используйте −/+ чтобы выбрать, сколько приложений показывать на главной боковой панели. Изменения применяются мгновенно.</string>
     <string name="mini_app_coming_soon_desc">Эта функция будет доступна в будущем</string>
-    <string name="mini_app_torch_title">Фонарик</string>
-    <string name="mini_app_torch_desc">Светодиодный фонарик с режимами</string>
-    <string name="mini_app_torch_patterns_title">Режимы вспышки</string>
     <string name="mini_app_compass_title">Компас</string>
     <string name="mini_app_compass_desc">Цифровой компас с отображением азимута и навигацией</string>
     <string name="mini_app_compass_feature_bearing">Азимут в реальном времени (0–360°)</string>
@@ -2367,8 +2345,6 @@ Licensed under GPL-3.0</string>
     <string name="motion_lab_pre_roll_hint">Сколько секунд до триггера мы пытаемся включить. Пример: если кто-то появляется внезапно, пред-запись помогает захватить момент перед входом. Держите около 2 с для большинства комнат.</string>
     <string name="motion_lab_set_value_row_title">Установить значение</string>
     <string name="motion_lab_set_value_row_subtitle">Текущее значение: %1$d</string>
-    <string name="motion_lab_auto_torch">Автофонарик при движении</string>
-    <string name="motion_lab_auto_torch_helper">Включает фонарик при запуске записи от движения и выключает при паузе. Полезно для тёмных комнат.</string>
     <string name="motion_lab_debug_title">Живой монитор движения</string>
     <string name="motion_lab_debug_state_placeholder">Состояние: -</string>
     <string name="motion_lab_debug_score_placeholder">Счёт сырой/сглаженный: -</string>
@@ -2449,49 +2425,12 @@ Licensed under GPL-3.0</string>
     <string name="streaming_mode_link_required">Привяжите устройство для включения</string>
     <string name="streaming_mode_helper">Выберите, как транслировать вашу камеру</string>
 
-    <string name="torch_pattern_steady">Постоянный</string>
-    <string name="torch_pattern_strobe">Стробоскоп</string>
-    <string name="torch_status_on">ВКЛ</string>
-    <string name="torch_status_off">Выкл</string>
-    <string name="torch_tap_to_enable">Нажмите для включения</string>
-    <string name="torch_screen_light_label">Экранный свет</string>
-    <string name="torch_screen_light_desc">Полноэкранный белый оверлей</string>
-    <string name="torch_timer_label">Таймер автовыключения</string>
-    <string name="torch_timer_desc">Фонарик выключается автоматически через заданное время</string>
-    <string name="torch_timer_off">Выкл</string>
-    <string name="torch_timer_picker_helper">Таймер запускается только когда фонарик включён</string>
-    <string name="torch_timer_cancel">Отменить таймер</string>
-    <string name="torch_timer_30s">30 секунд</string>
-    <string name="torch_timer_1m">1 минута</string>
-    <string name="torch_timer_2m">2 минуты</string>
-    <string name="torch_timer_5m">5 минут</string>
-    <string name="torch_timer_10m">10 минут</string>
-    <string name="torch_timer_15m">15 минут</string>
-    <string name="torch_timer_30m">30 минут</string>
-    <string name="torch_timer_1h">1 час</string>
-    <string name="torch_timer_custom_title">Установить пользовательский таймер</string>
-    <string name="torch_timer_custom_unit_helper">Выберите единицу времени</string>
-    <string name="torch_timer_custom_hint">Введите длительность</string>
-    <string name="torch_timer_custom_minutes_example">например, 5 для 5 минут</string>
-    <string name="torch_timer_custom_hours_example">например, 2 для 2 часов</string>
-    <string name="torch_timer_custom_apply">Применить</string>
-    <string name="torch_timer_custom_error_positive">Длительность должна быть больше 0</string>
-    <string name="torch_timer_custom_error_invalid">Неверное число</string>
-    <string name="torch_timer_custom_duration">Пользовательская длительность</string>
-    <string name="torch_custom_unit_seconds">Секунды</string>
-    <string name="torch_custom_unit_minutes">Минуты</string>
-    <string name="torch_custom_unit_hours">Часы</string>
-    <string name="torch_notification_channel_name">Фонарик активен</string>
-    <string name="torch_notification_channel_desc">Уведомление при включенном фонарике</string>
-    <string name="torch_notification_title">Фонарик включен</string>
-    <string name="torch_notification_text">Нажмите для выключения</string>
     <string name="qr_scanner_hint">Наведите камеру на QR-код или штрихкод</string>
     <string name="qr_scanner_camera_permission_required">Требуется разрешение камеры</string>
     <string name="qr_scanner_copied">Скопировано в буфер обмена</string>
     <string name="qr_scanner_could_not_load">Не удалось загрузить изображение</string>
     <string name="qr_scanner_no_barcode">Штрихкод не найден в изображении</string>
     <string name="qr_scanner_failed_process">Не удалось обработать изображение</string>
-    <string name="torch_unavailable">Фонарик недоступен для этой камеры</string>
 
     <string name="trash_item_thumbnail_desc">Миниатюра удалённого элемента</string>
 
@@ -2573,7 +2512,6 @@ Licensed under GPL-3.0</string>
     <string name="remote_live_stream">Прямой эфир</string>
     <string name="remote_status_api">API статуса</string>
     <string name="remote_init_segment">Начальный сегмент</string>
-    <string name="remote_torch_toggle">Переключение фонарика</string>
     <string name="remote_post_requests_remote_control">POST-запросы (удалённое управление)</string>
     <string name="remote_network_health">Состояние сети</string>
     <string name="remote_status">Статус</string>
@@ -3100,8 +3038,6 @@ Licensed under GPL-3.0</string>
     <string name="onboarding_cred_open">Открытый код</string>
     <string name="onboarding_cred_ads">Без рекламы</string>
     <string name="onboarding_cred_track">Без трекеров</string>
-    <string name="onboarding_mini_torch">Фонарик</string>
-    <string name="onboarding_mini_torch_desc">Фонарик, стробоскоп и режимы SOS.</string>
     <string name="onboarding_mini_qr">QR-сканер</string>
     <string name="onboarding_mini_qr_desc">Сканируйте QR-коды и сохраняйте сканы в записи.</string>
     <string name="onboarding_permissions_kicker">ДОСТУП // ТРЕБУЕТСЯ</string>
