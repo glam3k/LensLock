@@ -18,6 +18,10 @@ import com.fadcam.FLog;
  * interactive (including the lock screen). Action execution and end-state
  * haptics live in {@link TriggerActionExecutor} so external broadcasts behave
  * identically.
+ *
+ * <p>Class name is intentionally retained: Android stores the enabled
+ * accessibility component name in Settings.Secure, so renaming it would
+ * disable the service for existing installs after an update.
  */
 public class HardwareTriggerService extends AccessibilityService {
 
@@ -80,11 +84,11 @@ public class HardwareTriggerService extends AccessibilityService {
         FLog.d(TAG, "onKeyEvent: " + (event == null ? "null" : event.getKeyCode() + " action=" + event.getAction()));
         if (event == null || event.getAction() != KeyEvent.ACTION_DOWN
                 || event.getRepeatCount() > 0
-                || !HardwareTriggerPrefs.isEnabled(this)) {
+                || !TriggerPrefs.isEnabled(this)) {
             return false;
         }
         // Optional gate: don't consume volume keys while the keyguard is locked.
-        if (!HardwareTriggerPrefs.isAllowedWhileLocked(this) && isDeviceLocked()) {
+        if (!TriggerPrefs.isAllowedWhileLocked(this) && isDeviceLocked()) {
             FLog.d(TAG, "Trigger ignored: device locked and Allow while locked is off");
             return false;
         }
@@ -92,31 +96,31 @@ public class HardwareTriggerService extends AccessibilityService {
         long now = SystemClock.uptimeMillis();
         if (event.getKeyCode() == KeyEvent.KEYCODE_VOLUME_DOWN) {
             if (now - lastVolumeUpTap <= BOTH_VOLUMES_MS
-                    && hasAction(HardwareTriggerPrefs.TRIGGER_BOTH_VOLUMES)) {
+                    && hasAction(TriggerPrefs.TRIGGER_BOTH_VOLUMES)) {
                 lastVolumeDownTap = 0;
                 lastVolumeUpTap = 0;
-                runMappedAction(HardwareTriggerPrefs.TRIGGER_BOTH_VOLUMES);
+                runMappedAction(TriggerPrefs.TRIGGER_BOTH_VOLUMES);
                 return true;
             }
             if (now - lastVolumeDownTap <= DOUBLE_TAP_MS
-                    && hasAction(HardwareTriggerPrefs.TRIGGER_VOLUME_DOWN)) {
+                    && hasAction(TriggerPrefs.TRIGGER_VOLUME_DOWN)) {
                 lastVolumeDownTap = 0;
-                runMappedAction(HardwareTriggerPrefs.TRIGGER_VOLUME_DOWN);
+                runMappedAction(TriggerPrefs.TRIGGER_VOLUME_DOWN);
                 return true;
             }
             lastVolumeDownTap = now;
         } else if (event.getKeyCode() == KeyEvent.KEYCODE_VOLUME_UP) {
             if (now - lastVolumeDownTap <= BOTH_VOLUMES_MS
-                    && hasAction(HardwareTriggerPrefs.TRIGGER_BOTH_VOLUMES)) {
+                    && hasAction(TriggerPrefs.TRIGGER_BOTH_VOLUMES)) {
                 lastVolumeDownTap = 0;
                 lastVolumeUpTap = 0;
-                runMappedAction(HardwareTriggerPrefs.TRIGGER_BOTH_VOLUMES);
+                runMappedAction(TriggerPrefs.TRIGGER_BOTH_VOLUMES);
                 return true;
             }
             if (now - lastVolumeUpTap <= DOUBLE_TAP_MS
-                    && hasAction(HardwareTriggerPrefs.TRIGGER_VOLUME_UP)) {
+                    && hasAction(TriggerPrefs.TRIGGER_VOLUME_UP)) {
                 lastVolumeUpTap = 0;
-                runMappedAction(HardwareTriggerPrefs.TRIGGER_VOLUME_UP);
+                runMappedAction(TriggerPrefs.TRIGGER_VOLUME_UP);
                 return true;
             }
             lastVolumeUpTap = now;
@@ -125,14 +129,14 @@ public class HardwareTriggerService extends AccessibilityService {
     }
 
     private boolean hasAction(String triggerKey) {
-        return !HardwareTriggerPrefs.ACTION_NONE.equals(
-                HardwareTriggerPrefs.getAction(this, triggerKey));
+        return !TriggerPrefs.ACTION_NONE.equals(
+                TriggerPrefs.getAction(this, triggerKey));
     }
 
     private void runMappedAction(String triggerKey) {
-        if (!HardwareTriggerPrefs.isEnabled(this)) return;
-        String action = HardwareTriggerPrefs.getAction(this, triggerKey);
-        if (HardwareTriggerPrefs.ACTION_NONE.equals(action)) return;
+        if (!TriggerPrefs.isEnabled(this)) return;
+        String action = TriggerPrefs.getAction(this, triggerKey);
+        if (TriggerPrefs.ACTION_NONE.equals(action)) return;
 
         int outcome;
         try {

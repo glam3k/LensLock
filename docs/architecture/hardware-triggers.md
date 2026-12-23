@@ -302,12 +302,12 @@ Timing rules:
 
 | Component | Responsibility |
 |---|---|
-| `HardwareTriggerService` (`app/src/main/java/com/fadcam/triggers/`) | AccessibilityService. Filters volume keys in `onKeyEvent`, applies the lock-screen gate, resolves timing and calls the shared action executor |
+| `HardwareTriggerService` (`app/src/main/java/com/fadcam/triggers/`) | AccessibilityService for volume-key triggers. Filters volume keys in `onKeyEvent`, applies the lock-screen gate, resolves timing and calls the shared action executor. Class name kept for compatibility with Android's stored enabled-service component name |
 | `TriggerActionExecutor` | Shared implementation of every trigger action, outcome code and end-state haptic playback; used by both accessibility triggers and external broadcasts |
 | `ExternalTriggerReceiver` | Opt-in exported `BroadcastReceiver` for `com.lenslock.action.TRIGGER`; executes `trigger_action` via the shared executor and plays the chosen haptic profile |
-| `HardwareTriggerPrefs` | `hardware_triggers` SharedPreferences: volume-key master switch, Allow-while-locked, external API opt-in, per-trigger actions, per-outcome haptic style/count/duration (including the `external_trigger` profile) and legacy mapping |
-| `HardwareTriggersFragment` + `fragment_settings_hardware_triggers.xml` | Settings UI under **Triggers**: volume-key controls, mappings, external broadcast switch, dynamic outcome rows, pickers and previews |
-| `res/xml/hardware_trigger_service.xml` | Accessibility service capability declaration (key-event filtering, no window content) |
+| `TriggerPrefs` | Trigger preferences (legacy `hardware_triggers` SharedPreferences file name, kept for upgrade compatibility): volume-key master switch, Allow-while-locked, external API opt-in, per-trigger actions, per-outcome haptic style/count/duration (including the `external_trigger` profile) and legacy mapping |
+| `TriggersFragment` + `fragment_settings_triggers.xml` | Settings UI under **Triggers**: volume-key controls, mappings, external broadcast switch, dynamic outcome rows, pickers and previews |
+| `res/xml/volume_key_trigger_service.xml` | Accessibility service capability declaration (key-event filtering, no window content) |
 | `HapticFeedbackPlayer` (`com.fadcam.haptics`) | Shared haptic playback (predefined ticks/clicks, repeated sequences, timed vibration), master-switch aware |
 | `RecordingHapticPulse`, `RecordingPulsePrefs` | Recording reminder scheduler and its two profiles |
 | Recording services | `RecordingService`, `DualCameraRecordingService`, `ScreenRecordingService`, `MicRecordingService` call the pulse scheduler on start/pause/resume/stop |

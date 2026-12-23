@@ -31,7 +31,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/hardware_triggers_title"
+            android:text="@string/triggers_title"
             android:textSize="20sp"
             android:textStyle="bold"
             android:layout_marginStart="12dp"
@@ -71,15 +71,15 @@
                 android:background="@drawable/settings_group_card_bg">
 
                 <LinearLayout
-                    android:id="@+id/row_hardware_master"
+                    android:id="@+id/row_trigger_master"
                     style="@style/SettingsGroupRow">
                     <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_settings" />
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_triggers_master_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_triggers_master_summary" />
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/triggers_master_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/triggers_master_summary" />
                     </LinearLayout>
                     <com.fadcam.ui.LensSwitch
-                        android:id="@+id/switch_hardware_triggers"
+                        android:id="@+id/switch_volume_key_triggers"
                         android:layout_width="52dp"
                         android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
@@ -87,27 +87,27 @@
                 <View style="@style/SettingsDivider" />
 
                 <LinearLayout
-                    android:id="@+id/row_hardware_accessibility"
+                    android:id="@+id/row_trigger_accessibility"
                     style="@style/SettingsGroupRow">
                     <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_lock" />
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_triggers_accessibility_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_triggers_accessibility_subtitle" />
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/triggers_accessibility_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/triggers_accessibility_subtitle" />
                     </LinearLayout>
-                    <TextView android:id="@+id/status_hardware_accessibility" style="@style/SettingsRowStatus" />
+                    <TextView android:id="@+id/status_accessibility" style="@style/SettingsRowStatus" />
                 </LinearLayout>
                 <View style="@style/SettingsDivider" />
 
                 <LinearLayout
-                    android:id="@+id/row_hardware_locked"
+                    android:id="@+id/row_trigger_locked"
                     style="@style/SettingsGroupRow">
                     <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_lock" />
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_triggers_locked_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_triggers_locked_summary" />
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/triggers_locked_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/triggers_locked_summary" />
                     </LinearLayout>
                     <com.fadcam.ui.LensSwitch
-                        android:id="@+id/switch_hardware_triggers_locked"
+                        android:id="@+id/switch_allow_locked"
                         android:layout_width="52dp"
                         android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
@@ -121,7 +121,7 @@
                 android:layout_marginStart="8dp"
                 android:layout_marginTop="22dp"
                 android:layout_marginBottom="8dp"
-                android:text="@string/hardware_triggers_section" />
+                android:text="@string/triggers_section" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -132,8 +132,8 @@
                 <LinearLayout android:id="@+id/row_trigger_volume_down" style="@style/SettingsGroupRow">
                     <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_volume_down_24" />
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_trigger_volume_down_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_volume_down_subtitle" />
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/trigger_volume_down_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/trigger_volume_down_subtitle" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_trigger_volume_down" style="@style/SettingsRowStatus" />
                 </LinearLayout>
@@ -145,7 +145,7 @@
                     android:paddingTop="4dp"
                     android:paddingBottom="6dp">
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView android:id="@+id/label_haptic_volume_down" style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_haptic_title" />
+                        <TextView android:id="@+id/label_haptic_volume_down" style="@style/SettingsRowSubtitle" android:text="@string/trigger_haptic_title" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_haptic_volume_down" style="@style/SettingsRowStatus" />
                 </LinearLayout>
@@ -166,8 +166,8 @@
                 <LinearLayout android:id="@+id/row_trigger_volume_up" style="@style/SettingsGroupRow">
                     <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_volume_up_24" />
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_trigger_volume_up_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_volume_up_subtitle" />
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/trigger_volume_up_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/trigger_volume_up_subtitle" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_trigger_volume_up" style="@style/SettingsRowStatus" />
                 </LinearLayout>
@@ -179,7 +179,7 @@
                     android:paddingTop="4dp"
                     android:paddingBottom="6dp">
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView android:id="@+id/label_haptic_volume_up" style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_haptic_title" />
+                        <TextView android:id="@+id/label_haptic_volume_up" style="@style/SettingsRowSubtitle" android:text="@string/trigger_haptic_title" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_haptic_volume_up" style="@style/SettingsRowStatus" />
                 </LinearLayout>
@@ -200,8 +200,8 @@
                 <LinearLayout android:id="@+id/row_trigger_both_volumes" style="@style/SettingsGroupRow">
                     <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_volume_up_24" />
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_trigger_both_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_both_subtitle" />
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/trigger_both_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/trigger_both_subtitle" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_trigger_both_volumes" style="@style/SettingsRowStatus" />
                 </LinearLayout>
@@ -213,7 +213,7 @@
                     android:paddingTop="4dp"
                     android:paddingBottom="6dp">
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView android:id="@+id/label_haptic_both_volumes" style="@style/SettingsRowSubtitle" android:text="@string/hardware_trigger_haptic_title" />
+                        <TextView android:id="@+id/label_haptic_both_volumes" style="@style/SettingsRowSubtitle" android:text="@string/trigger_haptic_title" />
                     </LinearLayout>
                     <TextView android:id="@+id/value_haptic_both_volumes" style="@style/SettingsRowStatus" />
                 </LinearLayout>
@@ -247,15 +247,15 @@
                 android:background="@drawable/settings_group_card_bg">
 
                 <LinearLayout
-                    android:id="@+id/row_hardware_external"
+                    android:id="@+id/row_external_trigger"
                     style="@style/SettingsGroupRow">
                     <ImageView style="@style/SettingsRowIcon" android:src="@drawable/ic_settings" />
                     <LinearLayout style="@style/SettingsRowText">
-                        <TextView style="@style/SettingsRowTitle" android:text="@string/hardware_triggers_external_title" />
-                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/hardware_triggers_external_summary" />
+                        <TextView style="@style/SettingsRowTitle" android:text="@string/triggers_external_title" />
+                        <TextView style="@style/SettingsRowSubtitle" android:text="@string/triggers_external_summary" />
                     </LinearLayout>
                     <com.fadcam.ui.LensSwitch
-                        android:id="@+id/switch_hardware_triggers_external"
+                        android:id="@+id/switch_external_triggers"
                         android:layout_width="52dp"
                         android:layout_height="32dp"
                         android:layout_gravity="center_vertical" />
@@ -269,7 +269,7 @@
                 android:layout_marginStart="8dp"
                 android:layout_marginTop="22dp"
                 android:layout_marginBottom="8dp"
-                android:text="@string/hardware_triggers_external_haptics_section" />
+                android:text="@string/triggers_external_haptics_section" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -372,7 +372,7 @@
                 android:layout_marginStart="8dp"
                 android:layout_marginEnd="8dp"
                 android:layout_marginTop="8dp"
-                android:text="@string/hardware_triggers_footer"
+                android:text="@string/triggers_footer"
                 android:textColor="@android:color/darker_gray"
                 android:textSize="12sp"
                 android:lineSpacingExtra="3dp" />

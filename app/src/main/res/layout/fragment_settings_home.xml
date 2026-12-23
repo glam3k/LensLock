@@ -774,7 +774,7 @@ app:layout_constraintTop_toTopOf="parent"
 
             <!-- Triggers -->
             <LinearLayout
-                android:id="@+id/group_hardware_triggers"
+                android:id="@+id/group_triggers"
                 style="@style/SettingsGroupRow">
                 <ImageView
                     android:layout_width="24dp"
@@ -790,14 +790,14 @@ app:layout_constraintTop_toTopOf="parent"
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/hardware_triggers_title"
+                        android:text="@string/triggers_title"
                         android:textColor="?attr/colorHeading"
                         android:textStyle="bold"
                         android:textSize="15sp"/>
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/hardware_triggers_subtitle"
+                        android:text="@string/triggers_subtitle"
                         android:textColor="@android:color/darker_gray"
                         android:textSize="12sp"/>
                 </LinearLayout>

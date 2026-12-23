@@ -3,9 +3,10 @@ package com.fadcam.triggers;
 import android.content.Context;
 import android.content.SharedPreferences;
 
-/** Shared storage for global hardware trigger mappings. */
-public final class HardwareTriggerPrefs {
+/** Shared storage for trigger mappings, external broadcast opt-in and end-state haptics. */
+public final class TriggerPrefs {
 
+    /** Legacy file name kept unchanged so existing settings survive updates. */
     public static final String PREFS = "hardware_triggers";
     public static final String KEY_ENABLED = "enabled";
     public static final String KEY_ALLOW_WHILE_LOCKED = "allow_when_locked";
@@ -80,7 +81,7 @@ public final class HardwareTriggerPrefs {
     private static final String LEGACY_SHORT_VIBRATION = "short_vibration";
     private static final String LEGACY_LONG_VIBRATION = "long_vibration";
 
-    private HardwareTriggerPrefs() {
+    private TriggerPrefs() {
     }
 
     private static SharedPreferences prefs(Context context) {

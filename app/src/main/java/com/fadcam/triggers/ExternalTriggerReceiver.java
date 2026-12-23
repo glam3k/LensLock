@@ -33,7 +33,7 @@ public class ExternalTriggerReceiver extends BroadcastReceiver {
     public static final String ACTION_TRIGGER = "com.lenslock.action.TRIGGER";
 
     /**
-     * Required string extra: one of the HardwareTriggerPrefs.ACTION_* ids
+     * Required string extra: one of the TriggerPrefs.ACTION_* ids
      * (camera/screen/mic start-stop-toggle, take_photo, switch_camera,
      * screenshot, open_app, mute_audio, unmute_audio, toggle_mute).
      */
@@ -53,7 +53,7 @@ public class ExternalTriggerReceiver extends BroadcastReceiver {
         if (intent == null || !ACTION_TRIGGER.equals(intent.getAction())) {
             return;
         }
-        if (!HardwareTriggerPrefs.isExternalTriggerApiEnabled(context)) {
+        if (!TriggerPrefs.isExternalTriggerApiEnabled(context)) {
             FLog.w(TAG, "External trigger ignored: disabled in Triggers settings");
             setOrderedResult("DISABLED", false);
             return;
@@ -65,8 +65,8 @@ public class ExternalTriggerReceiver extends BroadcastReceiver {
             return;
         }
         String profile = intent.getStringExtra(EXTRA_TRIGGER_PROFILE);
-        if (!HardwareTriggerPrefs.isValidTriggerProfile(profile)) {
-            profile = HardwareTriggerPrefs.PROFILE_EXTERNAL;
+        if (!TriggerPrefs.isValidTriggerProfile(profile)) {
+            profile = TriggerPrefs.PROFILE_EXTERNAL;
         }
 
         int outcome;

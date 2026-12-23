@@ -21,8 +21,8 @@ import com.fadcam.services.RecordingService;
 import com.fadcam.utils.ServiceUtils;
 
 /**
- * Shared implementation of every hardware-trigger action. Used by the
- * accessibility trigger service and the exported external broadcast receiver so
+ * Shared implementation of every trigger action. Used by the
+ * volume-key accessibility service and the exported external broadcast receiver so
  * both entry points have identical safe-no-op, mode, outcome and haptic rules.
  */
 public final class TriggerActionExecutor {
@@ -60,43 +60,43 @@ public final class TriggerActionExecutor {
     }
 
     /**
-     * Executes one trigger action id from {@link HardwareTriggerPrefs}.
+     * Executes one trigger action id from {@link TriggerPrefs}.
      * Returns an OUTCOME_* code; {@link #OUTCOME_SILENT} means no state change
      * and no feedback. Never throws for unknown actions.
      */
     public int performAction(String action) {
         if (action == null) return OUTCOME_SILENT;
         switch (action) {
-            case HardwareTriggerPrefs.ACTION_START_CAMERA_RECORDING:
+            case TriggerPrefs.ACTION_START_CAMERA_RECORDING:
                 return startRecording(TARGET_CAMERA);
-            case HardwareTriggerPrefs.ACTION_STOP_CAMERA_RECORDING:
+            case TriggerPrefs.ACTION_STOP_CAMERA_RECORDING:
                 return stopRecording(TARGET_CAMERA);
-            case HardwareTriggerPrefs.ACTION_TOGGLE_CAMERA_RECORDING:
+            case TriggerPrefs.ACTION_TOGGLE_CAMERA_RECORDING:
                 return toggleRecording(TARGET_CAMERA);
-            case HardwareTriggerPrefs.ACTION_START_SCREEN_RECORDING:
+            case TriggerPrefs.ACTION_START_SCREEN_RECORDING:
                 return startRecording(TARGET_SCREEN);
-            case HardwareTriggerPrefs.ACTION_STOP_SCREEN_RECORDING:
+            case TriggerPrefs.ACTION_STOP_SCREEN_RECORDING:
                 return stopRecording(TARGET_SCREEN);
-            case HardwareTriggerPrefs.ACTION_TOGGLE_SCREEN_RECORDING:
+            case TriggerPrefs.ACTION_TOGGLE_SCREEN_RECORDING:
                 return toggleRecording(TARGET_SCREEN);
-            case HardwareTriggerPrefs.ACTION_START_MIC_RECORDING:
+            case TriggerPrefs.ACTION_START_MIC_RECORDING:
                 return startRecording(TARGET_MIC);
-            case HardwareTriggerPrefs.ACTION_STOP_MIC_RECORDING:
+            case TriggerPrefs.ACTION_STOP_MIC_RECORDING:
                 return stopRecording(TARGET_MIC);
-            case HardwareTriggerPrefs.ACTION_TOGGLE_MIC_RECORDING:
+            case TriggerPrefs.ACTION_TOGGLE_MIC_RECORDING:
                 return toggleRecording(TARGET_MIC);
-            case HardwareTriggerPrefs.ACTION_TAKE_PHOTO:
+            case TriggerPrefs.ACTION_TAKE_PHOTO:
                 return takePhoto();
-            case HardwareTriggerPrefs.ACTION_SWITCH_CAMERA:
+            case TriggerPrefs.ACTION_SWITCH_CAMERA:
                 return switchCamera();
-            case HardwareTriggerPrefs.ACTION_SCREENSHOT:
+            case TriggerPrefs.ACTION_SCREENSHOT:
                 return takeScreenshot();
-            case HardwareTriggerPrefs.ACTION_OPEN_APP:
+            case TriggerPrefs.ACTION_OPEN_APP:
                 launchApp();
                 return OUTCOME_OK;
-            case HardwareTriggerPrefs.ACTION_MUTE:
-            case HardwareTriggerPrefs.ACTION_UNMUTE:
-            case HardwareTriggerPrefs.ACTION_TOGGLE_MUTE:
+            case TriggerPrefs.ACTION_MUTE:
+            case TriggerPrefs.ACTION_UNMUTE:
+            case TriggerPrefs.ACTION_TOGGLE_MUTE:
                 return applyMuteAction(action);
             default:
                 return OUTCOME_SILENT;
@@ -328,15 +328,15 @@ public final class TriggerActionExecutor {
         boolean muted = isMutedForTarget(target);
         boolean desired;
         switch (action) {
-            case HardwareTriggerPrefs.ACTION_MUTE:
+            case TriggerPrefs.ACTION_MUTE:
                 if (muted) return OUTCOME_MUTED;
                 desired = true;
                 break;
-            case HardwareTriggerPrefs.ACTION_UNMUTE:
+            case TriggerPrefs.ACTION_UNMUTE:
                 if (!muted) return OUTCOME_UNMUTED;
                 desired = false;
                 break;
-            case HardwareTriggerPrefs.ACTION_TOGGLE_MUTE:
+            case TriggerPrefs.ACTION_TOGGLE_MUTE:
                 desired = !muted;
                 break;
             default:
@@ -389,13 +389,13 @@ public final class TriggerActionExecutor {
 
     static String slotSuffixForOutcome(int outcome) {
         switch (outcome) {
-            case OUTCOME_RECORDING: return HardwareTriggerPrefs.SLOT_RECORDING;
-            case OUTCOME_IDLE: return HardwareTriggerPrefs.SLOT_IDLE;
-            case OUTCOME_CAMERA_BACK: return HardwareTriggerPrefs.SLOT_CAMERA_BACK;
-            case OUTCOME_CAMERA_FRONT: return HardwareTriggerPrefs.SLOT_CAMERA_FRONT;
-            case OUTCOME_MUTED: return HardwareTriggerPrefs.SLOT_MUTED;
-            case OUTCOME_UNMUTED: return HardwareTriggerPrefs.SLOT_UNMUTED;
-            default: return HardwareTriggerPrefs.SLOT_GENERIC;
+            case OUTCOME_RECORDING: return TriggerPrefs.SLOT_RECORDING;
+            case OUTCOME_IDLE: return TriggerPrefs.SLOT_IDLE;
+            case OUTCOME_CAMERA_BACK: return TriggerPrefs.SLOT_CAMERA_BACK;
+            case OUTCOME_CAMERA_FRONT: return TriggerPrefs.SLOT_CAMERA_FRONT;
+            case OUTCOME_MUTED: return TriggerPrefs.SLOT_MUTED;
+            case OUTCOME_UNMUTED: return TriggerPrefs.SLOT_UNMUTED;
+            default: return TriggerPrefs.SLOT_GENERIC;
         }
     }
 
@@ -420,12 +420,12 @@ public final class TriggerActionExecutor {
                                          String triggerProfile,
                                          int outcome) {
         if (outcome == OUTCOME_SILENT) return;
-        if (!HardwareTriggerPrefs.isValidTriggerProfile(triggerProfile)) return;
-        String hapticKey = HardwareTriggerPrefs.slotKey(
+        if (!TriggerPrefs.isValidTriggerProfile(triggerProfile)) return;
+        String hapticKey = TriggerPrefs.slotKey(
                 triggerProfile, slotSuffixForOutcome(outcome));
         HapticFeedbackPlayer.play(context,
-                HardwareTriggerPrefs.getHaptic(context, hapticKey),
-                HardwareTriggerPrefs.getHapticCount(context, hapticKey),
-                HardwareTriggerPrefs.getHapticDurationMs(context, hapticKey));
+                TriggerPrefs.getHaptic(context, hapticKey),
+                TriggerPrefs.getHapticCount(context, hapticKey),
+                TriggerPrefs.getHapticDurationMs(context, hapticKey));
     }
 }
