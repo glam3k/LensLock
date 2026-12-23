@@ -772,7 +772,7 @@ app:layout_constraintTop_toTopOf="parent"
             </LinearLayout>
             <View style="@style/SettingsDivider" />
 
-            <!-- Hardware Triggers -->
+            <!-- Triggers -->
             <LinearLayout
                 android:id="@+id/group_hardware_triggers"
                 style="@style/SettingsGroupRow">

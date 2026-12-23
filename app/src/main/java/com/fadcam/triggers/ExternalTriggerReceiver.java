@@ -15,13 +15,13 @@ import com.fadcam.FLog;
  * to run the same trigger action a hardware shortcut would run.
  *
  * <p>The resulting end state uses the haptic profile configured in Settings
- * under Hardware Triggers -> External broadcasts (default: the
+ * under Triggers -> External broadcast haptics (default: the
  * {@code external_trigger} profile). An optional {@link #EXTRA_TRIGGER_PROFILE}
- * can instead point at one of the hardware trigger profiles to reuse its
+ * can instead point at one of the volume-key trigger profiles to reuse its
  * haptics.
  *
- * <p>Disabled by default; enable it under Settings -> Hardware Triggers ->
- * External trigger broadcasts. The caller is responsible for capturing the
+ * <p>Disabled by default; enable it under Settings -> Triggers -> External
+ * triggers -> External trigger broadcasts. The caller is responsible for capturing the
  * physical buttons (e.g. while the screen is off); this receiver only executes
  * LensLock actions.
  */
@@ -54,7 +54,7 @@ public class ExternalTriggerReceiver extends BroadcastReceiver {
             return;
         }
         if (!HardwareTriggerPrefs.isExternalTriggerApiEnabled(context)) {
-            FLog.w(TAG, "External trigger ignored: disabled in Hardware Triggers settings");
+            FLog.w(TAG, "External trigger ignored: disabled in Triggers settings");
             setOrderedResult("DISABLED", false);
             return;
         }

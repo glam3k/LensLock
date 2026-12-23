@@ -23,9 +23,9 @@ No ads, no trackers, no analytics, no crash reporting. Licensed under
 - Faditor video editor and dual-camera recording.
 - Downloadable engines/models (OpenCV, ffmpeg-kit, RF-DETR) via the asset manager.
 
-### Hardware triggers
-- Optional global volume-button shortcuts with per-outcome haptics and a recording reminder pulse.
-- No root required — see [docs/architecture/hardware-triggers.md](docs/architecture/hardware-triggers.md).
+### Triggers
+- Optional global volume-button shortcuts and opt-in external trigger broadcasts (Key Mapper, Tasker, adb), with per-outcome haptics and a recording reminder pulse.
+- LensLock itself needs no root — see [docs/architecture/hardware-triggers.md](docs/architecture/hardware-triggers.md).
 
 ---
 

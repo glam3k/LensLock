@@ -2,7 +2,7 @@
 
 LensLock is a private fork of [FadCam](https://github.com/anonfaded/FadCam) — a
 privacy-focused Android camera and screen recorder — stripped down to a focused,
-core recording app with optional root-powered hardware triggers.
+core recording app with optional volume-key and external broadcast triggers.
 
 Licensed under **GPL-3.0**. Upstream copyright and license notices are retained;
 the name, logo and product surface are LensLock's.
@@ -43,11 +43,12 @@ flavor.
 
 ---
 
-## Hardware triggers
+## Triggers
 
-Global volume-button shortcuts (Volume Down, Volume Up, both volumes) with
-end-state haptics and a recording reminder pulse are built into every build and
-need no root. See [`docs/architecture/hardware-triggers.md`](docs/architecture/hardware-triggers.md).
+Global volume-button shortcuts (Volume Down, Volume Up, both volumes) and an
+opt-in external broadcast API (for Key Mapper/Tasker/etc.) with end-state
+haptics and a recording reminder pulse are built into every build. LensLock
+itself needs no root. See [`docs/architecture/hardware-triggers.md`](docs/architecture/hardware-triggers.md).
 
 ---
 

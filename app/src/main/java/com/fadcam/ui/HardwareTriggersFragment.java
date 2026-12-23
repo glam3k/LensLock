@@ -18,7 +18,7 @@ import com.fadcam.triggers.HardwareTriggerService;
 
 import java.util.ArrayList;
 
-/** Settings for global hardware triggers, their actions and end-state haptics. */
+/** Settings for Triggers: volume-key mappings, external broadcast API and end-state haptics. */
 public class HardwareTriggersFragment extends BaseFragment {
 
     private static final String RESULT_VOLUME_DOWN = "hw_trigger_volume_down";

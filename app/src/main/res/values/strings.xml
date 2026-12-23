@@ -2673,12 +2673,14 @@ Licensed under GPL-3.0</string>
     <string name="trash_cannot_open">Cannot open file</string>
     <string name="trash_file_not_found">File not found in trash</string>
 
-    <!-- Hardware triggers -->
-    <string name="hardware_triggers_title">Hardware Triggers</string>
-    <string name="hardware_triggers_subtitle">Global volume-button shortcuts</string>
-    <string name="hardware_trigger_service_desc">Runs your chosen actions when hardware buttons are pressed, even while LensLock is in the background.</string>
-    <string name="hardware_triggers_master_title">Enable hardware triggers</string>
-    <string name="hardware_triggers_master_summary">Use mappings below when LensLock is not in the foreground</string>
+    <!-- Triggers (volume keys + external broadcasts) -->
+    <string name="hardware_triggers_title">Triggers</string>
+    <string name="hardware_triggers_subtitle">Volume-key shortcuts and external broadcasts</string>
+    <string name="triggers_section_volume_keys">Volume-key triggers</string>
+    <string name="triggers_section_external">External triggers</string>
+    <string name="hardware_trigger_service_desc">Runs your chosen actions when the volume buttons are pressed, even while LensLock is in the background.</string>
+    <string name="hardware_triggers_master_title">Enable volume-key triggers</string>
+    <string name="hardware_triggers_master_summary">Use the volume-key mappings below when LensLock is not in the foreground</string>
     <string name="hardware_triggers_accessibility_title">Accessibility access</string>
     <string name="hardware_triggers_accessibility_subtitle">Required to read volume keys globally</string>
     <string name="hardware_triggers_locked_title">Allow while locked</string>
@@ -2687,16 +2689,16 @@ Licensed under GPL-3.0</string>
     <string name="hardware_triggers_external_summary">Allow automation apps to trigger LensLock actions by broadcast (off by default)</string>
     <string name="hardware_triggers_external_haptics_section">External broadcast haptics</string>
     <string name="hardware_trigger_external_title">External broadcast</string>
-    <string name="hardware_triggers_section">Trigger mappings</string>
+    <string name="hardware_triggers_section">Volume-key mappings</string>
     <string name="hardware_trigger_volume_down_title">Volume Down</string>
     <string name="hardware_trigger_volume_down_subtitle">Double-press Volume Down</string>
     <string name="hardware_trigger_volume_up_title">Volume Up</string>
     <string name="hardware_trigger_volume_up_subtitle">Double-press Volume Up</string>
     <string name="hardware_trigger_both_title">Both volumes</string>
     <string name="hardware_trigger_both_subtitle">Press Volume Up and Down together</string>
-    <string name="hardware_triggers_footer">Global volume-button shortcuts work while LensLock is in the background. Use Allow while locked to decide whether they also fire on the lock screen.</string>
+    <string name="hardware_triggers_footer">Volume-key shortcuts work while LensLock is in the background; Allow while locked controls the lock screen. External broadcasts run the same actions from automation apps such as Key Mapper.</string>
     <string name="hardware_trigger_screenshot_needs_access">Enable screenshot access in Permissions &amp; Access first.</string>
-    <string name="hardware_trigger_service_needed">Enable Hardware Triggers in Accessibility settings to use these mappings.</string>
+    <string name="hardware_trigger_service_needed">Enable volume-key triggers in Accessibility settings to use these mappings.</string>
     <string name="hardware_trigger_action_none">None</string>
     <string name="hardware_trigger_action_start_camera_recording">Start camera recording</string>
     <string name="hardware_trigger_action_stop_camera_recording">Stop camera recording</string>

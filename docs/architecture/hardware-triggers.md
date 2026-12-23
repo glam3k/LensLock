@@ -1,29 +1,33 @@
-# Hardware Triggers
+# Triggers
 
-Optional global shortcuts that run LensLock actions from the hardware volume keys.
-They work while LensLock is in the background and, by default, on the lock screen
-(configurable with **Allow while locked**). Everything here uses standard Android APIs
-(`AccessibilityService`, foreground services, broadcasts, `Vibrator`) and needs
-**no root**. The only setup is enabling the accessibility service and granting the
-normal app permissions.
+Optional shortcuts that run LensLock actions from the volume keys (via Android's
+accessibility key filtering) or from external automation apps such as Key Mapper
+(via opt-in broadcasts). Volume-key triggers work while LensLock is in the
+background and, by default, on the lock screen (configurable with **Allow while
+locked**). LensLock itself uses standard Android APIs (`AccessibilityService`,
+foreground services, broadcasts, `Vibrator`) and needs **no root**. External
+automation apps may use root or Shizuku for their own key capture while the
+display is off.
 
-- Settings screen: **Settings → Hardware Triggers**
+- Settings screen: **Settings → Triggers**
 - Related: [Microphone Recording](mic-recording.md), [Media Index](media-index.md)
 
 ---
 
 ## Setup
 
-1. Open **Settings → Hardware Triggers**.
-2. Tap **Accessibility access** and enable **Hardware Triggers** in Android's
+1. Open **Settings → Triggers**.
+2. Tap **Accessibility access** and enable **LensLock** in Android's
    accessibility settings.
 3. Grant camera/microphone/notifications (and whatever else the actions you use
    need).
 4. Optional: enable **Screenshot access** in Permissions & Access if you want the
    Take screenshot trigger.
-5. Turn on **Enable hardware triggers** and map the triggers you want.
+5. Turn on **Enable volume-key triggers** and map the triggers you want.
 6. Choose **Allow while locked** (on by default) to control whether volume-key
    triggers are honored while the keyguard is locked.
+7. Optional: enable **External trigger broadcasts** under **External triggers**
+   to let automation apps run the same actions.
 
 ---
 
@@ -40,7 +44,7 @@ Details:
 - Only volume keys are used; the physical power key is never intercepted, and
   there is no screen-off or lock-device action.
 - Auto-repeat key events (`repeatCount > 0`) are ignored.
-- A trigger only fires when the master **Enable hardware triggers** switch is on,
+- A trigger only fires when the **Enable volume-key triggers** switch is on,
   the accessibility service is enabled and that trigger is mapped to an action
   other than **None**.
 - While the device is locked, triggers only fire when **Allow while locked** is on.
@@ -161,8 +165,11 @@ Besides the accessibility volume-key service, LensLock exposes an **opt-in**
 broadcast API so other automation tools can execute the same actions (including
 from a remapper that captures hardware keys itself while the screen is off).
 
-- Enable **Settings → Hardware Triggers → External trigger broadcasts** (off by
-  default). When disabled, the receiver ignores broadcasts.
+- Enable **Settings → Triggers → External triggers → External trigger
+  broadcasts** (off by default). When disabled, the receiver ignores broadcasts.
+- The receiver is independent of the **Enable volume-key triggers** master
+  switch: external broadcasts still run when LensLock's own volume-key handling
+  is turned off.
 - Broadcast action: `com.lenslock.action.TRIGGER`
 - Receiver component (for explicit intents):
   `com.fadcam.triggers.ExternalTriggerReceiver`
@@ -184,7 +191,7 @@ dispatch behave identically.
 ### External broadcast haptics
 
 External broadcasts have their own outcome haptic profile in
-**Settings → Hardware Triggers → External broadcast haptics**:
+**Settings → Triggers → External broadcast haptics**:
 
 | Row | Outcome | Used by |
 |---|---|---|
@@ -209,15 +216,32 @@ adb shell am broadcast -a com.lenslock.action.TRIGGER -p com.lenslock.beta \
   --es trigger_action toggle_camera_recording \
   --es trigger_profile external_trigger
 
-# Ordered broadcast receives result data: outcome name (e.g. RECORDING, IDLE)
-adb shell am broadcast --ordered -a com.lenslock.action.TRIGGER -p com.lenslock.beta \
-  --es trigger_action switch_camera
+# Another action example
+adb shell am broadcast -a com.lenslock.action.TRIGGER -p com.lenslock.beta \
+  --es trigger_action switch_camera \
+  --es trigger_profile trigger_both_volumes
 ```
 
 Release builds use package `com.lenslock`. Automation apps can use the same
 action/extras through Tasker's Send Intent (target: broadcast receiver),
 MacroDroid, Key Mapper, or a shell/root helper. The caller handles capturing
 the physical keys; LensLock's receiver only executes the action.
+
+### Key Mapper setup
+
+Key Mapper has no LensLock-specific action; use **Actions → Send intent** with
+target **Broadcast receiver**, the action/package above, and String extras
+`trigger_action` and optionally `trigger_profile`.
+
+For screen-off volume keys, grant Key Mapper root (or Shizuku) and start
+**Expert Mode**, record the volume double-press trigger in Expert Mode, and
+either add a **Screen off** constraint (split with LensLock's screen-on
+accessibility triggers) or turn **Enable volume-key triggers** off and let Key
+Mapper handle every state. Root is only needed by Key Mapper for key capture.
+
+The receiver is exported and opt-in (disabled by default); when enabled, any
+installed app can send the broadcast. Turn the setting off if not using an
+automation app.
 
 > **Execution context:** the receiver runs in the LensLock process. Actions
 > that need to start a foreground service (recording/mic/screen) are subject to
@@ -278,9 +302,11 @@ Timing rules:
 
 | Component | Responsibility |
 |---|---|
-| `HardwareTriggerService` (`app/src/main/java/com/fadcam/triggers/`) | AccessibilityService. Filters volume keys in `onKeyEvent`, applies the lock-screen gate, resolves timing and dispatches actions |
-| `HardwareTriggerPrefs` | `hardware_triggers` SharedPreferences: master switch, Allow-while-locked switch, per-trigger actions, per-outcome haptic style/count/duration and legacy mapping |
-| `HardwareTriggersFragment` + `fragment_settings_hardware_triggers.xml` | Settings UI, dynamic outcome rows, pickers and previews |
+| `HardwareTriggerService` (`app/src/main/java/com/fadcam/triggers/`) | AccessibilityService. Filters volume keys in `onKeyEvent`, applies the lock-screen gate, resolves timing and calls the shared action executor |
+| `TriggerActionExecutor` | Shared implementation of every trigger action, outcome code and end-state haptic playback; used by both accessibility triggers and external broadcasts |
+| `ExternalTriggerReceiver` | Opt-in exported `BroadcastReceiver` for `com.lenslock.action.TRIGGER`; executes `trigger_action` via the shared executor and plays the chosen haptic profile |
+| `HardwareTriggerPrefs` | `hardware_triggers` SharedPreferences: volume-key master switch, Allow-while-locked, external API opt-in, per-trigger actions, per-outcome haptic style/count/duration (including the `external_trigger` profile) and legacy mapping |
+| `HardwareTriggersFragment` + `fragment_settings_hardware_triggers.xml` | Settings UI under **Triggers**: volume-key controls, mappings, external broadcast switch, dynamic outcome rows, pickers and previews |
 | `res/xml/hardware_trigger_service.xml` | Accessibility service capability declaration (key-event filtering, no window content) |
 | `HapticFeedbackPlayer` (`com.fadcam.haptics`) | Shared haptic playback (predefined ticks/clicks, repeated sequences, timed vibration), master-switch aware |
 | `RecordingHapticPulse`, `RecordingPulsePrefs` | Recording reminder scheduler and its two profiles |

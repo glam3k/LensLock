@@ -284,7 +284,7 @@
             <action android:name="android.intent.action.MEDIA_BUTTON" />
         </intent-filter>
     </receiver>
-    <!-- External trigger broadcast API (opt-in via Hardware Triggers settings) -->
+    <!-- External trigger broadcast API (opt-in via Triggers settings) -->
     <receiver android:name=".triggers.ExternalTriggerReceiver" android:exported="true">
         <intent-filter>
             <action android:name="com.lenslock.action.TRIGGER" />

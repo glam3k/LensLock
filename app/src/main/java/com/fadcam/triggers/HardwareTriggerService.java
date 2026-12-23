@@ -13,7 +13,7 @@ import android.view.accessibility.AccessibilityEvent;
 import com.fadcam.FLog;
 
 /**
- * Optional global hardware triggers. Volume keys are delivered to the service
+ * Optional global volume-key triggers. Volume keys are delivered to the service
  * through Android's accessibility key-event filtering while the display is
  * interactive (including the lock screen). Action execution and end-state
  * haptics live in {@link TriggerActionExecutor} so external broadcasts behave
@@ -63,7 +63,7 @@ public class HardwareTriggerService extends AccessibilityService {
         } catch (Exception e) {
             FLog.w(TAG, "Could not request key filtering", e);
         }
-        FLog.d(TAG, "Global hardware triggers connected");
+        FLog.d(TAG, "Volume-key triggers connected");
     }
 
     @Override
