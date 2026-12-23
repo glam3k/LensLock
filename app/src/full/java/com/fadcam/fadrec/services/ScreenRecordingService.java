@@ -699,6 +699,8 @@ public class ScreenRecordingService extends Service {
             // Tactile confirmation that screen recording started (service-side,
             // gated by the Haptic feedback setting).
             com.fadcam.Utils.vibrateRecordingStart(this);
+            com.fadcam.haptics.RecordingHapticPulse.start(this,
+                    com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
             
             // Reset pause tracking for new recording
             pauseStartTime = 0;
@@ -895,6 +897,8 @@ public class ScreenRecordingService extends Service {
      */
     private void stopScreenRecording() {
         FLog.d(TAG, "stopScreenRecording: Finalizing recording");
+        com.fadcam.haptics.RecordingHapticPulse.stop(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         
         try {
             // Stop recording pipeline
@@ -1047,6 +1051,8 @@ public class ScreenRecordingService extends Service {
                 if (watermarkManager != null) watermarkManager.pauseSensors();
                 recordingState = ScreenRecordingState.PAUSED;
                 sharedPreferencesManager.setScreenRecordingState(ScreenRecordingState.PAUSED.name());
+                com.fadcam.haptics.RecordingHapticPulse.pause(
+                        com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
                 
                 // Record when pause started
                 pauseStartTime = SystemClock.elapsedRealtime();
@@ -1089,6 +1095,8 @@ public class ScreenRecordingService extends Service {
                 if (watermarkManager != null) watermarkManager.resumeSensors(null);
                 recordingState = ScreenRecordingState.IN_PROGRESS;
                 sharedPreferencesManager.setScreenRecordingState(ScreenRecordingState.IN_PROGRESS.name());
+                com.fadcam.haptics.RecordingHapticPulse.start(this,
+                        com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
                 
                 // Calculate pause duration and adjust start time
                 if (pauseStartTime > 0) {
@@ -1460,6 +1468,8 @@ public class ScreenRecordingService extends Service {
     @Override
     public void onDestroy() {
         FLog.d(TAG, "onDestroy: Cleaning up");
+        com.fadcam.haptics.RecordingHapticPulse.stop(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         
         // Stop recording if still in progress
         if (recordingState != ScreenRecordingState.NONE) {

@@ -2390,6 +2390,8 @@ public class RecordingService extends Service {
     @Override
     public void onDestroy() {
         FLog.d(TAG, "onDestroy: Service being destroyed...");
+        com.fadcam.haptics.RecordingHapticPulse.stop(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         // Safety net: drop any in-flight finalization guard (the process is
         // going away; a stale entry would block future repairs of this file).
         IN_FLIGHT_FINALIZATIONS.clear();
@@ -2566,6 +2568,8 @@ public class RecordingService extends Service {
         // First update the state to prevent any new operations
         recordingState = RecordingState.NONE;
         sharedPreferencesManager.setRecordingInProgress(false);
+        com.fadcam.haptics.RecordingHapticPulse.stop(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         com.fadcam.ActiveRecordingStats.clearActiveSegment();
         
         // Notify RemoteStreamManager that recording stopped
@@ -2915,6 +2919,8 @@ public class RecordingService extends Service {
         }
         persistRecordingTimelineState();
         recordingState = RecordingState.PAUSED;
+        com.fadcam.haptics.RecordingHapticPulse.pause(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         // Realign the motion state machine: it kept running while the file was
         // paused, and its expired POST_ROLL timer would immediately pause the
         // recording again on the first frame after a manual resume.
@@ -2982,6 +2988,8 @@ public class RecordingService extends Service {
         }
         persistRecordingTimelineState();
         recordingState = RecordingState.IN_PROGRESS;
+        com.fadcam.haptics.RecordingHapticPulse.start(this,
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         // Realign the motion state machine to the state the recorder is now in, so a
         // manual resume continues motion recording instead of being stopped by a
         // stale POST_ROLL expiry.
@@ -5309,6 +5317,9 @@ public class RecordingService extends Service {
                 try {
                     // Update recording state
                     recordingState = RecordingState.IN_PROGRESS;
+                    com.fadcam.haptics.RecordingHapticPulse.start(
+                            getApplicationContext(),
+                            com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
 
                     // Broadcast to UI so HomeFragment can restore buttons/preview
                     broadcastOnRecordingResumed();
@@ -7613,6 +7624,8 @@ public class RecordingService extends Service {
                 // Start the MediaRecorder
 
                 recordingState = RecordingState.IN_PROGRESS;
+                com.fadcam.haptics.RecordingHapticPulse.start(this,
+                        com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
 
                 // Use SystemClock.elapsedRealtime() instead of System.currentTimeMillis() for
                 // consistency with HomeFragment

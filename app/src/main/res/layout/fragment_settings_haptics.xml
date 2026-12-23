@@ -381,6 +381,174 @@
                 </LinearLayout>
             </LinearLayout>
 
+            <!-- While recording: periodic tactile reminder -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/settings_haptics_pulse_section"
+                android:textColor="?attr/sectionHeaderColor"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/settings_group_card_bg">
+
+                <!-- Video recordings: style + interval -->
+                <LinearLayout
+                    android:id="@+id/row_pulse_video"
+                    style="@style/SettingsGroupRow"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+                    <TextView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginEnd="16dp"
+                        android:fontFamily="@font/materialicons"
+                        android:gravity="center"
+                        android:text="videocam"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="22sp"/>
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/settings_haptics_pulse_video_title"
+                            android:textStyle="bold"
+                            android:textSize="15sp"
+                            android:textColor="?attr/colorHeading"
+                            android:textAlignment="viewStart"/>
+                        <TextView
+                            android:id="@+id/pulse_video_value"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="12sp"
+                            android:textAlignment="viewStart"/>
+                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/btn_preview_pulse_video"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:padding="6dp"
+                        android:src="@drawable/ic_play_arrow_24"
+                        app:tint="@android:color/darker_gray"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/settings_haptics_pulse_video_title"
+                        android:clickable="true"
+                        android:focusable="true"/>
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:layout_marginStart="4dp"
+                        android:src="@drawable/ic_arrow_right"
+                        app:tint="@android:color/darker_gray"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/row_pulse_video_interval"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="40dp"
+                    android:paddingStart="56dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="8dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView
+                            style="@style/SettingsRowTitle"
+                            android:textSize="14sp"
+                            android:text="@string/settings_haptics_pulse_interval_title" />
+                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/pulse_video_interval_value"
+                        style="@style/SettingsRowStatus" />
+                </LinearLayout>
+
+                <View style="@style/SettingsDivider" />
+
+                <!-- Audio recordings: style + interval -->
+                <LinearLayout
+                    android:id="@+id/row_pulse_audio"
+                    style="@style/SettingsGroupRow"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+                    <TextView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginEnd="16dp"
+                        android:fontFamily="@font/materialicons"
+                        android:gravity="center"
+                        android:text="mic"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="22sp"/>
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/settings_haptics_pulse_audio_title"
+                            android:textStyle="bold"
+                            android:textSize="15sp"
+                            android:textColor="?attr/colorHeading"
+                            android:textAlignment="viewStart"/>
+                        <TextView
+                            android:id="@+id/pulse_audio_value"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="12sp"
+                            android:textAlignment="viewStart"/>
+                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/btn_preview_pulse_audio"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:padding="6dp"
+                        android:src="@drawable/ic_play_arrow_24"
+                        app:tint="@android:color/darker_gray"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/settings_haptics_pulse_audio_title"
+                        android:clickable="true"
+                        android:focusable="true"/>
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:layout_marginStart="4dp"
+                        android:src="@drawable/ic_arrow_right"
+                        app:tint="@android:color/darker_gray"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/row_pulse_audio_interval"
+                    style="@style/SettingsGroupRow"
+                    android:minHeight="40dp"
+                    android:paddingStart="56dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="8dp">
+                    <LinearLayout style="@style/SettingsRowText">
+                        <TextView
+                            style="@style/SettingsRowTitle"
+                            android:textSize="14sp"
+                            android:text="@string/settings_haptics_pulse_interval_title" />
+                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/pulse_audio_interval_value"
+                        style="@style/SettingsRowStatus" />
+                </LinearLayout>
+            </LinearLayout>
+
             <!-- Reset to defaults -->
             <LinearLayout
                 android:layout_width="match_parent"

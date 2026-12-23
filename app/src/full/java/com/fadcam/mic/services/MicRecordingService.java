@@ -185,6 +185,8 @@ public class MicRecordingService extends Service {
                 totalPausedMs = 0L;
                 state = STATE_RECORDING;
                 MicRecordingState.set(MicRecordingState.RECORDING);
+                com.fadcam.haptics.RecordingHapticPulse.start(getApplicationContext(),
+                        com.fadcam.haptics.RecordingPulsePrefs.Profile.AUDIO);
                 mainHandler.post(() -> {
                     updateNotification();
                     broadcastState();
@@ -214,6 +216,8 @@ public class MicRecordingService extends Service {
                 pausedAtElapsed = SystemClock.elapsedRealtime();
                 state = STATE_PAUSED;
                 MicRecordingState.set(MicRecordingState.PAUSED);
+                com.fadcam.haptics.RecordingHapticPulse.pause(
+                        com.fadcam.haptics.RecordingPulsePrefs.Profile.AUDIO);
                 mainHandler.post(() -> {
                     updateNotification();
                     broadcastState();
@@ -235,6 +239,8 @@ public class MicRecordingService extends Service {
                 }
                 state = STATE_RECORDING;
                 MicRecordingState.set(MicRecordingState.RECORDING);
+                com.fadcam.haptics.RecordingHapticPulse.start(getApplicationContext(),
+                        com.fadcam.haptics.RecordingPulsePrefs.Profile.AUDIO);
                 mainHandler.post(() -> {
                     updateNotification();
                     broadcastState();
@@ -274,6 +280,8 @@ public class MicRecordingService extends Service {
             mainHandler.post(() -> {
                 state = STATE_NONE;
                 MicRecordingState.set(MicRecordingState.NONE);
+                com.fadcam.haptics.RecordingHapticPulse.stop(
+                        com.fadcam.haptics.RecordingPulsePrefs.Profile.AUDIO);
                 MicRecordingState.setMuted(false);
                 releaseWakeLock();
                 stopForegroundCompat();
@@ -446,6 +454,8 @@ public class MicRecordingService extends Service {
         if (STATE_NONE.equals(state)) {
             MicRecordingState.set(MicRecordingState.NONE);
         }
+        com.fadcam.haptics.RecordingHapticPulse.stop(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.AUDIO);
         releaseRecorder();
         closeSafOutput(false);
         releaseWakeLock();

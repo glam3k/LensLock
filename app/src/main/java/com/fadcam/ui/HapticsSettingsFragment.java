@@ -11,6 +11,9 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 import com.fadcam.R;
+import com.fadcam.haptics.HapticFeedbackPlayer;
+import com.fadcam.haptics.RecordingHapticPulse;
+import com.fadcam.haptics.RecordingPulsePrefs;
 
 /**
  * HapticsSettingsFragment
@@ -25,6 +28,7 @@ public class HapticsSettingsFragment extends Fragment {
 
     private static final String PRESET_RESULT_PREFIX = "haptics_preset_";
     private static final String CUSTOM_RESULT_PREFIX = "haptics_custom_";
+    private static final String PULSE_RESULT_PREFIX = "haptics_pulse_";
 
     private com.fadcam.SharedPreferencesManager prefs;
 
@@ -213,6 +217,15 @@ public class HapticsSettingsFragment extends Fragment {
         }
 
         // ── Reset to defaults (with confirmation) ──────────────────────────
+        // ── While recording: periodic tactile reminder (Video / Audio) ─────
+        setupRecordingPulse(view, RecordingPulsePrefs.Profile.VIDEO, "video",
+                R.id.row_pulse_video, R.id.row_pulse_video_interval,
+                R.id.btn_preview_pulse_video);
+        setupRecordingPulse(view, RecordingPulsePrefs.Profile.AUDIO, "audio",
+                R.id.row_pulse_audio, R.id.row_pulse_audio_interval,
+                R.id.btn_preview_pulse_audio);
+
+        // ── Reset to defaults (with confirmation) ──────────────────────────
         view.findViewById(R.id.row_haptics_reset).setOnClickListener(v -> {
             if (!prefs.isHapticFeedbackEnabled()) return;
             new com.google.android.material.dialog.MaterialAlertDialogBuilder(requireContext())
@@ -221,6 +234,8 @@ public class HapticsSettingsFragment extends Fragment {
                     .setNegativeButton(R.string.duration_picker_cancel, null)
                     .setPositiveButton(R.string.settings_haptics_reset, (d, w) -> {
                         prefs.resetHapticSettings();
+                        RecordingPulsePrefs.resetAll(requireContext());
+                        RecordingHapticPulse.refresh(requireContext());
                         com.fadcam.Utils.vibrateRecordingStop(requireContext());
                         applyMasterState(view, true);
                         if (master != null) master.setChecked(true);
@@ -239,7 +254,9 @@ public class HapticsSettingsFragment extends Fragment {
     private void applyMasterState(View view, boolean enabled) {
         float alpha = enabled ? 1.0f : 0.45f;
         int[] rowIds = {R.id.row_haptics_start, R.id.row_haptics_stop,
-                R.id.row_haptics_ui, R.id.row_haptics_picker, R.id.row_haptics_torch};
+                R.id.row_haptics_ui, R.id.row_haptics_picker, R.id.row_haptics_torch,
+                R.id.row_pulse_video, R.id.row_pulse_video_interval,
+                R.id.row_pulse_audio, R.id.row_pulse_audio_interval};
         for (int id : rowIds) {
             View row = view.findViewById(id);
             if (row != null) {
@@ -270,6 +287,212 @@ public class HapticsSettingsFragment extends Fragment {
         if (torchValue != null) {
             torchValue.setText(describeTorch(prefs.getHapticTorchPreset()));
         }
+        refreshPulseValues(view);
+    }
+
+    // ── While recording: periodic tactile reminder ─────────────────────────
+
+    private void setupRecordingPulse(final View view,
+            final RecordingPulsePrefs.Profile profile, final String keyPart,
+            int rowId, final int intervalRowId, int previewBtnId) {
+        final String styleKey = PULSE_RESULT_PREFIX + keyPart + "_style";
+        final String countKey = PULSE_RESULT_PREFIX + keyPart + "_count";
+        final String durationKey = PULSE_RESULT_PREFIX + keyPart + "_duration";
+        final String intervalKey = PULSE_RESULT_PREFIX + keyPart + "_interval";
+        final int titleRes = profile == RecordingPulsePrefs.Profile.VIDEO
+                ? R.string.settings_haptics_pulse_video_title
+                : R.string.settings_haptics_pulse_audio_title;
+
+        getParentFragmentManager().setFragmentResultListener(styleKey, getViewLifecycleOwner(),
+                (key, result) -> {
+                    String selected = result.getString(
+                            com.fadcam.ui.picker.PickerBottomSheetFragment.BUNDLE_SELECTED_ID);
+                    if (selected == null) return;
+                    RecordingPulsePrefs.setStyle(requireContext(), profile, selected);
+                    refreshValues(view);
+                    RecordingHapticPulse.refresh(requireContext());
+                    if (HapticFeedbackPlayer.STYLE_TICK.equals(selected)
+                            || HapticFeedbackPlayer.STYLE_CLICK.equals(selected)) {
+                        openPulseCountPicker(profile, countKey, getString(titleRes));
+                    } else if (HapticFeedbackPlayer.STYLE_VIBRATION.equals(selected)) {
+                        openPulseDurationPicker(profile, durationKey, getString(titleRes));
+                    }
+                });
+        getParentFragmentManager().setFragmentResultListener(countKey, getViewLifecycleOwner(),
+                (key, result) -> {
+                    if (!result.containsKey(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER)) {
+                        return;
+                    }
+                    RecordingPulsePrefs.setCount(requireContext(), profile, result.getInt(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER));
+                    refreshValues(view);
+                    previewRecordingPulse(profile);
+                    RecordingHapticPulse.refresh(requireContext());
+                });
+        getParentFragmentManager().setFragmentResultListener(durationKey, getViewLifecycleOwner(),
+                (key, result) -> {
+                    if (!result.containsKey(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER)) {
+                        return;
+                    }
+                    RecordingPulsePrefs.setDurationMs(requireContext(), profile, result.getInt(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER));
+                    refreshValues(view);
+                    previewRecordingPulse(profile);
+                    RecordingHapticPulse.refresh(requireContext());
+                });
+        getParentFragmentManager().setFragmentResultListener(intervalKey, getViewLifecycleOwner(),
+                (key, result) -> {
+                    if (!result.containsKey(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER)) {
+                        return;
+                    }
+                    RecordingPulsePrefs.setIntervalSeconds(requireContext(), profile, result.getInt(
+                            com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.RESULT_NUMBER));
+                    refreshValues(view);
+                    RecordingHapticPulse.refresh(requireContext());
+                });
+
+        View row = view.findViewById(rowId);
+        if (row != null) {
+            row.setOnClickListener(v -> {
+                if (!prefs.isHapticFeedbackEnabled()) return;
+                openPulseStylePicker(profile, styleKey, getString(titleRes));
+            });
+        }
+        View intervalRow = view.findViewById(intervalRowId);
+        if (intervalRow != null) {
+            intervalRow.setOnClickListener(v -> {
+                if (!prefs.isHapticFeedbackEnabled()) return;
+                if (!RecordingPulsePrefs.isActive(requireContext(), profile)) return;
+                openPulseIntervalPicker(profile, intervalKey, getString(titleRes));
+            });
+        }
+        View preview = view.findViewById(previewBtnId);
+        if (preview != null) {
+            preview.setOnClickListener(v -> previewRecordingPulse(profile));
+        }
+    }
+
+    private void openPulseStylePicker(RecordingPulsePrefs.Profile profile, String resultKey,
+                                      String title) {
+        java.util.ArrayList<com.fadcam.ui.picker.OptionItem> items = new java.util.ArrayList<>();
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HapticFeedbackPlayer.STYLE_OFF,
+                getString(R.string.settings_haptics_pulse_off)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HapticFeedbackPlayer.STYLE_TICK,
+                getString(R.string.settings_haptics_pulse_tick)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HapticFeedbackPlayer.STYLE_CLICK,
+                getString(R.string.settings_haptics_pulse_click)));
+        items.add(new com.fadcam.ui.picker.OptionItem(
+                HapticFeedbackPlayer.STYLE_VIBRATION,
+                getString(R.string.settings_haptics_pulse_vibration)));
+        String current = RecordingPulsePrefs.getStyle(requireContext(), profile);
+        com.fadcam.ui.picker.PickerBottomSheetFragment sheet =
+                com.fadcam.ui.picker.PickerBottomSheetFragment.newInstance(
+                        title, items, current, resultKey,
+                        getString(R.string.settings_haptics_pulse_picker_helper));
+        sheet.show(getParentFragmentManager(), resultKey);
+    }
+
+    private void openPulseCountPicker(RecordingPulsePrefs.Profile profile, String resultKey,
+                                      String title) {
+        String style = RecordingPulsePrefs.getStyle(requireContext(), profile);
+        String styleLabel = getString(HapticFeedbackPlayer.STYLE_TICK.equals(style)
+                ? R.string.settings_haptics_pulse_tick
+                : R.string.settings_haptics_pulse_click);
+        com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment sheet =
+                com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.newInstance(
+                        title + " · " + styleLabel,
+                        HapticFeedbackPlayer.MIN_COUNT, HapticFeedbackPlayer.MAX_COUNT,
+                        RecordingPulsePrefs.getCount(requireContext(), profile),
+                        getString(R.string.settings_haptics_pulse_count_hint),
+                        0, 0, null, null, resultKey);
+        sheet.show(getParentFragmentManager(), resultKey);
+    }
+
+    private void openPulseDurationPicker(RecordingPulsePrefs.Profile profile, String resultKey,
+                                         String title) {
+        com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment sheet =
+                com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.newInstance(
+                        title + " · " + getString(R.string.settings_haptics_pulse_vibration),
+                        HapticFeedbackPlayer.MIN_DURATION_MS, HapticFeedbackPlayer.MAX_DURATION_MS,
+                        RecordingPulsePrefs.getDurationMs(requireContext(), profile),
+                        getString(R.string.settings_haptics_pulse_duration_hint),
+                        0, 0, null, null, resultKey);
+        if (sheet.getArguments() != null) {
+            sheet.getArguments().putBoolean(
+                    com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.ARG_SHOW_PREVIEW,
+                    true);
+        }
+        sheet.show(getParentFragmentManager(), resultKey);
+    }
+
+    private void openPulseIntervalPicker(RecordingPulsePrefs.Profile profile, String resultKey,
+                                         String title) {
+        com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment sheet =
+                com.fadcam.ui.picker.MaterialNumberPickerBottomSheetFragment.newInstance(
+                        title + " · " + getString(R.string.settings_haptics_pulse_interval_title),
+                        RecordingPulsePrefs.MIN_INTERVAL_SECONDS,
+                        RecordingPulsePrefs.MAX_INTERVAL_SECONDS,
+                        RecordingPulsePrefs.getIntervalSeconds(requireContext(), profile),
+                        getString(R.string.settings_haptics_pulse_interval_hint),
+                        0, 0, null, null, resultKey);
+        sheet.show(getParentFragmentManager(), resultKey);
+    }
+
+    private void previewRecordingPulse(RecordingPulsePrefs.Profile profile) {
+        HapticFeedbackPlayer.play(requireContext(),
+                RecordingPulsePrefs.getStyle(requireContext(), profile),
+                RecordingPulsePrefs.getCount(requireContext(), profile),
+                RecordingPulsePrefs.getDurationMs(requireContext(), profile));
+    }
+
+    private void refreshPulseValues(View view) {
+        updatePulseProfileUi(view, RecordingPulsePrefs.Profile.VIDEO,
+                R.id.pulse_video_value, R.id.row_pulse_video_interval,
+                R.id.pulse_video_interval_value);
+        updatePulseProfileUi(view, RecordingPulsePrefs.Profile.AUDIO,
+                R.id.pulse_audio_value, R.id.row_pulse_audio_interval,
+                R.id.pulse_audio_interval_value);
+    }
+
+    private void updatePulseProfileUi(View view, RecordingPulsePrefs.Profile profile,
+                                      int valueId, int intervalRowId, int intervalValueId) {
+        TextView value = view.findViewById(valueId);
+        View intervalRow = view.findViewById(intervalRowId);
+        TextView intervalValue = view.findViewById(intervalValueId);
+        boolean active = RecordingPulsePrefs.isActive(requireContext(), profile);
+        if (value != null) {
+            value.setText(describePulse(profile));
+        }
+        if (intervalRow != null) {
+            intervalRow.setVisibility(active ? View.VISIBLE : View.GONE);
+        }
+        if (intervalValue != null) {
+            intervalValue.setText(getString(R.string.settings_haptics_pulse_interval_value,
+                    RecordingPulsePrefs.getIntervalSeconds(requireContext(), profile)));
+        }
+    }
+
+    private String describePulse(RecordingPulsePrefs.Profile profile) {
+        String style = RecordingPulsePrefs.getStyle(requireContext(), profile);
+        if (HapticFeedbackPlayer.STYLE_TICK.equals(style)) {
+            return getString(R.string.settings_haptics_pulse_summary_tick,
+                    RecordingPulsePrefs.getCount(requireContext(), profile));
+        }
+        if (HapticFeedbackPlayer.STYLE_CLICK.equals(style)) {
+            return getString(R.string.settings_haptics_pulse_summary_click,
+                    RecordingPulsePrefs.getCount(requireContext(), profile));
+        }
+        if (HapticFeedbackPlayer.STYLE_VIBRATION.equals(style)) {
+            return getString(R.string.settings_haptics_pulse_summary_vibration,
+                    RecordingPulsePrefs.getDurationMs(requireContext(), profile));
+        }
+        return getString(R.string.settings_haptics_pulse_off);
     }
 
     private String describeTorch(String preset) {

@@ -271,6 +271,8 @@ public class DualCameraRecordingService extends Service {
     @Override
     public void onDestroy() {
         FLog.d(TAG, "onDestroy");
+        com.fadcam.haptics.RecordingHapticPulse.stop(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         releaseDurationLimitController();
         releaseAllResources();
         stopBackgroundThread();
@@ -396,6 +398,8 @@ public class DualCameraRecordingService extends Service {
         FLog.i(TAG, "Stopping dual camera recording");
         isStopping = true;
         state = DualCameraState.DISABLED;
+        com.fadcam.haptics.RecordingHapticPulse.stop(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         // Tactile confirmation that dual recording stopped (service-side,
         // gated by the Haptic feedback setting).
         com.fadcam.Utils.vibrateRecordingStop(this);
@@ -463,6 +467,8 @@ public class DualCameraRecordingService extends Service {
         }
         if (watermarkManager != null) watermarkManager.pauseSensors();
         state = DualCameraState.PAUSED;
+        com.fadcam.haptics.RecordingHapticPulse.pause(
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         pauseStartedAt = SystemClock.elapsedRealtime();
         if (durationLimitController != null && durationLimitController.pauseSession()) {
             FLog.d(TAG, "Paused maximum recording duration countdown");
@@ -484,6 +490,8 @@ public class DualCameraRecordingService extends Service {
         }
         if (watermarkManager != null) watermarkManager.resumeSensors(null);
         state = DualCameraState.RECORDING;
+        com.fadcam.haptics.RecordingHapticPulse.start(this,
+                com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
         if (pauseStartedAt > 0L) {
             accumulatedPausedDurationMs += Math.max(0L, SystemClock.elapsedRealtime() - pauseStartedAt);
             pauseStartedAt = 0L;
@@ -1468,6 +1476,8 @@ public class DualCameraRecordingService extends Service {
             state = DualCameraState.RECORDING;
             recordingStartTime = SystemClock.elapsedRealtime();
             prefs.setRecordingInProgress(true);
+            com.fadcam.haptics.RecordingHapticPulse.start(this,
+                    com.fadcam.haptics.RecordingPulsePrefs.Profile.VIDEO);
             // Tactile confirmation that dual recording started (service-side,
             // gated by the Haptic feedback setting).
             com.fadcam.Utils.vibrateRecordingStart(this);
